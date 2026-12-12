@@ -6,6 +6,7 @@ SITE = [
         'Gouvernements : objectif budgétaire de Verhofstadt II remis en contexte (reprise de la dette de la SNCB en 2005, sources de la Commission européenne) ; contraste des noms sur la frise amélioré.',
         'Référencement : descriptions des pages raccourcies pour les moteurs de recherche.',
         'Vie privée : les polices sont désormais hébergées sur le site (plus aucun appel aux serveurs de Google) ; nouvelle rubrique « Vie privée » dans À propos.',
+        'Gouvernements : les totaux « Adopté comme annoncé », etc. sont retirés, car les mesures examinées ne forment pas un échantillon systématique ; un relevé systématique (tous les engagements chiffrés de chaque déclaration gouvernementale) est en préparation. Situation du gouvernement De Wever mise à jour (démission refusée par le Roi le 6 novembre, conclave budgétaire ouvert le 7 décembre).',
         'Penseurs : sept auteurs ajoutés pour mieux équilibrer les traditions représentées, chacun avec ses critiques et ses limites : James Buchanan et Olivier Blanchard (Finances), John Rawls et Robert Nozick (Inégalités), William Nordhaus (Climat), Claudia Goldin (Emploi), David Miller (Immigration, à la place de Carl Schmitt, qui reste présenté dans Justice). Bibliographie complétée.',
     ]),
     ('28 octobre 2026', [

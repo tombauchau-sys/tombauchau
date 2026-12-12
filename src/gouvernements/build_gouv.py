@@ -164,6 +164,10 @@ def compare(cp, msrc=None):
     its = cp['items']
     cnt = {k: sum(1 for x in its if x['statut'] == k) for k in ST}
     summ = ' · '.join(f'<span class="gv-st s-{k}">{v} : {cnt[k]}</span>' for k, v in ST.items() if cnt[k])
+    if not cp.get('systematique'):
+        # Pas de total tant que la sélection n'est pas systématique : un total inviterait à comparer des gouvernements sur des échantillons choisis différemment.
+        summ = ('Mesures examinées à titre d’exemple, sans total : leur sélection n’est pas systématique et ne permet pas de comparer les gouvernements entre eux. '
+                'Un relevé systématique est en préparation : tous les engagements chiffrés de la déclaration gouvernementale lue à la Chambre, chacun comparé aux textes adoptés.')
     li = ''
     for x in its:
         src = (' · '.join(ext(*s_) for s_ in x['src'])) if x.get('src') else ''
