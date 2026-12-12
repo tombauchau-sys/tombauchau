@@ -1,6 +1,8 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('12 décembre 2026', [
+        'Gouvernements, Verhofstadt I et II : relevé systématique des engagements chiffrés du discours lu à la Chambre (14 juillet 1999 : 11 engagements ; 14 juillet 2003 : 7 engagements), même règle que pour De Wever. Un engagement réalisé après la date promise est classé « adopté en partie ».',
+        'Gouvernements : bloc « Contexte » enrichi. Pour chaque gouvernement, croissance du PIB et inflation des années du mandat (Eurostat), présentées comme conditions de travail et non comme bilan ; événements datés (formations longues, affaire Fortis, Bruxelles-Hal-Vilvorde, sixième réforme de l’État, début du Covid-19) tirés de P. Delwit, Politics in Belgium from 1830 until 2025 (Éd. de l’ULB, 2025).',
         'Gouvernements, De Wever : premier relevé systématique. Les 13 engagements chiffrés de la déclaration gouvernementale du 4 février 2025 sont comparés aux textes adoptés, uniquement à partir de sources officielles (1 adopté comme annoncé, 2 en partie, 5 en cours, 1 objectif chiffré, 4 non retrouvés). La même règle sera appliquée aux autres gouvernements.',
         'Correction le même jour : relevé De Wever contrôlé sur le texte complet de la déclaration (aucun engagement manquant) ; numéros de page corrigés (p. 10 à 13 du compte rendu provisoire) et citation exacte de l’engagement sur la défense.',
         'Méthode : la promesse de vérification est précisée. Seuls les chiffres, références et citations inscrits au registre (nombre de lignes affiché) sont dits « vérifiés » ; les autres contenus ont été relus sans faire l’objet d’une ligne au registre.',

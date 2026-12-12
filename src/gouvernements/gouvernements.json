@@ -678,7 +678,171 @@
       "titre subventionné pour des services ménagers ; absent de l’accord.",
       "Titres-services"
      ]
-    ]
+    ],
+    "decl": {
+     "date": "14 juillet 1999",
+     "src": [
+      "Chambre, Déclaration du gouvernement fédéral, DOC 50 0020/001",
+      "https://www.dekamer.be/FLWB/pdf/50/0020/50K0020001.pdf"
+     ],
+     "pages": "p. 1-10 (partie lue ; l’accord de gouvernement suit dans le même document, p. 10-49)",
+     "etat": "12 décembre 2026",
+     "items": [
+      {
+       "statut": "non",
+       "p": "2",
+       "eng": "Réduire les contraintes administratives et réglementaires de 10 % au cours des deux premières années, et d’un quart d’ici la fin de la législature.",
+       "constat": "Aucune évaluation officielle de cet objectif n’a été retrouvée. La seule mesure officielle trouvée, celle du Bureau fédéral du Plan, ne couvre que les entreprises et les indépendants : 3,48 % du PIB en 2000, 3,43 % en 2002 (8,97 milliards d’euros). Le secrétaire d’État à la Simplification administrative écrit en 2003 qu’elles ont « à peine diminué ». Rien n’est mesuré pour les citoyens.",
+       "src": [
+        [
+         "Chambre, note de politique générale, DOC 51 0325/027 (21 novembre 2003)",
+         "https://www.dekamer.be/FLWB/pdf/51/0325/51K0325027.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "3",
+       "eng": "Établir avant la fin de l’année 1999 un plan de sécurité (prévention, répression, accompagnement des victimes).",
+       "constat": "Le Plan fédéral de sécurité et de détention est adopté par le gouvernement le 31 mai 2000, cinq mois après l’échéance annoncée.",
+       "src": [
+        [
+         "Chambre, projet de loi, DOC 50 1889/001",
+         "https://www.dekamer.be/FLWB/Pdf/50/1889/50K1889001.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "3",
+       "eng": "Prendre avant la fin de l’année 1999 des mesures particulières pour le tribunal et le parquet de Bruxelles.",
+       "constat": "Le 23 décembre 1999, sur la base du rapport intermédiaire de la commission sur l’arriéré judiciaire à Bruxelles, le Conseil des ministres décide une série de mesures : juges supplémentaires aux tribunaux de police, juristes adjoints au parquet, conseillers suppléants supplémentaires à la cour d’appel, modification de l’arrêté royal sur l’examen linguistique.",
+       "src": [
+        [
+         "Conseil des ministres du 23 décembre 1999",
+         "https://news.belgium.be/fr/node/12764/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "3",
+       "eng": "Évaluer la nouvelle réglementation sur la nationalité un an après son entrée en vigueur.",
+       "constat": "La loi du 1er mars 2000 (Moniteur belge du 6 avril 2000) est entrée en vigueur le 1er mai 2000. Le rapport d’évaluation, confié à deux chercheurs (EHSAL et ULB), est déposé le 1er avril 2001 ; la commission de la Justice de la Chambre l’examine de janvier à mars 2002.",
+       "src": [
+        [
+         "Chambre, rapport DOC 50 1717/001 (28 mars 2002)",
+         "https://www.dekamer.be/FLWB/Pdf/50/1717/50K1717001.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "5",
+       "eng": "Soutenir la semaine de quatre jours par un système généralisé d’interruption de carrière d’un cinquième, en principe ouvert à chaque travailleur qui le demande.",
+       "constat": "Le crédit-temps, en vigueur le 1er janvier 2002, permet de réduire ses prestations d’un cinquième sans l’accord de l’employeur (convention collective n° 77bis du Conseil national du Travail, 19 décembre 2001 ; arrêté royal du 12 décembre 2001).",
+       "src": [
+        [
+         "SPF Emploi, origine du crédit-temps",
+         "https://emploi.belgique.be/fr/themes/jours-feries-et-conges/credit-temps-cct-ndeg-103/origine-et-remise-en-contexte-du-credit"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "6",
+       "eng": "Indexer l’impôt des personnes physiques à partir de 1999.",
+       "constat": "Loi du 24 décembre 1999 (Moniteur belge du 31 décembre 1999). Selon le rapport de la Chambre, l’indexation des barèmes est rétablie pour les revenus de 1999, après six années de gel, et s’applique pleinement à partir des revenus de 2000.",
+       "src": [
+        [
+         "Chambre, dossier DOC 50 0296",
+         "https://www.dekamer.be/FLWB/html/50/F/50K0296.html"
+        ],
+        [
+         "Chambre, rapport DOC 50 0296/005 (13 décembre 1999)",
+         "https://www.dekamer.be/FLWB/pdf/50/0296/50K0296005.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "6",
+       "eng": "Faire passer la norme de croissance légale des soins de santé de 1,5 % à 2,5 %.",
+       "constat": "Loi du 24 décembre 1999 : « A partir de l’année 2001, ce montant sera augmenté annuellement d’une norme de croissance réelle maximale de 2,5 p.c. » ; montant fixe pour 2000.",
+       "src": [
+        [
+         "INAMI, loi coordonnée du 14 juillet 1994, article 40",
+         "https://www.inami.fgov.be/SiteCollectionDocuments/Loi19940714-titre-III.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "7",
+       "eng": "Entamer la désactivation des centrales nucléaires dès qu’elles atteignent l’âge de 40 ans.",
+       "constat": "Loi du 31 janvier 2003 (Moniteur belge du 28 février 2003) : les réacteurs sont désactivés « quarante ans après la date de leur mise en service industrielle ». Des lois ultérieures ont modifié ce calendrier.",
+       "src": [
+        [
+         "Chambre, dossier DOC 50 1910",
+         "https://www.dekamer.be/FLWB/html/50/F/50K1910.html"
+        ],
+        [
+         "Chambre, texte adopté (DOC 50 1910/005)",
+         "https://www.dekamer.be/FLWB/Pdf/50/1910/50K1910005.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "9",
+       "eng": "Approuver avant la fin de juillet 1999 le projet d’agence fédérale pour la sécurité alimentaire, le déposer en septembre, et rendre l’agence opérationnelle avant le 1er janvier 2000.",
+       "constat": "Projet déposé à la Chambre le 8 novembre 1999 ; loi du 4 février 2000 (Moniteur belge du 18 février 2000). L’agence se met en place progressivement : cellule provisoire en 2002, transfert du personnel en 2003. La date d’approbation du projet en Conseil des ministres n’a pas été retrouvée.",
+       "src": [
+        [
+         "Chambre, dossier DOC 50 0232",
+         "https://www.dekamer.be/FLWB/html/50/F/50K0232.html"
+        ],
+        [
+         "Conseil des ministres du 30 août 2002",
+         "https://news.belgium.be/fr/creation-dune-cellule-provisoire-lafsca"
+        ],
+        [
+         "Conseil des ministres du 9 mai 2003",
+         "https://news.belgium.be/fr/transfert-du-personnel-de-lacsa"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "9",
+       "eng": "Accorder aux entreprises touchées par la crise de la dioxine un soutien temporaire sous forme d’avances sur cinq ans, sans intérêts.",
+       "constat": "Arrêté royal du 22 juillet 1999 : avance « sans intérêts et récupérable », sur une période de cinq ans, plafonnée à 80 % des frais effectivement subis.",
+       "src": [
+        [
+         "Texte de l’arrêté royal du 22 juillet 1999 (base FAOLEX de la FAO)",
+         "https://faolex.fao.org/docs/pdf/bel21471.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "9",
+       "eng": "Charger « samedi » (17 juillet 1999) un commissaire du gouvernement de coordonner l’approche de la crise de la dioxine, notamment avec l’Union européenne.",
+       "constat": "Le Conseil des ministres du samedi 17 juillet 1999 désigne trois commissaires du gouvernement (le communiqué ne donne pas leurs noms). En novembre 1999, le commissaire du gouvernement Freddy Willockx présente à la Chambre le projet d’aide aux entreprises agricoles et indique qu’il a été notifié à la Commission européenne.",
+       "src": [
+        [
+         "Conseil des ministres du 17 juillet 1999",
+         "https://news.belgium.be/fr/node/12785/pdf"
+        ],
+        [
+         "Chambre, rapport DOC 50 0212/007 (16 novembre 1999)",
+         "https://www.dekamer.be/FLWB/Pdf/50/0212/50K0212007.pdf"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : les élections du 13 juin et la manifestation de l’automne 1996 (rappels) ; les accords Octopus « l’année dernière » (rappel) ; « plus de 80 000 minimexés, dont près de la moitié a moins de 35 ans » (constat) ; la présidence belge de l’Union en 2001 (calendrier fixé hors du gouvernement) ; le relèvement du taux d’activité « des plus de 50 ans », la suppression progressive de la contribution complémentaire de crise et la réduction du poids de la case de tête (aucune valeur chiffrée dans la déclaration lue ; la case de tête figure parmi les autres mesures) ; « quatre mesures concrètes » (annonce de structure) ; « les quatre prochaines années » (durée de la législature)."
+    }
    },
    "lectures": [
     {
@@ -1023,8 +1187,12 @@
       "statut": "chiffre",
       "eng": "Créer 200 000 nouveaux emplois au cours de la législature.",
       "p": "6",
-      "constat": "Le nombre d’emplois créés n’est pas mesuré ici. Taux d’emploi des 20-64 ans : 64,5 % en 2003, 67,7 % en 2007 (Eurostat ; série rompue en 2005).",
+      "constat": "Emploi intérieur (moyennes annuelles, Eurostat) : 4 171 700 personnes en 2003, 4 393 500 en 2007, soit 221 800 de plus ; 4 471 700 en 2008. Le total visé de 4 400 000 est presque atteint en 2007. Ce chiffre ne dit pas quelle part de la hausse est due à la politique menée et quelle part à la conjoncture.",
       "src": [
+       [
+        "Eurostat, emploi intérieur (nama_10_pe)",
+        "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?geo=BE&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2002&untilTimePeriod=2008&format=JSON&lang=fr"
+       ],
        [
         "Dossier Emploi",
         "__EMPLOI__#f-emploi"
@@ -1252,7 +1420,114 @@
       "Pacte de solidarité entre les générations"
      ]
     ],
-    "plabel": "Déclaration"
+    "plabel": "Déclaration",
+    "decl": {
+     "date": "14 juillet 2003",
+     "src": [
+      "Chambre, compte rendu intégral CRIV 51 PLEN 004",
+      "https://www.lachambre.be/doc/PCRI/pdf/51/ip004.pdf"
+     ],
+     "pages": "p. 3-10 (l’accord de gouvernement, environ 70 pages, est un document distinct)",
+     "etat": "12 décembre 2026",
+     "items": [
+      {
+       "statut": "chiffre",
+       "p": "6",
+       "eng": "Deux cent mille nouveaux emplois, soit 4 400 000 emplois au total.",
+       "constat": "Emploi intérieur (moyennes annuelles, Eurostat) : 4 171 700 personnes en 2003, 4 393 500 en 2007, soit 221 800 de plus ; 4 471 700 en 2008. Le total visé de 4 400 000 est presque atteint en 2007. Ce chiffre ne dit pas quelle part de la hausse est due à la politique menée et quelle part à la conjoncture.",
+       "src": [
+        [
+         "Eurostat, emploi intérieur (nama_10_pe)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?geo=BE&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2002&untilTimePeriod=2008&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "6",
+       "eng": "Conclure en septembre 2003, avec les partenaires sociaux, un ensemble d’accords sur l’emploi (Conférence pour l’emploi).",
+       "constat": "Les négociations se poursuivent encore le 10 octobre 2003 ; le 24 octobre, le Conseil des ministres prépare la loi-programme qui exécute les conclusions de la Conférence, approuvée en seconde lecture le 20 novembre. Accords conclus en octobre, environ un mois après l’échéance.",
+       "src": [
+        [
+         "Conseil des ministres du 10 octobre 2003",
+         "https://news.belgium.be/fr/node/12564/pdf"
+        ],
+        [
+         "Conseil des ministres du 24 octobre 2003",
+         "https://news.belgium.be/fr/node/12567/pdf"
+        ],
+        [
+         "Conseil des ministres du 20 novembre 2003",
+         "https://news.belgium.be/fr/node/12570/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "6",
+       "eng": "Un « bonus crédit d’emploi » pour les bas salaires, de 700 millions d’euros par an au total.",
+       "constat": "Le bonus (réduction des cotisations personnelles sur les bas salaires) est lancé en 2004 : réduction maximale portée de 95 à 105 euros par mois, plein effet attendu vers 2007, calendrier lié aux budgets disponibles ; il devient le « bonus à l’emploi » le 1er janvier 2005. Aucune source officielle trouvée ne chiffre son coût annuel atteint : le montant de 700 millions n’est pas vérifié.",
+       "src": [
+        [
+         "Conseil des ministres du 16 janvier 2004",
+         "https://news.belgium.be/fr/node/794/pdf"
+        ],
+        [
+         "Conseil des ministres du 16 novembre 2004",
+         "https://news.belgium.be/fr/node/1872/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "6",
+       "eng": "Remettre 800 millions d’euros sur la table pour réduire les charges sociales des entreprises, contre des efforts d’emploi et de formation.",
+       "constat": "Réductions de cotisations décidées dans la loi-programme du 22 décembre 2003 : réduction structurelle portée à 400 euros par trimestre (146 millions d’euros), réduction supplémentaire pour les hauts salaires (79 millions en 2004, 277 millions en 2005). Aucune source officielle trouvée n’en totalise le montant annuel.",
+       "src": [
+        [
+         "Chambre, rapport DOC 51 0473/026",
+         "https://www.lachambre.be/FLWB/PDF/51/0473/51K0473026.pdf"
+        ],
+        [
+         "Conseil des ministres du 19 décembre 2003",
+         "https://news.belgium.be/fr/node/742/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "7",
+       "eng": "Avec la baisse d’impôts, injecter dans l’économie plus de quatre milliards d’euros par an d’ici la fin de la législature.",
+       "constat": "Aucun bilan officiel de ce montant cumulé (baisse d’impôts, bonus, réductions de charges) n’a été retrouvé.",
+       "src": []
+      },
+      {
+       "statut": "adopte",
+       "p": "8",
+       "eng": "Admettre une croissance réelle de 4,5 % par an des dépenses de l’assurance maladie.",
+       "constat": "Appliqué dans les budgets : « les dépenses en soins de santé bénéficieront d’une norme de croissance de 4,5% par an (hors inflation) ». Le texte de loi fixant la norme n’a pas été retrouvé.",
+       "src": [
+        [
+         "Chambre, note de politique générale Affaires sociales (DOC 51 1371/031)",
+         "https://www.dekamer.be/FLWB/Pdf/51/1371/51K1371031.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "9",
+       "eng": "Rester à l’équilibre budgétaire et dégager un surplus au terme de la législature.",
+       "constat": "Solde des administrations publiques selon les chiffres actuels d’Eurostat : −0,2 % du PIB en 2004, −2,7 % en 2005 (reprise de 7,4 milliards de dette de la SNCB), +0,2 % en 2006, +0,1 % en 2007. Un léger surplus est atteint en fin de législature.",
+       "src": [
+        [
+         "Eurostat, solde public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&unit=PC_GDP&na_item=B9&sector=S13&sinceTimePeriod=2003&untilTimePeriod=2008&format=JSON&lang=fr"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : « près de deux tiers des sièges » aux élections du 18 mai (constat) ; croissance faible « pour la troisième année consécutive » et déflation « pour la première fois en septante ans » (constats) ; « septante pages » et « six semaines » de négociation (description de l’accord) ; la réforme des titres-services pour « des milliers » d’emplois (aucune valeur précise ; l’objectif chiffré de 25 000 emplois figure dans l’accord, parmi les autres mesures) ; « quatorze mesures concrètes » de maîtrise des coûts de santé (annonce de structure) ; « les quatre prochaines années » (durée de la législature) ; 32 milliards d’anciens francs (conversion des 800 millions d’euros)."
+    }
    },
    "lectures": [
     {
@@ -1480,6 +1755,18 @@
      "url": "https://doi.org/10.1080/01402382.2013.832953",
      "note": "Pendant les formations, le Parlement prend plus d’initiatives et le clivage majorité-opposition s’atténue."
     }
+   ],
+   "contexte": [
+    {
+     "date": "Juin-décembre 2007",
+     "texte": "Après les élections du 10 juin 2007, il faut environ six mois pour sortir des affaires courantes, avec ce gouvernement intérimaire, et neuf mois pour former un gouvernement de plein exercice.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 325",
+       "https://library.oapen.org/handle/20.500.12657/105605"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -1665,6 +1952,26 @@
       [
        "Chambre, audition de Didier Reynders, commission spéciale Dexia (25 janvier 2012)",
        "https://www.diekammer.be/kvvcr/pdf_sections/comm/dexia/N031_20120125reynders.pdf"
+      ]
+     ]
+    },
+    {
+     "date": "Septembre 2008",
+     "texte": "Les négociations sur la circonscription de Bruxelles-Hal-Vilvorde sont bloquées ; le CD&V, parti du Premier ministre, rompt son cartel avec la N-VA.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 328",
+       "https://library.oapen.org/handle/20.500.12657/105605"
+      ]
+     ]
+    },
+    {
+     "date": "Décembre 2008",
+     "texte": "Le Premier ministre est mis en cause par le premier président de la Cour de cassation, Ghislain Londers, pour être intervenu dans les délibérations judiciaires sur le dossier Fortis ; il quitte ses fonctions le 30 décembre 2008.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 328",
+       "https://library.oapen.org/handle/20.500.12657/105605"
       ]
      ]
     }
@@ -2450,6 +2757,18 @@
      "url": "https://doi.org/10.1080/01402382.2013.832953",
      "note": "Pendant les formations, le Parlement prend plus d’initiatives et le clivage majorité-opposition s’atténue."
     }
+   ],
+   "contexte": [
+    {
+     "date": "Avril 2010",
+     "texte": "Échec de la mission confiée à l’ancien Premier ministre Jean-Luc Dehaene sur Bruxelles-Hal-Vilvorde : le gouvernement tombe et des élections anticipées sont organisées.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 329",
+       "https://library.oapen.org/handle/20.500.12657/105605"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -2897,6 +3216,16 @@
       [
        "Chambre, budget 2012, exposé général (DOC 53 1942/001)",
        "https://www.dekamer.be/FLWB/Pdf/53/1942/53K1942001.pdf"
+      ]
+     ]
+    },
+    {
+     "date": "11 octobre 2011",
+     "texte": "Accord sur la scission de la circonscription de Bruxelles-Hal-Vilvorde, puis sur la sixième réforme de l’État : emploi, allocations familiales, maisons de repos et une partie de la santé passent aux Régions et aux Communautés, pour 16,898 milliards d’euros ; une nouvelle loi de financement donne aux Régions une autonomie fiscale plafonnée.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 329-330",
+       "https://library.oapen.org/handle/20.500.12657/105605"
       ]
      ]
     }
@@ -4391,7 +4720,18 @@
     }
    ],
    "complet": false,
-   "contexte": [],
+   "contexte": [
+    {
+     "date": "2019-2020",
+     "texte": "Après les élections du 26 mai 2019, aucune majorité ne se dégage : le gouvernement de plein exercice suivant ne prête serment que le 1er octobre 2020, 493 jours après le scrutin.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 326",
+       "https://library.oapen.org/handle/20.500.12657/105605"
+      ]
+     ]
+    }
+   ],
    "compo_url": "https://www.crisp.be/upload/docpol/gouvernements/federal/compositions/Wilmes-I-19-19.pdf",
    "sieges_src": [
     [
@@ -4657,6 +4997,18 @@
      "ref": "De Becker, E. et Bruynseraede, C. (2024), « Unemployment protection for self-employed and platform workers in Belgium », European Journal of Social Security, 26 (2), p. 123-139.",
      "url": "https://doi.org/10.1177/13882627241232398",
      "note": "Le droit passerelle a été étendu, encore en 2022 et 2023, mais des lacunes de protection subsistent. Nuancé."
+    }
+   ],
+   "contexte": [
+    {
+     "date": "Mars 2020",
+     "texte": "Gouvernement de plein exercice formé 296 jours après les élections, au début de la crise du Covid-19, par trois partis (MR, CD&V, Open VLD) qui ne comptent ensemble que 38 sièges sur 150.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 325-326",
+       "https://library.oapen.org/handle/20.500.12657/105605"
+      ]
+     ]
     }
    ]
   },
@@ -6742,5 +7094,76 @@
     }
    ]
   }
- ]
+ ],
+ "conj": {
+  "pib": {
+   "1999": 3.5,
+   "2000": 3.7,
+   "2001": 1.1,
+   "2002": 1.7,
+   "2003": 1.0,
+   "2004": 3.6,
+   "2005": 2.3,
+   "2006": 2.6,
+   "2007": 3.7,
+   "2008": 0.4,
+   "2009": -1.9,
+   "2010": 2.7,
+   "2011": 1.9,
+   "2012": 0.2,
+   "2013": 0.3,
+   "2014": 1.8,
+   "2015": 1.5,
+   "2016": 1.2,
+   "2017": 1.5,
+   "2018": 1.9,
+   "2019": 2.4,
+   "2020": -4.8,
+   "2021": 6.3,
+   "2022": 4.0,
+   "2023": 1.6,
+   "2024": 0.9,
+   "2025": 0.9
+  },
+  "ipch": {
+   "1999": 1.1,
+   "2000": 2.7,
+   "2001": 2.4,
+   "2002": 1.5,
+   "2003": 1.5,
+   "2004": 1.9,
+   "2005": 2.5,
+   "2006": 2.3,
+   "2007": 1.8,
+   "2008": 4.5,
+   "2009": 0.0,
+   "2010": 2.3,
+   "2011": 3.4,
+   "2012": 2.6,
+   "2013": 1.2,
+   "2014": 0.5,
+   "2015": 0.6,
+   "2016": 1.8,
+   "2017": 2.2,
+   "2018": 2.3,
+   "2019": 1.3,
+   "2020": 0.4,
+   "2021": 3.2,
+   "2022": 10.3,
+   "2023": 2.3,
+   "2024": 4.3,
+   "2025": 3.0
+  },
+  "note": "Années civiles entières qui recoupent le mandat, y compris celles qu’il ne couvre qu’en partie. Ces chiffres décrivent la conjoncture dans laquelle le gouvernement a travaillé : elle dépend largement de facteurs extérieurs (économie mondiale, prix de l’énergie) et ne mesure pas son action. Croissance 2025 provisoire ; rupture de série en 2009. Eurostat, données consultées le 12 décembre 2026.",
+  "src": [
+   [
+    "Eurostat, PIB (nama_10_gdp)",
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=BE&unit=CLV_PCH_PRE&na_item=B1GQ&sinceTimePeriod=1999&format=JSON&lang=fr"
+   ],
+   [
+    "Eurostat, IPCH (prc_hicp_ainr)",
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_ainr?geo=BE&unit=RCH_A_AVG&coicop18=TOTAL&sinceTimePeriod=1999&format=JSON&lang=fr"
+   ]
+  ]
+ }
 }

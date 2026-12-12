@@ -52,6 +52,24 @@ def seats(g):
             f'<p><b>{s}</b> sièges sur 150 · {"majorité" if maj else "minorité"} (majorité absolue : 76)</p></div>')
 
 
+CONJ = {}
+
+
+def conj(g, today):
+    """Conjoncture des années civiles qui recoupent le mandat : croissance et inflation (Eurostat). Contexte, pas jugement."""
+    if not CONJ:
+        return ''
+    y0, y1 = d(g['debut']).year, (d(g['fin']) if g.get('fin') else today).year
+    ys = [y for y in range(y0, y1 + 1) if str(y) in CONJ['pib']]
+    if not ys:
+        return ''
+    f = lambda v: ('+' if v > 0 else ('−' if v < 0 else '')) + f'{abs(v):.1f}'.replace('.', ',') + ' %'
+    row = lambda k: ' · '.join(f'{y} : <b>{f(CONJ[k][str(y)])}</b>' for y in ys if str(y) in CONJ[k])
+    return (f'<div class="gv-conj"><p><span class="gv-cl">Croissance du PIB réel</span> {row("pib")}</p>'
+            f'<p><span class="gv-cl">Inflation (IPCH, moyenne annuelle)</span> {row("ipch")}</p>'
+            f'<p class="gv-note">{H.escape(CONJ["note"])} ' + ' · '.join(ext(*x) for x in CONJ['src']) + '</p></div>')
+
+
 def card(g, P, i, n, today):
     a, b = d(g['debut']), (d(g['fin']) if g['fin'] else today)
     badges = []
@@ -105,15 +123,16 @@ def card(g, P, i, n, today):
         t += '<p class="gv-todo">Résumé de l’accord : en préparation.</p>'
     h.append(t + '</section>')
     # contexte
-    if g.get('contexte'):
-        cx = ''
-        for c in g['contexte']:
-            src = (' ' + ' · '.join(ext(*s) for s in c['src'])) if c.get('src') else ''
-            tag = ' <b class="pr">Presse</b>' if c.get('presse') else ''
-            if c.get('srcnote'):
-                src += f' <i class="gv-sn">Source : {H.escape(c["srcnote"])}</i>'
-            cx += f'<li><span>{H.escape(c["date"])}</span>{H.escape(c["texte"])}{tag}{src}</li>'
-        h.append(f'<section class="gv-sec"><h3>Contexte</h3><ul class="gv-ctx">{cx}</ul></section>')
+    cx = ''
+    for c in g.get('contexte') or []:
+        src = (' ' + ' · '.join(ext(*s) for s in c['src'])) if c.get('src') else ''
+        tag = ' <b class="pr">Presse</b>' if c.get('presse') else ''
+        if c.get('srcnote'):
+            src += f' <i class="gv-sn">Source : {H.escape(c["srcnote"])}</i>'
+        cx += f'<li><span>{H.escape(c["date"])}</span>{H.escape(c["texte"])}{tag}{src}</li>'
+    cj = conj(g, today)
+    if cx or cj:
+        h.append('<section class="gv-sec"><h3>Contexte</h3>' + cj + (f'<ul class="gv-ctx">{cx}</ul>' if cx else '') + '</section>')
     # mesures
     if g['mesures']:
         ms = sorted(g['mesures'], key=lambda m: m['date'])
@@ -290,6 +309,7 @@ CSS = '''
 .gv-ctx{list-style:none;padding:0;margin:0;display:grid;gap:8px}.gv-ctx li span{font-weight:600;margin-right:10px}
 .gv-flt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .gv-flt button{font:600 14px var(--sans);border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
+.gv-conj{margin:0 0 .8em;font-size:.92em}.gv-conj p{margin:.2em 0}.gv-cl{display:inline-block;min-width:16em;font-weight:600}
 .gv-flt button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .gv-ms{list-style:none;margin:0;padding:0;display:grid;gap:0}
 .gv-m{border-left:3px solid var(--line);padding:2px 0 18px 20px;position:relative}
@@ -344,6 +364,7 @@ JS = r'''
 
 def build(read, nav, init_js):
     M = json.loads((HERE / 'gouvernements.json').read_text(encoding='utf-8'))
+    CONJ.update(M.get('conj') or {})
     G, P = M['gouvernements'], M['partis']
     today = date.fromisoformat(M['maj'])
     for i, g in enumerate(G):
