@@ -2,6 +2,7 @@
 SITE = [
     ('12 décembre 2026', [
         'Gouvernements, De Wever : premier relevé systématique. Les 13 engagements chiffrés de la déclaration gouvernementale du 4 février 2025 sont comparés aux textes adoptés, uniquement à partir de sources officielles (1 adopté comme annoncé, 2 en partie, 5 en cours, 1 objectif chiffré, 4 non retrouvés). La même règle sera appliquée aux autres gouvernements.',
+        'Correction le même jour : relevé De Wever contrôlé sur le texte complet de la déclaration (aucun engagement manquant) ; numéros de page corrigés (p. 10 à 13 du compte rendu provisoire) et citation exacte de l’engagement sur la défense.',
         'Méthode : la promesse de vérification est précisée. Seuls les chiffres, références et citations inscrits au registre (nombre de lignes affiché) sont dits « vérifiés » ; les autres contenus ont été relus sans faire l’objet d’une ligne au registre.',
         'Finances publiques : notes des agences tirées de la page officielle de l’Agence fédérale de la Dette (pictogramme « presse » retiré) ; bandeau de mise à jour corrigé.',
         'Gouvernements : objectif budgétaire de Verhofstadt II remis en contexte (reprise de la dette de la SNCB en 2005, sources de la Commission européenne) ; contraste des noms sur la frise amélioré.',

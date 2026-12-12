@@ -6573,22 +6573,22 @@
     "decl": {
      "date": "4 février 2025",
      "src": [
-      "Chambre, compte rendu intégral CRIV 56 PLEN 024 (4 février 2025)",
-      "https://www.dekamer.be/doc/PCRI/pdf/56/ip024.pdf"
+      "Chambre, compte rendu intégral provisoire CRIV 56 PLEN 024 du 4 février 2025 (copie archivée par le CRISP)",
+      "https://www.crisp.be/upload/docpol/gouvernements/federal/declarations/DG_De_Wever_04-02-25.pdf"
      ],
-     "pages": "p. 13-21",
+     "pages": "p. 10-13",
      "etat": "12 décembre 2026",
      "exclus": "Exclus par la règle : la pérennité des pensions « pour les 40 prochaines années » et « jusqu’en 2060 » (horizon non vérifiable) ; « plusieurs milliards » pour l’accessibilité des soins (montant non précisé) ; « 100 sièges » (seuil arithmétique de l’engagement sur le Sénat) ; la référence à la loi de 2017 sur la norme salariale et la fin de la loi de sortie du nucléaire (sans valeur chiffrée ; la seconde figure parmi les autres mesures) ; les rappels du passé.",
      "items": [
       {
        "statut": "non",
-       "p": "15",
+       "p": "11",
        "eng": "Réduire globalement les prélèvements de 1,5 milliard d’euros.",
        "constat": "Aucune source officielle chiffrant le solde net de l’ensemble des mesures fiscales n’a été trouvée à ce stade."
       },
       {
        "statut": "encours",
-       "p": "15",
+       "p": "11",
        "eng": "Qu’une personne qui travaille gagne toujours au moins 500 € nets de plus que si elle restait inactive.",
        "constat": "Réforme de l’impôt des personnes physiques publiée au Moniteur belge (loi du 15 juillet 2026) : quotité exemptée relevée par paliers de 2027 à 2031. L’effet sur l’écart entre travail et inactivité n’est pas encore mesurable.",
        "src": [
@@ -6604,7 +6604,7 @@
       },
       {
        "statut": "partiel",
-       "p": "15",
+       "p": "11",
        "eng": "Augmenter les salaires minimums en deux temps.",
        "constat": "Première hausse de 35 € bruts au 1er avril 2026 (convention collective du Conseil national du travail du 24 mars 2026). Deuxième étape non retrouvée à ce stade.",
        "src": [
@@ -6616,7 +6616,7 @@
       },
       {
        "statut": "encours",
-       "p": "15",
+       "p": "11",
        "eng": "Renforcer la compétitivité des entreprises de 1,5 milliard d’euros, dont 1 milliard pour baisser le coût salarial des bas salaires.",
        "constat": "Le Conseil des ministres prévoit un budget de baisse des cotisations patronales porté par étapes de 325 millions d’euros en 2025 à 1 milliard en 2029. Le montant total de 1,5 milliard n’a pas été retrouvé dans une source officielle.",
        "src": [
@@ -6628,8 +6628,8 @@
       },
       {
        "statut": "chiffre",
-       "p": "16",
-       "eng": "Porter les dépenses de défense sur « la voie des 2 % » du PIB « et au-delà ».",
+       "p": "11",
+       "eng": "Défense : « inscrire notre trajectoire de croissance sur la voie des 2 % et au-delà » (dépenses de défense en pourcentage du PIB).",
        "constat": "Selon les estimations de l’OTAN, 2,00 % du PIB en 2025 (1,29 % en 2024) ; le Conseil de l’Union retient 1,4 % pour 2025, avec une autre méthode.",
        "src": [
         [
@@ -6644,13 +6644,13 @@
       },
       {
        "statut": "non",
-       "p": "17",
+       "p": "12",
        "eng": "Consacrer environ 5 milliards d’euros à des politiques nouvelles.",
        "constat": "Aucun relevé officiel de cette enveloppe n’a été trouvé à ce stade."
       },
       {
        "statut": "encours",
-       "p": "17",
+       "p": "12",
        "eng": "Réaliser un effort budgétaire de 18 milliards d’euros.",
        "constat": "Mandat en cours ; le projet de budget 2026 a été examiné par la commission de la Chambre en mars 2026. Aucune source officielle consultée ne chiffre encore l’effort réalisé.",
        "src": [
@@ -6662,7 +6662,7 @@
       },
       {
        "statut": "adopte",
-       "p": "17",
+       "p": "12",
        "eng": "Un gouvernement de 14 ministres et d’un Premier ministre.",
        "constat": "Gouvernement de 15 membres, sans secrétaire d’État (arrêté royal du 3 février 2025).",
        "src": [
@@ -6674,7 +6674,7 @@
       },
       {
        "statut": "non",
-       "p": "17",
+       "p": "12",
        "eng": "Économiser 30 % sur les cabinets ministériels.",
        "constat": "Le Conseil des ministres du 7 février 2025 a fixé la taille des secrétariats et cellules, mais son communiqué ne donne ni pourcentage ni montant : l’économie de 30 % n’est pas confirmée par une source officielle consultée.",
        "src": [
@@ -6686,13 +6686,13 @@
       },
       {
        "statut": "non",
-       "p": "17",
+       "p": "12",
        "eng": "Réduire de moitié le plafond des indemnités de sortie des anciens parlementaires.",
        "constat": "Aucune décision officielle de la Chambre n’a été retrouvée à ce stade."
       },
       {
        "statut": "encours",
-       "p": "17",
+       "p": "12",
        "eng": "Supprimer le Sénat, avec une majorité des deux tiers.",
        "constat": "Première étape : révision de l’article 195 de la Constitution, publiée le 24 juillet 2026. Les articles sur le Sénat lui-même ne sont pas encore révisés.",
        "src": [
@@ -6704,7 +6704,7 @@
       },
       {
        "statut": "partiel",
-       "p": "18",
+       "p": "12",
        "eng": "Limiter les allocations de chômage à deux ans au plus, sauf pour les 55 ans et plus.",
        "constat": "Loi de 2025 : 12 mois de base, jusqu’à 12 de plus selon le passé professionnel. La Cour constitutionnelle valide l’essentiel en 2026 mais annule les durées transitoires imposées aux chômeurs de longue durée.",
        "src": [
@@ -6720,7 +6720,7 @@
       },
       {
        "statut": "encours",
-       "p": "20",
+       "p": "13",
        "eng": "Faire attendre cinq ans les futurs nouveaux arrivants avant le droit au revenu d’intégration.",
        "constat": "Avant-projet de loi approuvé par le Conseil des ministres (limitation de l’aide pour les étrangers en séjour légal depuis moins de cinq ans). Adoption par la Chambre non retrouvée à ce stade.",
        "src": [
