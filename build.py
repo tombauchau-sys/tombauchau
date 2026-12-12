@@ -55,6 +55,20 @@ DOSSIERS = {
 IDEES_URLS = {n: 'https://claude.ai/artifact/' + a for n, a in {'climat': 'VSQ7zvw7aDJyKWqUKu5Aug', 'education': 'AMRJ2U7NegW5AzD95PKWiG', 'emploi': 'HwuyQSzV39s2PnFFe6bo1H', 'finances': '2jGiyiRwSYaouZwqYZd8Az', 'fiscalite': '597c859R7dZdzmAi3kqrX9', 'immigration': 'AZCpUCwhVPJytempQ4v3nR', 'inegalites': 'CGsfW5CV74JCsmDKD7h8ev', 'justice': 'WQKUUiNfLdN1Vti2fsUC15', 'logement': '3wKEV9mCrpNMCQxuJT56mh', 'pensions': '8hQCW6HC958PPTZ1zAhJkR', 'sante': 'GaSKgMSbkEetwMV6ywD1qh'}.items()}
 for _n in DOSSIERS:
     PAGES['__IDEES_' + _n.upper() + '__'] = ('idees-' + _n + '.html', IDEES_URLS[_n])
+# Descriptions courtes pour les moteurs de recherche (155 caractères au plus) ; DOSSIERS garde la version longue pour la recherche interne
+SEO_SHORT = {
+    'emploi': 'Emploi en Belgique : taux d’emploi, chômage, invalidité, écarts entre Régions et état de la recherche. Chiffres vérifiés et sourcés.',
+    'finances': 'Dette, déficit, dépenses, intérêts et notes des agences : les finances publiques belges en chiffres vérifiés, avec l’état de la recherche.',
+    'immigration': 'Immigration et asile en Belgique : population née à l’étranger, demandes d’asile, emploi des immigrés, recherche. Chiffres vérifiés.',
+    'justice': 'Justice en Belgique : criminalité enregistrée et chiffre noir, prisons surpeuplées, récidive et état de la recherche. Chiffres vérifiés.',
+    'sante': 'Santé en Belgique : espérance de vie, dépenses et accès aux soins, inégalités sociales de santé et état de la recherche. Chiffres vérifiés.',
+    'education': 'Éducation en Belgique : PISA, redoublement, décrochage, diplômes et emploi, et état de la recherche. Chiffres vérifiés et sourcés.',
+    'inegalites': 'Inégalités en Belgique : risque de pauvreté, privations, redistribution, Gini, patrimoine et état de la recherche. Chiffres vérifiés.',
+    'climat': 'Climat et énergie en Belgique : émissions par secteur, renouvelables, nucléaire, prix de l’électricité et recherche. Chiffres vérifiés.',
+    'logement': 'Logement en Belgique : prix et revenus, propriétaires et locataires, logement social, sans-abrisme et recherche. Chiffres vérifiés.',
+    'fiscalite': 'Fiscalité en Belgique : niveau et composition des prélèvements, qui paie quoi, transferts entre Régions et recherche. Chiffres vérifiés.',
+    'pensions': 'Pensions en Belgique : dépenses, niveau des pensions, pauvreté des aînés, âge de départ et état de la recherche. Chiffres vérifiés.',
+}
 THEME_TITLES = {n: DOSSIERS[n][0].split(' · ')[0] for n in DOSSIERS}
 HUB_URLS = {n: 'https://claude.ai/artifact/' + a for n, a in {'emploi': 'VNQhb16z3PJKkhastiLkTL', 'finances': 'WERrP8K8zcPHJA9HHa1HS7', 'pensions': 'Tt4xvDmtwL6mWB4qwunokh', 'immigration': 'P5xZnCyebMc1v7rcjwZfWQ', 'justice': '3Y7zmKZS3kReFBsDh7dybZ', 'sante': '7zSJ8NbvpSLqGCUuuja9vb', 'education': 'AZQPZphPQEyFQ45cgyYuJB', 'inegalites': 'XyWruzJapNzkrPjcAU2zwo', 'climat': 'B9BSjMhjFQ9NvrrXHrvn14', 'logement': '4AGbVZybkP9p17c3CgbiqL', 'fiscalite': 'XFsQ6wygidDLy8hGMbtULj'}.items()}
 ACTU_URLS = {n: 'https://claude.ai/artifact/' + a for n, a in {'emploi': 'T9VuaJEQpyzLMAY1dZ3aEM', 'finances': 'NLoHLoCZnqLna79VF8eYCf', 'pensions': 'ESXL8WueRipFRE2vaA82Vn', 'immigration': 'Den3ZZzqqdqgvu2dQLNCFe', 'justice': 'LUM1kAR6RMoLMjSFkiDtyS', 'sante': 'SbpGAzZ6um6m4EVFGibhQZ', 'education': 'SNT9rnxT7dyTvu6rHknVSt', 'inegalites': 'Ahu7viuwRNoYFjZM6Nf18N', 'climat': 'QP9dQU5Y5XP91uiax21xvJ', 'logement': '6iuxVhDZkieSLLtUrf3anq', 'fiscalite': 'GePjiuSEXNWyX2xTnoeRPi'}.items()}
@@ -181,6 +195,9 @@ def links(html, mode):
     html = re.sub(r'__([A-Z]+)__#(penseurs|lectures|a-[a-z-]+)', r'__IDEES_\1__#\2', html)
     for ph, (site, art) in PAGES.items():
         html = html.replace(ph, site if mode == 'site' else art)
+    if '__NREG__' in html:
+        import csv
+        html = html.replace('__NREG__', str(sum(1 for _ in csv.DictReader(open(ROOT / 'verif' / 'registre.csv', encoding='utf-8')))))
     return html
 
 
@@ -211,6 +228,10 @@ SEO_TITLES = {
 AUTHOR = {'@type': 'Organization', 'name': 'Au plus Juste'}
 # Descriptions pour les moteurs de recherche (160 caractères au plus)
 SEO_DESC = {'index.html': 'Outil citoyen : chiffres vérifiés sur la Belgique et l’Europe (dette, emploi, pauvreté, climat, logement), avec sources, définitions et limites.', 'comparer.html': 'Comparer les 27 pays de l’Union sur une trentaine d’indicateurs Eurostat : emploi, finances publiques, santé, éducation, pauvreté, climat, logement.', 'dossier-climat.html': 'Climat et énergie en Belgique : émissions par secteur, renouvelables, nucléaire, dépendance énergétique, prix de l’électricité. Chiffres vérifiés.', 'dossier-education.html': 'Éducation en Belgique : compétences des élèves (PISA), redoublement, décrochage, diplômes et emploi. Chiffres vérifiés, sources et limites.', 'dossier-finances.html': 'Dette, déficit, dépenses par fonction, intérêts et notes des agences : les finances publiques belges en chiffres vérifiés, avec leurs limites.', 'dossier-immigration.html': 'Immigration et asile en Belgique : personnes nées à l’étranger, titres de séjour, demandes d’asile, emploi. Chiffres vérifiés et sources.', 'dossier-inegalites.html': 'Inégalités et pauvreté en Belgique : risque de pauvreté, privations, redistribution, Gini, patrimoine. Chiffres vérifiés, sources et limites.', 'dossier-justice.html': 'Justice et sécurité en Belgique : criminalité enregistrée, chiffre noir, prisons surpeuplées, récidive. Chiffres vérifiés et sources.', 'dossier-logement.html': 'Logement en Belgique : prix, rapport prix/revenu, propriétaires et locataires, coût du logement, logement social. Chiffres vérifiés.', 'dossier-pensions.html': 'Pensions et vieillissement en Belgique : dépenses, niveau des pensions, pauvreté des aînés, âge de départ, réforme. Chiffres vérifiés.', 'dossier-sante.html': 'Santé en Belgique : espérance de vie, années en bonne santé, dépenses, accès aux soins, mortalité évitable. Chiffres vérifiés et sources.', 'lexique.html': 'Lexique de 166 termes politiques, économiques, sociaux et européens : institutions belges, traités (Maastricht, Lisbonne…), statistique.'}
+for _n, _d in SEO_SHORT.items():  # pages de dossier et de thème sans description courte : version courte
+    SEO_DESC.setdefault(f'dossier-{_n}.html', _d)
+    SEO_DESC.setdefault(f'theme-{_n}.html', _d)
+
 
 
 def jsonld(fname, title, desc):
@@ -561,7 +582,7 @@ def search_index():
     import build_lexique as BL
     for e in BL.load():
         add(e['t'], e['d'], '__LEXIQUE__#t-' + BL.slug(e['t']), 'Lexique')
-    add('Registre de vérification', 'Chaque affirmation contrôlée à sa source primaire', '__REGISTRE__', 'Page')
+    add('Registre de vérification', 'Les affirmations contrôlées à leur source primaire, une par ligne', '__REGISTRE__', 'Page')
     add('Nouveautés et corrections', 'Journal des ajouts et corrections', '__NOUVEAUTES__', 'Page')
     add('Comparer les pays', 'Comparer les 27 pays de l’Union sur une trentaine d’indicateurs', '__COMPARER__', 'Page')
     return out
@@ -640,7 +661,10 @@ def build_idees(name):
     theme = THEME_TITLES[name]
     title = f'{theme} : idées et interprétations · Au plus Juste'
     auth = [a for _, a in authors_of(name)]
-    desc = (f'{theme} : ce qu’en disent ' + (', '.join(auth) if auth else 'les grands courants de pensée') + ', avec leurs critiques, et les lectures plurielles du débat. Rubrique théorique d’Au plus Juste.')[:300]
+    def _d(k):
+        lst = ', '.join(auth[:k]) + (f' et {len(auth) - k} autres penseurs' if len(auth) > k else '')
+        return f'{theme} : ce qu’en disent {lst}, avec leurs critiques et les lectures plurielles du débat.'
+    desc = next((_d(k) for k in (4, 3, 2, 1) if len(_d(k)) <= 155), _d(1)) if auth else f'{theme} : ce qu’en disent les grands courants de pensée, avec leurs critiques.'
     full = read(f'dossiers/{name}-body.html')
     _, pens, lect = theory_parts(name)
     q = re.search(r'<h2 id="t2min">(.*?)</h2>', full, re.S).group(1)

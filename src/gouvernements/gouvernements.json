@@ -991,11 +991,19 @@
       "statut": "chiffre",
       "eng": "Équilibre budgétaire en 2004 et 2005, puis excédent de 0,3 % du PIB en 2007.",
       "p": "85-86",
-      "constat": "Selon les chiffres actuels d’Eurostat : −0,2 % en 2004, −2,7 % en 2005, 0,1 % en 2007. L’équilibre est approché en 2004 et 2007 ; 2005 s’en écarte.",
+      "constat": "Selon les chiffres actuels d’Eurostat : −0,2 % en 2004, −2,7 % en 2005, 0,1 % en 2007. L’équilibre est approché en 2004 et 2007. L’écart de 2005 tient en grande partie à une opération ponctuelle : la reprise par l’État de 7,4 milliards d’euros de dette de la SNCB (environ 2,5 % du PIB), que la Commission européenne signalait dès 2006 comme pouvant alourdir fortement le déficit de cette seule année. Un écart dû à une opération ponctuelle ne se lit pas comme un écart de la politique budgétaire courante.",
       "src": [
        [
         "Eurostat, déficit public (gov_10dd_edpt1)",
         "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+       ],
+       [
+        "Commission européenne, recommandation sur le programme de stabilité de la Belgique, 2 février 2005 (reprise de 7,4 milliards de dette de la SNCB, 2,5 % du PIB)",
+        "https://ec.europa.eu/economy_finance/economic_governance/sgp/pdf/20_scps/2004-05/03_commission/2005-02-02_be_recommendation_for_co_en.pdf"
+       ],
+       [
+        "Commission européenne, recommandation du 1er février 2006 (effet ponctuel possible sur le déficit 2005)",
+        "https://ec.europa.eu/economy_finance/economic_governance/sgp/pdf/20_scps/2005-06/03_commission/2006-02-01_be_recommendation_for_co_en.pdf"
        ]
       ]
      },

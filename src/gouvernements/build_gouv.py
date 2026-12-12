@@ -195,10 +195,12 @@ def timeline(G, P, today):
     for i, g in enumerate(G):
         a, b = d(g['debut']), (d(g['fin']) if g['fin'] else today)
         col = P[g['pm_parti']]['c']
+        _l = [((int(col[k:k+2], 16) / 255) / 12.92 if int(col[k:k+2], 16) / 255 <= .04045 else ((int(col[k:k+2], 16) / 255 + .055) / 1.055) ** 2.4) for k in (1, 3, 5)]
+        txt = '#fff' if (0.2126 * _l[0] + 0.7152 * _l[1] + 0.0722 * _l[2]) < 0.18 else '#111'  # texte lisible (WCAG AA) sur la couleur du parti
         stripes = ''.join(f'<i class="gv-acz" style="left:{(d(x) - a).days / max(1, (b - a).days) * 100:.3f}%;width:{(min(d(y), b) - d(x)).days / max(1, (b - a).days) * 100:.3f}%"></i>' for x, y in g['courantes'])
         lab = H.escape(g['nom'])
         narrow = ' gv-nar' if pc(b) - pc(a) < 2.2 else ''
-        segs += (f'<button type="button" class="gv-seg{narrow}" data-i="{i}" style="left:{pc(a):.3f}%;width:{pc(b) - pc(a):.3f}%;--c:{col}" aria-controls="g-{g["id"]}" '
+        segs += (f'<button type="button" class="gv-seg{narrow}" data-i="{i}" style="left:{pc(a):.3f}%;width:{pc(b) - pc(a):.3f}%;--c:{col};--t:{txt}" aria-controls="g-{g["id"]}" '
                  f'aria-label="Gouvernement {lab}, {ftxt(g["debut"])} à {ftxt(g["fin"]) if g["fin"] else "aujourd’hui"}">{stripes}<span>{lab}</span></button>')
     for e in sorted({g['election'] for g in G}):
         el += f'<i class="gv-el" style="left:{pc(d(e)):.3f}%" title="Élections du {ftxt(e)}"></i>'
@@ -219,7 +221,7 @@ CSS = '''
 .gv-el{position:absolute;top:4px;width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-top:11px solid var(--ink);transform:translateX(-7px)}
 .gv-track{position:relative;height:96px;background:#fff;border:2px solid var(--line);border-radius:14px;overflow:hidden}
 .gv-seg{position:absolute;top:0;bottom:0;background:var(--c);border:0;border-right:2px solid var(--line);cursor:pointer;padding:0;overflow:hidden;font:inherit;transition:filter .2s}
-.gv-seg span{position:absolute;left:6px;bottom:8px;font:600 13px/1.1 var(--sans);color:#111;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;text-shadow:0 0 3px rgba(255,255,255,.7)}
+.gv-seg span{position:absolute;left:6px;bottom:8px;font:600 13px/1.1 var(--sans);color:var(--t,#111);writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}
 .gv-nar span{display:none}
 .gv-seg:hover,.gv-seg:focus-visible{filter:brightness(1.12) saturate(1.1);outline:none}
 .gv-seg[aria-current="true"]{box-shadow:inset 0 0 0 4px var(--line),inset 0 -8px 0 var(--line)}

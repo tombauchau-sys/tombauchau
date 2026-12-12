@@ -1,5 +1,11 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('12 décembre 2026', [
+        'Méthode : la promesse de vérification est précisée. Seuls les chiffres, références et citations inscrits au registre (nombre de lignes affiché) sont dits « vérifiés » ; les autres contenus ont été relus sans faire l’objet d’une ligne au registre.',
+        'Finances publiques : notes des agences tirées de la page officielle de l’Agence fédérale de la Dette (pictogramme « presse » retiré) ; bandeau de mise à jour corrigé.',
+        'Gouvernements : objectif budgétaire de Verhofstadt II remis en contexte (reprise de la dette de la SNCB en 2005, sources de la Commission européenne) ; contraste des noms sur la frise amélioré.',
+        'Référencement : descriptions des pages raccourcies pour les moteurs de recherche.',
+    ]),
     ('28 octobre 2026', [
         'Tous les dossiers : audit de cohérence. Une règle unique classe désormais les études selon leur méthode (tirage au sort, expérience naturelle, groupes comparables, avant-après, corrélation), expliquée dans la partie Méthode ; sept études sont reclassées en expérience naturelle. Les autres études sont désignées par onze types au lieu de quarante-sept libellés. Chaque verdict des « questions de recherche » s’ouvre sur une version courte de deux phrases ; la version complète reste accessible sous « En détail ».',
         'Corrections relevées par l’audit : étude de Minneapolis sur la construction citée d’après sa version publiée (2026) ; réponse en deux minutes du dossier Justice alignée sur sa question 1 ; « victimation réelle » corrigé en « victimation déclarée » ; tableaux de données des graphiques en barres : l’unité affichée est désormais la bonne ; « analyses de Adam Smith » corrigé en « d’Adam Smith » (et de même pour Emmanuel Kant et Aristote) ; en tête de chaque dossier, date de la dernière correction ajoutée à la date de vérification.',
