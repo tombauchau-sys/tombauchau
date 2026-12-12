@@ -22,7 +22,7 @@ Contact et signalement d’erreurs : contact@auplusjuste.be
 2. Lancer `python3 build.py` (aucune dépendance) : les pages sont régénérées à la racine.
 3. Publier (commit et push) : GitHub Pages met le site à jour en une minute environ.
 
-Chaque page est autonome (styles, scripts et données intégrés) : pas de serveur, pas d’appel réseau pour les données.
+Chaque page est autonome (styles, scripts et données intégrés) : pas de serveur, pas d’appel réseau pour les données. Les polices sont hébergées dans `fonts/` (licence SIL OFL 1.1) : aucune ressource n’est chargée depuis un serveur tiers.
 
 ## Règles éditoriales
 

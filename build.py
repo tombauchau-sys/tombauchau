@@ -35,9 +35,7 @@ PAGES = {
     '__BIBLIO__': ('bibliographie.html', 'https://claude.ai/artifact/QTMzZD1FWW3XYzuJknJnrQ'),
     '__GOUV__': ('gouvernements.html', 'gouvernements.html'),
 }
-FONTS = '''<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&display=swap">
+FONTS = '''<link rel="stylesheet" href="fonts/fonts.css">
 '''
 DOSSIERS = {
     'emploi': ('Emploi et inactivité · Au plus Juste', 'Emploi et inactivité en Belgique : taux d’emploi, chômage, invalidité, état de la recherche et lectures plurielles. Chiffres vérifiés et sourcés.'),
