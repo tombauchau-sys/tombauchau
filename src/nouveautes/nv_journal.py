@@ -5,6 +5,7 @@ SITE = [
         'Finances publiques : notes des agences tirées de la page officielle de l’Agence fédérale de la Dette (pictogramme « presse » retiré) ; bandeau de mise à jour corrigé.',
         'Gouvernements : objectif budgétaire de Verhofstadt II remis en contexte (reprise de la dette de la SNCB en 2005, sources de la Commission européenne) ; contraste des noms sur la frise amélioré.',
         'Référencement : descriptions des pages raccourcies pour les moteurs de recherche.',
+        'Penseurs : sept auteurs ajoutés pour mieux équilibrer les traditions représentées, chacun avec ses critiques et ses limites : James Buchanan et Olivier Blanchard (Finances), John Rawls et Robert Nozick (Inégalités), William Nordhaus (Climat), Claudia Goldin (Emploi), David Miller (Immigration, à la place de Carl Schmitt, qui reste présenté dans Justice). Bibliographie complétée.',
     ]),
     ('28 octobre 2026', [
         'Tous les dossiers : audit de cohérence. Une règle unique classe désormais les études selon leur méthode (tirage au sort, expérience naturelle, groupes comparables, avant-après, corrélation), expliquée dans la partie Méthode ; sept études sont reclassées en expérience naturelle. Les autres études sont désignées par onze types au lieu de quarante-sept libellés. Chaque verdict des « questions de recherche » s’ouvre sur une version courte de deux phrases ; la version complète reste accessible sous « En détail ».',

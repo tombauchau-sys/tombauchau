@@ -158,7 +158,6 @@
   "y": "1922",
   "ti": "Politische Theologie",
   "src": [
-   "Immigration",
    "Justice"
   ],
   "pub": "Duncker & Humblot",
@@ -170,7 +169,6 @@
   "y": "1927",
   "ti": "Der Begriff des Politischen",
   "src": [
-   "Immigration",
    "Justice"
   ],
   "j": "Archiv für Sozialwissenschaft und Sozialpolitik",
@@ -7143,21 +7141,6 @@
   "cat": "rech"
  },
  {
-  "t": "art",
-  "a": "Huysmans, Jef",
-  "y": "2000",
-  "ti": "The European Union and the Securitization of Migration",
-  "j": "Journal of Common Market Studies",
-  "v": "38",
-  "n": "5",
-  "p": "751-777",
-  "doi": "10.1111/1468-5965.00263",
-  "src": [
-   "Immigration"
-  ],
-  "cat": "rech"
- },
- {
   "t": "rep",
   "a": "Organisation de coopération et de développement économiques (OCDE)",
   "y": "2026",
@@ -9542,6 +9525,244 @@
   "url": "https://www.aeaweb.org/research/are-immigrants-less-likely-to-commit-crime-legal-status",
   "src": [
    "Justice"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "chap",
+  "a": "Alesina, Alberto; Passalacqua, Andrea",
+  "y": "2016",
+  "ti": "The Political Economy of Government Debt",
+  "in_": "Handbook of Macroeconomics, vol. 2 (J. B. Taylor et H. Uhlig, dir.), Elsevier, p. 2599-2651",
+  "doi": "10.1016/bs.hesmac.2016.03.014",
+  "src": [
+   "Finances"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "book",
+  "a": "Blanchard, O.",
+  "y": "2023",
+  "ti": "Fiscal Policy under Low Interest Rates",
+  "pub": "MIT Press",
+  "src": [
+   "Finances"
+  ],
+  "cat": "livre"
+ },
+ {
+  "t": "art",
+  "a": "Mauro, Paolo; Zhou, Jing",
+  "y": "2021",
+  "ti": "r − g < 0: Can We Sleep More Soundly?",
+  "j": "IMF Economic Review",
+  "v": "69",
+  "n": "1",
+  "p": "197-229",
+  "doi": "10.1057/s41308-020-00128-y",
+  "src": [
+   "Finances"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "art",
+  "a": "Dinesen, Peter Thisted; Schaeffer, Merlin; Sønderskov, Kim Mannemar",
+  "y": "2020",
+  "ti": "Ethnic Diversity and Social Trust: A Narrative and Meta-Analytical Review",
+  "j": "Annual Review of Political Science",
+  "v": "23",
+  "p": "441-465",
+  "doi": "10.1146/annurev-polisci-052918-020708",
+  "src": [
+   "Immigration"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "book",
+  "a": "Sandel, M.",
+  "y": "1982",
+  "ti": "Liberalism and the Limits of Justice",
+  "pub": "Cambridge University Press",
+  "src": [
+   "Inégalités"
+  ],
+  "cat": "livre"
+ },
+ {
+  "t": "art",
+  "a": "Nagel, Thomas",
+  "y": "1975",
+  "ti": "Libertarianism without Foundations",
+  "j": "Yale Law Journal",
+  "v": "85",
+  "n": "1",
+  "p": "136-149",
+  "doi": "10.2307/795521",
+  "src": [
+   "Inégalités"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "book",
+  "a": "Murphy, L.; Nagel, T.",
+  "y": "2002",
+  "ti": "The Myth of Ownership: Taxes and Justice",
+  "pub": "Oxford University Press",
+  "src": [
+   "Inégalités"
+  ],
+  "cat": "livre"
+ },
+ {
+  "t": "book",
+  "a": "Cohen, G. A.",
+  "y": "1995",
+  "ti": "Self-Ownership, Freedom, and Equality",
+  "pub": "Cambridge University Press",
+  "src": [
+   "Inégalités"
+  ],
+  "cat": "livre"
+ },
+ {
+  "t": "book",
+  "a": "Nozick, R.",
+  "y": "1989",
+  "ti": "The Examined Life",
+  "pub": "Simon & Schuster",
+  "src": [
+   "Inégalités"
+  ],
+  "cat": "livre"
+ },
+ {
+  "t": "art",
+  "a": "Nordhaus, William D.",
+  "y": "2017",
+  "ti": "Revisiting the social cost of carbon",
+  "j": "Proceedings of the National Academy of Sciences",
+  "v": "114",
+  "n": "7",
+  "p": "1518-1523",
+  "doi": "10.1073/pnas.1609244114",
+  "src": [
+   "Climat"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "art",
+  "a": "Nordhaus, William D.",
+  "y": "2015",
+  "ti": "Climate Clubs: Overcoming Free-riding in International Climate Policy",
+  "j": "American Economic Review",
+  "v": "105",
+  "n": "4",
+  "p": "1339-1370",
+  "doi": "10.1257/aer.15000001",
+  "src": [
+   "Climat"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "art",
+  "a": "Nordhaus, William D.",
+  "y": "2007",
+  "ti": "A Review of the Stern Review on the Economics of Climate Change",
+  "j": "Journal of Economic Literature",
+  "v": "45",
+  "n": "3",
+  "p": "686-702",
+  "doi": "10.1257/jel.45.3.686",
+  "src": [
+   "Climat"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "art",
+  "a": "Pindyck, Robert S.",
+  "y": "2013",
+  "ti": "Climate Change Policy: What Do the Models Tell Us?",
+  "j": "Journal of Economic Literature",
+  "v": "51",
+  "n": "3",
+  "p": "860-872",
+  "doi": "10.1257/jel.51.3.860",
+  "src": [
+   "Climat"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "art",
+  "a": "Goldin, Claudia",
+  "y": "2014",
+  "ti": "A Grand Gender Convergence: Its Last Chapter",
+  "j": "American Economic Review",
+  "v": "104",
+  "n": "4",
+  "p": "1091-1119",
+  "doi": "10.1257/aer.104.4.1091",
+  "src": [
+   "Emploi"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "book",
+  "a": "Goldin, C.",
+  "y": "2021",
+  "ti": "Career and Family: Women’s Century-Long Journey toward Equity",
+  "pub": "Princeton University Press",
+  "src": [
+   "Emploi"
+  ],
+  "cat": "livre"
+ },
+ {
+  "t": "chap",
+  "a": "Goldin, Claudia",
+  "y": "1995",
+  "ti": "The U-Shaped Female Labor Force Function in Economic Development and Economic History",
+  "in_": "Investment in Women’s Human Capital and Economic Development (T. P. Schultz, dir.), University of Chicago Press, p. 61-90",
+  "src": [
+   "Emploi"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "art",
+  "a": "Gaddis, Isis; Klasen, Stephan",
+  "y": "2014",
+  "ti": "Economic development, structural change, and women’s labor force participation: A reexamination of the feminization U hypothesis",
+  "j": "Journal of Population Economics",
+  "v": "27",
+  "n": "3",
+  "p": "639-681",
+  "doi": "10.1007/s00148-013-0488-2",
+  "src": [
+   "Emploi"
+  ],
+  "cat": "rech"
+ },
+ {
+  "t": "art",
+  "a": "Kleven, Henrik; Landais, Camille; Søgaard, Jakob Egholt",
+  "y": "2019",
+  "ti": "Children and Gender Inequality: Evidence from Denmark",
+  "j": "American Economic Journal: Applied Economics",
+  "v": "11",
+  "n": "4",
+  "p": "181-209",
+  "doi": "10.1257/app.20180010",
+  "src": [
+   "Emploi"
   ],
   "cat": "rech"
  }
