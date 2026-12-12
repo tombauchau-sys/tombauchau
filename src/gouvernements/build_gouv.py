@@ -218,7 +218,7 @@ def compare(cp, msrc=None):
     return (f'<section class="gv-sec gv-ar"><h3>Annoncé et réalisé</h3><p>{H.escape(cp["intro"])}</p>{dec}'
             f'<p class="gv-arsum">{summ}</p><ol class="gv-arl">{li}</ol>{hors}'
             '<p class="gv-note">Chaque engagement est cité d’après l’accord, page à l’appui, puis comparé aux textes adoptés pendant le mandat. '
-            '« Non retrouvé » signifie qu’aucun texte n’a été trouvé à ce stade : ce n’est pas la preuve d’un abandon. « Abandonné ou reporté » n’est utilisé que si une source officielle le constate. '
+            '« Non retrouvé » signifie qu’aucun texte n’a été trouvé à ce stade : ce n’est pas la preuve d’un abandon. « Abandonné ou reporté » n’est utilisé que si une source officielle constate l’abandon, ou montre que la mesure n’a été adoptée que par un gouvernement suivant (« reporté »). '
             'Les objectifs chiffrés sont comparés aux chiffres actuels d’Eurostat, révisés depuis l’époque ; un écart ne dit pas à lui seul ce qui l’a causé.</p></section>')
 
 

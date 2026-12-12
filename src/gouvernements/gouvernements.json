@@ -1740,7 +1740,135 @@
       ]
      }
     ],
-    "plabel": "Déclaration"
+    "plabel": "Déclaration",
+    "decl": {
+     "date": "21 décembre 2007",
+     "src": [
+      "Chambre, Déclaration du gouvernement fédéral, DOC 52 0020/001",
+      "https://www.lachambre.be/FLWB/PDF/52/0020/52K0020001.pdf"
+     ],
+     "pages": "p. 3-9 ; même texte au compte rendu intégral CRIV 52 PLEN 013, p. 5-12",
+     "etat": "12 décembre 2026",
+     "items": [
+      {
+       "statut": "adopte",
+       "p": "4",
+       "eng": "Un gouvernement de quatorze ministres, sans secrétaire d’État.",
+       "constat": "Composition du 21 décembre 2007 : quatorze ministres, Premier ministre compris, aucun secrétaire d’État (CD&V, MR, PS, Open VLD, cdH).",
+       "src": [
+        [
+         "CRISP, composition du gouvernement Verhofstadt III",
+         "https://www.crisp.be/upload/docpol/gouvernements/federal/compositions/Verhofstadt_07-08.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "4, 8",
+       "eng": "Un gouvernement limité dans le temps : un programme pour les trois prochains mois ; Yves Leterme présenté au plus tard le 23 mars 2008 pour former le gouvernement définitif.",
+       "constat": "Le gouvernement Leterme I entre en fonction le 20 mars 2008 : le Conseil des ministres écrit qu’il le fait « comme annoncé dans la déclaration du gouvernement fédéral du 21 décembre 2007 ».",
+       "src": [
+        [
+         "Conseil des ministres du 20 mars 2008",
+         "https://news.belgium.be/fr/node/13059/pdf"
+        ],
+        [
+         "Chambre, déclaration du 20 mars 2008 (DOC 52 0020/002)",
+         "https://www.lachambre.be/FLWB/PDF/52/0020/52K0020002.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "eng": "Résorber le déficit prévu pour 2008, estimé entre 0,4 et 0,7 % du PIB.",
+       "p": "4",
+       "constat": "Solde public de 2008 selon les chiffres actuels d’Eurostat : −1,1 % du PIB, année de la crise financière, gérée par les gouvernements suivants.",
+       "src": [
+        [
+         "Eurostat, déficit public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "eng": "Affecter 340 millions d’euros aux dossiers urgents de santé (malades chroniques, maximum à facturer).",
+       "p": "5",
+       "constat": "Inscrit au budget 2008 : « nouvelles initiatives […] pour un total de 340 millions d’euros en base annuelle », dont 16,05 millions pour les malades chroniques.",
+       "src": [
+        [
+         "Chambre, note de politique générale Santé (DOC 52 0995/002)",
+         "https://www.dekamer.be/FLWB/PDF/52/0995/52K0995002.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "5",
+       "eng": "Engager une réserve de 380 millions d’euros dans les soins de santé.",
+       "constat": "Aucune source officielle trouvée ne confirme une réserve de ce montant au budget 2008. Le 22 juillet 2008, le gouvernement suivant affecte 306,3 millions d’euros de l’exercice 2008 au Fonds pour l’avenir des soins de santé ; le lien avec la réserve annoncée n’est pas établi.",
+       "src": [
+        [
+         "Conseil des ministres du 13 février 2009",
+         "https://news.belgium.be/fr/node/9344/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "6",
+       "eng": "Promulguer immédiatement le plan national de sécurité 2008-2011.",
+       "constat": "Approuvé par le Conseil des ministres le 1er février 2008, six semaines après la déclaration.",
+       "src": [
+        [
+         "Conseil des ministres du 1er février 2008",
+         "https://news.belgium.be/fr/node/13003/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "7",
+       "eng": "Participer en 2008 à la mission civile et policière de gestion de crise de l’Union européenne au Kosovo.",
+       "constat": "La mission (EULEX Kosovo) est créée par le Conseil de l’Union le 4 février 2008. Aucune décision officielle belge de participation en 2008 n’a été retrouvée ; une contribution belge à EULEX figure dans le planning du Conseil des ministres pour 2010.",
+       "src": [
+        [
+         "Conseil de l’UE, action commune 2008/124/PESC du 4 février 2008",
+         "https://eur-lex.europa.eu/eli/joint_action/2008/124/oj/eng"
+        ],
+        [
+         "Conseil des ministres du 12 février 2010",
+         "https://news.belgium.be/fr/node/10260/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "7",
+       "eng": "Approuver les programmes de coopération au développement dans la perspective d’atteindre 0,7 % (du revenu national brut) en 2010.",
+       "constat": "Échéance postérieure au mandat. Selon l’OCDE, l’aide publique au développement belge atteint 0,64 % du RNB en 2010 (0,55 % en 2009).",
+       "src": [
+        [
+         "OCDE, Rapport sur la coopération pour le développement 2011, Belgique",
+         "https://oecd-ilibrary.org/development/development-co-operation-report-2011/belgium_dcr-2011-20-en"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "8",
+       "eng": "Installer le 9 janvier 2008 un groupe de travail de douze membres (« Octopus ») sur la réforme de l’État.",
+       "constat": "La date d’installation n’a pas été retrouvée dans une source officielle. Le groupe a travaillé : un premier paquet de propositions est déposé au Sénat le 5 mars 2008 par huit partis ; il devient caduc en 2010.",
+       "src": [
+        [
+         "Chambre, dossier 52S0602",
+         "https://www.dekamer.be/doc/FLWB/html/52/F/52S0602.html"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : « après 195 jours » de crise et les « quinze dernières années » (rappels) ; dette publique à 84,7 % (constat) ; les « deux dépassements prévisibles de l’indice pivot » (prévision, pas engagement) ; quotas de CO2 « pour la période 2008-2012 » (période fixée par le système européen) ; le programme « en dix points » (annonce de structure) ; la présence au Conseil de sécurité de l’ONU en 2008 (mandat déjà acquis) ; les objectifs de Kyoto et d’énergies renouvelables (aucune valeur dans la déclaration)."
+    }
    },
    "lectures": [
     {
@@ -2187,7 +2315,147 @@
       "garanties d’État et garantie des dépôts portée à 100 000 €.",
       "Loi sur la stabilité financière et garantie des dépôts"
      ]
-    ]
+    ],
+    "decl": {
+     "date": "20 mars 2008",
+     "src": [
+      "Chambre, Déclaration du gouvernement, DOC 52 0020/002",
+      "https://www.lachambre.be/FLWB/PDF/52/0020/52K0020002.pdf"
+     ],
+     "pages": "p. 3-12 (partie lue ; l’accord de gouvernement suit dans le même document, à partir de la p. 13)",
+     "etat": "12 décembre 2026",
+     "items": [
+      {
+       "statut": "abandon",
+       "eng": "Déposer d’ici la mi-juillet 2008 un deuxième projet de loi spéciale de réforme de l’État.",
+       "p": "4",
+       "constat": "Pas de dépôt. Le 23 juillet 2008, à la Chambre, la réforme est confiée à trois médiateurs et l’opposition rappelle que la démission du gouvernement a été refusée.",
+       "src": [
+        [
+         "Chambre, compte rendu du 23 juillet 2008 (CRIV 52 PLEN 052)",
+         "https://www.lachambre.be/doc/PCRI/html/52/ip052x.html"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "5",
+       "eng": "Un budget 2008 qui maintient les comptes de l’État en équilibre.",
+       "constat": "Solde des administrations publiques selon les chiffres actuels d’Eurostat : −1,1 % du PIB en 2008, année de la crise financière.",
+       "src": [
+        [
+         "Eurostat, solde public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&unit=PC_GDP&na_item=B9&sector=S13&sinceTimePeriod=2008&untilTimePeriod=2011&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "5",
+       "eng": "Un excédent dès 2009, croissant d’année en année, de près de 4 milliards d’euros en 2011.",
+       "constat": "Selon les chiffres actuels d’Eurostat : −5,4 % du PIB en 2009, −4,1 % en 2010, −4,4 % en 2011. Aucun excédent : la récession de 2009 et les sauvetages bancaires de l’automne 2008 interviennent, et le gouvernement tombe en décembre 2008.",
+       "src": [
+        [
+         "Eurostat, solde public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&unit=PC_GDP&na_item=B9&sector=S13&sinceTimePeriod=2008&untilTimePeriod=2011&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "5",
+       "eng": "Permettre aux entreprises de créer, au cours de la législature, 150 000 emplois (prévision du Bureau du Plan à politique inchangée) et « quelques dizaines de milliers » de plus.",
+       "constat": "Emploi intérieur (moyennes annuelles, Eurostat) : 4 393 500 personnes en 2007, 4 552 300 en 2011, soit 158 800 de plus (rupture de série en 2009). La législature va jusqu’en 2010 ; ce gouvernement ne dure que neuf mois. Ce chiffre ne dit pas quelle part de la hausse est due à la politique menée.",
+       "src": [
+        [
+         "Eurostat, emploi intérieur (nama_10_pe)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?geo=BE&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2007&untilTimePeriod=2011&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "eng": "D’ici la fin de la législature, convertir l’allocation de rentrée scolaire en une allocation familiale double pour le mois d’août.",
+       "p": "6",
+       "constat": "Loi-programme du 8 juin 2008 : supplément d’âge annuel de 25 à 74,29 € selon l’âge, payé en août. Ce n’est pas un mois complet ; en octobre 2008, le gouvernement annonce encore une réforme « pour aboutir à un treizième mois ».",
+       "src": [
+        [
+         "Chambre, dossier DOC 52 1011",
+         "https://www.dekamer.be/FLWB/html/52/F/52K1011.html"
+        ],
+        [
+         "Conseil des ministres du 20 mars 2008",
+         "https://news.belgium.be/fr/loi-programme"
+        ],
+        [
+         "Déclaration du gouvernement du 14 octobre 2008",
+         "https://www.lachambre.be/kvvcr/pdf_sections/pri/dossiers/declaration_gouvernement_141008.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "6",
+       "eng": "Supprimer progressivement la cotisation de solidarité sur les pensions, en commençant par les plus basses le 1er juillet 2008.",
+       "constat": "Cotisation de solidarité supprimée pour les pensions les plus basses au 1er juillet 2008.",
+       "src": [
+        [
+         "Conseil des ministres du 23 mai 2008 (cotisation de solidarité)",
+         "https://news.belgium.be/fr/cotisation-de-solidarite"
+        ]
+       ]
+      },
+      {
+       "statut": "abandon",
+       "eng": "Exiger, pour la naturalisation, cinq années ininterrompues de séjour légal.",
+       "p": "10",
+       "constat": "Réforme de la nationalité adoptée seulement par la loi du 4 décembre 2012, sous Di Rupo.",
+       "src": [
+        [
+         "Chambre, dossier DOC 53 0476",
+         "https://www.dekamer.be/FLWB/html/53/F/53K0476.html"
+        ]
+       ]
+      },
+      {
+       "statut": "abandon",
+       "p": "10",
+       "eng": "Accorder exceptionnellement un permis de travail et un droit de séjour aux étrangers présents durablement avant le 31 mars 2007 qui ont une perspective d’emploi.",
+       "constat": "Pas de décision sous Leterme I : une instruction gouvernementale de régularisation est annoncée en juillet 2009, sous Van Rompuy, puis annulée par le Conseil d’État le 9 décembre 2009.",
+       "src": [
+        [
+         "Conseil d’État, arrêt n° 198.769 du 9 décembre 2009",
+         "http://www.raadvst-consetat.be/arr.php?nr=198769"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "11",
+       "eng": "Consacrer d’ici 2010 0,7 % du revenu national à la coopération au développement.",
+       "constat": "Échéance postérieure au mandat. Selon l’OCDE, l’aide publique au développement belge atteint 0,64 % du RNB en 2010 (0,55 % en 2009).",
+       "src": [
+        [
+         "OCDE, Rapport sur la coopération pour le développement 2011, Belgique",
+         "https://oecd-ilibrary.org/development/development-co-operation-report-2011/belgium_dcr-2011-20-en"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "12",
+       "eng": "Traduire l’accord, d’ici le contrôle budgétaire de juin 2008, en une préfiguration du budget 2009 et des années suivantes.",
+       "constat": "Le contrôle budgétaire se tient le 22 juillet 2008. Aucune préfiguration officielle du budget 2009 adoptée à cette occasion n’a été retrouvée.",
+       "src": [
+        [
+         "Conseil des ministres du 13 février 2009 (rappel du contrôle budgétaire du 22 juillet 2008)",
+         "https://news.belgium.be/fr/node/9344/pdf"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : élections du 10 juin 2007 et mandat de Guy Verhofstadt « depuis l’été 1999 » (rappels) ; les seniors « qui ont eu 65 ans » pourront travailler davantage (aucune valeur chiffrée de la hausse dans la déclaration ; la hausse de 25 % des revenus autorisés figure parmi les autres mesures) ; assouplissement de « la semaine des 38 heures » (simple concertation annoncée) ; quote-part des patients qui « ne peut encore augmenter » (aucune valeur)."
+    }
    },
    "lectures": [
     {
