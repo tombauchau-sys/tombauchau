@@ -1,6 +1,7 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('12 décembre 2026', [
+        'Gouvernements, Van Rompuy et Leterme II : relevé systématique des engagements chiffrés du discours lu à la Chambre (31 décembre 2008 : 2 engagements ; 25 novembre 2009 : 6 engagements). Objectif d’aide au développement exprimé en revenu national brut, référence de la loi-programme de 2002.',
         'Gouvernements, Verhofstadt III et Leterme I : relevé systématique des engagements chiffrés du discours lu à la Chambre (21 décembre 2007 : 9 engagements ; 20 mars 2008 : 10 engagements). Règle précisée : « reporté » signifie qu’une source officielle montre que la mesure n’a été adoptée que par un gouvernement suivant.',
         'Gouvernements, Verhofstadt I et II : relevé systématique des engagements chiffrés du discours lu à la Chambre (14 juillet 1999 : 11 engagements ; 14 juillet 2003 : 7 engagements), même règle que pour De Wever. Un engagement réalisé après la date promise est classé « adopté en partie ».',
         'Gouvernements : bloc « Contexte » enrichi. Pour chaque gouvernement, croissance du PIB et inflation des années du mandat (Eurostat), présentées comme conditions de travail et non comme bilan ; événements datés (formations longues, affaire Fortis, Bruxelles-Hal-Vilvorde, sixième réforme de l’État, début du Covid-19) tirés de P. Delwit, Politics in Belgium from 1830 until 2025 (Éd. de l’ULB, 2025).',

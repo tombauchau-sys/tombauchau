@@ -2698,7 +2698,47 @@
       ]
      }
     ],
-    "plabel": "Déclaration"
+    "plabel": "Déclaration",
+    "decl": {
+     "date": "31 décembre 2008",
+     "src": [
+      "Chambre, déclaration du gouvernement « Œuvrer à la confiance »",
+      "https://www.dekamer.be/kvvcr/pdf_sections/pri/dossiers/DeclarationGouvernement_VanRompuy_FR.pdf"
+     ],
+     "pages": "6 pages ; le gouvernement reprend « dans son intégralité » l’accord du gouvernement Leterme I",
+     "etat": "12 décembre 2026",
+     "items": [
+      {
+       "statut": "abandon",
+       "p": "5",
+       "eng": "Relancer rapidement le dialogue communautaire pour qu’il donne des résultats avant les élections régionales (juin 2009), par des accords partiels.",
+       "constat": "Aucun accord avant les élections du 7 juin 2009. Les accords institutionnels ne sont conclus que le 11 octobre 2011, avant la sixième réforme de l’État, sous le gouvernement Di Rupo.",
+       "src": [
+        [
+         "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 329",
+         "https://library.oapen.org/handle/20.500.12657/105605"
+        ]
+       ]
+      },
+      {
+       "statut": "abandon",
+       "p": "5",
+       "eng": "Créer au sein du Comité de concertation un groupe chargé de proposer des solutions pour Bruxelles-Hal-Vilvorde, dont les conclusions seront examinées et mises en œuvre dès l’été 2009.",
+       "constat": "Pas de solution mise en œuvre en 2009 ; la mission confiée ensuite à Jean-Luc Dehaene échoue en avril 2010. La scission de la circonscription n’est votée qu’en juillet 2012, sous Di Rupo.",
+       "src": [
+        [
+         "Chambre, dossier DOC 53 2281 (scission de Bruxelles-Hal-Vilvorde, 2012)",
+         "https://www.dekamer.be/FLWB/html/53/F/53K2281.html"
+        ],
+        [
+         "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 329",
+         "https://library.oapen.org/handle/20.500.12657/105605"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : croissance « d’environ 1,5 % » des revenus disponibles en 2009 (prévision de la Banque nationale) ; dépenses des Régions et Communautés « plus de 11 % du PIB » (constat) ; commission spéciale sur la crise financière décidée par la Chambre « le 5 décembre » (rappel) ; plan pour résorber le déficit structurel « au cours des semaines et des mois qui suivent » (aucune valeur ni date). Déclaration très courte : la plupart des engagements renvoient à l’accord de Leterme I, déjà relevé."
+    }
    },
    "lectures": [
     {
@@ -2998,7 +3038,103 @@
       "TVA à 12 % dans la restauration"
      ]
     ],
-    "plabel": "Déclaration"
+    "plabel": "Déclaration",
+    "decl": {
+     "date": "25 novembre 2009",
+     "src": [
+      "Chambre, compte rendu intégral CRIV 52 PLEN 122",
+      "https://www.lachambre.be/doc/PCRI/pdf/52/ip122.pdf"
+     ],
+     "pages": "p. 2-9 ; le gouvernement poursuit l’accord de 2008 et la déclaration de politique générale du 13 octobre 2009",
+     "etat": "12 décembre 2026",
+     "items": [
+      {
+       "statut": "chiffre",
+       "p": "5",
+       "eng": "Limiter le déficit à 5,6 % du PIB en 2010, puis le réduire les années suivantes.",
+       "constat": "Selon les chiffres actuels d’Eurostat : −4,1 % du PIB en 2010 (objectif dépassé dans le bon sens), −4,4 % en 2011, −4,3 % en 2012.",
+       "src": [
+        [
+         "Eurostat, solde public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&unit=PC_GDP&na_item=B9&sector=S13&sinceTimePeriod=2009&untilTimePeriod=2016&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "5",
+       "eng": "Revenir à l’équilibre budgétaire en 2015.",
+       "constat": "Échéance postérieure au mandat. Selon les chiffres actuels d’Eurostat : −2,5 % du PIB en 2015.",
+       "src": [
+        [
+         "Eurostat, solde public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&unit=PC_GDP&na_item=B9&sector=S13&sinceTimePeriod=2009&untilTimePeriod=2016&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "6",
+       "eng": "En 2010, porter la correction interprofessionnelle de 0,75 % à 1 % (réductions de charges de l’accord interprofessionnel).",
+       "constat": "La dispense générale de versement du précompte professionnel accordée aux employeurs passe à 0,75 % le 1er juin 2009, puis à 1 % à partir du 1er janvier 2010.",
+       "src": [
+        [
+         "Conseil central de l’économie, rapport technique CCE 2009-1500 du 12 novembre 2009, p. 16",
+         "https://www.ccecrb.fgov.be/dpics/fichiers/fr/doc09-1500.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "6",
+       "eng": "Mesures de pouvoir d’achat de l’enveloppe bien-être, pour 450 millions d’euros.",
+       "constat": "Les liaisons au bien-être de l’accord interprofessionnel 2009-2010 sont exécutées par arrêtés royaux en janvier 2009, sous Van Rompuy ; aucune source officielle trouvée ne chiffre leur effet à 450 millions d’euros.",
+       "src": [
+        [
+         "Conseil des ministres du 16 janvier 2009",
+         "https://news.belgium.be/fr/node/9034/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "8",
+       "eng": "L’objectif de 0,7 % du revenu national brut pour l’aide au développement sera atteint en 2010.",
+       "constat": "Selon l’OCDE, 0,64 % du RNB en 2010 (0,55 % en 2009) : objectif non atteint. Référence juridique : la loi-programme du 24 décembre 2002 (article 458) imposait une note de solidarité exposant les mesures prévues pour atteindre « 0,7 % du Revenu national brut » au plus tard en 2010 ; cette obligation n’a pas été reprise par la loi du 22 mai 2003. Le compte rendu de la Chambre porte « 0,7 % du PIB » et le communiqué du Conseil des ministres du 27 novembre 2009 « 0,7 % du PNB ».",
+       "src": [
+        [
+         "OCDE, Rapport sur la coopération pour le développement 2011, Belgique",
+         "https://oecd-ilibrary.org/development/development-co-operation-report-2011/belgium_dcr-2011-20-en"
+        ],
+        [
+         "Chambre, proposition de loi DOC 53 1449/001 (2011), rappel de l’article 458",
+         "https://www.dekamer.be/FLWB/Pdf/53/1449/53K1449001.pdf"
+        ],
+        [
+         "Conseil des ministres du 27 novembre 2009",
+         "https://news.belgium.be/fr/node/10362/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "abandon",
+       "p": "9",
+       "eng": "Conclure au printemps 2010 un accord institutionnel, notamment sur Bruxelles-Hal-Vilvorde, puis le mettre en œuvre.",
+       "constat": "La mission de Jean-Luc Dehaene échoue en avril 2010 et le gouvernement tombe. Les accords institutionnels sont conclus le 11 octobre 2011 et la scission de la circonscription votée en juillet 2012, sous Di Rupo.",
+       "src": [
+        [
+         "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 329",
+         "https://library.oapen.org/handle/20.500.12657/105605"
+        ],
+        [
+         "Chambre, dossier DOC 53 2281 (scission de Bruxelles-Hal-Vilvorde, 2012)",
+         "https://www.dekamer.be/FLWB/html/53/F/53K2281.html"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : déficit « pouvant atteindre 7 % » annoncé par des experts (constat) ; hausse de « 150 000 » demandeurs d’emploi en 2009-2010 à politique inchangée (prévision) ; conférence de Copenhague « le mois prochain », sommet sur la sécurité nucléaire « en avril 2010 », présidence de l’Union au second semestre 2010 et 50e anniversaire de l’indépendance du Congo (calendriers fixés hors du gouvernement) ; accord interprofessionnel 2011-2012 (aucune valeur) ; ratification de la convention de l’ONU « en juillet dernier » (rappel)."
+    }
    },
    "lectures": [
     {
