@@ -6569,7 +6569,169 @@
       ]
      }
     ],
-    "hors": []
+    "hors": [],
+    "decl": {
+     "date": "4 février 2025",
+     "src": [
+      "Chambre, compte rendu intégral CRIV 56 PLEN 024 (4 février 2025)",
+      "https://www.dekamer.be/doc/PCRI/pdf/56/ip024.pdf"
+     ],
+     "pages": "p. 13-21",
+     "etat": "12 décembre 2026",
+     "exclus": "Exclus par la règle : la pérennité des pensions « pour les 40 prochaines années » et « jusqu’en 2060 » (horizon non vérifiable) ; « plusieurs milliards » pour l’accessibilité des soins (montant non précisé) ; « 100 sièges » (seuil arithmétique de l’engagement sur le Sénat) ; la référence à la loi de 2017 sur la norme salariale et la fin de la loi de sortie du nucléaire (sans valeur chiffrée ; la seconde figure parmi les autres mesures) ; les rappels du passé.",
+     "items": [
+      {
+       "statut": "non",
+       "p": "15",
+       "eng": "Réduire globalement les prélèvements de 1,5 milliard d’euros.",
+       "constat": "Aucune source officielle chiffrant le solde net de l’ensemble des mesures fiscales n’a été trouvée à ce stade."
+      },
+      {
+       "statut": "encours",
+       "p": "15",
+       "eng": "Qu’une personne qui travaille gagne toujours au moins 500 € nets de plus que si elle restait inactive.",
+       "constat": "Réforme de l’impôt des personnes physiques publiée au Moniteur belge (loi du 15 juillet 2026) : quotité exemptée relevée par paliers de 2027 à 2031. L’effet sur l’écart entre travail et inactivité n’est pas encore mesurable.",
+       "src": [
+        [
+         "Moniteur belge, loi du 15 juillet 2026",
+         "https://www.ejustice.just.fgov.be/eli/loi/2026/07/15/2026005724/justel"
+        ],
+        [
+         "Chambre, dossier DOC 56 1243",
+         "https://www.lachambre.be/FLWB/html/56/F/56K1243.html"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "15",
+       "eng": "Augmenter les salaires minimums en deux temps.",
+       "constat": "Première hausse de 35 € bruts au 1er avril 2026 (convention collective du Conseil national du travail du 24 mars 2026). Deuxième étape non retrouvée à ce stade.",
+       "src": [
+        [
+         "Conseil national du travail, communiqué du 24 mars 2026",
+         "https://cnt-nar.be/sites/default/files/press_releases/fr/2026-03-24-F.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "encours",
+       "p": "15",
+       "eng": "Renforcer la compétitivité des entreprises de 1,5 milliard d’euros, dont 1 milliard pour baisser le coût salarial des bas salaires.",
+       "constat": "Le Conseil des ministres prévoit un budget de baisse des cotisations patronales porté par étapes de 325 millions d’euros en 2025 à 1 milliard en 2029. Le montant total de 1,5 milliard n’a pas été retrouvé dans une source officielle.",
+       "src": [
+        [
+         "Conseil des ministres (communiqué, news.belgium.be)",
+         "https://news.belgium.be/nl/node/40360/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "16",
+       "eng": "Porter les dépenses de défense sur « la voie des 2 % » du PIB « et au-delà ».",
+       "constat": "Selon les estimations de l’OTAN, 2,00 % du PIB en 2025 (1,29 % en 2024) ; le Conseil de l’Union retient 1,4 % pour 2025, avec une autre méthode.",
+       "src": [
+        [
+         "OTAN, juin 2025",
+         "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf"
+        ],
+        [
+         "Conseil de l’UE, document 11113/26",
+         "https://data.consilium.europa.eu/doc/document/ST-11113-2026-INIT/en/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "17",
+       "eng": "Consacrer environ 5 milliards d’euros à des politiques nouvelles.",
+       "constat": "Aucun relevé officiel de cette enveloppe n’a été trouvé à ce stade."
+      },
+      {
+       "statut": "encours",
+       "p": "17",
+       "eng": "Réaliser un effort budgétaire de 18 milliards d’euros.",
+       "constat": "Mandat en cours ; le projet de budget 2026 a été examiné par la commission de la Chambre en mars 2026. Aucune source officielle consultée ne chiffre encore l’effort réalisé.",
+       "src": [
+        [
+         "Chambre, DOC 56 1279/006 (rapport de commission, 13 mars 2026)",
+         "https://www.dekamer.be/FLWB/Pdf/56/1279/56K1279006.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "17",
+       "eng": "Un gouvernement de 14 ministres et d’un Premier ministre.",
+       "constat": "Gouvernement de 15 membres, sans secrétaire d’État (arrêté royal du 3 février 2025).",
+       "src": [
+        [
+         "Chambre, DOC 56 0019/005 (ordre de préséance, A.R. du 3 février 2025)",
+         "https://www.dekamer.be/FLWB/Pdf/56/0019/56K0019005.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "17",
+       "eng": "Économiser 30 % sur les cabinets ministériels.",
+       "constat": "Le Conseil des ministres du 7 février 2025 a fixé la taille des secrétariats et cellules, mais son communiqué ne donne ni pourcentage ni montant : l’économie de 30 % n’est pas confirmée par une source officielle consultée.",
+       "src": [
+        [
+         "Conseil des ministres du 7 février 2025 (news.belgium.be)",
+         "https://news.belgium.be/fr/node/39168/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "17",
+       "eng": "Réduire de moitié le plafond des indemnités de sortie des anciens parlementaires.",
+       "constat": "Aucune décision officielle de la Chambre n’a été retrouvée à ce stade."
+      },
+      {
+       "statut": "encours",
+       "p": "17",
+       "eng": "Supprimer le Sénat, avec une majorité des deux tiers.",
+       "constat": "Première étape : révision de l’article 195 de la Constitution, publiée le 24 juillet 2026. Les articles sur le Sénat lui-même ne sont pas encore révisés.",
+       "src": [
+        [
+         "Chambre, dossier DOC 56 1480",
+         "https://www.dekamer.be/FLWB/html/56/F/56K1480.html"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "18",
+       "eng": "Limiter les allocations de chômage à deux ans au plus, sauf pour les 55 ans et plus.",
+       "constat": "Loi de 2025 : 12 mois de base, jusqu’à 12 de plus selon le passé professionnel. La Cour constitutionnelle valide l’essentiel en 2026 mais annule les durées transitoires imposées aux chômeurs de longue durée.",
+       "src": [
+        [
+         "Chambre, dossier DOC 56 0909",
+         "https://www.lachambre.be/FLWB/html/56/F/56K0909.html"
+        ],
+        [
+         "Cour constitutionnelle, arrêt 96/2026",
+         "https://fr.const-court.be/public/f/2026/2026-096f-info.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "encours",
+       "p": "20",
+       "eng": "Faire attendre cinq ans les futurs nouveaux arrivants avant le droit au revenu d’intégration.",
+       "constat": "Avant-projet de loi approuvé par le Conseil des ministres (limitation de l’aide pour les étrangers en séjour légal depuis moins de cinq ans). Adoption par la Chambre non retrouvée à ce stade.",
+       "src": [
+        [
+         "Conseil des ministres (news.belgium.be)",
+         "https://news.belgium.be/fr/node/41795/pdf"
+        ]
+       ]
+      }
+     ]
+    }
    },
    "lectures": [
     {

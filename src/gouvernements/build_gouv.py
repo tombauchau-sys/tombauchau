@@ -166,8 +166,8 @@ def compare(cp, msrc=None):
     summ = ' · '.join(f'<span class="gv-st s-{k}">{v} : {cnt[k]}</span>' for k, v in ST.items() if cnt[k])
     if not cp.get('systematique'):
         # Pas de total tant que la sélection n'est pas systématique : un total inviterait à comparer des gouvernements sur des échantillons choisis différemment.
-        summ = ('Mesures examinées à titre d’exemple, sans total : leur sélection n’est pas systématique et ne permet pas de comparer les gouvernements entre eux. '
-                'Un relevé systématique est en préparation : tous les engagements chiffrés de la déclaration gouvernementale lue à la Chambre, chacun comparé aux textes adoptés.')
+        summ = ('Mesures examinées à titre d’exemple, sans total : leur sélection n’est pas systématique et ne permet pas de comparer les gouvernements entre eux.'
+                + ('' if cp.get('decl') else ' Un relevé systématique est en préparation : tous les engagements chiffrés de la déclaration gouvernementale lue à la Chambre, chacun comparé aux textes adoptés.'))
     li = ''
     for x in its:
         src = (' · '.join(ext(*s_) for s_ in x['src'])) if x.get('src') else ''
@@ -181,7 +181,22 @@ def compare(cp, msrc=None):
     if cp.get('hors'):
         hors = ('<h4 class="gv-h4">Décidé sans figurer dans l’accord</h4><ul class="gv-hors">'
                 + ''.join(f'<li><b>{H.escape(h_[0])}</b> : {H.escape(h_[1])}' + (' ' + ' · '.join(ext(*x) for x in msrc.get(h_[2], [])) if len(h_) > 2 else '') + '</li>' for h_ in cp['hors']) + '</ul>')
-    return (f'<section class="gv-sec gv-ar"><h3>Annoncé et réalisé</h3><p>{H.escape(cp["intro"])}</p>'
+    dec = ''
+    if cp.get('decl'):
+        dc = cp['decl']; di = dc['items']
+        dcnt = {k: sum(1 for x in di if x['statut'] == k) for k in ST}
+        dsum = ' · '.join(f'<span class="gv-st s-{k}">{v} : {dcnt[k]}</span>' for k, v in ST.items() if dcnt[k])
+        dli = ''
+        for x in di:
+            src = (' · '.join(ext(*s_) for s_ in x['src'])) if x.get('src') else ''
+            dli += (f'<li class="gv-ari"><p class="gv-ark"><span class="gv-st s-{x["statut"]}">{ST[x["statut"]]}</span> <small>Déclaration, p. {H.escape(x["p"])}</small></p>'
+                    f'<p class="gv-eng">{H.escape(x["eng"])}</p><p>{H.escape(x["constat"])}</p>' + (f'<p class="gv-src">{src}</p>' if src else '') + '</li>')
+        dec = ('<h4 class="gv-h4">Relevé systématique : les engagements chiffrés de la déclaration gouvernementale</h4>'
+               f'<p>Règle : tous les engagements chiffrés (montant, taux, seuil, durée ou échéance) de la déclaration lue à la Chambre le {H.escape(dc["date"])} ({ext(*dc["src"])}, {H.escape(dc["pages"])}), sans sélection. '
+               f'Chaque statut repose uniquement sur une source officielle ; faute de source officielle, l’engagement est classé « Non retrouvé ». État au {H.escape(dc["etat"])}.</p>'
+               f'<p class="gv-arsum">{dsum}</p><ol class="gv-arl">{dli}</ol><p class="gv-note">{H.escape(dc["exclus"])}</p>'
+               '<h4 class="gv-h4">Autres mesures de l’accord (exemples, sans total)</h4>')
+    return (f'<section class="gv-sec gv-ar"><h3>Annoncé et réalisé</h3><p>{H.escape(cp["intro"])}</p>{dec}'
             f'<p class="gv-arsum">{summ}</p><ol class="gv-arl">{li}</ol>{hors}'
             '<p class="gv-note">Chaque engagement est cité d’après l’accord, page à l’appui, puis comparé aux textes adoptés pendant le mandat. '
             '« Non retrouvé » signifie qu’aucun texte n’a été trouvé à ce stade : ce n’est pas la preuve d’un abandon. « Abandonné ou reporté » n’est utilisé que si une source officielle le constate. '
