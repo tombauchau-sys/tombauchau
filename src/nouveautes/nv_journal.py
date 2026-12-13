@@ -1,6 +1,7 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('13 décembre 2026', [
+        'Gouvernements, Wilmès II et De Croo : relevé systématique des engagements chiffrés du discours lu à la Chambre (17 mars 2020 : 4 engagements ; 1er octobre 2020 : 8 engagements). Tous les gouvernements fédéraux depuis 1999 disposent désormais d’un relevé ou de la mention qu’ils n’ont pas présenté de déclaration.',
         'Gouvernements, Di Rupo et Michel I : relevé systématique des engagements chiffrés du discours lu à la Chambre (7 décembre 2011 : 6 engagements ; 14 octobre 2014 : 15 engagements). Michel II et Wilmès I n’ont présenté aucune déclaration à la Chambre : leur fiche le précise, sans relevé.',
     ]),
     ('12 décembre 2026', [

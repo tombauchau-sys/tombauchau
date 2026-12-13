@@ -5657,7 +5657,79 @@
       "mesure": "Chômage temporaire « corona »"
      }
     ],
-    "plabel": "Déclaration"
+    "plabel": "Déclaration",
+    "decl": {
+     "date": "17 mars 2020",
+     "src": [
+      "Chambre, compte rendu analytique CRABV 55 PLEN 029",
+      "https://www.lachambre.be/doc/PCRA/pdf/55/ap029.pdf"
+     ],
+     "pages": "p. 1-5 (compte rendu analytique, c’est-à-dire résumé ; discours alternant néerlandais et français, les deux langues sont relevées)",
+     "etat": "13 décembre 2026",
+     "items": [
+      {
+       "statut": "adopte",
+       "p": "4",
+       "eng": "Faire confirmer la confiance entre le Parlement et le gouvernement « ce jeudi » (19 mars 2020) par l’adoption d’une motion.",
+       "constat": "Le 19 mars 2020, « la motion de confiance est adoptée » par la Chambre.",
+       "src": [
+        [
+         "Chambre, compte rendu intégral CRIV 55 PLEN 031 (19 mars 2020), p. 1",
+         "https://www.lachambre.be/doc/PCRI/pdf/55/ip031.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "4",
+       "eng": "Voter les douzièmes provisoires avec un seul amendement : une provision interdépartementale d’un milliard d’euros, consacrée exclusivement à la lutte contre le coronavirus.",
+       "constat": "La loi du 23 mars 2020 ouvrant des crédits provisoires pour avril, mai et juin 2020 prévoit ce premier milliard. Au 25 mai 2020, 909 millions d’euros en avaient été répartis entre les départements. Un deuxième milliard est ajouté en juin 2020.",
+       "src": [
+        [
+         "Chambre, rapport DOC 55 1219/002, p. 3",
+         "https://www.dekamer.be/FLWB/PDF/55/1219/55K1219002.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "4",
+       "eng": "Recourir aux pouvoirs spéciaux pour une période de six mois, avec une évaluation au bout de trois mois.",
+       "constat": "Les deux lois du 27 mars 2020 accordent les pouvoirs spéciaux pour trois mois après leur entrée en vigueur, une durée que le législateur peut prolonger. Aucune loi de prolongation n’a été retrouvée dans les sources consultées.",
+       "src": [
+        [
+         "Chambre, texte adopté DOC 55 1104/006, art. 7",
+         "https://www.lachambre.be/FLWB/Pdf/55/1104/55K1104006.pdf"
+        ],
+        [
+         "Chambre, La Chambre.be, édition spéciale 06/2020 « Les pouvoirs spéciaux »",
+         "https://www.diekammer.be/kvvcr/pdf_sections/pri/magazine/MAG_Edition_Speciale_06-2020_FR_BAT.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "abandon",
+       "p": "4-5",
+       "eng": "Redemander la confiance du Parlement dans six mois au plus tard.",
+       "constat": "Le 17 septembre 2020, la Première ministre ne pose pas la question de confiance ; la Chambre adopte une motion pure et simple (84 oui, 54 non, 4 abstentions), qui rend caduques les motions de méfiance. Le gouvernement reste en place jusqu’à la déclaration du gouvernement De Croo, le 1er octobre 2020.",
+       "src": [
+        [
+         "Chambre, motions du 17 septembre 2020",
+         "https://www.lachambre.be/doc/MOTI/pdf/55/55M00025001.pdf"
+        ],
+        [
+         "Chambre, compte rendu intégral CRIV 55 PLEN 055 (17 septembre 2020), p. 87",
+         "https://www.lachambre.be/doc/PCRI/pdf/55/ip055.pdf"
+        ],
+        [
+         "Chambre, compte rendu intégral CRIV 55 PLEN 057 (1er octobre 2020)",
+         "https://www.dekamer.be/doc/PCRI/pdf/55/ip057.pdf"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Discours court, centré sur la crise du Covid-19. Aucun autre engagement chiffré ou daté : les mesures de santé, de sécurité et de soutien socio-économique sont annoncées sans montant ni échéance."
+    }
    },
    "lectures": [
     {
@@ -6729,7 +6801,126 @@
       "compensée par une accise variable dite « cliquet ».",
       "TVA à 6 % permanente et « cliquet » sur l’énergie"
      ]
-    ]
+    ],
+    "decl": {
+     "date": "1er octobre 2020",
+     "src": [
+      "Chambre, compte rendu analytique CRABV 55 PLEN 057",
+      "https://www.lachambre.be/doc/PCRA/pdf/55/ap057.pdf"
+     ],
+     "pages": "p. 6-13 (compte rendu analytique ; même pagination au compte rendu intégral CRIV 55 PLEN 057 ; discours alternant néerlandais et français, les deux langues sont relevées)",
+     "etat": "13 décembre 2026",
+     "items": [
+      {
+       "statut": "adopte",
+       "p": "7",
+       "eng": "Relever la pension minimum vers 1 500 euros.",
+       "constat": "Au 1er janvier 2024, la pension minimum garantie de salarié, carrière complète, taux isolé, est fixée à 20 862,51 euros bruts par an, soit environ 1 739 euros bruts par mois. Pour les fonctionnaires, le gouvernement annonce en 2020 une hausse de 1 393 à 1 583 euros bruts par mois (isolé) entre 2020 et 2024. L’accord de gouvernement parle de 1 500 euros nets ; le montant net n’est pas publié dans ces sources.",
+       "src": [
+        [
+         "SPF Sécurité sociale, avis officiel « Adaptation hors index au 1er janvier 2024 »",
+         "https://socialsecurity.belgium.be/sites/default/files/content/docs/nl/sz-in-kaart-brengen/indexering/010124-buiten-index-nl.pdf"
+        ],
+        [
+         "news.belgium.be, communiqué du 20 novembre 2020 (pensions minimales des fonctionnaires)",
+         "https://news.belgium.be/fr/node/24950/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "7",
+       "eng": "Porter progressivement le congé de naissance à 20 jours.",
+       "constat": "Loi-programme du 20 décembre 2020 (art. 63-64) : 15 jours pour les naissances à partir du 1er janvier 2021, 20 jours à partir du 1er janvier 2023.",
+       "src": [
+        [
+         "SPF Emploi, « Extension du congé de naissance à partir du 1er janvier 2021 »",
+         "https://emploi.belgique.be/fr/actualites/extension-du-conge-de-naissance-partir-du-1er-janvier-2021"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "8",
+       "eng": "Viser un taux d’emploi de 80 % en 2030.",
+       "constat": "Taux d’emploi des 20-64 ans selon Eurostat : 69,7 % en 2020, 72,3 % en 2024, dernière année complète du mandat. L’échéance de 2030 est postérieure au mandat.",
+       "src": [
+        [
+         "Eurostat, taux d’emploi 20-64 ans (lfsi_emp_a)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?geo=BE&age=Y20-64&unit=PC_POP&sex=T&indic_em=EMP_LFS&sinceTimePeriod=2019&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "9",
+       "eng": "Investir dans une nouvelle croissance, les secteurs d’avenir, le numérique et la durabilité, avec un paquet d’investissement de 4,7 milliards d’euros au total.",
+       "constat": "Les rapports semestriels officiels du Plan de relance et d’investissement suivent l’état des jalons et cibles, mais aucun montant total investi n’y a été retrouvé pour le comparer aux 4,7 milliards.",
+       "src": [
+        [
+         "news.belgium.be, Conseil des ministres du 8 novembre 2024 (rapport semestriel)",
+         "https://news.belgium.be/fr/node/38287/pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "abandon",
+       "p": "9",
+       "eng": "Réaffirmer la sortie du nucléaire et respecter le calendrier de sortie fixé par la loi.",
+       "constat": "Le calendrier de 2003 prévoyait l’arrêt de toutes les centrales en 2025. La loi du 26 avril 2024, préparée par ce gouvernement, modifie la loi du 31 janvier 2003 pour permettre à Doel 4 et Tihange 3 de produire de l’électricité dix ans de plus, jusqu’au 31 décembre 2037 au plus tard.",
+       "src": [
+        [
+         "Chambre, projet de loi DOC 55 3854/001",
+         "https://www.dekamer.be/FLWB/PDF/55/3854/55K3854001.pdf"
+        ],
+        [
+         "Chambre, articles adoptés DOC 55 3854/005",
+         "https://www.dekamer.be/FLWB/pdf/55/3854/55K3854005.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "11",
+       "eng": "Abaisser à seize ans l’âge légal pour voter aux élections européennes.",
+       "constat": "Loi du 1er juin 2022. La Cour constitutionnelle l’annule le 20 juillet 2023 (arrêt n° 116/2023) uniquement en ce qu’elle imposait une inscription préalable ; la loi du 25 décembre 2023 corrige ce point avant les élections européennes de 2024.",
+       "src": [
+        [
+         "Chambre, texte adopté DOC 55 2373/006",
+         "https://www.lachambre.be/FLWB/PDF/55/2373/55K2373006.pdf"
+        ],
+        [
+         "Cour constitutionnelle, communiqué de l’arrêt n° 116/2023",
+         "https://www.const-court.be/public/f/2023/2023-116f-info.pdf"
+        ],
+        [
+         "Chambre, proposition de loi DOC 55 3700/001",
+         "https://www.dekamer.be/FLWB/pdf/55/3700/55K3700001.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "11",
+       "eng": "Parvenir à une nouvelle structure de l’État à partir de 2024.",
+       "constat": "Aucune loi de réforme de l’État de cette législature n’a été retrouvée dans les sources consultées. L’absence d’un texte ne peut pas être prouvée par une recherche.",
+       "src": []
+      },
+      {
+       "statut": "non",
+       "p": "11",
+       "eng": "Plus de policiers en rue : 1 600 nouveaux agents de police chaque année.",
+       "constat": "La note de politique générale de 2024 de la ministre de l’Intérieur prévoit 1 600 lauréats inspecteurs (1 458 recrutements externes et 142 promotions sociales). Les chiffres annuels réalisés de 2021 à 2023 n’ont pas été retrouvés dans une source officielle consultée.",
+       "src": [
+        [
+         "Chambre, proposition de résolution DOC 55 4017/001 (citant la note de politique générale)",
+         "https://www.dekamer.be/FLWB/Pdf/55/4017/55K4017001.pdf"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : « 100 % » dans le Green Deal européen (formule sans valeur mesurable) ; pire crise « en temps de paix », crise financière d’il y a « dix ans », Grande Dépression des années 30 (constats) ; tests, soins de santé, harmonisation des régimes de pension, bonus pension, deuxième pilier, tarifs sociaux, réforme fiscale, taxe numérique, déduction pour investissement, réserve de reconstitution, trajectoire budgétaire, justice accélérée (annonces sans valeur ni date)."
+    }
    },
    "sieges_src": [
     [
