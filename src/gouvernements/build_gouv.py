@@ -217,13 +217,33 @@ def compare(cp, msrc=None):
         dec = ('<h4 class="gv-h4">Relevé systématique : les engagements chiffrés de la déclaration gouvernementale</h4>'
                f'<p>Règle : tous les engagements chiffrés (montant, taux, seuil, durée ou échéance) de la déclaration lue à la Chambre le {H.escape(dc["date"])} ({ext(*dc["src"])}, {H.escape(dc["pages"])}), sans sélection. '
                f'Chaque statut repose uniquement sur une source officielle ; faute de source officielle, l’engagement est classé « Non retrouvé ». État au {H.escape(dc["etat"])}.</p>'
-               f'<p class="gv-arsum">{dsum}</p><ol class="gv-arl">{dli}</ol><p class="gv-note">{H.escape(dc["exclus"])}</p>'
+               f'<p class="gv-arsum">{dsum}</p><p class="gv-legend-da">Annotations : <b>✓</b> adopté, <span style="text-decoration:underline wavy #B02E1B">souligné</span> en partie, <s style="text-decoration-color:#B02E1B">barré</s> abandonné ou reporté, <b>?</b> non retrouvé.</p><ol class="gv-arl">{dli}</ol><p class="gv-note">{H.escape(dc["exclus"])}</p>'
                '<h4 class="gv-h4">Autres mesures de l’accord (exemples, sans total)</h4>')
     return (f'<section class="gv-sec gv-ar"><h3>Annoncé et réalisé</h3><p>{H.escape(cp["intro"])}</p>{dec}'
             f'<p class="gv-arsum">{summ}</p><ol class="gv-arl">{li}</ol>{hors}'
             '<p class="gv-note">Chaque engagement est cité d’après l’accord, page à l’appui, puis comparé aux textes adoptés pendant le mandat. '
             '« Non retrouvé » signifie qu’aucun texte n’a été trouvé à ce stade : ce n’est pas la preuve d’un abandon. « Abandonné ou reporté » n’est utilisé que si une source officielle constate l’abandon, ou montre que la mesure n’a été adoptée que par un gouvernement suivant (« reporté »). '
             'Les objectifs chiffrés sont comparés aux chiffres actuels d’Eurostat, révisés depuis l’époque ; un écart ne dit pas à lui seul ce qui l’a causé.</p></section>')
+
+
+GV_DA_CSS = """
+.gv-open{min-height:auto;padding-top:clamp(56px,9vh,104px);padding-bottom:clamp(48px,7vh,80px)}
+.gv-open h1{max-width:15ch}
+.gv-hint{margin:28px 0 0;font-size:16px}
+.gv-open + .gv-page{padding-top:clamp(28px,5vh,56px)!important}
+.gv-n{font:400 22px/1 var(--serif);letter-spacing:0;color:var(--ink,#1E1914)}
+.gv-head h2{font-size:clamp(40px,5vw,68px)!important;line-height:.95}
+.gv-sec h3{font:400 30px/1.1 var(--serif);letter-spacing:0;text-transform:none;color:inherit;margin:0 0 14px}
+.gv-h4{font-family:var(--serif)!important;font-weight:400!important;font-size:24px!important;letter-spacing:0!important;text-transform:none!important}
+.gv-st{text-transform:none;letter-spacing:0;font-size:13px}
+.gv-eng{position:relative}
+.gv-ari:has(.s-adopte) .gv-eng::before{content:'✓';font:600 24px/1 Caveat,cursive;color:#B02E1B;margin-right:8px}
+.gv-ari:has(.s-non) .gv-eng::before{content:'?';font:600 24px/1 Caveat,cursive;color:#B02E1B;margin-right:8px}
+.gv-ari:has(.s-abandon) .gv-eng{text-decoration:line-through;text-decoration-color:#B02E1B;text-decoration-thickness:2px}
+.gv-ari:has(.s-partiel) .gv-eng{text-decoration:underline wavy;text-decoration-color:#B02E1B;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.gv-legend-da{font-size:14px;margin:6px 0 14px}
+.gv-legend-da b{font:600 20px Caveat,cursive;color:#B02E1B}
+"""
 
 
 PREV, NEXT = {}, {}
@@ -379,4 +399,8 @@ def build(read, nav, init_js):
     cards = ''.join(card(g, P, i, len(G), today) for i, g in enumerate(G))
     body = (read('gouvernements/page.html').replace('__GVTL__', timeline(G, P, today)).replace('__GVCARDS__', cards)
             .replace('__GVN__', str(len(G))).replace('__GVMAJ__', M['maj_txt']))
-    return body, CSS, init_js + JS, len(G)
+    # Direction artistique v1 : ouverture au crayon, titres en serif, annotations du vérificateur sur le relevé
+    da = (HERE.parent / 'dossiers' / 'da')
+    css = CSS + (da / 'da.css').read_text(encoding='utf-8') + GV_DA_CSS
+    js = init_js + JS + '\n' + (da / 'da.js').read_text(encoding='utf-8')
+    return body, css, js, len(G)
