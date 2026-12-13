@@ -3088,11 +3088,15 @@
        "statut": "non",
        "p": "6",
        "eng": "Mesures de pouvoir d’achat de l’enveloppe bien-être, pour 450 millions d’euros.",
-       "constat": "Les liaisons au bien-être de l’accord interprofessionnel 2009-2010 sont exécutées par arrêtés royaux en janvier 2009, sous Van Rompuy ; aucune source officielle trouvée ne chiffre leur effet à 450 millions d’euros.",
+       "constat": "Les liaisons au bien-être de l’accord interprofessionnel 2009-2010 sont exécutées par arrêtés royaux en janvier 2009, sous Van Rompuy. Le rapport technique du Conseil central de l’économie de novembre 2009, lu en entier, ne chiffre pas ces mesures en euros : aucune source officielle trouvée ne confirme les 450 millions d’euros.",
        "src": [
         [
          "Conseil des ministres du 16 janvier 2009",
          "https://news.belgium.be/fr/node/9034/pdf"
+        ],
+        [
+         "Conseil central de l’économie, rapport technique CCE 2009-1500",
+         "https://www.ccecrb.fgov.be/dpics/fichiers/fr/doc09-1500.pdf"
         ]
        ]
       },
@@ -7920,13 +7924,17 @@
        ]
       },
       {
-       "statut": "non",
+       "statut": "adopte",
        "p": "12",
        "eng": "Économiser 30 % sur les cabinets ministériels.",
-       "constat": "Le Conseil des ministres du 7 février 2025 a fixé la taille des secrétariats et cellules, mais son communiqué ne donne ni pourcentage ni montant : l’économie de 30 % n’est pas confirmée par une source officielle consultée.",
+       "constat": "Selon le Premier ministre, répondant en commission le 3 juin 2025, le gouvernement « a lui-même réalisé une économie de 30 % » en limitant le nombre de ses membres et en économisant 14 % dans chaque cellule stratégique. C’est l’évaluation du gouvernement lui-même ; aucun chiffrage indépendant (Cour des comptes) n’a été trouvé.",
        "src": [
         [
-         "Conseil des ministres du 7 février 2025 (news.belgium.be)",
+         "Chambre, rapport DOC 56 0854/011 (budget 2025, Chancellerie), p. 14-15",
+         "https://www.dekamer.be/FLWB/pdf/56/0854/56K0854011.pdf"
+        ],
+        [
+         "Conseil des ministres du 7 février 2025",
          "https://news.belgium.be/fr/node/39168/pdf"
         ]
        ]
@@ -7935,7 +7943,13 @@
        "statut": "non",
        "p": "12",
        "eng": "Réduire de moitié le plafond des indemnités de sortie des anciens parlementaires.",
-       "constat": "Aucune décision officielle de la Chambre n’a été retrouvée à ce stade."
+       "constat": "Aucune décision de la Chambre réduisant de moitié le plafond des indemnités de sortie n’a été retrouvée. La fiche officielle « statut du membre » de la Chambre (mise à jour de mars 2025) mentionne seulement une retenue temporaire de 5 % appliquée depuis 2020.",
+       "src": [
+        [
+         "Chambre, « Aperçu des principaux éléments du statut de membre » (mars 2025)",
+         "https://www.dekamer.be/kvvcr/pdf_sections/depute/statut du membre.pdf"
+        ]
+       ]
       },
       {
        "statut": "encours",
