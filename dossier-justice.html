@@ -818,6 +818,133 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .verd .vlong summary{cursor:pointer;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px;width:max-content;max-width:100%;padding:4px 0}
 .verd .vlong summary:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
 .verd .vlong p{font-size:15.5px;margin-top:4px;opacity:.95}
+/* Direction artistique v1 « le crayon du vérificateur » (13/12/2026) : composants préfixés da- */
+:root{--da:1;--paper:#FFF4E2;--ink:#1E1914;--lilac:#9C98F0;--orange:#F09A3E;--pencil:#B02E1B;--pink:#EFA3CB;--soft:#6B6157;
+--serif:'Instrument Serif',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif;--hand:'Caveat',cursive;
+--s-1:14px;--s0:18px;--s1:23px;--s2:32px;--s3:48px;--s4:76px;--gut:clamp(20px,5vw,72px);--railw:0px}
+@media (min-width:901px){:root{--da:1;--railw:120px}}
+/* rail des chapitres */
+.da-rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:9}
+.da-rail ol{list-style:none;margin:0;padding:8px;display:flex;flex-direction:column;gap:6px;background:color-mix(in srgb,var(--paper) 86%,transparent);border-radius:14px;backdrop-filter:blur(6px)}
+.da-rail a{display:flex;align-items:center;gap:10px;justify-content:flex-end;text-decoration:none;font-size:13px;padding:3px 4px}
+.da-rail span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--ink);font:400 15px var(--serif)}
+.da-rail em{font-style:normal;max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .3s}
+.da-rail a:hover em,.da-rail a:focus-visible em,.da-rail a.da-on em{max-width:220px}
+.da-rail a.da-on span{background:var(--ink);color:var(--paper)}
+
+/* ouverture */
+.da-open{min-height:calc(100vh - 61px);background:var(--lilac);padding:clamp(48px,9vh,110px) var(--gut) 56px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.da-dossier{font-size:var(--s-1);margin:0 0 18px}
+.da-open h1{font:400 clamp(56px,9.6vw,148px)/.9 var(--serif);letter-spacing:-.025em;margin:0;max-width:13ch}
+.da-claim{font:400 clamp(24px,2.7vw,38px)/1.3 var(--serif);max-width:34ch;margin:clamp(28px,5vh,52px) 0 0}
+.da-mk,.da-ul{position:relative;white-space:nowrap}
+.da-circle,.da-under{position:absolute;pointer-events:none;overflow:visible}
+.da-circle{left:-14%;top:-30%;width:128%;height:160%}.da-under{left:0;bottom:-.3em;width:100%;height:.45em}
+.da-circle path,.da-under path{fill:none;stroke:var(--pencil);stroke-width:3.2;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1}
+.da-drawn .da-circle path{transition:stroke-dashoffset 1.1s cubic-bezier(.6,.1,.3,1) .5s;stroke-dashoffset:0}
+.da-drawn .da-under path{transition:stroke-dashoffset .7s cubic-bezier(.6,.1,.3,1) 1.5s;stroke-dashoffset:0}
+.da-note{font:600 26px/1.1 var(--hand);color:var(--pencil);margin:0}
+.da-n-open{position:absolute;right:calc(var(--gut) + var(--railw));top:clamp(40px,8vh,90px);transform:rotate(-4deg);opacity:0;transition:opacity .4s 2.1s}.da-drawn .da-n-open{opacity:1}
+.da-toc{list-style:none;padding:0;margin:clamp(36px,6vh,64px) 0 0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px}
+.da-toc a{text-decoration:none;display:flex;gap:8px;align-items:baseline;border-bottom:1.5px solid transparent}.da-toc a:hover{border-color:var(--ink)}
+.da-toc span{font:400 22px var(--serif)}
+
+/* plateaux */
+.da-plateau{min-height:88vh;padding:clamp(56px,10vh,120px) calc(var(--gut) + var(--railw)) clamp(56px,10vh,120px) var(--gut);display:flex;flex-direction:column;justify-content:center;position:relative}
+.da-orange{background:var(--orange)}.da-lilac{background:var(--lilac)}.da-paper{background:var(--paper)}.da-ink{background:var(--ink);color:var(--paper)}
+.da-chn{font:400 var(--s1)/1 var(--serif);margin:0 0 4px}
+.da-ch h2.da-h{font:400 var(--s3)/1 var(--serif);margin:0 0 clamp(20px,4vh,40px)}
+.da-fig{font:400 clamp(150px,27vw,400px)/.78 var(--serif);letter-spacing:-.055em;margin:0}
+.da-fig small{font-size:.42em;letter-spacing:0}
+.da-ink .da-fig{color:var(--lilac)}
+.da-fig-cap{font:400 clamp(24px,2.6vw,36px)/1.2 var(--serif);max-width:26ch;margin:22px 0 0}
+.da-n-fig{position:absolute;right:calc(var(--gut) + var(--railw));bottom:clamp(40px,8vh,90px);transform:rotate(-3deg)}
+.da-ink .da-note{color:var(--pink)}.da-open .da-note,.da-orange .da-note,.da-lilac .da-note{color:#6E1C10}
+.da-say{font:400 clamp(26px,2.8vw,40px)/1.22 var(--serif);max-width:28ch;margin:34px 0 18px}
+.da-src{font-size:var(--s-1);line-height:1.5;color:var(--soft);max-width:68ch;margin:8px 0 0}
+.da-ink .da-src{color:#CFC5B8}.da-orange .da-src,.da-lilac .da-src{color:var(--ink)}
+
+/* scrollytelling */
+.da-scrolly{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,1fr);gap:clamp(24px,6vw,96px);padding:0 calc(var(--gut) + var(--railw)) 0 var(--gut);background:var(--paper)}
+.da-sticky{position:sticky;top:90px;height:calc(100vh - 120px);margin:0;display:flex;flex-direction:column;justify-content:center}
+.da-people{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(5px,.8vw,10px);max-width:460px}
+.da-people i{aspect-ratio:3/4;border-radius:50% 50% 30% 30%/38% 38% 22% 22%;border:1.5px solid var(--ink);background:transparent;transition:background .5s,border-color .5s}
+.da-people i.da-e{background:var(--ink)}.da-people i.da-g{border-color:var(--pencil);border-width:2.5px;border-style:dashed}
+.s1 .da-people i.da-e,.s2 .da-people i.da-e,.s3 .da-people i.da-e{background:var(--ink)}
+.da-key{font-size:var(--s-1);margin-top:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.da-k{display:inline-block;width:12px;height:16px;border-radius:50% 50% 30% 30%;border:1.5px solid var(--ink)}.da-k1{background:var(--ink)}.da-k2{border:2px dashed var(--pencil);margin-left:12px}
+.da-steps{padding:30vh 0 20vh}
+.da-step{min-height:62vh;display:flex;flex-direction:column;justify-content:center;color:var(--soft);border-left:3px solid transparent;padding-left:22px;transition:color .4s,border-color .4s}
+.da-step.da-on{color:var(--ink);border-color:var(--pencil)}
+.da-step .da-src{color:inherit}
+.da-step .da-big{font:400 clamp(26px,2.6vw,38px)/1.22 var(--serif);margin:0;max-width:22ch}
+
+/* lecture */
+.da-read{background:var(--paper);padding:56px var(--gut) 96px;max-width:calc(62ch + 2*var(--gut))}
+.da-limit{border-left:4px solid var(--pencil);padding:4px 0 4px 22px;margin:36px 0 0;max-width:58ch}
+.da-limit .da-lt{font:400 var(--s1)/1.2 var(--serif);margin:0 0 6px}.da-limit p{margin:0}
+
+/* 02 piste */
+.da-track{position:relative;height:150px;max-width:900px;margin:24px 0 0}
+.da-rule{position:absolute;left:0;right:0;top:92px;height:2px;background:var(--ink)}
+.da-rule span{white-space:nowrap;position:absolute;left:calc(var(--x)*1%);top:10px;transform:translateX(-50%);font-size:var(--s-1);color:var(--soft)}
+.da-rule span::before{content:'';position:absolute;left:50%;top:-16px;width:1.5px;height:12px;background:var(--ink)}
+.da-span{position:absolute;top:86px;height:14px;left:calc(var(--a)*1%);width:calc((var(--b) - var(--a))*1%);background:var(--orange);border-radius:7px;transform-origin:left;transform:scaleX(var(--k,1));transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.da-pin{position:absolute;left:calc(var(--x)*1%);top:0;transform:translateX(-50%);margin:0;text-align:center;font-size:var(--s-1)}
+.da-pin b{display:block;font:400 44px/1 var(--serif)}.da-p25 b{color:var(--pencil)}
+
+/* 03 barres */
+.da-bars{display:flex;align-items:flex-end;gap:18px;height:220px;margin-top:44px;max-width:360px}
+.da-bar{flex:1;height:calc(var(--h)*1%);background:color-mix(in srgb,var(--paper) 22%,transparent);border-radius:10px 10px 2px 2px;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;font-size:var(--s-1)}
+.da-bar.da-now{background:var(--lilac);color:var(--ink)}.da-bar b{font:400 22px var(--serif)}
+.da-facts{margin:0 0 20px;display:grid;gap:22px}
+.da-facts div{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:baseline;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);padding-bottom:16px}
+.da-facts dt{font:400 56px/1 var(--serif)}.da-facts dd{margin:0}.da-facts small{color:var(--soft)}
+
+/* 04 vrai ou faux */
+.da-quiz{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:18px;max-width:820px}
+.da-vf{background:var(--paper);border-radius:20px;padding:24px 28px}
+.da-stmt{font:400 clamp(26px,2.6vw,36px)/1.2 var(--serif);margin:0 0 16px;position:relative;display:inline-block}
+.da-stmt.da-struck::after{content:'';position:absolute;left:-2%;right:-2%;top:54%;height:3px;background:var(--pencil);border-radius:2px;transform-origin:left;animation:strike .5s cubic-bezier(.6,.1,.3,1) forwards}
+@keyframes strike{from{transform:scaleX(0) rotate(-1.5deg)}to{transform:scaleX(1) rotate(-1.5deg)}}
+.da-btns{display:flex;gap:10px}
+.da-btns button{font:600 16px var(--sans);padding:9px 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.da-btns button:hover{background:var(--ink);color:var(--paper)}
+.da-btns button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.da-ans{margin-top:14px}.da-ans p{margin:0}.da-ans b{color:var(--pencil)}.da-ans .da-src{margin-top:6px}
+
+/* 05 */
+.da-doors{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,40px);max-width:980px;margin-top:20px}
+.da-doors a{display:block;text-decoration:none;border-top:2px solid var(--ink);padding:18px 0 0}
+.da-doors b{display:block;font:400 var(--s2)/1.1 var(--serif);margin-bottom:6px}
+.da-doors a:hover b{text-decoration:underline;text-decoration-color:var(--pencil);text-underline-offset:6px}
+.da-maq{font-size:var(--s-1);color:var(--soft);padding:24px var(--gut) 60px;margin:0}
+
+@media (max-width:900px){
+  .da-rail{display:none}
+  .da-scrolly{grid-template-columns:1fr}
+  .da-sticky{top:60px;height:auto;padding:18px 0;background:var(--paper);z-index:2}
+  .da-people{max-width:200px;gap:5px}.da-key{margin-top:10px}
+  .da-steps{padding:0 0 12vh}.da-step{min-height:72vh;justify-content:flex-end;padding-bottom:6vh}
+  .da-doors{grid-template-columns:1fr}
+  .da-n-open{position:static;margin-top:18px}.da-n-fig{position:static;margin-top:18px}
+  .da-top nav a:nth-child(1),.da-top nav a:nth-child(5){display:none}
+  .da-facts div{grid-template-columns:84px 1fr}.da-facts dt{font-size:40px}
+  .da-pin b{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}*{transition:none!important;animation:none!important}
+  .da-circle path,.da-under path{stroke-dashoffset:0}.da-n-open{opacity:1}
+}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.da-open,.da-plateau,.da-scrolly,.da-rail{color:var(--da-ink,#1E1914)}.da-plateau.da-ink{color:#FFF4E2}.da-rail a{color:#1E1914}
+.kick{text-transform:none!important;letter-spacing:0!important;font-size:14px!important}
+.da-ch{scroll-margin-top:60px}
+.da-open{min-height:calc(100vh - 110px)}
+.da-open .da-vb,.da-open .da-vb b,.da-open .da-vb a,.da-open .da-vb .vb-next{color:#1E1914!important}.da-open .da-vb{margin:28px 0 0;font-size:15px;line-height:1.6;max-width:70ch}.da-open .da-vb .vb-ok{color:#6E1C10!important}
+.da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
+.da-open .da-claim .da-mk{white-space:nowrap}
+.da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -980,6 +1107,8 @@ html{overflow-x:clip}
 
 
 <!-- 0. Seuil -->
+<nav class="da-rail" aria-label="Chapitres du dossier"><ol><li><a href="#ch1" data-c="ch1"><span>01</span><em>Le constat</em></a></li><li><a href="#ch2" data-c="ch2"><span>02</span><em>Dans le détail</em></a></li><li><a href="#ch3" data-c="ch3"><span>03</span><em>Dans le temps et en Europe</em></a></li><li><a href="#ch4" data-c="ch4"><span>04</span><em>Bien lire les chiffres</em></a></li><li><a href="#ch5" data-c="ch5"><span>05</span><em>Les débats</em></a></li></ol></nav>
+<section class="da-open" id="dossier" aria-labelledby="t1"><p class="da-dossier">Dossier Justice et sécurité</p><h1 id="t1">La criminalité augmente-t-elle, et la prison nous protège-t-elle ?</h1><p class="da-claim"><span class="da-mk">−51 %<svg class="da-circle" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M30 18 C 80 2, 170 4, 205 30 C 226 52, 190 82, 110 84 C 40 86, 6 66, 12 42 C 16 26, 46 12, 96 9"/></svg></span> de cambriolages de logements enregistrés entre 2012 et 2024.</p><p class="da-note da-n-open" aria-hidden="true">vérifié le 11 octobre 2026</p><ol class="da-toc" id="tS" tabindex="-1" aria-label="Chapitres du dossier"><li><a href="#ch1"><span>01</span>Le constat</a></li><li><a href="#ch2"><span>02</span>Dans le détail</a></li><li><a href="#ch3"><span>03</span>Dans le temps et en Europe</a></li><li><a href="#ch4"><span>04</span>Bien lire les chiffres</a></li><li><a href="#ch5"><span>05</span>Les débats</a></li></ol><div id="approfondir" aria-hidden="true"></div><p class="maj verif-badge da-vb"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le 11 octobre 2026</b> · dernière correction le 28 octobre 2026 · 49 affirmations contrôlées à la source · 60 sources liées · <a href="registre-verification.html">voir le registre</a> · <a href="nouveautes.html">corrections</a><br><span class="vb-next">Prochaine mise à jour : statistiques Eurostat 2025 (printemps 2027) et premiers effets du nouveau Code pénal</span></p></section>
 <section class="seuil brun grain" aria-labelledby="q0">
   <div class="wrap">
     <span class="kick">Dossier 05 · Justice et sécurité · avant de lire</span>
@@ -995,24 +1124,6 @@ html{overflow-x:clip}
     <div class="why" id="why" hidden><h3>Le mécanisme</h3><p>Ce chiffre compte les faits <b>enregistrés</b> par la police. Pour le cambriolage, les victimes portent plainte plus souvent que pour d’autres faits, notamment pour être indemnisées : la statistique policière suit donc mieux la réalité que pour les violences, souvent tues. La baisse va dans le même sens que celle observée dans d’autres pays européens depuis les années 1990, que des chercheurs relient à de meilleurs dispositifs de sécurité.</p><h3>Pourquoi on se trompe souvent</h3><p>L’actualité met en avant les faits marquants, pas les tendances. Et d’autres infractions augmentent : les fraudes enregistrées ont plus que doublé depuis 2016.</p><h3>Pour réutiliser cette idée</h3><p>Devant une statistique de criminalité, demandez : s’agit-il de faits commis, de faits signalés ou de faits enregistrés ? Et les victimes de cette infraction portent-elles plainte ?</p></div>
   </div>
 </section>
-
-<!-- 1. Héros -->
-<section class="hero brun grain" id="dossier" aria-labelledby="t1">
-  <div class="wrap">
-    <span class="kick" data-r>Les faits · thème 05</span>
-    <div class="titlebox"><h2 class="title split" id="t1" aria-label="Justice et sécurité"><span class="t1">Justice </span><span class="t2">et sécurité</span></h2></div>
-    <p class="lede hq" data-r>Que comptent vraiment les statistiques de la criminalité, et que fait la prison ? Trois façons de compter, un siècle et demi d’histoire pénale, quatre fiches, l’état de la recherche et dix lectures pour en débattre.</p>
-    <div class="facts" data-r>
-      <div><b>−51 %</b><span>de cambriolages de logements enregistrés entre 2012 et 2024</span><span class="src">Eurostat crim_off_cat</span></div>
-      <div><b>1,40</b><span>homicide volontaire enregistré pour 100 000 habitants en 2024</span><span class="src">Eurostat crim_off_cat</span></div>
-      <div><b>12 976</b><span>détenus en cellule pour 11 040 places, au 31 mars 2025</span><span class="src">Conseil central de surveillance pénitentiaire</span></div>
-      <div><b>15,6 %</b><span>des victimes de violences sexuelles hors famille ont signalé les faits à la police</span><span class="src">Moniteur de sécurité 2024</span></div>
-    </div>
-    <p class="maj verif-badge"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le 11 octobre 2026</b> · dernière correction le 28 octobre 2026 · 49 affirmations contrôlées à la source · 60 sources liées · <a href="registre-verification.html">voir le registre</a> · <a href="nouveautes.html">corrections</a><br><span class="vb-next">Prochaine mise à jour : statistiques Eurostat 2025 (printemps 2027) et premiers effets du nouveau Code pénal</span></p>
-  </div>
-</section>
-
-<!-- V2 · Niveau 1 : comprendre en deux minutes -->
 <section class="twomin" aria-labelledby="t2min">
   <div class="wrap tm">
     <div>
@@ -1030,38 +1141,59 @@ html{overflow-x:clip}
   </div>
 </section>
 <section class="band grain idlink" aria-label="Deux rubriques"><div class="wrap"><p><b>Ici, les faits</b> : données des administrations, statistiques européennes, études. <b>Les idées</b> (les analyses de Platon et Socrate, Cesare Beccaria, Emmanuel Kant, Max Weber, Carl Schmitt, Émile Durkheim, Michel Foucault, Gary Becker, David Garland et Loïc Wacquant, et les lectures des courants de pensée) sont dans la rubrique <a href="idees-justice.html">Idées et interprétations →</a></p></div></section>
-<div id="approfondir" aria-hidden="true"></div>
-
-<!-- 1b. Les définitions -->
-<section class="sec papier" aria-labelledby="tC">
+<section class="da-ch" id="ch1" aria-labelledby="dt1"><div class="da-plateau da-orange"><p class="da-chn">01</p><h2 class="da-h" id="dt1">Le constat</h2><p class="da-fig"><span class="sr">−51 %</span><span aria-hidden="true">−51 %</span></p><p class="da-fig-cap">de cambriolages de logements enregistrés entre 2012 et 2024.</p><p class="da-note da-n-src">✓ Eurostat crim_off_cat</p></div></section>
+<section class="sec papier" id="f-crime" aria-labelledby="tE">
   <div class="wrap">
-    <span class="kick" data-r>Avant les chiffres · les définitions</span>
-    <h2 class="giant" id="tC" data-r>Trois façons <span>de compter le crime.</span></h2>
-    <p class="lede" data-r>Aucune source ne mesure « la criminalité » telle qu’elle est. Chacune voit une partie du tableau, à une étape différente du parcours pénal.</p>
-    <div class="count3">
-      <article data-r><span class="tag e">Police</span><h3>Les faits enregistrés</h3><p class="who">Statistiques policières de criminalité, transmises à Eurostat</p><p>Les infractions <b>connues de la police</b>, par une plainte ou par un constat. Elles dépendent du comportement des victimes (porter plainte ou non) et des priorités policières (contrôles de drogue, par exemple).</p><p class="use">Sert à : suivre des tendances quand le taux de plainte est stable.</p></article>
-      <article data-r><span class="tag p">Enquête</span><h3>Les victimes interrogées</h3><p class="who">Moniteur de sécurité, Police fédérale</p><p>Un échantillon d’habitants dit s’il a été <b>victime</b> dans l’année et s’il a porté plainte. On y voit le « chiffre noir » : les faits que la police ne connaît pas.</p><p class="use">Sert à : mesurer la victimation déclarée par les habitants et le sentiment d’insécurité.</p></article>
-      <article data-r><span class="tag u">Justice et prisons</span><h3>Les décisions et les détenus</h3><p class="who">SPF Justice, Conseil de l’Europe (SPACE)</p><p>Les condamnations, les peines et le nombre de personnes <b>en prison</b>. Ces chiffres reflètent la réponse pénale (lois, juges, exécution des peines) autant que la criminalité.</p><p class="use">Sert à : décrire l’activité de la justice et l’état des prisons.</p></article>
+    <span class="kick" data-r>Fiche 01 · fait</span>
+    <h2 class="giant" id="tE" data-r>Moins de vols, <span>plus de fraudes.</span></h2>
+    <p class="lede" data-r>Les faits enregistrés ne suivent pas tous la même pente. Cambriolages de logements et vols avec violence ont diminué de moitié depuis leur pic. Les plaintes pour viol augmentent depuis 2015. Les fraudes, souvent en ligne, sont passées de 55 597 en 2016 à 123 126 en 2024. Le creux de 2020-2021 correspond aux années de confinement.</p>
+    <div class="chart" id="crimeChart" data-yt="Indice, 2008 = 100" data-xt="Année"></div>
+    <p class="srcl">Infractions enregistrées par la police, indice 100 en 2008. Cambriolages de logements privés (ICCS 05012), vols avec violence ou menace (ICCS 0401) et viols (ICCS 03011), Belgique, 2008-2024. Source : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table?lang=fr" target="_blank" rel="noopener">crim_off_cat</a>, consulté le 11 octobre 2026. Les fraudes (ICCS 0701) ne sont disponibles que depuis 2016 et ne figurent pas sur le graphique.</p>
+    <div class="canwhat" data-r><p class="cw-t">Les infractions enregistrées par la police</p><div class="cw-yes"><h4>Ce qu’elles permettent de dire</h4><ul><li>Combien de faits la police a enregistrés, par type d’infraction.</li><li>Les tendances, pour les infractions que les victimes signalent le plus souvent (cambriolages, vols de voiture).</li></ul></div><div class="cw-no"><h4>Ce qu’elles ne permettent pas de dire</h4><ul><li>Combien d’infractions ont vraiment été commises : beaucoup ne sont jamais signalées.</li><li>Si une hausse vient de plus de faits, de plus de plaintes ou de plus de contrôles policiers.</li><li>Qui commet les faits : un fait enregistré n’est ni un auteur identifié ni une condamnation.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les enquêtes de victimation (Moniteur de sécurité).</li><li>Les taux d’élucidation et les suites judiciaires.</li><li>Les données par arrondissement et par commune.</li></ul></div></div>
+    <div class="duo">
+      <figure data-r><figcaption><b>Le chiffre noir</b><span>part des victimes qui ont signalé les faits à la police : violences sexuelles, escroqueries et attaques en ligne, avec le cambriolage comme repère, Moniteur de sécurité 2024</span></figcaption><div class="chart sm" id="darkChart" data-cat data-yt="Type de faits" data-xt="% des victimes ayant signalé les faits à la police, 2024"></div></figure>
+      <figure data-r><figcaption><b>1,4 homicide pour 100 000 habitants en 2024, contre 1,9 en 2008</b><span>Homicides volontaires : pour 100 000 habitants, Belgique 2008-2024</span></figcaption><div class="chart sm" id="homChart" data-yt="Homicides pour 100 000 habitants" data-xt="Année"></div></figure>
     </div>
-    <p class="hand-note note" data-r>→ un même phénomène peut monter dans une source et baisser dans une autre</p>
+    <p class="srcl">Sources : Police fédérale, <a href="https://www.police.be/statistiques/fr/moniteur-de-securite/moniteur-de-securite-2024" target="_blank" rel="noopener">Moniteur de sécurité 2024</a> (149 388 répondants de 15 ans et plus ; rapport fédéral, tableaux de déclaration 4.8) et <a href="https://www.police.be/5998/fr/node/26230" target="_blank" rel="noopener">Moniteur de sécurité 2021</a> ; Eurostat, crim_off_cat (ICCS 0101). En 2024 : Belgique 1,40, France 1,28, Allemagne 0,83, Pays-Bas 0,67 homicide pour 100 000 habitants. Ces comparaisons restent fragiles : les pays n’enregistrent pas tous les faits de la même manière.</p>
   </div>
 </section>
-
-<!-- 2. Sommaire -->
-<section class="band grain sommaire" style="background:var(--lilac)" aria-labelledby="tS">
+<section class="sec brun grain" id="f-prison" aria-labelledby="tN">
   <div class="wrap">
-    <h2 id="tS" data-r>Quatre fiches</h2>
-    <p class="hint note" data-r>commencez où vous voulez ↓</p>
-    <ol class="cards">
-      <li data-r style="--rot:-2deg;--bg:var(--cream)"><a href="#f-crime"><span class="n">01</span><h3>La criminalité</h3><p>Qu’est-ce qui baisse, qu’est-ce qui monte, et que ne voit-on pas ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:1.5deg;--bg:#fff"><a href="#f-prison"><span class="n">02</span><h3>La prison</h3><p>Pourquoi les prisons sont-elles surpeuplées ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:-1deg;--bg:var(--mint)"><a href="#f-recidive"><span class="n">03</span><h3>La récidive</h3><p>Combien de personnes reviennent en prison ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:2deg;--bg:var(--peach)"><a href="#f-europe"><span class="n">04</span><h3>La prison en Europe</h3><p>Taux de détention et détention préventive dans les 27.</p><span class="go">Lire ↓</span></a></li>
-    </ol>
+    <span class="kick" data-r>Fiche 02 · fait</span>
+    <h2 class="giant" id="tN" data-r>Plus de détenus <span>que de places.</span></h2>
+    <p class="lede" data-r>Le nombre de détenus est passé de 9 811 en 2008 à 12 581 en 2024, alors que vols et cambriolages baissaient. Les places n’ont pas suivi : au 31 mars 2025, 12 976 personnes se trouvaient en cellule pour 11 040 places, et 713 autres étaient en congé pénitentiaire prolongé pour cause de surpopulation. Des détenus dorment sur des matelas posés au sol.</p>
+    <div class="chart" id="prisChart" data-yt="Nombre de personnes ou de places" data-xt="Année"></div>
+    <p class="srcl">Personnes détenues et capacité officielle, Belgique. 2008-2024 : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table?lang=fr" target="_blank" rel="noopener">crim_pris_cap</a> (données manquantes en 2014 et 2016, et pour la capacité en 2018 : la ligne relie les années disponibles). Mars 2025 : Conseil central de surveillance pénitentiaire, <a href="https://ccsp.belgium.be/wp-content/uploads/2025/04/CP_Les-prisons-craquent-sous-la-surpopulation.pdf" target="_blank" rel="noopener">communiqué du 18 avril 2025</a> (détenus en cellule). Consulté le 11 octobre 2026.</p>
+    <div class="agegrid">
+      <div class="lv" data-r style="--rot:-1deg"><h3>Surpeuplement</h3><b class="big">117,5 %</b><p>détenus en cellule pour 100 places, 31 mars 2025</p></div>
+      <div class="lv" data-r style="--rot:1deg"><h3>Au sol</h3><b class="big">164 → 784</b> <span class="presse" title="Chiffre relayé par la presse : la source primaire n’a pas pu être consultée">presse</span><p>détenus sur un matelas, février 2025 (CCSP) puis record du 27 avril 2026 (chiffre syndical confirmé par l’administration, relayé par la presse)</p></div>
+      <div class="lv" data-r style="--rot:-.5deg"><h3>Sans nationalité belge</h3><b class="big">45,4 %</b><p>des détenus en 2024, contre 14,0 % de la population</p></div>
+    </div>
+    <p class="srcl">Sources : CCSP, <a href="https://ccsp.belgium.be/wp-content/uploads/2025/02/CCSP_Avis-sur-la-regulation-carcerale.pdf" target="_blank" rel="noopener">avis du 10 février 2025</a> (164 au 3 février 2025) ; <a href="https://www.bruzz.be/actua/justitie/opnieuw-bijna-600-grondslapers-belgische-gevangenissen-157-haren-2026-09-21" target="_blank" rel="noopener">Bruzz, 21 septembre 2026</a> (record de 784 le 27 avril 2026 ; près de 600 en septembre ; 13 434 détenus pour 10 795 places ; chiffres des syndicats pénitentiaires « confirmés par l’administration pénitentiaire », source de presse ; les chiffres varient d’une semaine à l’autre : 701 le 23 mars 2026 selon la même source) ; Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/crim_pris_ctz/default/table?lang=fr" target="_blank" rel="noopener">crim_pris_ctz</a> et migr_pop1ctz.</p>
+    <div class="canwhat" data-r><p class="cw-t">La part d’étrangers en prison</p><div class="cw-yes"><h4>Ce qu’elle permet de dire</h4><ul><li>Combien de détenus n’ont pas la nationalité belge.</li><li>Que cette part est bien supérieure à leur part dans la population, et parmi les plus élevées d’Europe selon le Conseil de l’Europe.</li></ul></div><div class="cw-no"><h4>Ce qu’elle ne permet pas de dire</h4><ul><li>Que la nationalité explique la délinquance : âge, sexe, pauvreté et quartier pèsent aussi, et ne sont pas pris en compte ici.</li><li>Une comparaison juste avec la population : une partie des détenus étrangers est en séjour irrégulier et n’est pas comptée dans la population (plus de 60 % d’entre eux en 2011-2013, selon F. Brion).</li><li>Si la justice traite tout le monde de la même façon : la détention préventive, les peines hors prison ou la libération anticipée peuvent dépendre de la situation de séjour.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>La part des prévenus, en attente de jugement.</li><li>Les infractions et la durée des peines par nationalité.</li><li>Les études qui comparent à profil égal (âge, sexe, revenus).</li></ul></div></div>
+    <div class="trap dark-trap" data-r><span class="note">attention</span><p>Ce que nous n’avons pas pu vérifier : l’idée, répandue, que les personnes sans adresse stable sont plus souvent placées en détention préventive. Elle est plausible, mais nous n’avons pas trouvé de chiffre belge récent pour l’étayer. Le Conseil de l’Europe classe la Belgique parmi les pays où la part de détenus sans condamnation définitive est la plus élevée (plus de 25 % au-dessus de la médiane européenne, qui est de 25,9 %).</p></div>
   </div>
 </section>
-
-<!-- 3. Histoire -->
+<section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">1,40</span><span aria-hidden="true">1,40</span></p><p class="da-fig-cap">homicide volontaire enregistré pour 100 000 habitants en 2024.</p><p class="da-note da-n-src">✓ Eurostat crim_off_cat</p></div></section>
+<section class="band grain" id="f-recidive" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
+  <div class="wrap">
+    <span class="kick dark" data-r>Fiche 03 · fait</span>
+    <h2 class="giant ink" id="tA" data-r>44&nbsp;% ou 21&nbsp;%&nbsp;? <span>Tout dépend de la question.</span></h2>
+    <p class="lede ink" data-r>L’Institut national de criminalistique et de criminologie a suivi les 14 754 personnes libérées des prisons belges entre 2003 et 2005. Au total, 44,1 % y sont retournées dans un délai de cinq ans et sept mois à huit ans et sept mois. Sur deux ans seulement, le taux tombe à 21 %, proche de chiffres norvégiens souvent cités en modèle.</p>
+    <div class="agegrid">
+      <div class="lv" data-r style="--rot:-1deg"><h3>Retour en prison en 2 ans</h3><b class="big">21 %</b><p>libérés de 2003 à 2005</p></div>
+      <div class="lv" data-r style="--rot:1deg"><h3>Retour en prison en 5 à 8 ans</h3><b class="big">44,1 %</b><p>même cohorte, suivie jusqu’en 2011</p></div>
+      <div class="lv" data-r style="--rot:-.5deg"><h3>Libérés en 2003</h3><b class="big">48,2 %</b><p>le suivi le plus long donne le taux le plus haut</p></div>
+    </div>
+    <div class="snow light" data-r>
+      <h3 class="sub">Pourquoi ces chiffres ne se comparent pas facilement</h3>
+      <p>Un taux de récidive change selon trois choix : <b>qui</b> on suit (tous les condamnés ou seulement les détenus), <b>ce qu’on compte</b> (nouvelle arrestation, nouvelle condamnation ou retour en prison) et <b>pendant combien de temps</b>. Les auteurs belges montrent qu’une fois ces différences corrigées, l’écart avec la Scandinavie est bien plus faible que ne le laissent croire les chiffres cités dans le débat.</p>
+      <p class="srcl ink">Sources : L. Robert et E. Maes (2012), <i>Wederopsluiting na vrijlating uit de gevangenis</i>, INCC, cité dans INCC, <a href="https://nicc.fgov.be/upload/publicaties/rapport_38.pdf" target="_blank" rel="noopener">rapport n° 38</a>, p. 20 ; <a href="https://www.police.be/5337/node/18813" target="_blank" rel="noopener">« Comparer des taux de récidive : la fausse bonne idée ? »</a>, police.be. Ces données datent : aucune étude plus récente de même ampleur n’a été trouvée lors de la vérification.</p>
+    </div>
+    <div class="canwhat" data-r><p class="cw-t">Le taux de réincarcération</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Quelle part des personnes libérées retourne en prison dans un délai donné.</li><li>Comment ce taux varie selon la durée de suivi ou le mode de libération.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Combien commettent une nouvelle infraction : beaucoup ne sont pas découvertes, ou sont punies sans prison.</li><li>Si la prison a causé la récidive ou l’a évitée : ceux qui vont en prison ne sont pas comparables aux autres.</li><li>La situation actuelle : la cohorte a été libérée il y a vingt ans.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>La récidive après une peine de travail ou une surveillance électronique.</li><li>Les études comparant des personnes semblables jugées différemment.</li></ul></div></div>
+  </div>
+</section>
+<section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">12 976</span><span aria-hidden="true">12 976</span></p><p class="da-fig-cap">détenus en cellule pour 11 040 places, au 31 mars 2025.</p><p class="da-note da-n-src">✓ Conseil central de surveillance pénitentiaire</p></div></section>
 <section class="sec brun grain" id="histoire" aria-labelledby="tH">
   <div class="wrap">
     <span class="kick" data-r>Histoire · un siècle et demi de droit pénal</span>
@@ -1083,64 +1215,6 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
-
-<!-- 4. Fiche 01 : la criminalité -->
-<section class="sec papier" id="f-crime" aria-labelledby="tE">
-  <div class="wrap">
-    <span class="kick" data-r>Fiche 01 · fait</span>
-    <h2 class="giant" id="tE" data-r>Moins de vols, <span>plus de fraudes.</span></h2>
-    <p class="lede" data-r>Les faits enregistrés ne suivent pas tous la même pente. Cambriolages de logements et vols avec violence ont diminué de moitié depuis leur pic. Les plaintes pour viol augmentent depuis 2015. Les fraudes, souvent en ligne, sont passées de 55 597 en 2016 à 123 126 en 2024. Le creux de 2020-2021 correspond aux années de confinement.</p>
-    <div class="chart" id="crimeChart" data-yt="Indice, 2008 = 100" data-xt="Année"></div>
-    <p class="srcl">Infractions enregistrées par la police, indice 100 en 2008. Cambriolages de logements privés (ICCS 05012), vols avec violence ou menace (ICCS 0401) et viols (ICCS 03011), Belgique, 2008-2024. Source : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table?lang=fr" target="_blank" rel="noopener">crim_off_cat</a>, consulté le 11 octobre 2026. Les fraudes (ICCS 0701) ne sont disponibles que depuis 2016 et ne figurent pas sur le graphique.</p>
-    <div class="canwhat" data-r><p class="cw-t">Les infractions enregistrées par la police</p><div class="cw-yes"><h4>Ce qu’elles permettent de dire</h4><ul><li>Combien de faits la police a enregistrés, par type d’infraction.</li><li>Les tendances, pour les infractions que les victimes signalent le plus souvent (cambriolages, vols de voiture).</li></ul></div><div class="cw-no"><h4>Ce qu’elles ne permettent pas de dire</h4><ul><li>Combien d’infractions ont vraiment été commises : beaucoup ne sont jamais signalées.</li><li>Si une hausse vient de plus de faits, de plus de plaintes ou de plus de contrôles policiers.</li><li>Qui commet les faits : un fait enregistré n’est ni un auteur identifié ni une condamnation.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les enquêtes de victimation (Moniteur de sécurité).</li><li>Les taux d’élucidation et les suites judiciaires.</li><li>Les données par arrondissement et par commune.</li></ul></div></div>
-    <div class="duo">
-      <figure data-r><figcaption><b>Le chiffre noir</b><span>part des victimes qui ont signalé les faits à la police : violences sexuelles, escroqueries et attaques en ligne, avec le cambriolage comme repère, Moniteur de sécurité 2024</span></figcaption><div class="chart sm" id="darkChart" data-cat data-yt="Type de faits" data-xt="% des victimes ayant signalé les faits à la police, 2024"></div></figure>
-      <figure data-r><figcaption><b>1,4 homicide pour 100 000 habitants en 2024, contre 1,9 en 2008</b><span>Homicides volontaires : pour 100 000 habitants, Belgique 2008-2024</span></figcaption><div class="chart sm" id="homChart" data-yt="Homicides pour 100 000 habitants" data-xt="Année"></div></figure>
-    </div>
-    <p class="srcl">Sources : Police fédérale, <a href="https://www.police.be/statistiques/fr/moniteur-de-securite/moniteur-de-securite-2024" target="_blank" rel="noopener">Moniteur de sécurité 2024</a> (149 388 répondants de 15 ans et plus ; rapport fédéral, tableaux de déclaration 4.8) et <a href="https://www.police.be/5998/fr/node/26230" target="_blank" rel="noopener">Moniteur de sécurité 2021</a> ; Eurostat, crim_off_cat (ICCS 0101). En 2024 : Belgique 1,40, France 1,28, Allemagne 0,83, Pays-Bas 0,67 homicide pour 100 000 habitants. Ces comparaisons restent fragiles : les pays n’enregistrent pas tous les faits de la même manière.</p>
-  </div>
-</section>
-
-<!-- 5. Fiche 02 : la prison -->
-<section class="sec brun grain" id="f-prison" aria-labelledby="tN">
-  <div class="wrap">
-    <span class="kick" data-r>Fiche 02 · fait</span>
-    <h2 class="giant" id="tN" data-r>Plus de détenus <span>que de places.</span></h2>
-    <p class="lede" data-r>Le nombre de détenus est passé de 9 811 en 2008 à 12 581 en 2024, alors que vols et cambriolages baissaient. Les places n’ont pas suivi : au 31 mars 2025, 12 976 personnes se trouvaient en cellule pour 11 040 places, et 713 autres étaient en congé pénitentiaire prolongé pour cause de surpopulation. Des détenus dorment sur des matelas posés au sol.</p>
-    <div class="chart" id="prisChart" data-yt="Nombre de personnes ou de places" data-xt="Année"></div>
-    <p class="srcl">Personnes détenues et capacité officielle, Belgique. 2008-2024 : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table?lang=fr" target="_blank" rel="noopener">crim_pris_cap</a> (données manquantes en 2014 et 2016, et pour la capacité en 2018 : la ligne relie les années disponibles). Mars 2025 : Conseil central de surveillance pénitentiaire, <a href="https://ccsp.belgium.be/wp-content/uploads/2025/04/CP_Les-prisons-craquent-sous-la-surpopulation.pdf" target="_blank" rel="noopener">communiqué du 18 avril 2025</a> (détenus en cellule). Consulté le 11 octobre 2026.</p>
-    <div class="agegrid">
-      <div class="lv" data-r style="--rot:-1deg"><h3>Surpeuplement</h3><b class="big">117,5 %</b><p>détenus en cellule pour 100 places, 31 mars 2025</p></div>
-      <div class="lv" data-r style="--rot:1deg"><h3>Au sol</h3><b class="big">164 → 784</b> <span class="presse" title="Chiffre relayé par la presse : la source primaire n’a pas pu être consultée">presse</span><p>détenus sur un matelas, février 2025 (CCSP) puis record du 27 avril 2026 (chiffre syndical confirmé par l’administration, relayé par la presse)</p></div>
-      <div class="lv" data-r style="--rot:-.5deg"><h3>Sans nationalité belge</h3><b class="big">45,4 %</b><p>des détenus en 2024, contre 14,0 % de la population</p></div>
-    </div>
-    <p class="srcl">Sources : CCSP, <a href="https://ccsp.belgium.be/wp-content/uploads/2025/02/CCSP_Avis-sur-la-regulation-carcerale.pdf" target="_blank" rel="noopener">avis du 10 février 2025</a> (164 au 3 février 2025) ; <a href="https://www.bruzz.be/actua/justitie/opnieuw-bijna-600-grondslapers-belgische-gevangenissen-157-haren-2026-09-21" target="_blank" rel="noopener">Bruzz, 21 septembre 2026</a> (record de 784 le 27 avril 2026 ; près de 600 en septembre ; 13 434 détenus pour 10 795 places ; chiffres des syndicats pénitentiaires « confirmés par l’administration pénitentiaire », source de presse ; les chiffres varient d’une semaine à l’autre : 701 le 23 mars 2026 selon la même source) ; Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/crim_pris_ctz/default/table?lang=fr" target="_blank" rel="noopener">crim_pris_ctz</a> et migr_pop1ctz.</p>
-    <div class="canwhat" data-r><p class="cw-t">La part d’étrangers en prison</p><div class="cw-yes"><h4>Ce qu’elle permet de dire</h4><ul><li>Combien de détenus n’ont pas la nationalité belge.</li><li>Que cette part est bien supérieure à leur part dans la population, et parmi les plus élevées d’Europe selon le Conseil de l’Europe.</li></ul></div><div class="cw-no"><h4>Ce qu’elle ne permet pas de dire</h4><ul><li>Que la nationalité explique la délinquance : âge, sexe, pauvreté et quartier pèsent aussi, et ne sont pas pris en compte ici.</li><li>Une comparaison juste avec la population : une partie des détenus étrangers est en séjour irrégulier et n’est pas comptée dans la population (plus de 60 % d’entre eux en 2011-2013, selon F. Brion).</li><li>Si la justice traite tout le monde de la même façon : la détention préventive, les peines hors prison ou la libération anticipée peuvent dépendre de la situation de séjour.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>La part des prévenus, en attente de jugement.</li><li>Les infractions et la durée des peines par nationalité.</li><li>Les études qui comparent à profil égal (âge, sexe, revenus).</li></ul></div></div>
-    <div class="trap dark-trap" data-r><span class="note">attention</span><p>Ce que nous n’avons pas pu vérifier : l’idée, répandue, que les personnes sans adresse stable sont plus souvent placées en détention préventive. Elle est plausible, mais nous n’avons pas trouvé de chiffre belge récent pour l’étayer. Le Conseil de l’Europe classe la Belgique parmi les pays où la part de détenus sans condamnation définitive est la plus élevée (plus de 25 % au-dessus de la médiane européenne, qui est de 25,9 %).</p></div>
-  </div>
-</section>
-
-<!-- 6. Fiche 03 : la récidive -->
-<section class="band grain" id="f-recidive" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
-  <div class="wrap">
-    <span class="kick dark" data-r>Fiche 03 · fait</span>
-    <h2 class="giant ink" id="tA" data-r>44&nbsp;% ou 21&nbsp;%&nbsp;? <span>Tout dépend de la question.</span></h2>
-    <p class="lede ink" data-r>L’Institut national de criminalistique et de criminologie a suivi les 14 754 personnes libérées des prisons belges entre 2003 et 2005. Au total, 44,1 % y sont retournées dans un délai de cinq ans et sept mois à huit ans et sept mois. Sur deux ans seulement, le taux tombe à 21 %, proche de chiffres norvégiens souvent cités en modèle.</p>
-    <div class="agegrid">
-      <div class="lv" data-r style="--rot:-1deg"><h3>Retour en prison en 2 ans</h3><b class="big">21 %</b><p>libérés de 2003 à 2005</p></div>
-      <div class="lv" data-r style="--rot:1deg"><h3>Retour en prison en 5 à 8 ans</h3><b class="big">44,1 %</b><p>même cohorte, suivie jusqu’en 2011</p></div>
-      <div class="lv" data-r style="--rot:-.5deg"><h3>Libérés en 2003</h3><b class="big">48,2 %</b><p>le suivi le plus long donne le taux le plus haut</p></div>
-    </div>
-    <div class="snow light" data-r>
-      <h3 class="sub">Pourquoi ces chiffres ne se comparent pas facilement</h3>
-      <p>Un taux de récidive change selon trois choix : <b>qui</b> on suit (tous les condamnés ou seulement les détenus), <b>ce qu’on compte</b> (nouvelle arrestation, nouvelle condamnation ou retour en prison) et <b>pendant combien de temps</b>. Les auteurs belges montrent qu’une fois ces différences corrigées, l’écart avec la Scandinavie est bien plus faible que ne le laissent croire les chiffres cités dans le débat.</p>
-      <p class="srcl ink">Sources : L. Robert et E. Maes (2012), <i>Wederopsluiting na vrijlating uit de gevangenis</i>, INCC, cité dans INCC, <a href="https://nicc.fgov.be/upload/publicaties/rapport_38.pdf" target="_blank" rel="noopener">rapport n° 38</a>, p. 20 ; <a href="https://www.police.be/5337/node/18813" target="_blank" rel="noopener">« Comparer des taux de récidive : la fausse bonne idée ? »</a>, police.be. Ces données datent : aucune étude plus récente de même ampleur n’a été trouvée lors de la vérification.</p>
-    </div>
-    <div class="canwhat" data-r><p class="cw-t">Le taux de réincarcération</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Quelle part des personnes libérées retourne en prison dans un délai donné.</li><li>Comment ce taux varie selon la durée de suivi ou le mode de libération.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Combien commettent une nouvelle infraction : beaucoup ne sont pas découvertes, ou sont punies sans prison.</li><li>Si la prison a causé la récidive ou l’a évitée : ceux qui vont en prison ne sont pas comparables aux autres.</li><li>La situation actuelle : la cohorte a été libérée il y a vingt ans.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>La récidive après une peine de travail ou une surveillance électronique.</li><li>Les études comparant des personnes semblables jugées différemment.</li></ul></div></div>
-  </div>
-</section>
-
-<!-- 6b. Fiche 04 : la prison belge en Europe -->
 <section class="sec brun grain" id="f-europe" aria-labelledby="tJe">
   <div class="wrap">
     <span class="kick" data-r>Fiche 04 · fait</span>
@@ -1156,9 +1230,6 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« Plus de prisonniers, c’est plus de criminalité. » En Belgique, le nombre de détenus a augmenté depuis 2008 alors que les vols et cambriolages enregistrés baissaient (fiche 01). Le taux de détention dépend autant des choix pénaux (durée des peines, recours à la détention préventive, libérations conditionnelles) que du nombre d’infractions.</p></div>
   </div>
 </section>
-
-
-<!-- Ce dossier en Europe : chiffres et questions par pays, comparateur -->
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
     <span class="kick" data-r>Ce dossier en Europe · 27 pays</span>
@@ -1176,54 +1247,20 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
-
-<!-- 7. Recherche -->
-<section class="sec papier" id="recherche" aria-labelledby="tR">
+<section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">15,6 %</span><span aria-hidden="true">15,6 %</span></p><p class="da-fig-cap">des victimes de violences sexuelles hors famille ont signalé les faits à la police.</p><p class="da-note da-n-src">✓ Moniteur de sécurité 2024</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
+<section class="sec papier" aria-labelledby="tC">
   <div class="wrap">
-    <span class="kick" data-r>Recherche · ce que savent les chercheurs</span>
-    <h2 class="giant" id="tR" data-r>Quatre questions, <span>quatre niveaux de preuve.</span></h2>
-    <p class="lede" data-r>Chaque conclusion porte un badge (adapté de la grille du GIEC) et chaque étude est désignée par sa méthode : pour les évaluations d’impact, du plus fragile au plus solide, corrélation simple, comparaison avant-après, groupes comparables, expérience naturelle, tirage au sort ; pour les autres, son type (méta-analyse, revue, statistique officielle, étude descriptive…). <a href="index.html#methode">Voir la méthode</a>.</p>
-    <div class="legend-badges" data-r><span class="bdg b-et">Établi</span><span class="bdg b-ma">Convergent</span><span class="bdg b-de">Débattu</span><span class="bdg b-pe">Peu étudié</span></div>
-    <div id="rq" class="rq-light"></div>
-  <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
-</section>
-
-<!-- V2 · Du chiffre à la décision -->
-<section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
-  <div class="wrap">
-    <span class="kick" data-r>Du chiffre à la décision</span>
-    <h2 class="giant" id="tDc" data-r>Quatre leviers, <span>et aucun sans contrepartie.</span></h2>
-    <p class="lede" data-r>Face à la surpopulation et à la demande de sécurité, quatre grandes options sont discutées. Pour chacune : le mécanisme, ce que l’on sait (et de quelle nature : effet mesuré, constat, simulation…), ce qui reste incertain, et les coûts et risques. Le site ne recommande aucune combinaison.</p>
-    <div class="opts4"><article class="opt" data-r><h3>Construire des places</h3><dl><dt>Le mécanisme</dt><dd>Augmenter la capacité des prisons pour loger tous les détenus dignement.</dd><dt>Ce que l’on sait</dt><dd><span class="ev obs">constat</span> La capacité est passée de 8 445 places en 2008 à 11 040 en 2024, et le nombre de détenus a augmenté plus vite (Eurostat).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> Que de nouvelles places suffisent si les entrées continuent d’augmenter.</dd><dt>Coûts et risques</dt><dd>Un coût élevé et des délais de construction de plusieurs années.</dd></dl></article><article class="opt" data-r><h3>Réguler la population carcérale</h3><dl><dt>Le mécanisme</dt><dd>Fixer une capacité maximale par prison et organiser des sorties anticipées quand elle est dépassée.</dd><dt>Ce que l’on sait</dt><dd><span class="ev rec">recommandation</span> Le CCSP et le Conseil pénitentiaire le recommandent (avis d’organes de contrôle, pas une mesure d’effet) ; les condamnations européennes (Vasilescu, 2014) obligent la Belgique à agir contre la surpopulation, sans imposer ce moyen précis.</dd><dt>Ce qui reste incertain</dt><dd>L’effet sur la sécurité et sur la confiance dans la justice.</dd><dt>Coûts et risques</dt><dd>L’exécution complète de certaines peines prononcées.</dd></dl></article><article class="opt" data-r><h3>Développer les peines hors prison</h3><dl><dt>Le mécanisme</dt><dd>Surveillance électronique, peine de travail, probation, désormais au cœur du nouveau Code pénal.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> En Argentine, des personnes placées sous surveillance électronique ont été réarrêtées moins souvent que des détenus comparables (13 % contre 22 %, Di Tella et Schargrodsky, 2013).</dd><dt>Ce qui reste incertain</dt><dd>La transposition à la Belgique et aux infractions graves.</dd><dt>Coûts et risques</dt><dd>Une partie de la fonction symbolique et de la mise à l’écart attribuées à la prison ; l’effet sur la sécurité n’est pas établi ici.</dd></dl></article><article class="opt" data-r><h3>Augmenter la probabilité d’être pris</h3><dl><dt>Le mécanisme</dt><dd>Plus de présence policière ciblée et d’enquêtes résolues, plutôt que des peines plus longues.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> À Londres, 10 % de présence policière en plus ont fait baisser la criminalité de 3 à 4 % (Draca et al., 2011). La certitude d’être pris dissuade davantage que la sévérité (Nagin, 2013).</dd><dt>Ce qui reste incertain</dt><dd>La durée de l’effet et son report vers d’autres quartiers.</dd><dt>Coûts et risques</dt><dd>Un coût en effectifs, et des risques pour les libertés si les contrôles se multiplient.</dd></dl></article></div>
-    <div class="trade" data-r><h3 class="sub">Les arbitrages : on ne peut pas tout maximiser à la fois</h3><table><thead><tr><th scope="col">Si l’on privilégie…</th><th scope="col">… on prend le risque de sacrifier</th></tr></thead><tbody><tr><td>L’exécution de toutes les peines</td><td>Des conditions de détention dignes, tant que les places manquent</td></tr><tr><td>La sortie anticipée pour désengorger</td><td>La confiance des victimes et du public dans les peines prononcées (un effet que nous n’avons pas trouvé mesuré)</td></tr><tr><td>Plus de contrôles policiers</td><td>Les libertés individuelles et la relation avec certains quartiers</td></tr><tr><td>Les peines hors prison</td><td>La mise à l’écart des personnes jugées dangereuses</td></tr></tbody></table></div>
-    <p class="maj">« Documenté » signifie établi par des études ou des statistiques officielles ; « hypothèse » signifie plausible mais non démontré. Les effets cités viennent de la partie Recherche et des fiches, avec leurs sources.</p>
-  
-    <div class="sols" data-r><h3 class="sub">Ce que proposent des chercheurs de bords différents</h3><p class="sols-n">Pour chaque piste : qui la défend, ce que la preuve en dit, et sa limite. L’orientation qualifie la proposition, pas la personne : un même chercheur peut défendre des idées classées différemment selon les sujets. Références ouvertes à la source le 14 octobre 2026.</p><div class="sols-t"><table><thead><tr><th scope="col">Orientation</th><th scope="col">Proposition</th><th scope="col">Chercheurs</th><th scope="col">Ce que dit la preuve</th><th scope="col">Limite</th></tr></thead><tbody><tr><th scope="row">Ordre public</th><td>La certitude de la sanction plutôt que sa sévérité</td><td><a href="https://nij.ojp.gov/topics/articles/five-things-about-deterrence" target="_blank" rel="noopener">Nagin, 2013</a></td><td>Le risque d’être pris dissuade davantage qu’un allongement des peines.</td><td>Augmenter la certitude demande des moyens policiers et judiciaires.</td></tr><tr><th scope="row">Prévention ciblée</th><td>« Dissuasion focalisée » sur les groupes à haut risque</td><td><a href="https://www.ojp.gov/ncjrs/virtual-library/abstracts/focused-deterrence-strategies-and-crime-control-updated-systematic" target="_blank" rel="noopener">Braga, Weisburd et Turchan, 2018</a></td><td>24 évaluations : baisse modérée et significative de la criminalité.</td><td>Effets plus faibles dans les études les plus rigoureuses.</td></tr><tr><th scope="row">Alternatives à la prison</th><td>Bracelet électronique au lieu de la détention</td><td><a href="https://doi.org/10.1086/669786" target="_blank" rel="noopener">Di Tella et Schargrodsky, 2013</a></td><td>Argentine : moins de récidive avec le bracelet qu’après la prison.</td><td>Contexte et profils différents.</td></tr><tr><th scope="row">Restauratrice</th><td>Médiation entre victime et auteur</td><td><a href="https://research.tees.ac.uk/en/publications/restorative-justice-the-evidence/" target="_blank" rel="noopener">Sherman et Strang, 2007</a></td><td>36 comparaisons : moins de récidive pour certains auteurs, moins de stress post-traumatique chez les victimes.</td><td>Effets variables selon le type d’infraction.</td></tr></tbody></table></div></div>
-  </div>
-</section>
-<section class="band grain idlink idnext" aria-labelledby="tId"><div class="wrap"><h2 id="tId">Et les idées ?</h2><p>Ce que les chiffres ne tranchent pas, les auteurs l’interprètent : les analyses de Platon et Socrate, Cesare Beccaria, Emmanuel Kant, Max Weber, Carl Schmitt, Émile Durkheim, Michel Foucault, Gary Becker, David Garland et Loïc Wacquant, et les grandes lectures du débat, avec leurs critiques.</p><p><a class="idgo" href="idees-justice.html">Lire « Idées et interprétations » sur ce thème →</a></p></div></section>
-
-
-
-
-
-
-<!-- 9. Qui décide -->
-<section class="band grain qui" style="background:var(--pink)" aria-labelledby="tQ">
-  <div class="wrap">
-    <h2 id="tQ" data-r>Qui décide <span>de la justice et de la sécurité ?</span></h2>
-    <p class="lede ink" data-r>Le droit pénal, les tribunaux et les prisons relèvent de l’État fédéral, mais la sécurité de tous les jours se joue aussi dans les communes, et l’accompagnement des justiciables dans les Communautés.</p>
-    <div class="levels">
-      <div class="lv" data-r style="--rot:-1deg"><h3>État fédéral</h3><ul><li>Code pénal et procédure pénale</li><li>Tribunaux, parquets, tribunaux de l’application des peines</li><li>Prisons et police fédérale</li></ul></div>
-      <div class="lv" data-r style="--rot:1deg"><h3>Communautés</h3><ul><li>Maisons de justice (suivi des peines hors prison)</li><li>Délinquance des mineurs et protection de la jeunesse</li><li>Aide aux détenus et aux victimes</li></ul></div>
-      <div class="lv" data-r style="--rot:-.5deg"><h3>Communes</h3><ul><li>Police locale, organisée en zones</li><li>Sanctions administratives communales et prévention</li></ul></div>
-      <div class="lv" data-r style="--rot:1.5deg"><h3>Europe</h3><ul><li>Cour européenne des droits de l’homme (conditions de détention, procès équitable)</li><li>Coopération policière et judiciaire de l’Union (Europol, Eurojust, Parquet européen)</li></ul></div>
+    <span class="kick" data-r>Avant les chiffres · les définitions</span>
+    <h2 class="giant" id="tC" data-r>Trois façons <span>de compter le crime.</span></h2>
+    <p class="lede" data-r>Aucune source ne mesure « la criminalité » telle qu’elle est. Chacune voit une partie du tableau, à une étape différente du parcours pénal.</p>
+    <div class="count3">
+      <article data-r><span class="tag e">Police</span><h3>Les faits enregistrés</h3><p class="who">Statistiques policières de criminalité, transmises à Eurostat</p><p>Les infractions <b>connues de la police</b>, par une plainte ou par un constat. Elles dépendent du comportement des victimes (porter plainte ou non) et des priorités policières (contrôles de drogue, par exemple).</p><p class="use">Sert à : suivre des tendances quand le taux de plainte est stable.</p></article>
+      <article data-r><span class="tag p">Enquête</span><h3>Les victimes interrogées</h3><p class="who">Moniteur de sécurité, Police fédérale</p><p>Un échantillon d’habitants dit s’il a été <b>victime</b> dans l’année et s’il a porté plainte. On y voit le « chiffre noir » : les faits que la police ne connaît pas.</p><p class="use">Sert à : mesurer la victimation déclarée par les habitants et le sentiment d’insécurité.</p></article>
+      <article data-r><span class="tag u">Justice et prisons</span><h3>Les décisions et les détenus</h3><p class="who">SPF Justice, Conseil de l’Europe (SPACE)</p><p>Les condamnations, les peines et le nombre de personnes <b>en prison</b>. Ces chiffres reflètent la réponse pénale (lois, juges, exécution des peines) autant que la criminalité.</p><p class="use">Sert à : décrire l’activité de la justice et l’état des prisons.</p></article>
     </div>
-    <p class="srcl ink">Répartition des compétences : <a href="https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_05_00.pdf" target="_blank" rel="noopener">Chambre des représentants, fiche 05.00 « La répartition des compétences » (2024)</a> ; prisons : <a href="https://justitie.belgium.be/sites/default/files/downloads/PSP22_24_FR.pdf" target="_blank" rel="noopener">SPF Justice, plan stratégique 2022-2024</a> ; maisons de justice transférées aux Communautés : <a href="https://www.lachambre.be/FLWB/pdf/53/3458/53K3458001.pdf" target="_blank" rel="noopener">Chambre, DOC 53 3458/001 (2014)</a>. Aide et protection de la jeunesse : <a href="https://gallilex.cfwb.be/sites/default/files/imports/50382_001.pdf" target="_blank" rel="noopener">décret de la Communauté française portant le Code de la prévention, de l’aide à la jeunesse et de la protection de la jeunesse (18 janvier 2018, modifié en 2022)</a>. Tableau simplifié.</p>
+    <p class="hand-note note" data-r>→ un même phénomène peut monter dans une source et baisser dans une autre</p>
   </div>
 </section>
-
-<!-- 10. Limites -->
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1238,8 +1275,6 @@ html{overflow-x:clip}
     </ol>
   </div>
 </section>
-
-<!-- Liens : pour comprendre, il faut aussi examiner -->
 <section class="sec papier see" aria-labelledby="tSee">
   <div class="wrap">
     <span class="kick" data-r>Prolongements</span>
@@ -1248,8 +1283,42 @@ html{overflow-x:clip}
     <ul class="seegrid"><li data-r><a href="dossier-immigration.html#definitions"><span class="k">Dossier</span><h3>Immigration et asile</h3></a><p><b>Pourquoi ce lien</b>Étranger, né à l’étranger, demandeur d’asile : ces définitions sont nécessaires pour lire correctement la part d’étrangers en prison.</p><p class="lim2"><b>Sa limite</b>Le dossier Immigration ne traite pas de la délinquance ; il donne le cadre et les chiffres de population nécessaires à la comparaison.</p></li></ul>
   </div>
 </section>
-
-<!-- V2 · Vérifier sa compréhension -->
+<section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-justice.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
+<section class="sec papier" id="recherche" aria-labelledby="tR">
+  <div class="wrap">
+    <span class="kick" data-r>Recherche · ce que savent les chercheurs</span>
+    <h2 class="giant" id="tR" data-r>Quatre questions, <span>quatre niveaux de preuve.</span></h2>
+    <p class="lede" data-r>Chaque conclusion porte un badge (adapté de la grille du GIEC) et chaque étude est désignée par sa méthode : pour les évaluations d’impact, du plus fragile au plus solide, corrélation simple, comparaison avant-après, groupes comparables, expérience naturelle, tirage au sort ; pour les autres, son type (méta-analyse, revue, statistique officielle, étude descriptive…). <a href="index.html#methode">Voir la méthode</a>.</p>
+    <div class="legend-badges" data-r><span class="bdg b-et">Établi</span><span class="bdg b-ma">Convergent</span><span class="bdg b-de">Débattu</span><span class="bdg b-pe">Peu étudié</span></div>
+    <div id="rq" class="rq-light"></div>
+  <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
+</section>
+<section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
+  <div class="wrap">
+    <span class="kick" data-r>Du chiffre à la décision</span>
+    <h2 class="giant" id="tDc" data-r>Quatre leviers, <span>et aucun sans contrepartie.</span></h2>
+    <p class="lede" data-r>Face à la surpopulation et à la demande de sécurité, quatre grandes options sont discutées. Pour chacune : le mécanisme, ce que l’on sait (et de quelle nature : effet mesuré, constat, simulation…), ce qui reste incertain, et les coûts et risques. Le site ne recommande aucune combinaison.</p>
+    <div class="opts4"><article class="opt" data-r><h3>Construire des places</h3><dl><dt>Le mécanisme</dt><dd>Augmenter la capacité des prisons pour loger tous les détenus dignement.</dd><dt>Ce que l’on sait</dt><dd><span class="ev obs">constat</span> La capacité est passée de 8 445 places en 2008 à 11 040 en 2024, et le nombre de détenus a augmenté plus vite (Eurostat).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> Que de nouvelles places suffisent si les entrées continuent d’augmenter.</dd><dt>Coûts et risques</dt><dd>Un coût élevé et des délais de construction de plusieurs années.</dd></dl></article><article class="opt" data-r><h3>Réguler la population carcérale</h3><dl><dt>Le mécanisme</dt><dd>Fixer une capacité maximale par prison et organiser des sorties anticipées quand elle est dépassée.</dd><dt>Ce que l’on sait</dt><dd><span class="ev rec">recommandation</span> Le CCSP et le Conseil pénitentiaire le recommandent (avis d’organes de contrôle, pas une mesure d’effet) ; les condamnations européennes (Vasilescu, 2014) obligent la Belgique à agir contre la surpopulation, sans imposer ce moyen précis.</dd><dt>Ce qui reste incertain</dt><dd>L’effet sur la sécurité et sur la confiance dans la justice.</dd><dt>Coûts et risques</dt><dd>L’exécution complète de certaines peines prononcées.</dd></dl></article><article class="opt" data-r><h3>Développer les peines hors prison</h3><dl><dt>Le mécanisme</dt><dd>Surveillance électronique, peine de travail, probation, désormais au cœur du nouveau Code pénal.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> En Argentine, des personnes placées sous surveillance électronique ont été réarrêtées moins souvent que des détenus comparables (13 % contre 22 %, Di Tella et Schargrodsky, 2013).</dd><dt>Ce qui reste incertain</dt><dd>La transposition à la Belgique et aux infractions graves.</dd><dt>Coûts et risques</dt><dd>Une partie de la fonction symbolique et de la mise à l’écart attribuées à la prison ; l’effet sur la sécurité n’est pas établi ici.</dd></dl></article><article class="opt" data-r><h3>Augmenter la probabilité d’être pris</h3><dl><dt>Le mécanisme</dt><dd>Plus de présence policière ciblée et d’enquêtes résolues, plutôt que des peines plus longues.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> À Londres, 10 % de présence policière en plus ont fait baisser la criminalité de 3 à 4 % (Draca et al., 2011). La certitude d’être pris dissuade davantage que la sévérité (Nagin, 2013).</dd><dt>Ce qui reste incertain</dt><dd>La durée de l’effet et son report vers d’autres quartiers.</dd><dt>Coûts et risques</dt><dd>Un coût en effectifs, et des risques pour les libertés si les contrôles se multiplient.</dd></dl></article></div>
+    <div class="trade" data-r><h3 class="sub">Les arbitrages : on ne peut pas tout maximiser à la fois</h3><table><thead><tr><th scope="col">Si l’on privilégie…</th><th scope="col">… on prend le risque de sacrifier</th></tr></thead><tbody><tr><td>L’exécution de toutes les peines</td><td>Des conditions de détention dignes, tant que les places manquent</td></tr><tr><td>La sortie anticipée pour désengorger</td><td>La confiance des victimes et du public dans les peines prononcées (un effet que nous n’avons pas trouvé mesuré)</td></tr><tr><td>Plus de contrôles policiers</td><td>Les libertés individuelles et la relation avec certains quartiers</td></tr><tr><td>Les peines hors prison</td><td>La mise à l’écart des personnes jugées dangereuses</td></tr></tbody></table></div>
+    <p class="maj">« Documenté » signifie établi par des études ou des statistiques officielles ; « hypothèse » signifie plausible mais non démontré. Les effets cités viennent de la partie Recherche et des fiches, avec leurs sources.</p>
+  
+    <div class="sols" data-r><h3 class="sub">Ce que proposent des chercheurs de bords différents</h3><p class="sols-n">Pour chaque piste : qui la défend, ce que la preuve en dit, et sa limite. L’orientation qualifie la proposition, pas la personne : un même chercheur peut défendre des idées classées différemment selon les sujets. Références ouvertes à la source le 14 octobre 2026.</p><div class="sols-t"><table><thead><tr><th scope="col">Orientation</th><th scope="col">Proposition</th><th scope="col">Chercheurs</th><th scope="col">Ce que dit la preuve</th><th scope="col">Limite</th></tr></thead><tbody><tr><th scope="row">Ordre public</th><td>La certitude de la sanction plutôt que sa sévérité</td><td><a href="https://nij.ojp.gov/topics/articles/five-things-about-deterrence" target="_blank" rel="noopener">Nagin, 2013</a></td><td>Le risque d’être pris dissuade davantage qu’un allongement des peines.</td><td>Augmenter la certitude demande des moyens policiers et judiciaires.</td></tr><tr><th scope="row">Prévention ciblée</th><td>« Dissuasion focalisée » sur les groupes à haut risque</td><td><a href="https://www.ojp.gov/ncjrs/virtual-library/abstracts/focused-deterrence-strategies-and-crime-control-updated-systematic" target="_blank" rel="noopener">Braga, Weisburd et Turchan, 2018</a></td><td>24 évaluations : baisse modérée et significative de la criminalité.</td><td>Effets plus faibles dans les études les plus rigoureuses.</td></tr><tr><th scope="row">Alternatives à la prison</th><td>Bracelet électronique au lieu de la détention</td><td><a href="https://doi.org/10.1086/669786" target="_blank" rel="noopener">Di Tella et Schargrodsky, 2013</a></td><td>Argentine : moins de récidive avec le bracelet qu’après la prison.</td><td>Contexte et profils différents.</td></tr><tr><th scope="row">Restauratrice</th><td>Médiation entre victime et auteur</td><td><a href="https://research.tees.ac.uk/en/publications/restorative-justice-the-evidence/" target="_blank" rel="noopener">Sherman et Strang, 2007</a></td><td>36 comparaisons : moins de récidive pour certains auteurs, moins de stress post-traumatique chez les victimes.</td><td>Effets variables selon le type d’infraction.</td></tr></tbody></table></div></div>
+  </div>
+</section>
+<section class="band grain idlink idnext" aria-labelledby="tId"><div class="wrap"><h2 id="tId">Et les idées ?</h2><p>Ce que les chiffres ne tranchent pas, les auteurs l’interprètent : les analyses de Platon et Socrate, Cesare Beccaria, Emmanuel Kant, Max Weber, Carl Schmitt, Émile Durkheim, Michel Foucault, Gary Becker, David Garland et Loïc Wacquant, et les grandes lectures du débat, avec leurs critiques.</p><p><a class="idgo" href="idees-justice.html">Lire « Idées et interprétations » sur ce thème →</a></p></div></section>
+<section class="band grain qui" style="background:var(--pink)" aria-labelledby="tQ">
+  <div class="wrap">
+    <h2 id="tQ" data-r>Qui décide <span>de la justice et de la sécurité ?</span></h2>
+    <p class="lede ink" data-r>Le droit pénal, les tribunaux et les prisons relèvent de l’État fédéral, mais la sécurité de tous les jours se joue aussi dans les communes, et l’accompagnement des justiciables dans les Communautés.</p>
+    <div class="levels">
+      <div class="lv" data-r style="--rot:-1deg"><h3>État fédéral</h3><ul><li>Code pénal et procédure pénale</li><li>Tribunaux, parquets, tribunaux de l’application des peines</li><li>Prisons et police fédérale</li></ul></div>
+      <div class="lv" data-r style="--rot:1deg"><h3>Communautés</h3><ul><li>Maisons de justice (suivi des peines hors prison)</li><li>Délinquance des mineurs et protection de la jeunesse</li><li>Aide aux détenus et aux victimes</li></ul></div>
+      <div class="lv" data-r style="--rot:-.5deg"><h3>Communes</h3><ul><li>Police locale, organisée en zones</li><li>Sanctions administratives communales et prévention</li></ul></div>
+      <div class="lv" data-r style="--rot:1.5deg"><h3>Europe</h3><ul><li>Cour européenne des droits de l’homme (conditions de détention, procès équitable)</li><li>Coopération policière et judiciaire de l’Union (Europol, Eurojust, Parquet européen)</li></ul></div>
+    </div>
+    <p class="srcl ink">Répartition des compétences : <a href="https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_05_00.pdf" target="_blank" rel="noopener">Chambre des représentants, fiche 05.00 « La répartition des compétences » (2024)</a> ; prisons : <a href="https://justitie.belgium.be/sites/default/files/downloads/PSP22_24_FR.pdf" target="_blank" rel="noopener">SPF Justice, plan stratégique 2022-2024</a> ; maisons de justice transférées aux Communautés : <a href="https://www.lachambre.be/FLWB/pdf/53/3458/53K3458001.pdf" target="_blank" rel="noopener">Chambre, DOC 53 3458/001 (2014)</a>. Aide et protection de la jeunesse : <a href="https://gallilex.cfwb.be/sites/default/files/imports/50382_001.pdf" target="_blank" rel="noopener">décret de la Communauté française portant le Code de la prévention, de l’aide à la jeunesse et de la protection de la jeunesse (18 janvier 2018, modifié en 2022)</a>. Tableau simplifié.</p>
+  </div>
+</section>
 <section class="sec papier check" aria-labelledby="tCk">
   <div class="wrap">
     <span class="kick" data-r>Vérifier sa compréhension · questions de transfert</span>
@@ -1259,8 +1328,6 @@ html{overflow-x:clip}
 <div class="qz" data-ok="c" data-r><p class="qq">2. Dans le pays A, 20 % des personnes libérées sont recondamnées dans les deux ans. Dans le pays B, 45 % retournent en prison dans les huit ans. Quel pays réinsère le mieux ?</p><div class="qopts" role="group" aria-label="Réponses possibles"><button type="button" data-k="a" aria-pressed="false">Le pays A, son taux est plus de deux fois plus bas.</button><button type="button" data-k="b" aria-pressed="false">Le pays B, car il suit les personnes plus longtemps.</button><button type="button" data-k="c" aria-pressed="false">Impossible de conclure : la mesure et la durée de suivi diffèrent.</button></div><p class="qfb" data-k="a" hidden><b>Pas tout à fait.</b> Sur deux ans au lieu de huit, le taux du pays B serait sans doute beaucoup plus bas.</p><p class="qfb" data-k="b" hidden><b>Pas tout à fait.</b> Une durée plus longue ne rend pas le chiffre meilleur, seulement différent.</p><p class="qfb" data-k="c" hidden><b>Exact.</b> En Belgique, le même groupe donne 21 % sur deux ans et 44,1 % sur cinq à huit ans.</p><p class="qmech" hidden><b>Le mécanisme à retenir :</b> un taux de récidive dépend de qui on suit, de ce qu’on compte et pendant combien de temps. On ne compare que des taux construits de la même façon.</p><p class="qlive" aria-live="polite"></p></div>
   </div>
 </section>
-
-<!-- Voir et discuter -->
 <section class="sec papier pens" id="voir" aria-labelledby="tVo">
   <div class="wrap">
     <span class="kick" data-r>Voir et discuter · documentaire</span>
@@ -1275,8 +1342,6 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres anglais, reformulés en français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
-
-<!-- 11. Citer -->
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1292,8 +1357,6 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
-
-<!-- 12. Sources -->
 <section class="sec brun" id="sources" aria-labelledby="tB">
   <div class="wrap">
     <span class="kick">Sources · consultées le 11 octobre 2026</span>
@@ -1563,6 +1626,38 @@ var CJD={t:{},
   (function(){
   })();
 })();
+
+try{
+(function(){
+var D=document,red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* un seul moment orchestré : le crayon */
+requestAnimationFrame(function(){requestAnimationFrame(function(){var o=D.querySelector('.da-open');if(o)o.classList.add('da-drawn')})});
+/* progression */
+var bar=D.getElementById('da-prog');
+if(bar)addEventListener('scroll',function(){var h=D.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+/* rail */
+var links=[].slice.call(D.querySelectorAll('.da-rail a'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(l){l.classList.toggle('da-on',l.dataset.c===e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+D.querySelectorAll('.da-ch').forEach(function(s){io.observe(s)});
+/* 100 personnes */
+var P=D.getElementById('da-people');if(P){for(var i=0;i<100;i++)P.appendChild(D.createElement('i'));
+var dots=P.children;
+function state(s){for(var i=0;i<100;i++){dots[i].className=(s>=1&&i<73)?'da-e':(s>=2&&i<76?'da-g':'')}}
+state(red?2:0);
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){D.querySelectorAll('.da-step').forEach(function(x){x.classList.toggle('da-on',x===e.target)});state(+e.target.dataset.s)}})},{rootMargin:'-45% 0px -45% 0px'});
+D.querySelectorAll('.da-step').forEach(function(s){so.observe(s)});}
+/* piste 1993-2025 */
+var sp=D.querySelector('.da-span');if(sp&&!red){sp.style.setProperty('--k',0);new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){sp.style.setProperty('--k',1);o.disconnect()}})},{threshold:.6}).observe(D.querySelector('.da-track'))}
+/* vrai ou faux */
+D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  q.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  var a=q.querySelector('.da-ans');a.hidden=false;
+  if(q.dataset.ans==='faux')q.querySelector('.da-stmt').classList.add('da-struck');
+  var lead=a.querySelector('b');lead.textContent=(b.dataset.v===q.dataset.ans?'Bien vu : faux.':'Non : c’est faux.');
+})})});
+})();
+
+}catch(err){if(window.console)console.warn('DA',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

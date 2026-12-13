@@ -818,6 +818,133 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .verd .vlong summary{cursor:pointer;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px;width:max-content;max-width:100%;padding:4px 0}
 .verd .vlong summary:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
 .verd .vlong p{font-size:15.5px;margin-top:4px;opacity:.95}
+/* Direction artistique v1 « le crayon du vérificateur » (13/12/2026) : composants préfixés da- */
+:root{--da:1;--paper:#FFF4E2;--ink:#1E1914;--lilac:#9C98F0;--orange:#F09A3E;--pencil:#B02E1B;--pink:#EFA3CB;--soft:#6B6157;
+--serif:'Instrument Serif',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif;--hand:'Caveat',cursive;
+--s-1:14px;--s0:18px;--s1:23px;--s2:32px;--s3:48px;--s4:76px;--gut:clamp(20px,5vw,72px);--railw:0px}
+@media (min-width:901px){:root{--da:1;--railw:120px}}
+/* rail des chapitres */
+.da-rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:9}
+.da-rail ol{list-style:none;margin:0;padding:8px;display:flex;flex-direction:column;gap:6px;background:color-mix(in srgb,var(--paper) 86%,transparent);border-radius:14px;backdrop-filter:blur(6px)}
+.da-rail a{display:flex;align-items:center;gap:10px;justify-content:flex-end;text-decoration:none;font-size:13px;padding:3px 4px}
+.da-rail span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--ink);font:400 15px var(--serif)}
+.da-rail em{font-style:normal;max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .3s}
+.da-rail a:hover em,.da-rail a:focus-visible em,.da-rail a.da-on em{max-width:220px}
+.da-rail a.da-on span{background:var(--ink);color:var(--paper)}
+
+/* ouverture */
+.da-open{min-height:calc(100vh - 61px);background:var(--lilac);padding:clamp(48px,9vh,110px) var(--gut) 56px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.da-dossier{font-size:var(--s-1);margin:0 0 18px}
+.da-open h1{font:400 clamp(56px,9.6vw,148px)/.9 var(--serif);letter-spacing:-.025em;margin:0;max-width:13ch}
+.da-claim{font:400 clamp(24px,2.7vw,38px)/1.3 var(--serif);max-width:34ch;margin:clamp(28px,5vh,52px) 0 0}
+.da-mk,.da-ul{position:relative;white-space:nowrap}
+.da-circle,.da-under{position:absolute;pointer-events:none;overflow:visible}
+.da-circle{left:-14%;top:-30%;width:128%;height:160%}.da-under{left:0;bottom:-.3em;width:100%;height:.45em}
+.da-circle path,.da-under path{fill:none;stroke:var(--pencil);stroke-width:3.2;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1}
+.da-drawn .da-circle path{transition:stroke-dashoffset 1.1s cubic-bezier(.6,.1,.3,1) .5s;stroke-dashoffset:0}
+.da-drawn .da-under path{transition:stroke-dashoffset .7s cubic-bezier(.6,.1,.3,1) 1.5s;stroke-dashoffset:0}
+.da-note{font:600 26px/1.1 var(--hand);color:var(--pencil);margin:0}
+.da-n-open{position:absolute;right:calc(var(--gut) + var(--railw));top:clamp(40px,8vh,90px);transform:rotate(-4deg);opacity:0;transition:opacity .4s 2.1s}.da-drawn .da-n-open{opacity:1}
+.da-toc{list-style:none;padding:0;margin:clamp(36px,6vh,64px) 0 0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px}
+.da-toc a{text-decoration:none;display:flex;gap:8px;align-items:baseline;border-bottom:1.5px solid transparent}.da-toc a:hover{border-color:var(--ink)}
+.da-toc span{font:400 22px var(--serif)}
+
+/* plateaux */
+.da-plateau{min-height:88vh;padding:clamp(56px,10vh,120px) calc(var(--gut) + var(--railw)) clamp(56px,10vh,120px) var(--gut);display:flex;flex-direction:column;justify-content:center;position:relative}
+.da-orange{background:var(--orange)}.da-lilac{background:var(--lilac)}.da-paper{background:var(--paper)}.da-ink{background:var(--ink);color:var(--paper)}
+.da-chn{font:400 var(--s1)/1 var(--serif);margin:0 0 4px}
+.da-ch h2.da-h{font:400 var(--s3)/1 var(--serif);margin:0 0 clamp(20px,4vh,40px)}
+.da-fig{font:400 clamp(150px,27vw,400px)/.78 var(--serif);letter-spacing:-.055em;margin:0}
+.da-fig small{font-size:.42em;letter-spacing:0}
+.da-ink .da-fig{color:var(--lilac)}
+.da-fig-cap{font:400 clamp(24px,2.6vw,36px)/1.2 var(--serif);max-width:26ch;margin:22px 0 0}
+.da-n-fig{position:absolute;right:calc(var(--gut) + var(--railw));bottom:clamp(40px,8vh,90px);transform:rotate(-3deg)}
+.da-ink .da-note{color:var(--pink)}.da-open .da-note,.da-orange .da-note,.da-lilac .da-note{color:#6E1C10}
+.da-say{font:400 clamp(26px,2.8vw,40px)/1.22 var(--serif);max-width:28ch;margin:34px 0 18px}
+.da-src{font-size:var(--s-1);line-height:1.5;color:var(--soft);max-width:68ch;margin:8px 0 0}
+.da-ink .da-src{color:#CFC5B8}.da-orange .da-src,.da-lilac .da-src{color:var(--ink)}
+
+/* scrollytelling */
+.da-scrolly{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,1fr);gap:clamp(24px,6vw,96px);padding:0 calc(var(--gut) + var(--railw)) 0 var(--gut);background:var(--paper)}
+.da-sticky{position:sticky;top:90px;height:calc(100vh - 120px);margin:0;display:flex;flex-direction:column;justify-content:center}
+.da-people{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(5px,.8vw,10px);max-width:460px}
+.da-people i{aspect-ratio:3/4;border-radius:50% 50% 30% 30%/38% 38% 22% 22%;border:1.5px solid var(--ink);background:transparent;transition:background .5s,border-color .5s}
+.da-people i.da-e{background:var(--ink)}.da-people i.da-g{border-color:var(--pencil);border-width:2.5px;border-style:dashed}
+.s1 .da-people i.da-e,.s2 .da-people i.da-e,.s3 .da-people i.da-e{background:var(--ink)}
+.da-key{font-size:var(--s-1);margin-top:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.da-k{display:inline-block;width:12px;height:16px;border-radius:50% 50% 30% 30%;border:1.5px solid var(--ink)}.da-k1{background:var(--ink)}.da-k2{border:2px dashed var(--pencil);margin-left:12px}
+.da-steps{padding:30vh 0 20vh}
+.da-step{min-height:62vh;display:flex;flex-direction:column;justify-content:center;color:var(--soft);border-left:3px solid transparent;padding-left:22px;transition:color .4s,border-color .4s}
+.da-step.da-on{color:var(--ink);border-color:var(--pencil)}
+.da-step .da-src{color:inherit}
+.da-step .da-big{font:400 clamp(26px,2.6vw,38px)/1.22 var(--serif);margin:0;max-width:22ch}
+
+/* lecture */
+.da-read{background:var(--paper);padding:56px var(--gut) 96px;max-width:calc(62ch + 2*var(--gut))}
+.da-limit{border-left:4px solid var(--pencil);padding:4px 0 4px 22px;margin:36px 0 0;max-width:58ch}
+.da-limit .da-lt{font:400 var(--s1)/1.2 var(--serif);margin:0 0 6px}.da-limit p{margin:0}
+
+/* 02 piste */
+.da-track{position:relative;height:150px;max-width:900px;margin:24px 0 0}
+.da-rule{position:absolute;left:0;right:0;top:92px;height:2px;background:var(--ink)}
+.da-rule span{white-space:nowrap;position:absolute;left:calc(var(--x)*1%);top:10px;transform:translateX(-50%);font-size:var(--s-1);color:var(--soft)}
+.da-rule span::before{content:'';position:absolute;left:50%;top:-16px;width:1.5px;height:12px;background:var(--ink)}
+.da-span{position:absolute;top:86px;height:14px;left:calc(var(--a)*1%);width:calc((var(--b) - var(--a))*1%);background:var(--orange);border-radius:7px;transform-origin:left;transform:scaleX(var(--k,1));transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.da-pin{position:absolute;left:calc(var(--x)*1%);top:0;transform:translateX(-50%);margin:0;text-align:center;font-size:var(--s-1)}
+.da-pin b{display:block;font:400 44px/1 var(--serif)}.da-p25 b{color:var(--pencil)}
+
+/* 03 barres */
+.da-bars{display:flex;align-items:flex-end;gap:18px;height:220px;margin-top:44px;max-width:360px}
+.da-bar{flex:1;height:calc(var(--h)*1%);background:color-mix(in srgb,var(--paper) 22%,transparent);border-radius:10px 10px 2px 2px;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;font-size:var(--s-1)}
+.da-bar.da-now{background:var(--lilac);color:var(--ink)}.da-bar b{font:400 22px var(--serif)}
+.da-facts{margin:0 0 20px;display:grid;gap:22px}
+.da-facts div{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:baseline;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);padding-bottom:16px}
+.da-facts dt{font:400 56px/1 var(--serif)}.da-facts dd{margin:0}.da-facts small{color:var(--soft)}
+
+/* 04 vrai ou faux */
+.da-quiz{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:18px;max-width:820px}
+.da-vf{background:var(--paper);border-radius:20px;padding:24px 28px}
+.da-stmt{font:400 clamp(26px,2.6vw,36px)/1.2 var(--serif);margin:0 0 16px;position:relative;display:inline-block}
+.da-stmt.da-struck::after{content:'';position:absolute;left:-2%;right:-2%;top:54%;height:3px;background:var(--pencil);border-radius:2px;transform-origin:left;animation:strike .5s cubic-bezier(.6,.1,.3,1) forwards}
+@keyframes strike{from{transform:scaleX(0) rotate(-1.5deg)}to{transform:scaleX(1) rotate(-1.5deg)}}
+.da-btns{display:flex;gap:10px}
+.da-btns button{font:600 16px var(--sans);padding:9px 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.da-btns button:hover{background:var(--ink);color:var(--paper)}
+.da-btns button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.da-ans{margin-top:14px}.da-ans p{margin:0}.da-ans b{color:var(--pencil)}.da-ans .da-src{margin-top:6px}
+
+/* 05 */
+.da-doors{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,40px);max-width:980px;margin-top:20px}
+.da-doors a{display:block;text-decoration:none;border-top:2px solid var(--ink);padding:18px 0 0}
+.da-doors b{display:block;font:400 var(--s2)/1.1 var(--serif);margin-bottom:6px}
+.da-doors a:hover b{text-decoration:underline;text-decoration-color:var(--pencil);text-underline-offset:6px}
+.da-maq{font-size:var(--s-1);color:var(--soft);padding:24px var(--gut) 60px;margin:0}
+
+@media (max-width:900px){
+  .da-rail{display:none}
+  .da-scrolly{grid-template-columns:1fr}
+  .da-sticky{top:60px;height:auto;padding:18px 0;background:var(--paper);z-index:2}
+  .da-people{max-width:200px;gap:5px}.da-key{margin-top:10px}
+  .da-steps{padding:0 0 12vh}.da-step{min-height:72vh;justify-content:flex-end;padding-bottom:6vh}
+  .da-doors{grid-template-columns:1fr}
+  .da-n-open{position:static;margin-top:18px}.da-n-fig{position:static;margin-top:18px}
+  .da-top nav a:nth-child(1),.da-top nav a:nth-child(5){display:none}
+  .da-facts div{grid-template-columns:84px 1fr}.da-facts dt{font-size:40px}
+  .da-pin b{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}*{transition:none!important;animation:none!important}
+  .da-circle path,.da-under path{stroke-dashoffset:0}.da-n-open{opacity:1}
+}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.da-open,.da-plateau,.da-scrolly,.da-rail{color:var(--da-ink,#1E1914)}.da-plateau.da-ink{color:#FFF4E2}.da-rail a{color:#1E1914}
+.kick{text-transform:none!important;letter-spacing:0!important;font-size:14px!important}
+.da-ch{scroll-margin-top:60px}
+.da-open{min-height:calc(100vh - 110px)}
+.da-open .da-vb,.da-open .da-vb b,.da-open .da-vb a,.da-open .da-vb .vb-next{color:#1E1914!important}.da-open .da-vb{margin:28px 0 0;font-size:15px;line-height:1.6;max-width:70ch}.da-open .da-vb .vb-ok{color:#6E1C10!important}
+.da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
+.da-open .da-claim .da-mk{white-space:nowrap}
+.da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -980,6 +1107,8 @@ html{overflow-x:clip}
 
 
 <!-- 0. Seuil -->
+<nav class="da-rail" aria-label="Chapitres du dossier"><ol><li><a href="#ch1" data-c="ch1"><span>01</span><em>Le constat</em></a></li><li><a href="#ch2" data-c="ch2"><span>02</span><em>Dans le détail</em></a></li><li><a href="#ch3" data-c="ch3"><span>03</span><em>Dans le temps et en Europe</em></a></li><li><a href="#ch4" data-c="ch4"><span>04</span><em>Bien lire les chiffres</em></a></li><li><a href="#ch5" data-c="ch5"><span>05</span><em>Les débats</em></a></li></ol></nav>
+<section class="da-open" id="dossier" aria-labelledby="t1"><p class="da-dossier">Dossier Pensions et vieillissement</p><h1 id="t1">Y aura-t-il encore des pensions demain, et à quel niveau ?</h1><p class="da-claim"><span class="da-mk">10,2 %<svg class="da-circle" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M30 18 C 80 2, 170 4, 205 30 C 226 52, 190 82, 110 84 C 40 86, 6 66, 12 42 C 16 26, 46 12, 96 9"/></svg></span> du PIB pour la vieillesse, contre 10,7 % dans l’Union.</p><p class="da-note da-n-open" aria-hidden="true">vérifié le 11 octobre 2026</p><ol class="da-toc" id="tS" tabindex="-1" aria-label="Chapitres du dossier"><li><a href="#ch1"><span>01</span>Le constat</a></li><li><a href="#ch2"><span>02</span>Dans le détail</a></li><li><a href="#ch3"><span>03</span>Dans le temps et en Europe</a></li><li><a href="#ch4"><span>04</span>Bien lire les chiffres</a></li><li><a href="#ch5"><span>05</span>Les débats</a></li></ol><div id="approfondir" aria-hidden="true"></div><p class="maj verif-badge da-vb"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le 11 octobre 2026</b> · dernière correction le 28 octobre 2026 · 74 affirmations contrôlées à la source · 53 sources liées · <a href="registre-verification.html">voir le registre</a> · <a href="nouveautes.html">corrections</a><br><span class="vb-next">Prochaine mise à jour : rapport du Comité d’étude sur le vieillissement (juillet 2027)</span></p></section>
 <section class="seuil brun grain" aria-labelledby="q0">
   <div class="wrap">
     <span class="kick">Dossier 03 · Pensions et vieillissement · avant de lire</span>
@@ -995,24 +1124,6 @@ html{overflow-x:clip}
     <div class="why" id="why" hidden><h3>Le mécanisme</h3><p>Deux tendances se cumulent : on vit plus longtemps, et les générations nombreuses nées après 1945 arrivent à 65 ans, tandis que les suivantes sont moins nombreuses.</p><h3>Pourquoi cela ne signifie pas la faillite</h3><p>En répartition, le financement dépend du nombre de personnes qui travaillent réellement et de ce qu’elles produisent, pas seulement de leur âge. Plus d’emploi ou plus de productivité compensent en partie le vieillissement.</p><h3>Pour réutiliser cette idée</h3><p>Devant un ratio démographique, demandez toujours : combien de ces personnes travaillent, et combien produisent-elles ?</p></div>
   </div>
 </section>
-
-<!-- 1. Héros -->
-<section class="hero brun grain" id="dossier" aria-labelledby="t1">
-  <div class="wrap">
-    <span class="kick" data-r>Les faits · thème 03</span>
-    <div class="titlebox"><h2 class="title split" id="t1" aria-label="Pensions et vieillissement"><span class="t1">Pensions </span><span class="t2">et vieillissement</span></h2></div>
-    <p class="lede hq" data-r>Y aura-t-il encore des pensions demain, et à quel niveau ? Un système expliqué, un siècle d’histoire, quatre fiches, l’état de la recherche et neuf lectures pour en débattre.</p>
-    <div class="facts" data-r>
-      <div><b>10,2 %</b><span>du PIB pour la vieillesse, contre 10,7 % dans l’Union</span><span class="src">Eurostat gov_10a_exp, 2024, provisoire</span></div>
-      <div><b>31,8</b><span>personnes de 65 ans et plus pour 100 de 15 à 64 ans</span><span class="src">Eurostat demo_pjanind, 2025</span></div>
-      <div><b>9,3 %</b><span>des 65 ans et plus à risque de pauvreté, contre 16,3 % dans l’Union</span><span class="src">Eurostat ilc_li02, 2025</span></div>
-      <div><b>48 %</b><span>taux de remplacement, contre 60 % dans l’Union</span><span class="src">Eurostat ilc_pnp3, 2025</span></div>
-    </div>
-    <p class="maj verif-badge"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le 11 octobre 2026</b> · dernière correction le 28 octobre 2026 · 74 affirmations contrôlées à la source · 53 sources liées · <a href="registre-verification.html">voir le registre</a> · <a href="nouveautes.html">corrections</a><br><span class="vb-next">Prochaine mise à jour : rapport du Comité d’étude sur le vieillissement (juillet 2027)</span></p>
-  </div>
-</section>
-
-<!-- V2 · Niveau 1 : comprendre en deux minutes -->
 <section class="twomin" aria-labelledby="t2min">
   <div class="wrap tm">
     <div>
@@ -1030,9 +1141,6 @@ html{overflow-x:clip}
   </div>
 </section>
 <section class="band grain idlink" aria-label="Deux rubriques"><div class="wrap"><p><b>Ici, les faits</b> : données des administrations, statistiques européennes, études. <b>Les idées</b> (les analyses de Paul Samuelson, Henry Aaron, Martin Feldstein, Nicholas Barr, Louis Chauvel, Peter Diamond, Laurence Kotlikoff, Anne-Marie Guillemard et Paul Pierson, et les lectures des courants de pensée) sont dans la rubrique <a href="idees-pensions.html">Idées et interprétations →</a></p></div></section>
-<div id="approfondir" aria-hidden="true"></div>
-
-<!-- 1b. Préambule : comment ça marche -->
 <section class="band grain preamb" style="background:var(--cream)" aria-labelledby="tP">
   <div class="wrap">
     <span class="kick dark" data-r>Avant tout</span>
@@ -1046,48 +1154,7 @@ html{overflow-x:clip}
     <p class="hand-note note" data-r>→ en répartition, ce qui compte est le nombre de cotisants par pensionné… et la productivité de chacun</p>
   </div>
 </section>
-
-<!-- 2. Sommaire -->
-<section class="band grain sommaire" style="background:var(--lilac)" aria-labelledby="tS">
-  <div class="wrap">
-    <h2 id="tS" data-r>Quatre fiches</h2>
-    <p class="hint note" data-r>commencez où vous voulez ↓</p>
-    <ol class="cards">
-      <li data-r style="--rot:-2deg;--bg:var(--cream)"><a href="#f-cout"><span class="n">01</span><h3>Le coût</h3><p>Combien coûtent les pensions, et combien coûteront-elles ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:1.5deg;--bg:#fff"><a href="#f-niveau"><span class="n">02</span><h3>Le niveau</h3><p>Les pensionnés belges vivent-ils correctement ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:-1deg;--bg:var(--mint)"><a href="#f-age"><span class="n">03</span><h3>L’âge</h3><p>Quand part-on, et que change la réforme de 2026 ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:2deg;--bg:var(--peach)"><a href="#f-carriere"><span class="n">04</span><h3>Années de travail, années de retraite</h3><p>Combien d’années on cotise, combien on perçoit.</p><span class="go">Lire ↓</span></a></li>
-    </ol>
-  </div>
-</section>
-
-<!-- 3. Histoire -->
-<section class="sec brun grain" id="histoire" aria-labelledby="tH">
-  <div class="wrap">
-    <span class="kick" data-r>Histoire · un siècle de pensions</span>
-    <h2 class="giant" id="tH" data-r>Le vieillissement n’est pas <span>une surprise : il était prévu.</span></h2>
-    <p class="lede" data-r>Le nombre de personnes âgées pour 100 personnes en âge de travailler monte depuis le milieu des années 1980, sous l’effet de l’allongement de la vie, de la baisse de la natalité et, depuis les années 2010, de l’arrivée à 65 ans des générations nombreuses nées après 1945. Les projections prolongent la tendance jusqu’en 2070.</p>
-    <div class="chart" id="depChart" data-yt="Personnes de 65 ans et plus pour 100 de 15 à 64 ans" data-xt="Année (projections au-delà de 2025)"></div>
-    <p class="srcl">Personnes de 65 ans et plus pour 100 personnes de 15 à 64 ans. 1960-2025 : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=fr" target="_blank" rel="noopener">demo_pjanind</a> (rupture en 2011) ; 2025-2070 : projections Eurostat EUROPOP2023, scénario de base, <a href="https://ec.europa.eu/eurostat/databrowser/view/proj_23ndbi/default/table?lang=fr" target="_blank" rel="noopener">proj_23ndbi</a>. Une projection n’est pas une prévision : elle dépend d’hypothèses sur la fécondité, la mortalité et les migrations.</p>
-    
-    <div class="canwhat" data-r><p class="cw-t">Le taux de dépendance des âgés</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Comment évolue la structure par âge de la population.</li><li>Comment la Belgique se compare à d’autres pays, avec la même définition.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Combien de personnes cotisent réellement et combien touchent une pension.</li><li>Ce que chaque travailleur produira : la productivité compte autant que le nombre.</li><li>Le coût futur des pensions, qui dépend aussi des règles et des montants.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Le taux d’emploi par âge.</li><li>Le rapport entre cotisants et pensionnés.</li><li>Les projections de coût du Comité d’étude sur le vieillissement.</li></ul></div></div>
-<ol class="epochs">
-      <li data-r><span class="yr">1900</span><h3>L’État subsidie</h3><p>La loi du 10 mai 1900 instaure une aide de l’État à l’épargne-retraite, qui reste facultative.</p></li>
-      <li data-r><span class="yr">1924-1925</span><h3>L’assurance obligatoire</h3><p>Pension obligatoire pour les ouvriers (1924) puis les employés (1925), fondée sur les cotisations versées par les travailleurs.</p></li>
-      <li data-r><span class="yr">1953</span><h3>Fin de la capitalisation individuelle</h3><p>La loi du 29 décembre 1953 sur la pension des ouvriers marque l’abandon du système de capitalisation individuelle.</p></li>
-      <li data-r><span class="yr">2009-2030</span><h3>L’âge recule</h3><p>Âge des femmes aligné sur celui des hommes (65 ans) en 2009 ; 66 ans en 2025, 67 ans en 2030. Réforme bonus-malus votée en mai 2026.</p></li>
-    </ol>
-    <p class="srcl">1900-1953 : J.-P. Sanderson (2015), « <a href="https://www.journalbelgianhistory.be/en/system/files/article_pdf/009_Sanderson_JeanPaul_2015_2_3.pdf" target="_blank" rel="noopener">Vieillissement de la population et retraites en Belgique, XIX<sup>e</sup>-XX<sup>e</sup> siècles</a> », <i>Revue belge d’histoire contemporaine</i>, 2015 (2-3), 193-215. Âges légaux : BNB, Minne et Saks (2023). Réforme 2026 : <a href="https://www.lalibre.be/belgique/politique-belge/2026/05/29/la-reforme-des-pensions-a-ete-adoptee-cette-nuit-par-la-chambre-RIVYRRT74ZHWTOOKGQMT5DT3QM/" target="_blank" rel="noopener">La Libre, 29 mai 2026</a> (presse, pour dater l’événement).</p>
-    <h3 class="sub" data-r>Trois idées reçues</h3>
-    <div class="myths">
-      <article data-r style="--rot:-1deg"><span class="tag u">Idée reçue</span><h4>« Il n’y aura plus de pensions pour les jeunes. »</h4><p><b>Faux, mais…</b> En répartition, tant qu’il y a des travailleurs et des cotisations, des pensions sont versées. Les projections officielles annoncent un coût plus élevé, pas une disparition. La vraie question est le niveau des pensions et qui paie la hausse.</p></article>
-      <article data-r style="--rot:1deg"><span class="tag u">Idée reçue</span><h4>« Les pensionnés belges sont pauvres. »</h4><p><b>Plus maintenant, selon le revenu.</b> Le risque de pauvreté des 65 ans et plus est tombé de 15,7 % en 2023 à 9,3 % en 2025, sous la moyenne européenne. Mais le taux de remplacement reste bas (48 %) et les femmes touchent nettement moins.</p></article>
-      <article data-r style="--rot:-.5deg"><span class="tag u">Idée reçue</span><h4>« Reculer l’âge suffit à faire travailler plus longtemps. »</h4><p><b>À nuancer.</b> En Autriche, reculer l’âge de la retraite anticipée a augmenté l’emploi des aînés, mais aussi fortement leur chômage. <a href="#recherche">Voir la recherche</a>.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- 4. Fiche 01 : le coût -->
+<section class="da-ch" id="ch1" aria-labelledby="dt1"><div class="da-plateau da-orange"><p class="da-chn">01</p><h2 class="da-h" id="dt1">Le constat</h2><p class="da-fig"><span class="sr">10,2 %</span><span aria-hidden="true">10,2 %</span></p><p class="da-fig-cap">du PIB pour la vieillesse, contre 10,7 % dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat gov_10a_exp, 2024, provisoire</p></div></section>
 <section class="sec papier" id="f-cout" aria-labelledby="tE">
   <div class="wrap">
     <span class="kick" data-r>Fiche 01 · fait</span>
@@ -1097,8 +1164,6 @@ html{overflow-x:clip}
     <p class="srcl">Dépenses publiques « vieillesse » (fonction COFOG 10.2 : pensions de retraite et services aux personnes âgées), en % du PIB. Belgique 2001-2024, Union 2010-2024 (données disponibles). Source : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=fr" target="_blank" rel="noopener">gov_10a_exp</a>, mise à jour du 16 septembre 2026. Projection : Comité d’étude sur le vieillissement, rapport de juillet 2026 (<a href="https://www.plan.be/en/publications/ageing-belgium-2070-social-expenditure-rises-until" target="_blank" rel="noopener">page du Bureau fédéral du Plan</a> ; chiffres relus sur le communiqué du Bureau fédéral du Plan du 9 juillet 2026).</p>
   </div>
 </section>
-
-<!-- 5. Fiche 02 : le niveau -->
 <section class="sec brun grain" id="f-niveau" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1114,8 +1179,7 @@ html{overflow-x:clip}
 <div class="trap dark-trap" data-r><span class="note">attention</span><p>L’écart de pension belge varie fortement d’une année à l’autre (de 23 % à 35 %) : il vient d’une enquête par échantillon. Mieux vaut retenir l’ordre de grandeur, un quart à un tiers de moins pour les femmes, qu’un chiffre annuel précis.</p></div>
   </div>
 </section>
-
-<!-- 6. Fiche 03 : l'âge -->
+<section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">31,8</span><span aria-hidden="true">31,8</span></p><p class="da-fig-cap">personnes de 65 ans et plus pour 100 de 15 à 64 ans.</p><p class="da-note da-n-src">✓ Eurostat demo_pjanind, 2025</p></div></section>
 <section class="band grain" id="f-age" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
     <span class="kick dark" data-r>Fiche 03 · fait</span>
@@ -1133,8 +1197,6 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
-
-<!-- 6b. Fiche 04 : années de travail, années de retraite -->
 <section class="sec papier" id="f-carriere" aria-labelledby="tCa">
   <div class="wrap">
     <span class="kick" data-r>Fiche 04 · fait</span>
@@ -1163,9 +1225,31 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« On vit beaucoup plus longtemps, donc on peut travailler d’autant plus longtemps. » Depuis 2000, l’espérance de vie à 65 ans a gagné moins de trois ans. Et elle est inégale : à 25 ans, l’écart entre peu diplômés et diplômés du supérieur atteignait 6,1 ans chez les hommes et 4,6 ans chez les femmes en 2011 (Renard et al., 2019, <a href="dossier-sante.html#f-evitable">dossier Santé</a>). Un relèvement uniforme de l’âge de la pension pèse donc davantage, en années de retraite, sur ceux qui vivent moins longtemps.</p></div>
   </div>
 </section>
-
-
-<!-- Ce dossier en Europe : chiffres et questions par pays, comparateur -->
+<section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">9,3 %</span><span aria-hidden="true">9,3 %</span></p><p class="da-fig-cap">des 65 ans et plus à risque de pauvreté, contre 16,3 % dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat ilc_li02, 2025</p></div></section>
+<section class="sec brun grain" id="histoire" aria-labelledby="tH">
+  <div class="wrap">
+    <span class="kick" data-r>Histoire · un siècle de pensions</span>
+    <h2 class="giant" id="tH" data-r>Le vieillissement n’est pas <span>une surprise : il était prévu.</span></h2>
+    <p class="lede" data-r>Le nombre de personnes âgées pour 100 personnes en âge de travailler monte depuis le milieu des années 1980, sous l’effet de l’allongement de la vie, de la baisse de la natalité et, depuis les années 2010, de l’arrivée à 65 ans des générations nombreuses nées après 1945. Les projections prolongent la tendance jusqu’en 2070.</p>
+    <div class="chart" id="depChart" data-yt="Personnes de 65 ans et plus pour 100 de 15 à 64 ans" data-xt="Année (projections au-delà de 2025)"></div>
+    <p class="srcl">Personnes de 65 ans et plus pour 100 personnes de 15 à 64 ans. 1960-2025 : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=fr" target="_blank" rel="noopener">demo_pjanind</a> (rupture en 2011) ; 2025-2070 : projections Eurostat EUROPOP2023, scénario de base, <a href="https://ec.europa.eu/eurostat/databrowser/view/proj_23ndbi/default/table?lang=fr" target="_blank" rel="noopener">proj_23ndbi</a>. Une projection n’est pas une prévision : elle dépend d’hypothèses sur la fécondité, la mortalité et les migrations.</p>
+    
+    <div class="canwhat" data-r><p class="cw-t">Le taux de dépendance des âgés</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Comment évolue la structure par âge de la population.</li><li>Comment la Belgique se compare à d’autres pays, avec la même définition.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Combien de personnes cotisent réellement et combien touchent une pension.</li><li>Ce que chaque travailleur produira : la productivité compte autant que le nombre.</li><li>Le coût futur des pensions, qui dépend aussi des règles et des montants.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Le taux d’emploi par âge.</li><li>Le rapport entre cotisants et pensionnés.</li><li>Les projections de coût du Comité d’étude sur le vieillissement.</li></ul></div></div>
+<ol class="epochs">
+      <li data-r><span class="yr">1900</span><h3>L’État subsidie</h3><p>La loi du 10 mai 1900 instaure une aide de l’État à l’épargne-retraite, qui reste facultative.</p></li>
+      <li data-r><span class="yr">1924-1925</span><h3>L’assurance obligatoire</h3><p>Pension obligatoire pour les ouvriers (1924) puis les employés (1925), fondée sur les cotisations versées par les travailleurs.</p></li>
+      <li data-r><span class="yr">1953</span><h3>Fin de la capitalisation individuelle</h3><p>La loi du 29 décembre 1953 sur la pension des ouvriers marque l’abandon du système de capitalisation individuelle.</p></li>
+      <li data-r><span class="yr">2009-2030</span><h3>L’âge recule</h3><p>Âge des femmes aligné sur celui des hommes (65 ans) en 2009 ; 66 ans en 2025, 67 ans en 2030. Réforme bonus-malus votée en mai 2026.</p></li>
+    </ol>
+    <p class="srcl">1900-1953 : J.-P. Sanderson (2015), « <a href="https://www.journalbelgianhistory.be/en/system/files/article_pdf/009_Sanderson_JeanPaul_2015_2_3.pdf" target="_blank" rel="noopener">Vieillissement de la population et retraites en Belgique, XIX<sup>e</sup>-XX<sup>e</sup> siècles</a> », <i>Revue belge d’histoire contemporaine</i>, 2015 (2-3), 193-215. Âges légaux : BNB, Minne et Saks (2023). Réforme 2026 : <a href="https://www.lalibre.be/belgique/politique-belge/2026/05/29/la-reforme-des-pensions-a-ete-adoptee-cette-nuit-par-la-chambre-RIVYRRT74ZHWTOOKGQMT5DT3QM/" target="_blank" rel="noopener">La Libre, 29 mai 2026</a> (presse, pour dater l’événement).</p>
+    <h3 class="sub" data-r>Trois idées reçues</h3>
+    <div class="myths">
+      <article data-r style="--rot:-1deg"><span class="tag u">Idée reçue</span><h4>« Il n’y aura plus de pensions pour les jeunes. »</h4><p><b>Faux, mais…</b> En répartition, tant qu’il y a des travailleurs et des cotisations, des pensions sont versées. Les projections officielles annoncent un coût plus élevé, pas une disparition. La vraie question est le niveau des pensions et qui paie la hausse.</p></article>
+      <article data-r style="--rot:1deg"><span class="tag u">Idée reçue</span><h4>« Les pensionnés belges sont pauvres. »</h4><p><b>Plus maintenant, selon le revenu.</b> Le risque de pauvreté des 65 ans et plus est tombé de 15,7 % en 2023 à 9,3 % en 2025, sous la moyenne européenne. Mais le taux de remplacement reste bas (48 %) et les femmes touchent nettement moins.</p></article>
+      <article data-r style="--rot:-.5deg"><span class="tag u">Idée reçue</span><h4>« Reculer l’âge suffit à faire travailler plus longtemps. »</h4><p><b>À nuancer.</b> En Autriche, reculer l’âge de la retraite anticipée a augmenté l’emploi des aînés, mais aussi fortement leur chômage. <a href="#recherche">Voir la recherche</a>.</p></article>
+    </div>
+  </div>
+</section>
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
     <span class="kick" data-r>Ce dossier en Europe · 27 pays</span>
@@ -1183,54 +1267,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
-
-<!-- 7. Recherche -->
-<section class="sec papier" id="recherche" aria-labelledby="tR">
-  <div class="wrap">
-    <span class="kick" data-r>Recherche · ce que savent les chercheurs</span>
-    <h2 class="giant" id="tR" data-r>Quatre questions, <span>des niveaux de preuve inégaux.</span></h2>
-    <p class="lede" data-r>Chaque conclusion porte un badge (grille du GIEC) et chaque étude est désignée par sa méthode : pour les évaluations d’impact, du plus fragile au plus solide, corrélation simple, comparaison avant-après, groupes comparables, expérience naturelle, tirage au sort ; pour les autres, son type (méta-analyse, revue, statistique officielle, étude descriptive…). <a href="index.html#methode">Voir la méthode</a>.</p>
-    <div class="legend-badges" data-r><span class="bdg b-et">Établi</span><span class="bdg b-ma">Convergent</span><span class="bdg b-de">Débattu</span><span class="bdg b-pe">Peu étudié</span></div>
-    <div id="rq" class="rq-light"></div>
-  <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
-</section>
-
-<!-- V2 · Du chiffre à la décision -->
-<section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
-  <div class="wrap">
-    <span class="kick" data-r>Du chiffre à la décision</span>
-    <h2 class="giant" id="tDc" data-r>Quatre leviers, <span>et aucun sans contrepartie.</span></h2>
-    <p class="lede" data-r>Dans un système par répartition, il n’existe que quelques leviers pour équilibrer les comptes. Pour chacun : le mécanisme, ce que l’on sait (et de quelle nature : effet mesuré, constat, simulation…), ce qui reste incertain, et les coûts et risques. Le site ne recommande aucune combinaison.</p>
-    <div class="opts4"><article class="opt" data-r><h3>Travailler plus longtemps</h3><dl><dt>Le mécanisme</dt><dd>Reculer l’âge ou rendre les départs anticipés moins avantageux : plus de cotisants, moins d’années de pension.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> En Autriche, reculer l’âge de retraite anticipée a augmenté l’emploi des aînés, mais aussi fortement leur chômage (Staubli et Zweimüller, 2013). La Belgique passe à 67 ans en 2030 et a voté un bonus-malus en 2026.</dd><dt>Ce qui reste incertain</dt><dd>Les effets de la réforme belge de 2026 ne sont pas encore observables.</dd><dt>Coûts et risques</dt><dd>Un risque pour les personnes aux carrières pénibles ou en moins bonne santé, qui peuvent difficilement travailler plus longtemps.</dd></dl></article><article class="opt" data-r><h3>Augmenter les recettes</h3><dl><dt>Le mécanisme</dt><dd>Plus de cotisations ou plus d’impôts affectés aux pensions.</dd><dt>Ce que l’on sait</dt><dd><span class="ev obs">constat</span> Les recettes publiques belges sont déjà élevées (49,2 % du PIB en 2025, contre 46,3 % dans l’Union).</dd><dt>Ce qui reste incertain</dt><dd>L’effet sur l’emploi dépend de la manière de prélever : cotisations sur le travail ou impôts plus larges.</dd><dt>Coûts et risques</dt><dd>Le pouvoir d’achat des actifs, ou d’autres dépenses publiques.</dd></dl></article><article class="opt" data-r><h3>Ajuster le niveau des pensions</h3><dl><dt>Le mécanisme</dt><dd>Indexer moins vite ou revoir le calcul des pensions.</dd><dt>Ce que l’on sait</dt><dd><span class="ev obs">constat</span> La pension remplace déjà une part plus faible du revenu qu’ailleurs (48 % contre 60 % dans l’Union, Eurostat).</dd><dt>Ce qui reste incertain</dt><dd>L’effet sur la pauvreté des aînés, qui vient de baisser fortement.</dd><dt>Coûts et risques</dt><dd>Le niveau de vie des pensionnés, surtout des femmes, dont les pensions sont déjà plus basses.</dd></dl></article><article class="opt" data-r><h3>Augmenter l’emploi et la productivité</h3><dl><dt>Le mécanisme</dt><dd>Plus de personnes au travail et plus de richesse produite par travailleur : plus de cotisations sans changer les règles.</dd><dt>Ce que l’on sait</dt><dd><span class="ev sim">simulation</span> Selon le Comité d’étude sur le vieillissement, une productivité plus faible ferait passer le coût du vieillissement de 1,5 à 3,3 points de PIB d’ici 2070 (simulation).</dd><dt>Ce qui reste incertain</dt><dd>Il est difficile de garantir une hausse de la productivité par la politique publique.</dd><dt>Coûts et risques</dt><dd>Des investissements (formation, innovation) dont le rendement est lent et incertain.</dd></dl></article></div>
-    <div class="trade" data-r><h3 class="sub">Les arbitrages : on ne peut pas tout maximiser à la fois</h3><table><thead><tr><th scope="col">Si l’on privilégie…</th><th scope="col">… on prend le risque de sacrifier</th></tr></thead><tbody><tr><td>Garantir des pensions élevées</td><td>Un coût plus lourd pour les actifs</td></tr><tr><td>Alléger la charge des actifs</td><td>Le niveau de vie des pensionnés</td></tr><tr><td>Un âge de départ identique pour tous</td><td>La prise en compte des métiers pénibles et des carrières courtes</td></tr><tr><td>L’équité entre générations</td><td>La stabilité des règles pour ceux qui approchent de la pension</td></tr></tbody></table></div>
-    <p class="maj">« Documenté » signifie établi par des études ou des statistiques officielles. Les effets cités viennent de la partie Recherche et des fiches, avec leurs sources.</p>
-  
-    <div class="sols" data-r><h3 class="sub">Ce que proposent des chercheurs de bords différents</h3><p class="sols-n">Pour chaque piste : qui la défend, ce que la preuve en dit, et sa limite. L’orientation qualifie la proposition, pas la personne : un même chercheur peut défendre des idées classées différemment selon les sujets. Références ouvertes à la source le 14 octobre 2026.</p><div class="sols-t"><table><thead><tr><th scope="col">Orientation</th><th scope="col">Proposition</th><th scope="col">Chercheurs</th><th scope="col">Ce que dit la preuve</th><th scope="col">Limite</th></tr></thead><tbody><tr><th scope="row">Réformiste (belge)</th><td>Pension à points, liée à la carrière et à l’espérance de vie</td><td><a href="https://sites.uclouvain.be/chairepensions/181214.pdf" target="_blank" rel="noopener">Commission de réforme des pensions 2020-2040, 2014</a> (présentée par F. Vandenbroucke)</td><td>Proposition détaillée : points × valeur du point × correction actuarielle ; principes communs aux trois régimes.</td><td>Jamais adoptée ; arbitrage entre stabilité financière et niveau des pensions.</td></tr><tr><th scope="row">Libérale</th><td>Reculer l’âge et rendre le bonus-malus neutre</td><td><a href="https://ideas.repec.org/a/eee/pubeco/v108y2013icp17-32.html" target="_blank" rel="noopener">Staubli et Zweimüller, 2013</a> ; <a href="https://www.oecd.org/en/publications/pensions-at-a-glance-2025-country-notes_8a53ef12-en/belgium_94938d4e-en.html" target="_blank" rel="noopener">OCDE, 2025</a></td><td>Autriche : reculer l’âge de départ anticipé augmente l’emploi des aînés. L’OCDE juge un bonus-malus de 5 % proche de la neutralité.</td><td>Une partie bascule vers le chômage (Autriche) ou l’invalidité (Italie, Pays-Bas).</td></tr><tr><th scope="row">Comportementale</th><td>Inscrire par défaut à une épargne complémentaire</td><td><a href="https://www.nber.org/papers/w7682" target="_blank" rel="noopener">Madrian et Shea, 2001</a></td><td>La participation est nettement plus élevée avec une inscription automatique.</td><td>Étude américaine ; le 2e pilier belge est déjà largement collectif.</td></tr><tr><th scope="row">Sociale</th><td>Garder la répartition et diversifier son financement</td><td><a href="https://ideas.repec.org/a/wly/intssr/v55y2002i2p3-36.html" target="_blank" rel="noopener">Barr, 2002</a></td><td>Capitalisation et répartition dépendent toutes deux de la production future ; aucune n’échappe au vieillissement.</td><td>Ne dit pas quel financement choisir.</td></tr></tbody></table></div></div>
-  </div>
-</section>
-<section class="band grain idlink idnext" aria-labelledby="tId"><div class="wrap"><h2 id="tId">Et les idées ?</h2><p>Ce que les chiffres ne tranchent pas, les auteurs l’interprètent : les analyses de Paul Samuelson, Henry Aaron, Martin Feldstein, Nicholas Barr, Louis Chauvel, Peter Diamond, Laurence Kotlikoff, Anne-Marie Guillemard et Paul Pierson, et les grandes lectures du débat, avec leurs critiques.</p><p><a class="idgo" href="idees-pensions.html">Lire « Idées et interprétations » sur ce thème →</a></p></div></section>
-
-
-
-
-
-
-<!-- 9. Qui décide -->
-<section class="band grain qui" style="background:var(--pink)" aria-labelledby="tQ">
-  <div class="wrap">
-    <h2 id="tQ" data-r>Qui décide <span>des pensions ?</span></h2>
-    <p class="lede ink" data-r>Les pensions légales relèvent de l’État fédéral, mais d’autres acteurs comptent pour les deuxième et troisième piliers et pour la vie des aînés.</p>
-    <div class="levels">
-      <div class="lv" data-r style="--rot:-1deg"><h3>État fédéral</h3><ul><li>Pensions légales des salariés, des indépendants et des fonctionnaires</li><li>Âge légal, conditions de carrière, bonus et malus</li><li>Avantage fiscal de l’épargne-pension</li></ul></div>
-      <div class="lv" data-r style="--rot:1deg"><h3>Partenaires sociaux</h3><ul><li>Pensions complémentaires d’entreprise et de secteur (2<sup>e</sup> pilier)</li><li>Gestion paritaire de la sécurité sociale</li></ul></div>
-      <div class="lv" data-r style="--rot:-.5deg"><h3>Communautés et Régions</h3><ul><li>Maisons de repos, aide aux personnes âgées, allocations pour l’aide aux personnes âgées</li></ul></div>
-      <div class="lv" data-r style="--rot:1.5deg"><h3>Union européenne</h3><ul><li>Les pensions restent une compétence nationale</li><li>Recommandations dans le cadre du Semestre européen, projections communes du vieillissement</li></ul></div>
-    </div>
-    <p class="srcl ink">Répartition des compétences : <a href="https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_05_00.pdf" target="_blank" rel="noopener">Chambre des représentants, fiche 05.00 « La répartition des compétences » (2024)</a> (pensions et sécurité sociale fédérales, y compris le régime des pensions des enseignants). Deuxième pilier sectoriel organisé par convention collective en commission paritaire : <a href="https://www.fsma.be/sites/default/files/media/files/2024-02/2003-04-28_Loi_Wet.pdf" target="_blank" rel="noopener">loi du 28 avril 2003 relative aux pensions complémentaires</a> ; allocation pour l’aide aux personnes âgées transférée aux entités fédérées le 1er juillet 2014 : <a href="https://kruispuntbank.fgov.be/sites/default/files/assets/protection_des_donnees/deliberations/16_099_f024.pdf" target="_blank" rel="noopener">Banque Carrefour de la sécurité sociale, délibération 16/099</a>. Tableau simplifié.</p>
-  </div>
-</section>
-
-<!-- 10. Limites -->
+<section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">48 %</span><span aria-hidden="true">48 %</span></p><p class="da-fig-cap">taux de remplacement, contre 60 % dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat ilc_pnp3, 2025</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1245,8 +1282,6 @@ html{overflow-x:clip}
     </ol>
   </div>
 </section>
-
-<!-- Liens : pour comprendre, il faut aussi examiner -->
 <section class="sec papier see" aria-labelledby="tSee">
   <div class="wrap">
     <span class="kick" data-r>Prolongements</span>
@@ -1256,8 +1291,42 @@ html{overflow-x:clip}
     
   </div>
 </section>
-
-<!-- V2 · Vérifier sa compréhension -->
+<section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-pensions.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
+<section class="sec papier" id="recherche" aria-labelledby="tR">
+  <div class="wrap">
+    <span class="kick" data-r>Recherche · ce que savent les chercheurs</span>
+    <h2 class="giant" id="tR" data-r>Quatre questions, <span>des niveaux de preuve inégaux.</span></h2>
+    <p class="lede" data-r>Chaque conclusion porte un badge (grille du GIEC) et chaque étude est désignée par sa méthode : pour les évaluations d’impact, du plus fragile au plus solide, corrélation simple, comparaison avant-après, groupes comparables, expérience naturelle, tirage au sort ; pour les autres, son type (méta-analyse, revue, statistique officielle, étude descriptive…). <a href="index.html#methode">Voir la méthode</a>.</p>
+    <div class="legend-badges" data-r><span class="bdg b-et">Établi</span><span class="bdg b-ma">Convergent</span><span class="bdg b-de">Débattu</span><span class="bdg b-pe">Peu étudié</span></div>
+    <div id="rq" class="rq-light"></div>
+  <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
+</section>
+<section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
+  <div class="wrap">
+    <span class="kick" data-r>Du chiffre à la décision</span>
+    <h2 class="giant" id="tDc" data-r>Quatre leviers, <span>et aucun sans contrepartie.</span></h2>
+    <p class="lede" data-r>Dans un système par répartition, il n’existe que quelques leviers pour équilibrer les comptes. Pour chacun : le mécanisme, ce que l’on sait (et de quelle nature : effet mesuré, constat, simulation…), ce qui reste incertain, et les coûts et risques. Le site ne recommande aucune combinaison.</p>
+    <div class="opts4"><article class="opt" data-r><h3>Travailler plus longtemps</h3><dl><dt>Le mécanisme</dt><dd>Reculer l’âge ou rendre les départs anticipés moins avantageux : plus de cotisants, moins d’années de pension.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> En Autriche, reculer l’âge de retraite anticipée a augmenté l’emploi des aînés, mais aussi fortement leur chômage (Staubli et Zweimüller, 2013). La Belgique passe à 67 ans en 2030 et a voté un bonus-malus en 2026.</dd><dt>Ce qui reste incertain</dt><dd>Les effets de la réforme belge de 2026 ne sont pas encore observables.</dd><dt>Coûts et risques</dt><dd>Un risque pour les personnes aux carrières pénibles ou en moins bonne santé, qui peuvent difficilement travailler plus longtemps.</dd></dl></article><article class="opt" data-r><h3>Augmenter les recettes</h3><dl><dt>Le mécanisme</dt><dd>Plus de cotisations ou plus d’impôts affectés aux pensions.</dd><dt>Ce que l’on sait</dt><dd><span class="ev obs">constat</span> Les recettes publiques belges sont déjà élevées (49,2 % du PIB en 2025, contre 46,3 % dans l’Union).</dd><dt>Ce qui reste incertain</dt><dd>L’effet sur l’emploi dépend de la manière de prélever : cotisations sur le travail ou impôts plus larges.</dd><dt>Coûts et risques</dt><dd>Le pouvoir d’achat des actifs, ou d’autres dépenses publiques.</dd></dl></article><article class="opt" data-r><h3>Ajuster le niveau des pensions</h3><dl><dt>Le mécanisme</dt><dd>Indexer moins vite ou revoir le calcul des pensions.</dd><dt>Ce que l’on sait</dt><dd><span class="ev obs">constat</span> La pension remplace déjà une part plus faible du revenu qu’ailleurs (48 % contre 60 % dans l’Union, Eurostat).</dd><dt>Ce qui reste incertain</dt><dd>L’effet sur la pauvreté des aînés, qui vient de baisser fortement.</dd><dt>Coûts et risques</dt><dd>Le niveau de vie des pensionnés, surtout des femmes, dont les pensions sont déjà plus basses.</dd></dl></article><article class="opt" data-r><h3>Augmenter l’emploi et la productivité</h3><dl><dt>Le mécanisme</dt><dd>Plus de personnes au travail et plus de richesse produite par travailleur : plus de cotisations sans changer les règles.</dd><dt>Ce que l’on sait</dt><dd><span class="ev sim">simulation</span> Selon le Comité d’étude sur le vieillissement, une productivité plus faible ferait passer le coût du vieillissement de 1,5 à 3,3 points de PIB d’ici 2070 (simulation).</dd><dt>Ce qui reste incertain</dt><dd>Il est difficile de garantir une hausse de la productivité par la politique publique.</dd><dt>Coûts et risques</dt><dd>Des investissements (formation, innovation) dont le rendement est lent et incertain.</dd></dl></article></div>
+    <div class="trade" data-r><h3 class="sub">Les arbitrages : on ne peut pas tout maximiser à la fois</h3><table><thead><tr><th scope="col">Si l’on privilégie…</th><th scope="col">… on prend le risque de sacrifier</th></tr></thead><tbody><tr><td>Garantir des pensions élevées</td><td>Un coût plus lourd pour les actifs</td></tr><tr><td>Alléger la charge des actifs</td><td>Le niveau de vie des pensionnés</td></tr><tr><td>Un âge de départ identique pour tous</td><td>La prise en compte des métiers pénibles et des carrières courtes</td></tr><tr><td>L’équité entre générations</td><td>La stabilité des règles pour ceux qui approchent de la pension</td></tr></tbody></table></div>
+    <p class="maj">« Documenté » signifie établi par des études ou des statistiques officielles. Les effets cités viennent de la partie Recherche et des fiches, avec leurs sources.</p>
+  
+    <div class="sols" data-r><h3 class="sub">Ce que proposent des chercheurs de bords différents</h3><p class="sols-n">Pour chaque piste : qui la défend, ce que la preuve en dit, et sa limite. L’orientation qualifie la proposition, pas la personne : un même chercheur peut défendre des idées classées différemment selon les sujets. Références ouvertes à la source le 14 octobre 2026.</p><div class="sols-t"><table><thead><tr><th scope="col">Orientation</th><th scope="col">Proposition</th><th scope="col">Chercheurs</th><th scope="col">Ce que dit la preuve</th><th scope="col">Limite</th></tr></thead><tbody><tr><th scope="row">Réformiste (belge)</th><td>Pension à points, liée à la carrière et à l’espérance de vie</td><td><a href="https://sites.uclouvain.be/chairepensions/181214.pdf" target="_blank" rel="noopener">Commission de réforme des pensions 2020-2040, 2014</a> (présentée par F. Vandenbroucke)</td><td>Proposition détaillée : points × valeur du point × correction actuarielle ; principes communs aux trois régimes.</td><td>Jamais adoptée ; arbitrage entre stabilité financière et niveau des pensions.</td></tr><tr><th scope="row">Libérale</th><td>Reculer l’âge et rendre le bonus-malus neutre</td><td><a href="https://ideas.repec.org/a/eee/pubeco/v108y2013icp17-32.html" target="_blank" rel="noopener">Staubli et Zweimüller, 2013</a> ; <a href="https://www.oecd.org/en/publications/pensions-at-a-glance-2025-country-notes_8a53ef12-en/belgium_94938d4e-en.html" target="_blank" rel="noopener">OCDE, 2025</a></td><td>Autriche : reculer l’âge de départ anticipé augmente l’emploi des aînés. L’OCDE juge un bonus-malus de 5 % proche de la neutralité.</td><td>Une partie bascule vers le chômage (Autriche) ou l’invalidité (Italie, Pays-Bas).</td></tr><tr><th scope="row">Comportementale</th><td>Inscrire par défaut à une épargne complémentaire</td><td><a href="https://www.nber.org/papers/w7682" target="_blank" rel="noopener">Madrian et Shea, 2001</a></td><td>La participation est nettement plus élevée avec une inscription automatique.</td><td>Étude américaine ; le 2e pilier belge est déjà largement collectif.</td></tr><tr><th scope="row">Sociale</th><td>Garder la répartition et diversifier son financement</td><td><a href="https://ideas.repec.org/a/wly/intssr/v55y2002i2p3-36.html" target="_blank" rel="noopener">Barr, 2002</a></td><td>Capitalisation et répartition dépendent toutes deux de la production future ; aucune n’échappe au vieillissement.</td><td>Ne dit pas quel financement choisir.</td></tr></tbody></table></div></div>
+  </div>
+</section>
+<section class="band grain idlink idnext" aria-labelledby="tId"><div class="wrap"><h2 id="tId">Et les idées ?</h2><p>Ce que les chiffres ne tranchent pas, les auteurs l’interprètent : les analyses de Paul Samuelson, Henry Aaron, Martin Feldstein, Nicholas Barr, Louis Chauvel, Peter Diamond, Laurence Kotlikoff, Anne-Marie Guillemard et Paul Pierson, et les grandes lectures du débat, avec leurs critiques.</p><p><a class="idgo" href="idees-pensions.html">Lire « Idées et interprétations » sur ce thème →</a></p></div></section>
+<section class="band grain qui" style="background:var(--pink)" aria-labelledby="tQ">
+  <div class="wrap">
+    <h2 id="tQ" data-r>Qui décide <span>des pensions ?</span></h2>
+    <p class="lede ink" data-r>Les pensions légales relèvent de l’État fédéral, mais d’autres acteurs comptent pour les deuxième et troisième piliers et pour la vie des aînés.</p>
+    <div class="levels">
+      <div class="lv" data-r style="--rot:-1deg"><h3>État fédéral</h3><ul><li>Pensions légales des salariés, des indépendants et des fonctionnaires</li><li>Âge légal, conditions de carrière, bonus et malus</li><li>Avantage fiscal de l’épargne-pension</li></ul></div>
+      <div class="lv" data-r style="--rot:1deg"><h3>Partenaires sociaux</h3><ul><li>Pensions complémentaires d’entreprise et de secteur (2<sup>e</sup> pilier)</li><li>Gestion paritaire de la sécurité sociale</li></ul></div>
+      <div class="lv" data-r style="--rot:-.5deg"><h3>Communautés et Régions</h3><ul><li>Maisons de repos, aide aux personnes âgées, allocations pour l’aide aux personnes âgées</li></ul></div>
+      <div class="lv" data-r style="--rot:1.5deg"><h3>Union européenne</h3><ul><li>Les pensions restent une compétence nationale</li><li>Recommandations dans le cadre du Semestre européen, projections communes du vieillissement</li></ul></div>
+    </div>
+    <p class="srcl ink">Répartition des compétences : <a href="https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_05_00.pdf" target="_blank" rel="noopener">Chambre des représentants, fiche 05.00 « La répartition des compétences » (2024)</a> (pensions et sécurité sociale fédérales, y compris le régime des pensions des enseignants). Deuxième pilier sectoriel organisé par convention collective en commission paritaire : <a href="https://www.fsma.be/sites/default/files/media/files/2024-02/2003-04-28_Loi_Wet.pdf" target="_blank" rel="noopener">loi du 28 avril 2003 relative aux pensions complémentaires</a> ; allocation pour l’aide aux personnes âgées transférée aux entités fédérées le 1er juillet 2014 : <a href="https://kruispuntbank.fgov.be/sites/default/files/assets/protection_des_donnees/deliberations/16_099_f024.pdf" target="_blank" rel="noopener">Banque Carrefour de la sécurité sociale, délibération 16/099</a>. Tableau simplifié.</p>
+  </div>
+</section>
 <section class="sec papier check" aria-labelledby="tCk">
   <div class="wrap">
     <span class="kick" data-r>Vérifier sa compréhension · questions de transfert</span>
@@ -1267,8 +1336,6 @@ html{overflow-x:clip}
 <div class="qz" data-ok="b" data-r><p class="qq">2. Le risque de pauvreté des aînés passe de 15 % à 9 % en deux ans. Peut-on en conclure que les pensionnés vivent mieux ?</p><div class="qopts" role="group" aria-label="Réponses possibles"><button type="button" data-k="a" aria-pressed="false">Oui, c’est certain.</button><button type="button" data-k="b" aria-pressed="false">Probablement en partie, mais il faut vérifier : le seuil dépend aussi des revenus du reste de la population, et le logement n’est pas compté.</button><button type="button" data-k="c" aria-pressed="false">Non, cet indicateur ne dit rien des pensionnés.</button></div><p class="qfb" data-k="a" hidden><b>Pas tout à fait.</b> Pas forcément : l’indicateur est relatif et peut bouger sans que la situation des aînés change.</p><p class="qfb" data-k="b" hidden><b>Exact.</b> C’est la lecture prudente : il faut croiser avec la privation matérielle ou les montants des pensions.</p><p class="qfb" data-k="c" hidden><b>Pas tout à fait.</b> Il dit quelque chose d’important, mais pas tout.</p><p class="qmech" hidden><b>Le mécanisme à retenir :</b> un indicateur relatif (« moins de 60 % du revenu médian ») mesure une position par rapport aux autres, pas un niveau de vie absolu. Il faut le lire avec d’autres indicateurs.</p><p class="qlive" aria-live="polite"></p></div>
   </div>
 </section>
-
-<!-- 11. Citer -->
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1284,8 +1351,6 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
-
-<!-- 12. Sources -->
 <section class="sec brun" id="sources" aria-labelledby="tB">
   <div class="wrap">
     <span class="kick">Sources · consultées les 10 et 11 octobre 2026</span>
@@ -1513,6 +1578,38 @@ var CJD={t:{},
   (function(){
   })();
 })();
+
+try{
+(function(){
+var D=document,red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* un seul moment orchestré : le crayon */
+requestAnimationFrame(function(){requestAnimationFrame(function(){var o=D.querySelector('.da-open');if(o)o.classList.add('da-drawn')})});
+/* progression */
+var bar=D.getElementById('da-prog');
+if(bar)addEventListener('scroll',function(){var h=D.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+/* rail */
+var links=[].slice.call(D.querySelectorAll('.da-rail a'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(l){l.classList.toggle('da-on',l.dataset.c===e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+D.querySelectorAll('.da-ch').forEach(function(s){io.observe(s)});
+/* 100 personnes */
+var P=D.getElementById('da-people');if(P){for(var i=0;i<100;i++)P.appendChild(D.createElement('i'));
+var dots=P.children;
+function state(s){for(var i=0;i<100;i++){dots[i].className=(s>=1&&i<73)?'da-e':(s>=2&&i<76?'da-g':'')}}
+state(red?2:0);
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){D.querySelectorAll('.da-step').forEach(function(x){x.classList.toggle('da-on',x===e.target)});state(+e.target.dataset.s)}})},{rootMargin:'-45% 0px -45% 0px'});
+D.querySelectorAll('.da-step').forEach(function(s){so.observe(s)});}
+/* piste 1993-2025 */
+var sp=D.querySelector('.da-span');if(sp&&!red){sp.style.setProperty('--k',0);new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){sp.style.setProperty('--k',1);o.disconnect()}})},{threshold:.6}).observe(D.querySelector('.da-track'))}
+/* vrai ou faux */
+D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  q.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  var a=q.querySelector('.da-ans');a.hidden=false;
+  if(q.dataset.ans==='faux')q.querySelector('.da-stmt').classList.add('da-struck');
+  var lead=a.querySelector('b');lead.textContent=(b.dataset.v===q.dataset.ans?'Bien vu : faux.':'Non : c’est faux.');
+})})});
+})();
+
+}catch(err){if(window.console)console.warn('DA',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

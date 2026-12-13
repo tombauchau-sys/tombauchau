@@ -650,6 +650,13 @@ def build_dossier(name):
     body = add_cite(body, DOSSIERS[name][0].split(' · ')[0], 'dossier-' + name + '.html', 'dossier')
     cmp = cmp_script(DOSSIER_IND[name], 'CJC.dossier({ind:' + json.dumps(DOSSIER_IND[name]) + '});')
     body = body.replace('<main id="top">', '<main id="top">\n' + dsub(name, 'donnees'), 1)
+    # Direction artistique v1 (crayon du vérificateur), dossier par dossier
+    sys.path.insert(0, str(SRC / 'dossiers' / 'da'))
+    import apply as DA
+    if True:
+        body = DA.apply(body, name)
+        head = head.replace('</style>', DA.css() + '</style>', 1)
+        js = js + '\n' + DA.js()
     return head + nav + body + '<script>' + read('dossiers/cjd.js') + '\n' + js + '\n' + read('dossiers/common.js') + '</script>\n<script>' + cmp + '</script>\n', title, desc
 
 

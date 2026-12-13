@@ -818,6 +818,133 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .verd .vlong summary{cursor:pointer;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px;width:max-content;max-width:100%;padding:4px 0}
 .verd .vlong summary:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
 .verd .vlong p{font-size:15.5px;margin-top:4px;opacity:.95}
+/* Direction artistique v1 « le crayon du vérificateur » (13/12/2026) : composants préfixés da- */
+:root{--da:1;--paper:#FFF4E2;--ink:#1E1914;--lilac:#9C98F0;--orange:#F09A3E;--pencil:#B02E1B;--pink:#EFA3CB;--soft:#6B6157;
+--serif:'Instrument Serif',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif;--hand:'Caveat',cursive;
+--s-1:14px;--s0:18px;--s1:23px;--s2:32px;--s3:48px;--s4:76px;--gut:clamp(20px,5vw,72px);--railw:0px}
+@media (min-width:901px){:root{--da:1;--railw:120px}}
+/* rail des chapitres */
+.da-rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:9}
+.da-rail ol{list-style:none;margin:0;padding:8px;display:flex;flex-direction:column;gap:6px;background:color-mix(in srgb,var(--paper) 86%,transparent);border-radius:14px;backdrop-filter:blur(6px)}
+.da-rail a{display:flex;align-items:center;gap:10px;justify-content:flex-end;text-decoration:none;font-size:13px;padding:3px 4px}
+.da-rail span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--ink);font:400 15px var(--serif)}
+.da-rail em{font-style:normal;max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .3s}
+.da-rail a:hover em,.da-rail a:focus-visible em,.da-rail a.da-on em{max-width:220px}
+.da-rail a.da-on span{background:var(--ink);color:var(--paper)}
+
+/* ouverture */
+.da-open{min-height:calc(100vh - 61px);background:var(--lilac);padding:clamp(48px,9vh,110px) var(--gut) 56px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.da-dossier{font-size:var(--s-1);margin:0 0 18px}
+.da-open h1{font:400 clamp(56px,9.6vw,148px)/.9 var(--serif);letter-spacing:-.025em;margin:0;max-width:13ch}
+.da-claim{font:400 clamp(24px,2.7vw,38px)/1.3 var(--serif);max-width:34ch;margin:clamp(28px,5vh,52px) 0 0}
+.da-mk,.da-ul{position:relative;white-space:nowrap}
+.da-circle,.da-under{position:absolute;pointer-events:none;overflow:visible}
+.da-circle{left:-14%;top:-30%;width:128%;height:160%}.da-under{left:0;bottom:-.3em;width:100%;height:.45em}
+.da-circle path,.da-under path{fill:none;stroke:var(--pencil);stroke-width:3.2;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1}
+.da-drawn .da-circle path{transition:stroke-dashoffset 1.1s cubic-bezier(.6,.1,.3,1) .5s;stroke-dashoffset:0}
+.da-drawn .da-under path{transition:stroke-dashoffset .7s cubic-bezier(.6,.1,.3,1) 1.5s;stroke-dashoffset:0}
+.da-note{font:600 26px/1.1 var(--hand);color:var(--pencil);margin:0}
+.da-n-open{position:absolute;right:calc(var(--gut) + var(--railw));top:clamp(40px,8vh,90px);transform:rotate(-4deg);opacity:0;transition:opacity .4s 2.1s}.da-drawn .da-n-open{opacity:1}
+.da-toc{list-style:none;padding:0;margin:clamp(36px,6vh,64px) 0 0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px}
+.da-toc a{text-decoration:none;display:flex;gap:8px;align-items:baseline;border-bottom:1.5px solid transparent}.da-toc a:hover{border-color:var(--ink)}
+.da-toc span{font:400 22px var(--serif)}
+
+/* plateaux */
+.da-plateau{min-height:88vh;padding:clamp(56px,10vh,120px) calc(var(--gut) + var(--railw)) clamp(56px,10vh,120px) var(--gut);display:flex;flex-direction:column;justify-content:center;position:relative}
+.da-orange{background:var(--orange)}.da-lilac{background:var(--lilac)}.da-paper{background:var(--paper)}.da-ink{background:var(--ink);color:var(--paper)}
+.da-chn{font:400 var(--s1)/1 var(--serif);margin:0 0 4px}
+.da-ch h2.da-h{font:400 var(--s3)/1 var(--serif);margin:0 0 clamp(20px,4vh,40px)}
+.da-fig{font:400 clamp(150px,27vw,400px)/.78 var(--serif);letter-spacing:-.055em;margin:0}
+.da-fig small{font-size:.42em;letter-spacing:0}
+.da-ink .da-fig{color:var(--lilac)}
+.da-fig-cap{font:400 clamp(24px,2.6vw,36px)/1.2 var(--serif);max-width:26ch;margin:22px 0 0}
+.da-n-fig{position:absolute;right:calc(var(--gut) + var(--railw));bottom:clamp(40px,8vh,90px);transform:rotate(-3deg)}
+.da-ink .da-note{color:var(--pink)}.da-open .da-note,.da-orange .da-note,.da-lilac .da-note{color:#6E1C10}
+.da-say{font:400 clamp(26px,2.8vw,40px)/1.22 var(--serif);max-width:28ch;margin:34px 0 18px}
+.da-src{font-size:var(--s-1);line-height:1.5;color:var(--soft);max-width:68ch;margin:8px 0 0}
+.da-ink .da-src{color:#CFC5B8}.da-orange .da-src,.da-lilac .da-src{color:var(--ink)}
+
+/* scrollytelling */
+.da-scrolly{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,1fr);gap:clamp(24px,6vw,96px);padding:0 calc(var(--gut) + var(--railw)) 0 var(--gut);background:var(--paper)}
+.da-sticky{position:sticky;top:90px;height:calc(100vh - 120px);margin:0;display:flex;flex-direction:column;justify-content:center}
+.da-people{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(5px,.8vw,10px);max-width:460px}
+.da-people i{aspect-ratio:3/4;border-radius:50% 50% 30% 30%/38% 38% 22% 22%;border:1.5px solid var(--ink);background:transparent;transition:background .5s,border-color .5s}
+.da-people i.da-e{background:var(--ink)}.da-people i.da-g{border-color:var(--pencil);border-width:2.5px;border-style:dashed}
+.s1 .da-people i.da-e,.s2 .da-people i.da-e,.s3 .da-people i.da-e{background:var(--ink)}
+.da-key{font-size:var(--s-1);margin-top:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.da-k{display:inline-block;width:12px;height:16px;border-radius:50% 50% 30% 30%;border:1.5px solid var(--ink)}.da-k1{background:var(--ink)}.da-k2{border:2px dashed var(--pencil);margin-left:12px}
+.da-steps{padding:30vh 0 20vh}
+.da-step{min-height:62vh;display:flex;flex-direction:column;justify-content:center;color:var(--soft);border-left:3px solid transparent;padding-left:22px;transition:color .4s,border-color .4s}
+.da-step.da-on{color:var(--ink);border-color:var(--pencil)}
+.da-step .da-src{color:inherit}
+.da-step .da-big{font:400 clamp(26px,2.6vw,38px)/1.22 var(--serif);margin:0;max-width:22ch}
+
+/* lecture */
+.da-read{background:var(--paper);padding:56px var(--gut) 96px;max-width:calc(62ch + 2*var(--gut))}
+.da-limit{border-left:4px solid var(--pencil);padding:4px 0 4px 22px;margin:36px 0 0;max-width:58ch}
+.da-limit .da-lt{font:400 var(--s1)/1.2 var(--serif);margin:0 0 6px}.da-limit p{margin:0}
+
+/* 02 piste */
+.da-track{position:relative;height:150px;max-width:900px;margin:24px 0 0}
+.da-rule{position:absolute;left:0;right:0;top:92px;height:2px;background:var(--ink)}
+.da-rule span{white-space:nowrap;position:absolute;left:calc(var(--x)*1%);top:10px;transform:translateX(-50%);font-size:var(--s-1);color:var(--soft)}
+.da-rule span::before{content:'';position:absolute;left:50%;top:-16px;width:1.5px;height:12px;background:var(--ink)}
+.da-span{position:absolute;top:86px;height:14px;left:calc(var(--a)*1%);width:calc((var(--b) - var(--a))*1%);background:var(--orange);border-radius:7px;transform-origin:left;transform:scaleX(var(--k,1));transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.da-pin{position:absolute;left:calc(var(--x)*1%);top:0;transform:translateX(-50%);margin:0;text-align:center;font-size:var(--s-1)}
+.da-pin b{display:block;font:400 44px/1 var(--serif)}.da-p25 b{color:var(--pencil)}
+
+/* 03 barres */
+.da-bars{display:flex;align-items:flex-end;gap:18px;height:220px;margin-top:44px;max-width:360px}
+.da-bar{flex:1;height:calc(var(--h)*1%);background:color-mix(in srgb,var(--paper) 22%,transparent);border-radius:10px 10px 2px 2px;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;font-size:var(--s-1)}
+.da-bar.da-now{background:var(--lilac);color:var(--ink)}.da-bar b{font:400 22px var(--serif)}
+.da-facts{margin:0 0 20px;display:grid;gap:22px}
+.da-facts div{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:baseline;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);padding-bottom:16px}
+.da-facts dt{font:400 56px/1 var(--serif)}.da-facts dd{margin:0}.da-facts small{color:var(--soft)}
+
+/* 04 vrai ou faux */
+.da-quiz{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:18px;max-width:820px}
+.da-vf{background:var(--paper);border-radius:20px;padding:24px 28px}
+.da-stmt{font:400 clamp(26px,2.6vw,36px)/1.2 var(--serif);margin:0 0 16px;position:relative;display:inline-block}
+.da-stmt.da-struck::after{content:'';position:absolute;left:-2%;right:-2%;top:54%;height:3px;background:var(--pencil);border-radius:2px;transform-origin:left;animation:strike .5s cubic-bezier(.6,.1,.3,1) forwards}
+@keyframes strike{from{transform:scaleX(0) rotate(-1.5deg)}to{transform:scaleX(1) rotate(-1.5deg)}}
+.da-btns{display:flex;gap:10px}
+.da-btns button{font:600 16px var(--sans);padding:9px 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.da-btns button:hover{background:var(--ink);color:var(--paper)}
+.da-btns button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.da-ans{margin-top:14px}.da-ans p{margin:0}.da-ans b{color:var(--pencil)}.da-ans .da-src{margin-top:6px}
+
+/* 05 */
+.da-doors{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,40px);max-width:980px;margin-top:20px}
+.da-doors a{display:block;text-decoration:none;border-top:2px solid var(--ink);padding:18px 0 0}
+.da-doors b{display:block;font:400 var(--s2)/1.1 var(--serif);margin-bottom:6px}
+.da-doors a:hover b{text-decoration:underline;text-decoration-color:var(--pencil);text-underline-offset:6px}
+.da-maq{font-size:var(--s-1);color:var(--soft);padding:24px var(--gut) 60px;margin:0}
+
+@media (max-width:900px){
+  .da-rail{display:none}
+  .da-scrolly{grid-template-columns:1fr}
+  .da-sticky{top:60px;height:auto;padding:18px 0;background:var(--paper);z-index:2}
+  .da-people{max-width:200px;gap:5px}.da-key{margin-top:10px}
+  .da-steps{padding:0 0 12vh}.da-step{min-height:72vh;justify-content:flex-end;padding-bottom:6vh}
+  .da-doors{grid-template-columns:1fr}
+  .da-n-open{position:static;margin-top:18px}.da-n-fig{position:static;margin-top:18px}
+  .da-top nav a:nth-child(1),.da-top nav a:nth-child(5){display:none}
+  .da-facts div{grid-template-columns:84px 1fr}.da-facts dt{font-size:40px}
+  .da-pin b{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}*{transition:none!important;animation:none!important}
+  .da-circle path,.da-under path{stroke-dashoffset:0}.da-n-open{opacity:1}
+}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.da-open,.da-plateau,.da-scrolly,.da-rail{color:var(--da-ink,#1E1914)}.da-plateau.da-ink{color:#FFF4E2}.da-rail a{color:#1E1914}
+.kick{text-transform:none!important;letter-spacing:0!important;font-size:14px!important}
+.da-ch{scroll-margin-top:60px}
+.da-open{min-height:calc(100vh - 110px)}
+.da-open .da-vb,.da-open .da-vb b,.da-open .da-vb a,.da-open .da-vb .vb-next{color:#1E1914!important}.da-open .da-vb{margin:28px 0 0;font-size:15px;line-height:1.6;max-width:70ch}.da-open .da-vb .vb-ok{color:#6E1C10!important}
+.da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
+.da-open .da-claim .da-mk{white-space:nowrap}
+.da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -980,6 +1107,8 @@ html{overflow-x:clip}
 
 
 <!-- 0. Seuil -->
+<nav class="da-rail" aria-label="Chapitres du dossier"><ol><li><a href="#ch1" data-c="ch1"><span>01</span><em>Le constat</em></a></li><li><a href="#ch2" data-c="ch2"><span>02</span><em>Dans le détail</em></a></li><li><a href="#ch3" data-c="ch3"><span>03</span><em>Dans le temps et en Europe</em></a></li><li><a href="#ch4" data-c="ch4"><span>04</span><em>Bien lire les chiffres</em></a></li><li><a href="#ch5" data-c="ch5"><span>05</span><em>Les débats</em></a></li></ol></nav>
+<section class="da-open" id="dossier" aria-labelledby="t1"><p class="da-dossier">Dossier Le logement</p><h1 id="t1">Se loger devient-il inabordable en Belgique ?</h1><p class="da-claim"><span class="da-mk">×2<svg class="da-circle" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M30 18 C 80 2, 170 4, 205 30 C 226 52, 190 82, 110 84 C 40 86, 6 66, 12 42 C 16 26, 46 12, 96 9"/></svg></span> les prix des logements ont doublé entre 2005 et 2025 (indice 72,9 puis 144,9).</p><p class="da-note da-n-open" aria-hidden="true">vérifié le 11 octobre 2026</p><ol class="da-toc" id="tS" tabindex="-1" aria-label="Chapitres du dossier"><li><a href="#ch1"><span>01</span>Le constat</a></li><li><a href="#ch2"><span>02</span>Dans le détail</a></li><li><a href="#ch3"><span>03</span>Dans le temps et en Europe</a></li><li><a href="#ch4"><span>04</span>Bien lire les chiffres</a></li><li><a href="#ch5"><span>05</span>Les débats</a></li></ol><div id="approfondir" aria-hidden="true"></div><p class="maj verif-badge da-vb"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le 11 octobre 2026</b> · dernière correction le 28 octobre 2026 · 45 affirmations contrôlées à la source · 58 sources liées · <a href="registre-verification.html">voir le registre</a> · <a href="nouveautes.html">corrections</a><br><span class="vb-next">Prochaine mise à jour : enquête SILC 2026 (printemps 2027)</span></p></section>
 <section class="seuil brun grain" aria-labelledby="q0">
   <div class="wrap">
     <span class="kick">Dossier 10 · Logement · avant de lire</span>
@@ -995,24 +1124,6 @@ html{overflow-x:clip}
     <div class="why" id="why" hidden><h3>Le mécanisme</h3><p>L’enquête européenne auprès des ménages (SILC) demande à chacun s’il est propriétaire, avec ou sans emprunt, ou locataire. En 2025, 70,9 % des habitants vivent dans un logement dont leur ménage est propriétaire : 43,1 % remboursent encore un emprunt, 27,8 % ont fini de payer.</p><h3>Pourquoi le chiffre surprend</h3><p>La « brique dans le ventre » est réelle, mais la Belgique est proche de la moyenne de l’Union (68,5 %). Et la moyenne cache un fossé : sous le seuil de pauvreté, 59,5 % des personnes sont locataires.</p><h3>Pour réutiliser cette idée</h3><p>Devant un chiffre sur le logement, demandez : de qui parle-t-on, propriétaires ou locataires, et de quel revenu ? Les mêmes prix ne pèsent pas du tout de la même façon selon le statut.</p></div>
   </div>
 </section>
-
-<!-- 1. Héros -->
-<section class="hero brun grain" id="dossier" aria-labelledby="t1">
-  <div class="wrap">
-    <span class="kick" data-r>Les faits · thème 10</span>
-    <div class="titlebox"><h2 class="title split" id="t1" aria-label="Le logement"><span class="t1">Le </span><span class="t2">logement</span></h2></div>
-    <p class="lede hq" data-r>Se loger devient-il inabordable en Belgique ? Vingt ans de prix, quatre fiches, l’état de la recherche et neuf lectures pour en débattre.</p>
-    <div class="facts" data-r>
-      <div><b>×2</b><span>les prix des logements ont doublé entre 2005 et 2025 (indice 72,9 puis 144,9)</span><span class="src">Eurostat prc_hpi_a</span></div>
-      <div><b>25,4 %</b><span>des locataires du marché privé consacrent plus de 40 % de leur revenu au logement, contre 0,9 % des propriétaires qui remboursent un emprunt</span><span class="src">Eurostat ilc_lvho07c, 2025</span></div>
-      <div><b>55 572</b><span>ménages sur la liste d’attente d’un logement social à Bruxelles, au 1<sup>er</sup> janvier 2025</span><span class="src">IBSA, d’après la SLRB</span></div>
-      <div><b>9 777</b><span>personnes sans chez-soi comptées à Bruxelles la nuit du 6 novembre 2024, +24,5 % en deux ans à méthode égale</span><span class="src">Bruss’help, 2025</span></div>
-    </div>
-    <p class="maj verif-badge"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le 11 octobre 2026</b> · dernière correction le 28 octobre 2026 · 45 affirmations contrôlées à la source · 58 sources liées · <a href="registre-verification.html">voir le registre</a> · <a href="nouveautes.html">corrections</a><br><span class="vb-next">Prochaine mise à jour : enquête SILC 2026 (printemps 2027)</span></p>
-  </div>
-</section>
-
-<!-- V2 · Niveau 1 : comprendre en deux minutes -->
 <section class="twomin" aria-labelledby="t2min">
   <div class="wrap tm">
     <div>
@@ -1036,63 +1147,7 @@ html{overflow-x:clip}
   </div>
 </section>
 <section class="band grain idlink" aria-label="Deux rubriques"><div class="wrap"><p><b>Ici, les faits</b> : données des administrations, statistiques européennes, études. <b>Les idées</b> (les analyses de Pierre Bourdieu, Thomas Piketty, Edward Glaeser et Joseph Gyourko, Manuel Aalbers et David Madden et Peter Marcuse, et les lectures des courants de pensée) sont dans la rubrique <a href="idees-logement.html">Idées et interprétations →</a></p></div></section>
-<div id="approfondir" aria-hidden="true"></div>
-
-<!-- 1b. Les définitions -->
-<section class="sec papier" id="definitions" aria-labelledby="tC">
-  <div class="wrap">
-    <span class="kick" data-r>Avant les chiffres · les définitions</span>
-    <h2 class="giant" id="tC" data-r>Trois façons <span>de mesurer l’accès au logement.</span></h2>
-    <p class="lede" data-r>Les prix viennent des actes de vente enregistrés, rassemblés par Statbel et Eurostat ; le poids du logement dans les budgets, de l’enquête SILC auprès des ménages. Ils ne mesurent pas la même chose.</p>
-    <div class="count3">
-      <article data-r><span class="tag e">Prix</span><h3>L’indice des prix</h3><p class="who">Statbel, Eurostat</p><p>Évolution du <b>prix des logements vendus</b>, neufs et anciens, à qualité comparable. Il dit combien coûte un achat, pas ce que paient les ménages déjà logés.</p><p class="use">Sert à : suivre le marché de l’achat.</p></article>
-      <article data-r><span class="tag p">Effort</span><h3>La surcharge des coûts</h3><p class="who">Eurostat (enquête SILC)</p><p>Part des personnes dont les coûts du logement (loyer ou intérêts d’emprunt, charges, énergie) dépassent <b>40 % du revenu disponible</b>. Le remboursement du capital n’est pas compté.</p><p class="use">Sert à : repérer ceux pour qui le logement pèse trop lourd.</p></article>
-      <article data-r><span class="tag u">Qualité</span><h3>Le surpeuplement</h3><p class="who">Eurostat (enquête SILC)</p><p>Part des personnes vivant dans un logement qui <b>n’a pas assez de pièces</b> pour la taille du ménage. En 2025 : 6,6 % en Belgique, 16,8 % dans l’Union.</p><p class="use">Sert à : mesurer les conditions de logement, pas seulement leur coût.</p></article>
-    </div>
-    <p class="hand-note note" data-r>→ un même logement peut être bon marché pour son propriétaire et ruineux pour un locataire</p>
-  </div>
-</section>
-
-<!-- 2. Sommaire -->
-<section class="band grain sommaire" style="background:var(--lilac)" aria-labelledby="tS">
-  <div class="wrap">
-    <h2 id="tS" data-r>Quatre fiches</h2>
-    <p class="hint note" data-r>commencez où vous voulez ↓</p>
-    <ol class="cards">
-      <li data-r style="--rot:-2deg;--bg:var(--cream)"><a href="#f-acheter"><span class="n">01</span><h3>Acheter</h3><p>Les prix ont-ils décroché des revenus ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:1.5deg;--bg:#fff"><a href="#f-louer"><span class="n">02</span><h3>Louer</h3><p>Qui paie trop pour se loger ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:-1deg;--bg:var(--mint)"><a href="#f-jeunes"><span class="n">03</span><h3>Les jeunes</h3><p>Partent-ils plus tard de chez leurs parents ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:2deg;--bg:var(--peach)"><a href="#f-statut"><span class="n">04</span><h3>Propriétaires et locataires</h3><p>Statut d’occupation, logement à loyer réduit, surpeuplement.</p><span class="go">Lire ↓</span></a></li>
-    </ol>
-  </div>
-</section>
-
-<!-- 3. Histoire -->
-<section class="sec brun grain" id="histoire" aria-labelledby="tH">
-  <div class="wrap">
-    <span class="kick" data-r>Histoire · de l’habitation ouvrière au marché</span>
-    <h2 class="giant" id="tH" data-r>Un pays de propriétaires, <span>bâti par la loi.</span></h2>
-    <p class="lede" data-r>Depuis la fin du XIX<sup>e</sup> siècle, l’État belge soutient la construction et l’achat de logements. Les prix ont doublé en vingt ans, avec une pause après la crise de 2008, à un rythme proche de la moyenne européenne. Depuis 2015, ils montent moins vite que dans l’Union.</p>
-    <div class="chart" id="histChart" data-periods="2008-2009|crise financière;2020-2021|pandémie" data-yt="Indice des prix, 2015 = 100" data-xt="Année"></div>
-    <p class="srcl">Indice des prix des logements (moyenne annuelle, 2015 = 100), 1970-2025. Trait orange : Belgique, prix courants (inflation non déduite). Trait clair : Belgique, prix réels, c’est-à-dire inflation déduite (calcul de l’OCDE avec l’indice des prix à la consommation). Pointillés : Union à 27, prix courants, depuis 2005. En prix réels, les logements belges coûtaient en 1985 à peu près le même prix qu’en 1970, après la chute du début des années 1980 ; ils ont presque triplé depuis. Les prix réels disent de combien les logements ont renchéri par rapport aux autres biens ; ils ne disent pas, seuls, si un ménage peut acheter : cela dépend aussi des revenus, des taux d’intérêt, de l’apport exigé et des loyers. Sources : 1970-2004 et prix réels : <a href="https://www.oecd.org/en/data/indicators/housing-prices.html" target="_blank" rel="noopener">OCDE, indicateurs analytiques des prix des logements</a>, consultés le 14 octobre 2026 (de 2005 à 2025, l’indice nominal de l’OCDE et celui d’Eurostat sont identiques, à l’arrondi près) ; 2005-2025 : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table?lang=fr" target="_blank" rel="noopener">prc_hpi_a</a>, consulté le 11 octobre 2026.</p>
-    <ol class="epochs">
-      <li data-r><span class="yr">1889</span><h3>Les habitations ouvrières</h3><p>La loi du 9 août 1889 encourage la construction de logements ouvriers, financés par des prêts de la Caisse générale d’épargne et de retraite (CGER).</p></li>
-      <li data-r><span class="yr">1919</span><h3>Le logement social</h3><p>Après la guerre, l’État crée la Société nationale des habitations et logements à bon marché, qui prête aux sociétés locales de logement.</p></li>
-      <li data-r><span class="yr">1949</span><h3>La loi Brunfaut</h3><p>Elle renforce le soutien public à la construction de logements sociaux pendant la reconstruction.</p></li>
-      <li data-r><span class="yr">1980-1989</span><h3>La régionalisation</h3><p>La loi spéciale du 8 août 1980 confie le logement aux Régions ; la Région bruxelloise suit en 1989. Il n’y a plus, depuis, de politique nationale du logement.</p></li>
-      <li data-r><span class="yr">2017-2025</span><h3>Moins de bonus, moins de droits</h3><p>Bruxelles (2017) puis la Flandre (crédits signés à partir de 2020) suppriment l’avantage fiscal lié à l’emprunt hypothécaire. En 2025, la Flandre ramène les droits d’enregistrement de 3 % à 2 % pour une habitation unique, et la Wallonie de 12,5 % à 3 %.</p></li>
-    </ol>
-    <p class="srcl">1889 et 1919 : Lambrichs, A., « <a href="https://revistas.uva.es/index.php/ciudades/article/view/1697/1475" target="_blank" rel="noopener">Les cités-jardins en Belgique</a> », <i>Ciudades</i>, 6, 2000-2001, p. 60-61. 1980 : loi spéciale de réformes institutionnelles du 8 août 1980. 1949 et vue d’ensemble : <a href="https://www.housingeurope.eu/wp-content/uploads/2026/06/belgium.pdf" target="_blank" rel="noopener">Housing Europe, fiche Belgique, 2026</a> (organisation professionnelle). 2017 : <a href="https://www.notaire.be/immobilier/nouveautes/ce-qui-change-a-bruxelles-a-partir-du-1er-janvier-2017" target="_blank" rel="noopener">Fednot</a>. 2020 : <a href="https://www.notaire.be/actualites/la-suppression-du-woonbonus-en-flandre-entraine-une-forte-augmentation-du-nombre-de-compromis-signes" target="_blank" rel="noopener">Fednot, 10 octobre 2019</a>. 2025 : <a href="https://www.notaire.be/actualites/reduction-des-droits-denregistrement-en-wallonie-3-approuve-au-parlement" target="_blank" rel="noopener">Fednot, 5 décembre 2024</a> ; <a href="https://www.lexgo.be/en/news-and-articles/13950-la-wallonie-reduit-de-12-5-a-3-les-droits-d-enregistrement-pour-l-achat-d-une-habitation-propre-et-unique" target="_blank" rel="noopener">Lexgo</a> ; <a href="https://blog.forumforthefuture.be/fr/article/acquisition-dune-habitation-propre-et-unique-en-2025-la-comparaison-regionale-en-droits-denregistrement/24928" target="_blank" rel="noopener">Forum for the Future</a>.</p>
-    <h3 class="sub" data-r>Trois idées reçues</h3>
-    <div class="myths">
-      <article data-r style="--rot:-1deg"><span class="tag u">Idée reçue</span><h4>« Les Belges sont bien plus souvent propriétaires que leurs voisins. »</h4><p><b>Pas vraiment.</b> 70,9 % des habitants vivent dans un logement dont leur ménage est propriétaire, contre 68,5 % dans l’Union. La Belgique est dans la moyenne.</p></article>
-      <article data-r style="--rot:1deg"><span class="tag u">Idée reçue</span><h4>« Acheter n’a jamais été aussi inabordable. »</h4><p><b>À nuancer.</b> Les prix ont doublé depuis 2005, mais le rapport entre prix et revenus a baissé depuis 2021 et se situait en 2024 un peu sous son niveau de 2015. L’apport personnel exigé et les taux d’intérêt comptent aussi.</p></article>
-      <article data-r style="--rot:-.5deg"><span class="tag u">Idée reçue</span><h4>« Les jeunes Belges restent plus longtemps chez leurs parents qu’ailleurs. »</h4><p><b>Faux en moyenne.</b> Ils quittent le foyer à 26,2 ans en moyenne, comme dans l’Union (26,3). Mais la part des 25-34 ans vivant chez leurs parents a nettement augmenté en 2025.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- 4. Fiche 01 : acheter -->
+<section class="da-ch" id="ch1" aria-labelledby="dt1"><div class="da-plateau da-orange"><p class="da-chn">01</p><h2 class="da-h" id="dt1">Le constat</h2><p class="da-fig"><span class="sr">×2</span><span aria-hidden="true">×2</span></p><p class="da-fig-cap">les prix des logements ont doublé entre 2005 et 2025 (indice 72,9 puis 144,9).</p><p class="da-note da-n-src">✓ Eurostat prc_hpi_a</p></div></section>
 <section class="sec papier" id="f-acheter" aria-labelledby="tE">
   <div class="wrap">
     <span class="kick" data-r>Fiche 01 · fait</span>
@@ -1104,8 +1159,6 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">L’indice des prix des logements</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>De combien le prix d’un logement comparable a augmenté.</li><li>Comparer la Belgique aux autres pays avec une méthode commune.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Si l’achat est abordable : il faut le rapporter aux revenus et aux taux d’intérêt.</li><li>Les écarts entre une commune bruxelloise et un village ardennais.</li><li>Ce que paient les locataires.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les prix par commune (Statbel).</li><li>Le nombre d’années de revenu nécessaires pour acheter.</li></ul></div></div>
   </div>
 </section>
-
-<!-- 5. Fiche 02 : louer -->
 <section class="sec brun grain" id="f-louer" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1117,8 +1170,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">Le taux de surcharge des coûts du logement</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Pour quelle part de la population le logement pèse très lourd dans le budget.</li><li>Quels groupes sont les plus touchés : locataires, ménages pauvres, familles monoparentales.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>La situation des personnes sans logement, absentes de l’enquête.</li><li>Ceux qui paient peu parce qu’ils vivent dans un logement trop petit ou insalubre.</li><li>Le seuil de 40 % est une convention : à 35 % ou 45 %, les chiffres changeraient.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Le revenu disponible après coût du logement.</li><li>Les loyers moyens par commune.</li></ul></div></div>
   </div>
 </section>
-
-<!-- 6. Fiche 03 : les jeunes -->
+<section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">25,4 %</span><span aria-hidden="true">25,4 %</span></p><p class="da-fig-cap">des locataires du marché privé consacrent plus de 40 % de leur revenu au logement, contre 0,9 % des propriétaires qui remboursent un emprunt.</p><p class="da-note da-n-src">✓ Eurostat ilc_lvho07c, 2025</p></div></section>
 <section class="band grain" id="f-jeunes" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
     <span class="kick dark" data-r>Fiche 03 · fait</span>
@@ -1135,8 +1187,6 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">La part des jeunes vivant chez leurs parents</p><div class="cw-yes"><h4>Ce qu’elle permet de dire</h4><ul><li>Combien de jeunes adultes n’ont pas (encore) leur propre logement.</li><li>Comparer les pays et suivre l’évolution.</li></ul></div><div class="cw-no"><h4>Ce qu’elle ne permet pas de dire</h4><ul><li>Pourquoi : coût du logement, études plus longues, choix personnel ou culture familiale.</li><li>Les étudiants en kot, parfois comptés comme vivant chez leurs parents.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>L’âge du premier achat.</li><li>Les loyers payés par les moins de 30 ans.</li></ul></div></div>
   </div>
 </section>
-
-<!-- 6b. Fiche 04 : propriétaires, locataires, logement social -->
 <section class="sec papier" id="f-statut" aria-labelledby="tSo">
   <div class="wrap">
     <span class="kick" data-r>Fiche 04 · fait</span>
@@ -1161,9 +1211,30 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« Les Belges sont propriétaires, donc le logement n’est pas un problème. » La moyenne masque les locataires du marché privé, dont un sur quatre consacre plus de 40 % de son revenu au logement (fiche 02), et les listes d’attente pour un logement social. Le faible poids du logement à loyer réduit en Belgique est un trait structurel, pas un indicateur de bien-être.</p></div>
   </div>
 </section>
-
-
-<!-- Ce dossier en Europe : chiffres et questions par pays, comparateur -->
+<section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">55 572</span><span aria-hidden="true">55 572</span></p><p class="da-fig-cap">ménages sur la liste d’attente d’un logement social à Bruxelles, au 1<sup>er</sup> janvier 2025.</p><p class="da-note da-n-src">✓ IBSA, d’après la SLRB</p></div></section>
+<section class="sec brun grain" id="histoire" aria-labelledby="tH">
+  <div class="wrap">
+    <span class="kick" data-r>Histoire · de l’habitation ouvrière au marché</span>
+    <h2 class="giant" id="tH" data-r>Un pays de propriétaires, <span>bâti par la loi.</span></h2>
+    <p class="lede" data-r>Depuis la fin du XIX<sup>e</sup> siècle, l’État belge soutient la construction et l’achat de logements. Les prix ont doublé en vingt ans, avec une pause après la crise de 2008, à un rythme proche de la moyenne européenne. Depuis 2015, ils montent moins vite que dans l’Union.</p>
+    <div class="chart" id="histChart" data-periods="2008-2009|crise financière;2020-2021|pandémie" data-yt="Indice des prix, 2015 = 100" data-xt="Année"></div>
+    <p class="srcl">Indice des prix des logements (moyenne annuelle, 2015 = 100), 1970-2025. Trait orange : Belgique, prix courants (inflation non déduite). Trait clair : Belgique, prix réels, c’est-à-dire inflation déduite (calcul de l’OCDE avec l’indice des prix à la consommation). Pointillés : Union à 27, prix courants, depuis 2005. En prix réels, les logements belges coûtaient en 1985 à peu près le même prix qu’en 1970, après la chute du début des années 1980 ; ils ont presque triplé depuis. Les prix réels disent de combien les logements ont renchéri par rapport aux autres biens ; ils ne disent pas, seuls, si un ménage peut acheter : cela dépend aussi des revenus, des taux d’intérêt, de l’apport exigé et des loyers. Sources : 1970-2004 et prix réels : <a href="https://www.oecd.org/en/data/indicators/housing-prices.html" target="_blank" rel="noopener">OCDE, indicateurs analytiques des prix des logements</a>, consultés le 14 octobre 2026 (de 2005 à 2025, l’indice nominal de l’OCDE et celui d’Eurostat sont identiques, à l’arrondi près) ; 2005-2025 : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table?lang=fr" target="_blank" rel="noopener">prc_hpi_a</a>, consulté le 11 octobre 2026.</p>
+    <ol class="epochs">
+      <li data-r><span class="yr">1889</span><h3>Les habitations ouvrières</h3><p>La loi du 9 août 1889 encourage la construction de logements ouvriers, financés par des prêts de la Caisse générale d’épargne et de retraite (CGER).</p></li>
+      <li data-r><span class="yr">1919</span><h3>Le logement social</h3><p>Après la guerre, l’État crée la Société nationale des habitations et logements à bon marché, qui prête aux sociétés locales de logement.</p></li>
+      <li data-r><span class="yr">1949</span><h3>La loi Brunfaut</h3><p>Elle renforce le soutien public à la construction de logements sociaux pendant la reconstruction.</p></li>
+      <li data-r><span class="yr">1980-1989</span><h3>La régionalisation</h3><p>La loi spéciale du 8 août 1980 confie le logement aux Régions ; la Région bruxelloise suit en 1989. Il n’y a plus, depuis, de politique nationale du logement.</p></li>
+      <li data-r><span class="yr">2017-2025</span><h3>Moins de bonus, moins de droits</h3><p>Bruxelles (2017) puis la Flandre (crédits signés à partir de 2020) suppriment l’avantage fiscal lié à l’emprunt hypothécaire. En 2025, la Flandre ramène les droits d’enregistrement de 3 % à 2 % pour une habitation unique, et la Wallonie de 12,5 % à 3 %.</p></li>
+    </ol>
+    <p class="srcl">1889 et 1919 : Lambrichs, A., « <a href="https://revistas.uva.es/index.php/ciudades/article/view/1697/1475" target="_blank" rel="noopener">Les cités-jardins en Belgique</a> », <i>Ciudades</i>, 6, 2000-2001, p. 60-61. 1980 : loi spéciale de réformes institutionnelles du 8 août 1980. 1949 et vue d’ensemble : <a href="https://www.housingeurope.eu/wp-content/uploads/2026/06/belgium.pdf" target="_blank" rel="noopener">Housing Europe, fiche Belgique, 2026</a> (organisation professionnelle). 2017 : <a href="https://www.notaire.be/immobilier/nouveautes/ce-qui-change-a-bruxelles-a-partir-du-1er-janvier-2017" target="_blank" rel="noopener">Fednot</a>. 2020 : <a href="https://www.notaire.be/actualites/la-suppression-du-woonbonus-en-flandre-entraine-une-forte-augmentation-du-nombre-de-compromis-signes" target="_blank" rel="noopener">Fednot, 10 octobre 2019</a>. 2025 : <a href="https://www.notaire.be/actualites/reduction-des-droits-denregistrement-en-wallonie-3-approuve-au-parlement" target="_blank" rel="noopener">Fednot, 5 décembre 2024</a> ; <a href="https://www.lexgo.be/en/news-and-articles/13950-la-wallonie-reduit-de-12-5-a-3-les-droits-d-enregistrement-pour-l-achat-d-une-habitation-propre-et-unique" target="_blank" rel="noopener">Lexgo</a> ; <a href="https://blog.forumforthefuture.be/fr/article/acquisition-dune-habitation-propre-et-unique-en-2025-la-comparaison-regionale-en-droits-denregistrement/24928" target="_blank" rel="noopener">Forum for the Future</a>.</p>
+    <h3 class="sub" data-r>Trois idées reçues</h3>
+    <div class="myths">
+      <article data-r style="--rot:-1deg"><span class="tag u">Idée reçue</span><h4>« Les Belges sont bien plus souvent propriétaires que leurs voisins. »</h4><p><b>Pas vraiment.</b> 70,9 % des habitants vivent dans un logement dont leur ménage est propriétaire, contre 68,5 % dans l’Union. La Belgique est dans la moyenne.</p></article>
+      <article data-r style="--rot:1deg"><span class="tag u">Idée reçue</span><h4>« Acheter n’a jamais été aussi inabordable. »</h4><p><b>À nuancer.</b> Les prix ont doublé depuis 2005, mais le rapport entre prix et revenus a baissé depuis 2021 et se situait en 2024 un peu sous son niveau de 2015. L’apport personnel exigé et les taux d’intérêt comptent aussi.</p></article>
+      <article data-r style="--rot:-.5deg"><span class="tag u">Idée reçue</span><h4>« Les jeunes Belges restent plus longtemps chez leurs parents qu’ailleurs. »</h4><p><b>Faux en moyenne.</b> Ils quittent le foyer à 26,2 ans en moyenne, comme dans l’Union (26,3). Mais la part des 25-34 ans vivant chez leurs parents a nettement augmenté en 2025.</p></article>
+    </div>
+  </div>
+</section>
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
     <span class="kick" data-r>Ce dossier en Europe · 27 pays</span>
@@ -1181,54 +1252,20 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
-
-<!-- 7. Recherche -->
-<section class="sec papier" id="recherche" aria-labelledby="tR">
+<section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">9 777</span><span aria-hidden="true">9 777</span></p><p class="da-fig-cap">personnes sans chez-soi comptées à Bruxelles la nuit du 6 novembre 2024, +24,5 % en deux ans à méthode égale.</p><p class="da-note da-n-src">✓ Bruss’help, 2025</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
+<section class="sec papier" id="definitions" aria-labelledby="tC">
   <div class="wrap">
-    <span class="kick" data-r>Recherche · ce que savent les chercheurs</span>
-    <h2 class="giant" id="tR" data-r>Trois questions, <span>trois niveaux de preuve.</span></h2>
-    <p class="lede" data-r>Chaque conclusion porte un badge (adapté de la grille du GIEC) et chaque étude est désignée par sa méthode : pour les évaluations d’impact, du plus fragile au plus solide, corrélation simple, comparaison avant-après, groupes comparables, expérience naturelle, tirage au sort ; pour les autres, son type (méta-analyse, revue, statistique officielle, étude descriptive…). <a href="index.html#methode">Voir la méthode</a>.</p>
-    <div class="legend-badges" data-r><span class="bdg b-et">Établi</span><span class="bdg b-ma">Convergent</span><span class="bdg b-de">Débattu</span><span class="bdg b-pe">Peu étudié</span></div>
-    <div id="rq" class="rq-light"></div>
-  <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
-</section>
-
-<!-- V2 · Du chiffre à la décision -->
-<section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
-  <div class="wrap">
-    <span class="kick" data-r>Du chiffre à la décision</span>
-    <h2 class="giant" id="tDc" data-r>Quatre leviers, <span>et aucun sans contrepartie.</span></h2>
-    <p class="lede" data-r>Protéger les locataires, aider à acheter, construire davantage, sortir les personnes de la rue : ces objectifs entrent souvent en tension. Pour chaque levier : le mécanisme, ce que l’on sait (et de quelle nature : effet mesuré, constat, simulation…), ce qui reste incertain, et les coûts et risques. Le site ne recommande aucune combinaison.</p>
-    <div class="opts4"><article class="opt" data-r><h3>Encadrer les loyers</h3><dl><dt>Le mécanisme</dt><dd>Limiter le niveau ou la hausse des loyers, par une grille de référence ou un plafond.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> À San Francisco, les locataires protégés sont restés davantage dans leur logement, mais les propriétaires concernés ont réduit leur offre locative de 15 % (Diamond, McQuade et Qian, 2019).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> L’effet des grilles indicatives de loyers utilisées en Belgique, plus souples qu’un plafond strict.</dd><dt>Coûts et risques</dt><dd>Une partie de l’offre locative et de l’entretien des logements, selon ses critiques.</dd></dl></article><article class="opt" data-r><h3>Construire davantage</h3><dl><dt>Le mécanisme</dt><dd>Augmenter le nombre de logements, publics ou privés, pour détendre le marché.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> Aux États-Unis, les loyers baissent de 5 à 7 % autour des nouveaux grands immeubles (Asquith, Mast et Reed, 2023).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> La disponibilité de terrains et la durée des procédures de permis en Belgique.</dd><dt>Coûts et risques</dt><dd>Selon le projet : des espaces non bâtis s’il s’agit d’étendre la ville, beaucoup moins si l’on densifie, reconvertit des bâtiments ou remet en usage des logements vides. Souvent, l’opposition des riverains.</dd></dl></article><article class="opt" data-r><h3>Aider à acheter</h3><dl><dt>Le mécanisme</dt><dd>Réduire les droits d’enregistrement ou accorder un avantage fiscal sur l’emprunt.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> Au Danemark, réduire la déduction des intérêts n’a pas changé la part de propriétaires, mais a réduit l’endettement (Gruber, Jensen et Kleven, 2021).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> La part de l’aide absorbée par une hausse des prix, plutôt que gagnée par l’acheteur.</dd><dt>Coûts et risques</dt><dd>Des recettes fiscales, au profit surtout de ceux qui peuvent déjà acheter.</dd></dl></article><article class="opt" data-r><h3>Le logement d’abord</h3><dl><dt>Le mécanisme</dt><dd>Donner directement un logement aux personnes sans abri, avec un accompagnement, sans exiger d’étapes préalables.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> À Toronto, dans un essai randomisé, les personnes concernées ont été logées de façon stable 73,6 % du temps sur deux ans, contre 27,8 % (O’Campo et al., 2016).</dd><dt>Ce qui reste incertain</dt><dd>Le coût à grande échelle, et la disponibilité de logements dans les villes tendues.</dd><dt>Coûts et risques</dt><dd>Si les logements viennent du parc social existant, une priorité accordée à certains alors que des dizaines de milliers de ménages attendent ; ce n’est pas le cas si l’offre vient du privé ou de logements nouveaux.</dd></dl></article></div>
-    <div class="trade" data-r><h3 class="sub">Les arbitrages : on ne peut pas tout maximiser à la fois</h3><table><thead><tr><th scope="col">Si l’on privilégie…</th><th scope="col">… on prend le risque de sacrifier</th></tr></thead><tbody><tr><td>Des loyers stables</td><td>Une partie de l’offre locative</td></tr><tr><td>L’accès à la propriété</td><td>Des recettes fiscales, et peut-être des prix plus élevés</td></tr><tr><td>Plus de construction</td><td>Des terrains non bâtis si l’on étend la ville (beaucoup moins en densifiant ou en rénovant), et la qualité de vie des riverains</td></tr><tr><td>Les plus vulnérables</td><td>L’ordre d’attente des autres candidats</td></tr></tbody></table></div>
-    <p class="maj">« Documenté » signifie établi par des études ou des statistiques officielles ; « hypothèse » signifie plausible mais non démontré. Les effets cités viennent de la partie Recherche et des fiches, avec leurs sources.</p>
-  
-    <div class="sols" data-r><h3 class="sub">Ce que proposent des chercheurs de bords différents</h3><p class="sols-n">Pour chaque piste : qui la défend, ce que la preuve en dit, et sa limite. L’orientation qualifie la proposition, pas la personne : un même chercheur peut défendre des idées classées différemment selon les sujets. Références ouvertes à la source le 14 octobre 2026.</p><div class="sols-t"><table><thead><tr><th scope="col">Orientation</th><th scope="col">Proposition</th><th scope="col">Chercheurs</th><th scope="col">Ce que dit la preuve</th><th scope="col">Limite</th></tr></thead><tbody><tr><th scope="row">Construire plus (libéral)</th><td>Assouplir les règles d’urbanisme</td><td>Glaeser et Gyourko 2018, <i>Journal of Economic Perspectives</i> 32(1) (<a href="https://www.openicpsr.org/openicpsr/project/116388/version/V1/view" target="_blank" rel="noopener">données</a>)</td><td>La « taxe implicite » des régulations dépasse probablement les nuisances évitées</td><td>Marchés américains ; densité et urbanisme belges différents</td></tr><tr><th scope="row">Effet de filtrage</th><td>Construire du neuf, même haut de gamme</td><td><a href="https://doi.org/10.1162/rest_a_01055" target="_blank" rel="noopener">Asquith, Mast et Reed 2023</a></td><td>Les nouveaux immeubles font baisser les loyers alentour</td><td>Document de travail ; villes américaines</td></tr><tr><th scope="row">Encadrement des loyers</th><td>Plafonner les loyers</td><td><a href="https://nber.org/papers/w24181" target="_blank" rel="noopener">Diamond, McQuade et Qian 2019</a> (San Francisco)</td><td>Protège les locataires en place mais réduit l’offre locative (−15 %) et pousse les loyers ailleurs</td><td>Contexte d’un seul marché</td></tr><tr><th scope="row">Aides personnelles</th><td>Allocations logement</td><td>Fack 2006 (France)</td><td>Une large part de l’aide est captée par la hausse des loyers</td><td>Marché tendu ; à confirmer en Belgique</td></tr><tr><th scope="row">Fiscalité foncière</th><td>Taxer la valeur du sol plutôt que le bâti</td><td><a href="https://ifs.org.uk/books/tax-design" target="_blank" rel="noopener">Mirrlees Review, </a><a href="https://ifs.org.uk/books/tax-design" target="_blank" rel="noopener"><i>Tax by Design</i></a><a href="https://ifs.org.uk/books/tax-design" target="_blank" rel="noopener"> 2011</a>, chap. 16</td><td>Argument d’efficacité : la terre ne se déplace pas</td><td>Seul le résumé a été vérifié ; transition politiquement difficile</td></tr></tbody></table></div></div>
-  </div>
-</section>
-<section class="band grain idlink idnext" aria-labelledby="tId"><div class="wrap"><h2 id="tId">Et les idées ?</h2><p>Ce que les chiffres ne tranchent pas, les auteurs l’interprètent : les analyses de Pierre Bourdieu, Thomas Piketty, Edward Glaeser et Joseph Gyourko, Manuel Aalbers et David Madden et Peter Marcuse, et les grandes lectures du débat, avec leurs critiques.</p><p><a class="idgo" href="idees-logement.html">Lire « Idées et interprétations » sur ce thème →</a></p></div></section>
-
-
-
-
-
-
-<!-- 9. Qui décide -->
-<section class="band grain qui" style="background:var(--pink)" aria-labelledby="tQ">
-  <div class="wrap">
-    <h2 id="tQ" data-r>Qui décide <span>de la politique du logement ?</span></h2>
-    <p class="lede ink" data-r>Le logement est d’abord une compétence régionale : la Flandre, la Wallonie et Bruxelles mènent des politiques différentes. L’État fédéral garde des leviers importants, notamment fiscaux.</p>
-    <div class="levels">
-      <div class="lv" data-r style="--rot:-1deg"><h3>Régions</h3><ul><li>Logement social et aides au logement</li><li>Règles du bail d’habitation et grilles de loyers</li><li>Droits d’enregistrement, aménagement du territoire et permis</li></ul></div>
-      <div class="lv" data-r style="--rot:1deg"><h3>État fédéral</h3><ul><li>TVA sur la construction et la rénovation</li><li>Règles du crédit hypothécaire</li><li>Revenu d’intégration et aide sociale</li></ul></div>
-      <div class="lv" data-r style="--rot:-.5deg"><h3>Communes et CPAS</h3><ul><li>Délivrance de nombreux permis d’urbanisme</li><li>Agences et sociétés locales de logement</li><li>Aide aux personnes sans abri</li></ul></div>
-      <div class="lv" data-r style="--rot:1.5deg"><h3>Banques et Union</h3><ul><li>La Banque nationale encadre les conditions d’octroi des crédits</li><li>La Banque centrale européenne fixe les taux directeurs</li></ul></div>
+    <span class="kick" data-r>Avant les chiffres · les définitions</span>
+    <h2 class="giant" id="tC" data-r>Trois façons <span>de mesurer l’accès au logement.</span></h2>
+    <p class="lede" data-r>Les prix viennent des actes de vente enregistrés, rassemblés par Statbel et Eurostat ; le poids du logement dans les budgets, de l’enquête SILC auprès des ménages. Ils ne mesurent pas la même chose.</p>
+    <div class="count3">
+      <article data-r><span class="tag e">Prix</span><h3>L’indice des prix</h3><p class="who">Statbel, Eurostat</p><p>Évolution du <b>prix des logements vendus</b>, neufs et anciens, à qualité comparable. Il dit combien coûte un achat, pas ce que paient les ménages déjà logés.</p><p class="use">Sert à : suivre le marché de l’achat.</p></article>
+      <article data-r><span class="tag p">Effort</span><h3>La surcharge des coûts</h3><p class="who">Eurostat (enquête SILC)</p><p>Part des personnes dont les coûts du logement (loyer ou intérêts d’emprunt, charges, énergie) dépassent <b>40 % du revenu disponible</b>. Le remboursement du capital n’est pas compté.</p><p class="use">Sert à : repérer ceux pour qui le logement pèse trop lourd.</p></article>
+      <article data-r><span class="tag u">Qualité</span><h3>Le surpeuplement</h3><p class="who">Eurostat (enquête SILC)</p><p>Part des personnes vivant dans un logement qui <b>n’a pas assez de pièces</b> pour la taille du ménage. En 2025 : 6,6 % en Belgique, 16,8 % dans l’Union.</p><p class="use">Sert à : mesurer les conditions de logement, pas seulement leur coût.</p></article>
     </div>
-    <p class="srcl ink">Répartition des compétences : <a href="https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_05_00.pdf" target="_blank" rel="noopener">Chambre des représentants, fiche 05.00 « La répartition des compétences » (2024)</a> ; bail d’habitation régionalisé par la sixième réforme de l’État : <a href="https://uvcw.be/logement/focus/art-6981" target="_blank" rel="noopener">Union des Villes et Communes de Wallonie</a> ; droits d’enregistrement : <a href="https://wallonie.be/fr/acteurs-et-institutions/wallonie/service-public-de-wallonie/spw-finances" target="_blank" rel="noopener">SPW Finances (impôts régionaux wallons)</a>. Conditions d’octroi des crédits hypothécaires : <a href="https://nbb.be/en/node/223133" target="_blank" rel="noopener">attentes prudentielles de la Banque nationale (2020)</a>. Tableau simplifié.</p>
+    <p class="hand-note note" data-r>→ un même logement peut être bon marché pour son propriétaire et ruineux pour un locataire</p>
   </div>
 </section>
-
-<!-- 10. Limites -->
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1243,8 +1280,6 @@ html{overflow-x:clip}
     </ol>
   </div>
 </section>
-
-<!-- Liens : pour comprendre, il faut aussi examiner -->
 <section class="sec papier see" aria-labelledby="tSee">
   <div class="wrap">
     <span class="kick" data-r>Prolongements</span>
@@ -1253,8 +1288,42 @@ html{overflow-x:clip}
     <ul class="seegrid"><li data-r><a href="dossier-inegalites.html#f-ecarts"><span class="k">Dossier</span><h3>Inégalités et pauvreté</h3></a><p><b>Pourquoi ce lien</b>Sous le seuil de pauvreté, 59,5 % des personnes sont locataires, contre 25,4 % au-dessus ; le dossier Inégalités montre aussi à quel point le patrimoine est concentré.</p><p class="lim2"><b>Sa limite</b>Le taux de pauvreté est calculé avant coût du logement : il ne montre pas directement ce que le loyer retire au budget.</p></li><li data-r><a href="dossier-pensions.html#f-niveau"><span class="k">Dossier</span><h3>Pensions et vieillissement</h3></a><p><b>Pourquoi ce lien</b>Environ deux tiers des personnes vivant dans un ménage âgé sont propriétaires sans emprunt, et 1,6 % seulement des propriétaires sans emprunt sont en surcharge : être propriétaire change ce que vaut une pension.</p><p class="lim2"><b>Sa limite</b>Les retraités locataires, minoritaires, cumulent pension basse et loyer : la moyenne les masque.</p></li><li data-r><a href="dossier-climat.html#f-facture"><span class="k">Dossier</span><h3>Climat et énergie</h3></a><p><b>Pourquoi ce lien</b>Les coûts du logement comprennent l’énergie : la crise de 2022 a fait monter la part des ménages incapables de se chauffer.</p><p class="lim2"><b>Sa limite</b>La surcharge des coûts ne distingue pas le loyer de la facture d’énergie.</p></li></ul>
   </div>
 </section>
-
-<!-- V2 · Vérifier sa compréhension -->
+<section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-logement.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
+<section class="sec papier" id="recherche" aria-labelledby="tR">
+  <div class="wrap">
+    <span class="kick" data-r>Recherche · ce que savent les chercheurs</span>
+    <h2 class="giant" id="tR" data-r>Trois questions, <span>trois niveaux de preuve.</span></h2>
+    <p class="lede" data-r>Chaque conclusion porte un badge (adapté de la grille du GIEC) et chaque étude est désignée par sa méthode : pour les évaluations d’impact, du plus fragile au plus solide, corrélation simple, comparaison avant-après, groupes comparables, expérience naturelle, tirage au sort ; pour les autres, son type (méta-analyse, revue, statistique officielle, étude descriptive…). <a href="index.html#methode">Voir la méthode</a>.</p>
+    <div class="legend-badges" data-r><span class="bdg b-et">Établi</span><span class="bdg b-ma">Convergent</span><span class="bdg b-de">Débattu</span><span class="bdg b-pe">Peu étudié</span></div>
+    <div id="rq" class="rq-light"></div>
+  <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
+</section>
+<section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
+  <div class="wrap">
+    <span class="kick" data-r>Du chiffre à la décision</span>
+    <h2 class="giant" id="tDc" data-r>Quatre leviers, <span>et aucun sans contrepartie.</span></h2>
+    <p class="lede" data-r>Protéger les locataires, aider à acheter, construire davantage, sortir les personnes de la rue : ces objectifs entrent souvent en tension. Pour chaque levier : le mécanisme, ce que l’on sait (et de quelle nature : effet mesuré, constat, simulation…), ce qui reste incertain, et les coûts et risques. Le site ne recommande aucune combinaison.</p>
+    <div class="opts4"><article class="opt" data-r><h3>Encadrer les loyers</h3><dl><dt>Le mécanisme</dt><dd>Limiter le niveau ou la hausse des loyers, par une grille de référence ou un plafond.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> À San Francisco, les locataires protégés sont restés davantage dans leur logement, mais les propriétaires concernés ont réduit leur offre locative de 15 % (Diamond, McQuade et Qian, 2019).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> L’effet des grilles indicatives de loyers utilisées en Belgique, plus souples qu’un plafond strict.</dd><dt>Coûts et risques</dt><dd>Une partie de l’offre locative et de l’entretien des logements, selon ses critiques.</dd></dl></article><article class="opt" data-r><h3>Construire davantage</h3><dl><dt>Le mécanisme</dt><dd>Augmenter le nombre de logements, publics ou privés, pour détendre le marché.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> Aux États-Unis, les loyers baissent de 5 à 7 % autour des nouveaux grands immeubles (Asquith, Mast et Reed, 2023).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> La disponibilité de terrains et la durée des procédures de permis en Belgique.</dd><dt>Coûts et risques</dt><dd>Selon le projet : des espaces non bâtis s’il s’agit d’étendre la ville, beaucoup moins si l’on densifie, reconvertit des bâtiments ou remet en usage des logements vides. Souvent, l’opposition des riverains.</dd></dl></article><article class="opt" data-r><h3>Aider à acheter</h3><dl><dt>Le mécanisme</dt><dd>Réduire les droits d’enregistrement ou accorder un avantage fiscal sur l’emprunt.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> Au Danemark, réduire la déduction des intérêts n’a pas changé la part de propriétaires, mais a réduit l’endettement (Gruber, Jensen et Kleven, 2021).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> La part de l’aide absorbée par une hausse des prix, plutôt que gagnée par l’acheteur.</dd><dt>Coûts et risques</dt><dd>Des recettes fiscales, au profit surtout de ceux qui peuvent déjà acheter.</dd></dl></article><article class="opt" data-r><h3>Le logement d’abord</h3><dl><dt>Le mécanisme</dt><dd>Donner directement un logement aux personnes sans abri, avec un accompagnement, sans exiger d’étapes préalables.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> À Toronto, dans un essai randomisé, les personnes concernées ont été logées de façon stable 73,6 % du temps sur deux ans, contre 27,8 % (O’Campo et al., 2016).</dd><dt>Ce qui reste incertain</dt><dd>Le coût à grande échelle, et la disponibilité de logements dans les villes tendues.</dd><dt>Coûts et risques</dt><dd>Si les logements viennent du parc social existant, une priorité accordée à certains alors que des dizaines de milliers de ménages attendent ; ce n’est pas le cas si l’offre vient du privé ou de logements nouveaux.</dd></dl></article></div>
+    <div class="trade" data-r><h3 class="sub">Les arbitrages : on ne peut pas tout maximiser à la fois</h3><table><thead><tr><th scope="col">Si l’on privilégie…</th><th scope="col">… on prend le risque de sacrifier</th></tr></thead><tbody><tr><td>Des loyers stables</td><td>Une partie de l’offre locative</td></tr><tr><td>L’accès à la propriété</td><td>Des recettes fiscales, et peut-être des prix plus élevés</td></tr><tr><td>Plus de construction</td><td>Des terrains non bâtis si l’on étend la ville (beaucoup moins en densifiant ou en rénovant), et la qualité de vie des riverains</td></tr><tr><td>Les plus vulnérables</td><td>L’ordre d’attente des autres candidats</td></tr></tbody></table></div>
+    <p class="maj">« Documenté » signifie établi par des études ou des statistiques officielles ; « hypothèse » signifie plausible mais non démontré. Les effets cités viennent de la partie Recherche et des fiches, avec leurs sources.</p>
+  
+    <div class="sols" data-r><h3 class="sub">Ce que proposent des chercheurs de bords différents</h3><p class="sols-n">Pour chaque piste : qui la défend, ce que la preuve en dit, et sa limite. L’orientation qualifie la proposition, pas la personne : un même chercheur peut défendre des idées classées différemment selon les sujets. Références ouvertes à la source le 14 octobre 2026.</p><div class="sols-t"><table><thead><tr><th scope="col">Orientation</th><th scope="col">Proposition</th><th scope="col">Chercheurs</th><th scope="col">Ce que dit la preuve</th><th scope="col">Limite</th></tr></thead><tbody><tr><th scope="row">Construire plus (libéral)</th><td>Assouplir les règles d’urbanisme</td><td>Glaeser et Gyourko 2018, <i>Journal of Economic Perspectives</i> 32(1) (<a href="https://www.openicpsr.org/openicpsr/project/116388/version/V1/view" target="_blank" rel="noopener">données</a>)</td><td>La « taxe implicite » des régulations dépasse probablement les nuisances évitées</td><td>Marchés américains ; densité et urbanisme belges différents</td></tr><tr><th scope="row">Effet de filtrage</th><td>Construire du neuf, même haut de gamme</td><td><a href="https://doi.org/10.1162/rest_a_01055" target="_blank" rel="noopener">Asquith, Mast et Reed 2023</a></td><td>Les nouveaux immeubles font baisser les loyers alentour</td><td>Document de travail ; villes américaines</td></tr><tr><th scope="row">Encadrement des loyers</th><td>Plafonner les loyers</td><td><a href="https://nber.org/papers/w24181" target="_blank" rel="noopener">Diamond, McQuade et Qian 2019</a> (San Francisco)</td><td>Protège les locataires en place mais réduit l’offre locative (−15 %) et pousse les loyers ailleurs</td><td>Contexte d’un seul marché</td></tr><tr><th scope="row">Aides personnelles</th><td>Allocations logement</td><td>Fack 2006 (France)</td><td>Une large part de l’aide est captée par la hausse des loyers</td><td>Marché tendu ; à confirmer en Belgique</td></tr><tr><th scope="row">Fiscalité foncière</th><td>Taxer la valeur du sol plutôt que le bâti</td><td><a href="https://ifs.org.uk/books/tax-design" target="_blank" rel="noopener">Mirrlees Review, </a><a href="https://ifs.org.uk/books/tax-design" target="_blank" rel="noopener"><i>Tax by Design</i></a><a href="https://ifs.org.uk/books/tax-design" target="_blank" rel="noopener"> 2011</a>, chap. 16</td><td>Argument d’efficacité : la terre ne se déplace pas</td><td>Seul le résumé a été vérifié ; transition politiquement difficile</td></tr></tbody></table></div></div>
+  </div>
+</section>
+<section class="band grain idlink idnext" aria-labelledby="tId"><div class="wrap"><h2 id="tId">Et les idées ?</h2><p>Ce que les chiffres ne tranchent pas, les auteurs l’interprètent : les analyses de Pierre Bourdieu, Thomas Piketty, Edward Glaeser et Joseph Gyourko, Manuel Aalbers et David Madden et Peter Marcuse, et les grandes lectures du débat, avec leurs critiques.</p><p><a class="idgo" href="idees-logement.html">Lire « Idées et interprétations » sur ce thème →</a></p></div></section>
+<section class="band grain qui" style="background:var(--pink)" aria-labelledby="tQ">
+  <div class="wrap">
+    <h2 id="tQ" data-r>Qui décide <span>de la politique du logement ?</span></h2>
+    <p class="lede ink" data-r>Le logement est d’abord une compétence régionale : la Flandre, la Wallonie et Bruxelles mènent des politiques différentes. L’État fédéral garde des leviers importants, notamment fiscaux.</p>
+    <div class="levels">
+      <div class="lv" data-r style="--rot:-1deg"><h3>Régions</h3><ul><li>Logement social et aides au logement</li><li>Règles du bail d’habitation et grilles de loyers</li><li>Droits d’enregistrement, aménagement du territoire et permis</li></ul></div>
+      <div class="lv" data-r style="--rot:1deg"><h3>État fédéral</h3><ul><li>TVA sur la construction et la rénovation</li><li>Règles du crédit hypothécaire</li><li>Revenu d’intégration et aide sociale</li></ul></div>
+      <div class="lv" data-r style="--rot:-.5deg"><h3>Communes et CPAS</h3><ul><li>Délivrance de nombreux permis d’urbanisme</li><li>Agences et sociétés locales de logement</li><li>Aide aux personnes sans abri</li></ul></div>
+      <div class="lv" data-r style="--rot:1.5deg"><h3>Banques et Union</h3><ul><li>La Banque nationale encadre les conditions d’octroi des crédits</li><li>La Banque centrale européenne fixe les taux directeurs</li></ul></div>
+    </div>
+    <p class="srcl ink">Répartition des compétences : <a href="https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_05_00.pdf" target="_blank" rel="noopener">Chambre des représentants, fiche 05.00 « La répartition des compétences » (2024)</a> ; bail d’habitation régionalisé par la sixième réforme de l’État : <a href="https://uvcw.be/logement/focus/art-6981" target="_blank" rel="noopener">Union des Villes et Communes de Wallonie</a> ; droits d’enregistrement : <a href="https://wallonie.be/fr/acteurs-et-institutions/wallonie/service-public-de-wallonie/spw-finances" target="_blank" rel="noopener">SPW Finances (impôts régionaux wallons)</a>. Conditions d’octroi des crédits hypothécaires : <a href="https://nbb.be/en/node/223133" target="_blank" rel="noopener">attentes prudentielles de la Banque nationale (2020)</a>. Tableau simplifié.</p>
+  </div>
+</section>
 <section class="sec papier check" aria-labelledby="tCk">
   <div class="wrap">
     <span class="kick" data-r>Vérifier sa compréhension · questions de transfert</span>
@@ -1264,8 +1333,6 @@ html{overflow-x:clip}
 <div class="qz" data-ok="a" data-r><p class="qq">2. Un gouvernement crée une allocation-loyer pour les étudiants, alors que le nombre de logements disponibles ne bouge pas. Que risque-t-il de se passer ?</p><div class="qopts" role="group" aria-label="Réponses possibles"><button type="button" data-k="a" aria-pressed="false">Une partie de l’aide se retrouve dans des loyers plus élevés.</button><button type="button" data-k="b" aria-pressed="false">Les loyers baissent, puisque les étudiants paient moins.</button><button type="button" data-k="c" aria-pressed="false">Rien : une aide ne touche pas les prix.</button></div><p class="qfb" data-k="a" hidden><b>Exact.</b> En France, 78 centimes par euro d’aide se sont retrouvés dans les loyers (Fack, 2006).</p><p class="qfb" data-k="b" hidden><b>Pas tout à fait.</b> L’aide augmente ce que les étudiants peuvent payer : la demande monte, pas l’offre.</p><p class="qfb" data-k="c" hidden><b>Pas tout à fait.</b> Quand l’offre ne suit pas, une aide à la demande se reporte en partie sur les prix.</p><p class="qmech" hidden><b>Le mécanisme à retenir :</b> quand l’offre de logements est rigide, aider la demande fait monter les prix ; l’effet dépend de la capacité à construire.</p><p class="qlive" aria-live="polite"></p></div>
   </div>
 </section>
-
-<!-- Voir et discuter -->
 <section class="sec papier pens" id="voir" aria-labelledby="tVo">
   <div class="wrap">
     <span class="kick" data-r>Voir et discuter · documentaire</span>
@@ -1280,8 +1347,6 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
-
-<!-- 11. Citer -->
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1297,8 +1362,6 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
-
-<!-- 12. Sources -->
 <section class="sec brun" id="sources" aria-labelledby="tB">
   <div class="wrap">
     <span class="kick">Sources · consultées le 11 octobre 2026</span>
@@ -1523,6 +1586,38 @@ var CJD={t:{},
   (function(){
   })();
 })();
+
+try{
+(function(){
+var D=document,red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* un seul moment orchestré : le crayon */
+requestAnimationFrame(function(){requestAnimationFrame(function(){var o=D.querySelector('.da-open');if(o)o.classList.add('da-drawn')})});
+/* progression */
+var bar=D.getElementById('da-prog');
+if(bar)addEventListener('scroll',function(){var h=D.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+/* rail */
+var links=[].slice.call(D.querySelectorAll('.da-rail a'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(l){l.classList.toggle('da-on',l.dataset.c===e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+D.querySelectorAll('.da-ch').forEach(function(s){io.observe(s)});
+/* 100 personnes */
+var P=D.getElementById('da-people');if(P){for(var i=0;i<100;i++)P.appendChild(D.createElement('i'));
+var dots=P.children;
+function state(s){for(var i=0;i<100;i++){dots[i].className=(s>=1&&i<73)?'da-e':(s>=2&&i<76?'da-g':'')}}
+state(red?2:0);
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){D.querySelectorAll('.da-step').forEach(function(x){x.classList.toggle('da-on',x===e.target)});state(+e.target.dataset.s)}})},{rootMargin:'-45% 0px -45% 0px'});
+D.querySelectorAll('.da-step').forEach(function(s){so.observe(s)});}
+/* piste 1993-2025 */
+var sp=D.querySelector('.da-span');if(sp&&!red){sp.style.setProperty('--k',0);new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){sp.style.setProperty('--k',1);o.disconnect()}})},{threshold:.6}).observe(D.querySelector('.da-track'))}
+/* vrai ou faux */
+D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  q.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  var a=q.querySelector('.da-ans');a.hidden=false;
+  if(q.dataset.ans==='faux')q.querySelector('.da-stmt').classList.add('da-struck');
+  var lead=a.querySelector('b');lead.textContent=(b.dataset.v===q.dataset.ans?'Bien vu : faux.':'Non : c’est faux.');
+})})});
+})();
+
+}catch(err){if(window.console)console.warn('DA',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

@@ -818,6 +818,133 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .verd .vlong summary{cursor:pointer;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px;width:max-content;max-width:100%;padding:4px 0}
 .verd .vlong summary:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
 .verd .vlong p{font-size:15.5px;margin-top:4px;opacity:.95}
+/* Direction artistique v1 « le crayon du vérificateur » (13/12/2026) : composants préfixés da- */
+:root{--da:1;--paper:#FFF4E2;--ink:#1E1914;--lilac:#9C98F0;--orange:#F09A3E;--pencil:#B02E1B;--pink:#EFA3CB;--soft:#6B6157;
+--serif:'Instrument Serif',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif;--hand:'Caveat',cursive;
+--s-1:14px;--s0:18px;--s1:23px;--s2:32px;--s3:48px;--s4:76px;--gut:clamp(20px,5vw,72px);--railw:0px}
+@media (min-width:901px){:root{--da:1;--railw:120px}}
+/* rail des chapitres */
+.da-rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:9}
+.da-rail ol{list-style:none;margin:0;padding:8px;display:flex;flex-direction:column;gap:6px;background:color-mix(in srgb,var(--paper) 86%,transparent);border-radius:14px;backdrop-filter:blur(6px)}
+.da-rail a{display:flex;align-items:center;gap:10px;justify-content:flex-end;text-decoration:none;font-size:13px;padding:3px 4px}
+.da-rail span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--ink);font:400 15px var(--serif)}
+.da-rail em{font-style:normal;max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .3s}
+.da-rail a:hover em,.da-rail a:focus-visible em,.da-rail a.da-on em{max-width:220px}
+.da-rail a.da-on span{background:var(--ink);color:var(--paper)}
+
+/* ouverture */
+.da-open{min-height:calc(100vh - 61px);background:var(--lilac);padding:clamp(48px,9vh,110px) var(--gut) 56px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.da-dossier{font-size:var(--s-1);margin:0 0 18px}
+.da-open h1{font:400 clamp(56px,9.6vw,148px)/.9 var(--serif);letter-spacing:-.025em;margin:0;max-width:13ch}
+.da-claim{font:400 clamp(24px,2.7vw,38px)/1.3 var(--serif);max-width:34ch;margin:clamp(28px,5vh,52px) 0 0}
+.da-mk,.da-ul{position:relative;white-space:nowrap}
+.da-circle,.da-under{position:absolute;pointer-events:none;overflow:visible}
+.da-circle{left:-14%;top:-30%;width:128%;height:160%}.da-under{left:0;bottom:-.3em;width:100%;height:.45em}
+.da-circle path,.da-under path{fill:none;stroke:var(--pencil);stroke-width:3.2;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1}
+.da-drawn .da-circle path{transition:stroke-dashoffset 1.1s cubic-bezier(.6,.1,.3,1) .5s;stroke-dashoffset:0}
+.da-drawn .da-under path{transition:stroke-dashoffset .7s cubic-bezier(.6,.1,.3,1) 1.5s;stroke-dashoffset:0}
+.da-note{font:600 26px/1.1 var(--hand);color:var(--pencil);margin:0}
+.da-n-open{position:absolute;right:calc(var(--gut) + var(--railw));top:clamp(40px,8vh,90px);transform:rotate(-4deg);opacity:0;transition:opacity .4s 2.1s}.da-drawn .da-n-open{opacity:1}
+.da-toc{list-style:none;padding:0;margin:clamp(36px,6vh,64px) 0 0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px}
+.da-toc a{text-decoration:none;display:flex;gap:8px;align-items:baseline;border-bottom:1.5px solid transparent}.da-toc a:hover{border-color:var(--ink)}
+.da-toc span{font:400 22px var(--serif)}
+
+/* plateaux */
+.da-plateau{min-height:88vh;padding:clamp(56px,10vh,120px) calc(var(--gut) + var(--railw)) clamp(56px,10vh,120px) var(--gut);display:flex;flex-direction:column;justify-content:center;position:relative}
+.da-orange{background:var(--orange)}.da-lilac{background:var(--lilac)}.da-paper{background:var(--paper)}.da-ink{background:var(--ink);color:var(--paper)}
+.da-chn{font:400 var(--s1)/1 var(--serif);margin:0 0 4px}
+.da-ch h2.da-h{font:400 var(--s3)/1 var(--serif);margin:0 0 clamp(20px,4vh,40px)}
+.da-fig{font:400 clamp(150px,27vw,400px)/.78 var(--serif);letter-spacing:-.055em;margin:0}
+.da-fig small{font-size:.42em;letter-spacing:0}
+.da-ink .da-fig{color:var(--lilac)}
+.da-fig-cap{font:400 clamp(24px,2.6vw,36px)/1.2 var(--serif);max-width:26ch;margin:22px 0 0}
+.da-n-fig{position:absolute;right:calc(var(--gut) + var(--railw));bottom:clamp(40px,8vh,90px);transform:rotate(-3deg)}
+.da-ink .da-note{color:var(--pink)}.da-open .da-note,.da-orange .da-note,.da-lilac .da-note{color:#6E1C10}
+.da-say{font:400 clamp(26px,2.8vw,40px)/1.22 var(--serif);max-width:28ch;margin:34px 0 18px}
+.da-src{font-size:var(--s-1);line-height:1.5;color:var(--soft);max-width:68ch;margin:8px 0 0}
+.da-ink .da-src{color:#CFC5B8}.da-orange .da-src,.da-lilac .da-src{color:var(--ink)}
+
+/* scrollytelling */
+.da-scrolly{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,1fr);gap:clamp(24px,6vw,96px);padding:0 calc(var(--gut) + var(--railw)) 0 var(--gut);background:var(--paper)}
+.da-sticky{position:sticky;top:90px;height:calc(100vh - 120px);margin:0;display:flex;flex-direction:column;justify-content:center}
+.da-people{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(5px,.8vw,10px);max-width:460px}
+.da-people i{aspect-ratio:3/4;border-radius:50% 50% 30% 30%/38% 38% 22% 22%;border:1.5px solid var(--ink);background:transparent;transition:background .5s,border-color .5s}
+.da-people i.da-e{background:var(--ink)}.da-people i.da-g{border-color:var(--pencil);border-width:2.5px;border-style:dashed}
+.s1 .da-people i.da-e,.s2 .da-people i.da-e,.s3 .da-people i.da-e{background:var(--ink)}
+.da-key{font-size:var(--s-1);margin-top:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.da-k{display:inline-block;width:12px;height:16px;border-radius:50% 50% 30% 30%;border:1.5px solid var(--ink)}.da-k1{background:var(--ink)}.da-k2{border:2px dashed var(--pencil);margin-left:12px}
+.da-steps{padding:30vh 0 20vh}
+.da-step{min-height:62vh;display:flex;flex-direction:column;justify-content:center;color:var(--soft);border-left:3px solid transparent;padding-left:22px;transition:color .4s,border-color .4s}
+.da-step.da-on{color:var(--ink);border-color:var(--pencil)}
+.da-step .da-src{color:inherit}
+.da-step .da-big{font:400 clamp(26px,2.6vw,38px)/1.22 var(--serif);margin:0;max-width:22ch}
+
+/* lecture */
+.da-read{background:var(--paper);padding:56px var(--gut) 96px;max-width:calc(62ch + 2*var(--gut))}
+.da-limit{border-left:4px solid var(--pencil);padding:4px 0 4px 22px;margin:36px 0 0;max-width:58ch}
+.da-limit .da-lt{font:400 var(--s1)/1.2 var(--serif);margin:0 0 6px}.da-limit p{margin:0}
+
+/* 02 piste */
+.da-track{position:relative;height:150px;max-width:900px;margin:24px 0 0}
+.da-rule{position:absolute;left:0;right:0;top:92px;height:2px;background:var(--ink)}
+.da-rule span{white-space:nowrap;position:absolute;left:calc(var(--x)*1%);top:10px;transform:translateX(-50%);font-size:var(--s-1);color:var(--soft)}
+.da-rule span::before{content:'';position:absolute;left:50%;top:-16px;width:1.5px;height:12px;background:var(--ink)}
+.da-span{position:absolute;top:86px;height:14px;left:calc(var(--a)*1%);width:calc((var(--b) - var(--a))*1%);background:var(--orange);border-radius:7px;transform-origin:left;transform:scaleX(var(--k,1));transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.da-pin{position:absolute;left:calc(var(--x)*1%);top:0;transform:translateX(-50%);margin:0;text-align:center;font-size:var(--s-1)}
+.da-pin b{display:block;font:400 44px/1 var(--serif)}.da-p25 b{color:var(--pencil)}
+
+/* 03 barres */
+.da-bars{display:flex;align-items:flex-end;gap:18px;height:220px;margin-top:44px;max-width:360px}
+.da-bar{flex:1;height:calc(var(--h)*1%);background:color-mix(in srgb,var(--paper) 22%,transparent);border-radius:10px 10px 2px 2px;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;font-size:var(--s-1)}
+.da-bar.da-now{background:var(--lilac);color:var(--ink)}.da-bar b{font:400 22px var(--serif)}
+.da-facts{margin:0 0 20px;display:grid;gap:22px}
+.da-facts div{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:baseline;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);padding-bottom:16px}
+.da-facts dt{font:400 56px/1 var(--serif)}.da-facts dd{margin:0}.da-facts small{color:var(--soft)}
+
+/* 04 vrai ou faux */
+.da-quiz{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:18px;max-width:820px}
+.da-vf{background:var(--paper);border-radius:20px;padding:24px 28px}
+.da-stmt{font:400 clamp(26px,2.6vw,36px)/1.2 var(--serif);margin:0 0 16px;position:relative;display:inline-block}
+.da-stmt.da-struck::after{content:'';position:absolute;left:-2%;right:-2%;top:54%;height:3px;background:var(--pencil);border-radius:2px;transform-origin:left;animation:strike .5s cubic-bezier(.6,.1,.3,1) forwards}
+@keyframes strike{from{transform:scaleX(0) rotate(-1.5deg)}to{transform:scaleX(1) rotate(-1.5deg)}}
+.da-btns{display:flex;gap:10px}
+.da-btns button{font:600 16px var(--sans);padding:9px 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.da-btns button:hover{background:var(--ink);color:var(--paper)}
+.da-btns button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.da-ans{margin-top:14px}.da-ans p{margin:0}.da-ans b{color:var(--pencil)}.da-ans .da-src{margin-top:6px}
+
+/* 05 */
+.da-doors{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,40px);max-width:980px;margin-top:20px}
+.da-doors a{display:block;text-decoration:none;border-top:2px solid var(--ink);padding:18px 0 0}
+.da-doors b{display:block;font:400 var(--s2)/1.1 var(--serif);margin-bottom:6px}
+.da-doors a:hover b{text-decoration:underline;text-decoration-color:var(--pencil);text-underline-offset:6px}
+.da-maq{font-size:var(--s-1);color:var(--soft);padding:24px var(--gut) 60px;margin:0}
+
+@media (max-width:900px){
+  .da-rail{display:none}
+  .da-scrolly{grid-template-columns:1fr}
+  .da-sticky{top:60px;height:auto;padding:18px 0;background:var(--paper);z-index:2}
+  .da-people{max-width:200px;gap:5px}.da-key{margin-top:10px}
+  .da-steps{padding:0 0 12vh}.da-step{min-height:72vh;justify-content:flex-end;padding-bottom:6vh}
+  .da-doors{grid-template-columns:1fr}
+  .da-n-open{position:static;margin-top:18px}.da-n-fig{position:static;margin-top:18px}
+  .da-top nav a:nth-child(1),.da-top nav a:nth-child(5){display:none}
+  .da-facts div{grid-template-columns:84px 1fr}.da-facts dt{font-size:40px}
+  .da-pin b{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}*{transition:none!important;animation:none!important}
+  .da-circle path,.da-under path{stroke-dashoffset:0}.da-n-open{opacity:1}
+}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.da-open,.da-plateau,.da-scrolly,.da-rail{color:var(--da-ink,#1E1914)}.da-plateau.da-ink{color:#FFF4E2}.da-rail a{color:#1E1914}
+.kick{text-transform:none!important;letter-spacing:0!important;font-size:14px!important}
+.da-ch{scroll-margin-top:60px}
+.da-open{min-height:calc(100vh - 110px)}
+.da-open .da-vb,.da-open .da-vb b,.da-open .da-vb a,.da-open .da-vb .vb-next{color:#1E1914!important}.da-open .da-vb{margin:28px 0 0;font-size:15px;line-height:1.6;max-width:70ch}.da-open .da-vb .vb-ok{color:#6E1C10!important}
+.da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
+.da-open .da-claim .da-mk{white-space:nowrap}
+.da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -980,6 +1107,8 @@ html{overflow-x:clip}
 
 
 <!-- 0. Seuil -->
+<nav class="da-rail" aria-label="Chapitres du dossier"><ol><li><a href="#ch1" data-c="ch1"><span>01</span><em>Le constat</em></a></li><li><a href="#ch2" data-c="ch2"><span>02</span><em>Dans le détail</em></a></li><li><a href="#ch3" data-c="ch3"><span>03</span><em>Dans le temps et en Europe</em></a></li><li><a href="#ch4" data-c="ch4"><span>04</span><em>Bien lire les chiffres</em></a></li><li><a href="#ch5" data-c="ch5"><span>05</span><em>Les débats</em></a></li></ol></nav>
+<section class="da-open" id="dossier" aria-labelledby="t1"><p class="da-dossier">Dossier Santé</p><h1 id="t1">Vit-on plus longtemps en bonne santé, et les soins y sont-ils pour quelque chose ?</h1><p class="da-claim"><span class="da-mk">82,4 ans<svg class="da-circle" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M30 18 C 80 2, 170 4, 205 30 C 226 52, 190 82, 110 84 C 40 86, 6 66, 12 42 C 16 26, 46 12, 96 9"/></svg></span> d’espérance de vie à la naissance en 2024, contre 81,5 dans l’Union.</p><p class="da-note da-n-open" aria-hidden="true">vérifié le 11 octobre 2026</p><ol class="da-toc" id="tS" tabindex="-1" aria-label="Chapitres du dossier"><li><a href="#ch1"><span>01</span>Le constat</a></li><li><a href="#ch2"><span>02</span>Dans le détail</a></li><li><a href="#ch3"><span>03</span>Dans le temps et en Europe</a></li><li><a href="#ch4"><span>04</span>Bien lire les chiffres</a></li><li><a href="#ch5"><span>05</span>Les débats</a></li></ol><div id="approfondir" aria-hidden="true"></div><p class="maj verif-badge da-vb"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le 11 octobre 2026</b> · dernière correction le 28 octobre 2026 · 46 affirmations contrôlées à la source · 33 sources liées · <a href="registre-verification.html">voir le registre</a> · <a href="nouveautes.html">corrections</a><br><span class="vb-next">Prochaine mise à jour : espérance de vie 2025 d’Eurostat (printemps 2027)</span></p></section>
 <section class="seuil brun grain" aria-labelledby="q0">
   <div class="wrap">
     <span class="kick">Dossier 06 · Santé · avant de lire</span>
@@ -995,24 +1124,6 @@ html{overflow-x:clip}
     <div class="why" id="why" hidden><h3>Le mécanisme</h3><p>L’espérance de vie compte les années vécues ; l’espérance de vie en bonne santé ne compte que celles vécues sans limitation dans les activités habituelles, d’après ce que les personnes déclarent elles-mêmes dans une enquête. On peut vivre plus longtemps sans que les années sans limitation augmentent : les années gagnées le sont alors avec des problèmes de santé.</p><h3>Pourquoi le chiffre surprend</h3><p>On imagine que vivre plus longtemps signifie vieillir en meilleure santé. En Belgique, sur cette période, les données ne le montrent pas en moyenne. L’indicateur a toutefois connu une rupture de série en 2019 : l’ampleur exacte de l’écart reste incertaine.</p><h3>Pour réutiliser cette idée</h3><p>Devant un progrès de l’espérance de vie, demandez : combien de ces années sont vécues en bonne santé, et pour qui ?</p></div>
   </div>
 </section>
-
-<!-- 1. Héros -->
-<section class="hero brun grain" id="dossier" aria-labelledby="t1">
-  <div class="wrap">
-    <span class="kick" data-r>Les faits · thème 06</span>
-    <div class="titlebox"><h2 class="title split" id="t1" aria-label="Santé"><span class="t1">Santé</span></h2></div>
-    <p class="lede hq" data-r>Vit-on plus longtemps en bonne santé, et notre système de soins y est-il pour quelque chose ? Trois mesures de la santé, un siècle de protection sociale, quatre fiches, l’état de la recherche et dix lectures pour en débattre.</p>
-    <div class="facts" data-r>
-      <div><b>82,4 ans</b><span>d’espérance de vie à la naissance en 2024, contre 81,5 dans l’Union</span><span class="src">Eurostat demo_mlexpec</span></div>
-      <div><b>63,9 ans</b><span>d’espérance de vie en bonne santé, contre 65,2 dans l’Union</span><span class="src">Eurostat hlth_hlye, 2024</span></div>
-      <div><b>11,1 %</b><span>du PIB consacré à la santé en 2024 (Union : 9,9 % en 2023)</span><span class="src">Eurostat hlth_sha11_hf</span></div>
-      <div><b>21,8 %</b><span>des dépenses de santé payées directement par les ménages (Union : 15,2 % en 2023)</span><span class="src">Eurostat hlth_sha11_hf, 2024</span></div>
-    </div>
-    <p class="maj verif-badge"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le 11 octobre 2026</b> · dernière correction le 28 octobre 2026 · 46 affirmations contrôlées à la source · 33 sources liées · <a href="registre-verification.html">voir le registre</a> · <a href="nouveautes.html">corrections</a><br><span class="vb-next">Prochaine mise à jour : espérance de vie 2025 d’Eurostat (printemps 2027)</span></p>
-  </div>
-</section>
-
-<!-- V2 · Niveau 1 : comprendre en deux minutes -->
 <section class="twomin" aria-labelledby="t2min">
   <div class="wrap tm">
     <div>
@@ -1030,63 +1141,7 @@ html{overflow-x:clip}
   </div>
 </section>
 <section class="band grain idlink" aria-label="Deux rubriques"><div class="wrap"><p><b>Ici, les faits</b> : données des administrations, statistiques européennes, études. <b>Les idées</b> (les analyses de Kenneth Arrow, Thomas McKeown, Michael Grossman, Julian Tudor Hart et Archibald Cochrane, et les lectures des courants de pensée) sont dans la rubrique <a href="idees-sante.html">Idées et interprétations →</a></p></div></section>
-<div id="approfondir" aria-hidden="true"></div>
-
-<!-- 1b. Les définitions -->
-<section class="sec papier" aria-labelledby="tC">
-  <div class="wrap">
-    <span class="kick" data-r>Avant les chiffres · les définitions</span>
-    <h2 class="giant" id="tC" data-r>Trois façons <span>de mesurer la santé.</span></h2>
-    <p class="lede" data-r>La santé d’une population ne se résume pas à un seul chiffre. Trois indicateurs européens, calculés de la même façon dans tous les pays, éclairent chacun une facette différente.</p>
-    <div class="count3">
-      <article data-r><span class="tag e">Durée</span><h3>L’espérance de vie</h3><p class="who">Eurostat, d’après les décès et la population</p><p>Le nombre moyen d’années qu’<b>un nouveau-né vivrait</b> si les risques de décès de l’année se maintenaient toute sa vie. Ce n’est pas une prévision : c’est un résumé de la mortalité d’une année.</p><p class="use">Sert à : comparer la mortalité entre pays et dans le temps.</p></article>
-      <article data-r><span class="tag p">Qualité</span><h3>L’espérance de vie en bonne santé</h3><p class="who">Eurostat, d’après la mortalité et l’enquête SILC</p><p>Les années vécues <b>sans limitation</b> dans les activités habituelles, selon ce que déclarent les personnes. L’indicateur dépend donc aussi de la manière dont chacun perçoit sa santé.</p><p class="use">Sert à : savoir si les années gagnées sont vécues en bonne santé.</p></article>
-      <article data-r><span class="tag u">Efficacité</span><h3>La mortalité évitable</h3><p class="who">Eurostat, d’après une liste OCDE-Eurostat de causes</p><p>Les décès avant 75 ans qui auraient pu être évités par la <b>prévention</b> (tabac, alcool, accidents, certains cancers) ou par des <b>soins</b> efficaces et à temps (infections, certaines maladies cardiaques).</p><p class="use">Sert à : distinguer ce qui relève de la prévention et ce qui relève des soins.</p></article>
-    </div>
-    <p class="hand-note note" data-r>→ un pays peut bien soigner et mal prévenir, ou l’inverse</p>
-  </div>
-</section>
-
-<!-- 2. Sommaire -->
-<section class="band grain sommaire" style="background:var(--lilac)" aria-labelledby="tS">
-  <div class="wrap">
-    <h2 id="tS" data-r>Quatre fiches</h2>
-    <p class="hint note" data-r>commencez où vous voulez ↓</p>
-    <ol class="cards">
-      <li data-r style="--rot:-2deg;--bg:var(--cream)"><a href="#f-vie"><span class="n">01</span><h3>Vivre plus longtemps</h3><p>Combien d’années, et en quelle santé ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:1.5deg;--bg:#fff"><a href="#f-cout"><span class="n">02</span><h3>Le coût et l’accès</h3><p>Combien dépense-t-on, et qui paie ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:-1deg;--bg:var(--mint)"><a href="#f-evitable"><span class="n">03</span><h3>L’évitable et l’inégal</h3><p>Quels décès pourrait-on éviter, et qui meurt plus tôt ?</p><span class="go">Lire ↓</span></a></li>
-      <li data-r style="--rot:2deg;--bg:var(--peach)"><a href="#f-moyens"><span class="n">04</span><h3>Ce que paie le patient</h3><p>Reste à charge et nombre de soignants, comparés aux voisins.</p><span class="go">Lire ↓</span></a></li>
-    </ol>
-  </div>
-</section>
-
-<!-- 3. Histoire -->
-<section class="sec brun grain" id="histoire" aria-labelledby="tH">
-  <div class="wrap">
-    <span class="kick" data-r>Histoire · des mutualités à l’INAMI</span>
-    <h2 class="giant" id="tH" data-r>Douze ans de vie <span>gagnés en soixante ans.</span></h2>
-    <p class="lede" data-r>Un nouveau-né de 1960 pouvait espérer vivre 69,7 ans ; un nouveau-né de 2024, 82,4 ans. La hausse a été presque continue, à une exception près : la pandémie de 2020, qui a fait perdre un an d’espérance de vie, rattrapé depuis.</p>
-    <div class="chart" id="leChart" data-periods="2020|pandémie" data-yt="Années de vie" data-xt="Année"></div>
-    <p class="srcl">Espérance de vie à la naissance, en années, Belgique 1960-2024 et Union 2002-2024. Source : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table?lang=fr" target="_blank" rel="noopener">demo_mlexpec</a> (ruptures de série en 2011 et 2014), consulté le 11 octobre 2026.</p>
-    <ol class="epochs">
-      <li data-r><span class="yr">1894</span><h3>Les mutualités</h3><p>Une loi encadre les sociétés mutualistes, nées au XIX<sup>e</sup> siècle de l’entraide ouvrière ; elles peuvent se regrouper en fédérations à partir de 1898.</p></li>
-      <li data-r><span class="yr">1945</span><h3>L’assurance obligatoire</h3><p>Avec la sécurité sociale créée à la Libération, l’assurance maladie-invalidité devient obligatoire pour les salariés.</p></li>
-      <li data-r><span class="yr">1964</span><h3>L’INAMI</h3><p>La loi du 9 août 1963 crée l’INAMI, qui fonctionne depuis le 1<sup>er</sup> janvier 1964. La même année, une grève des médecins se conclut par l’« accord de la Saint-Jean ».</p></li>
-      <li data-r><span class="yr">2000-2008</span><h3>Protéger les plus malades</h3><p>Le maximum à facturer plafonne la part des soins payée par chaque ménage ; en 2008, les indépendants sont couverts aussi pour les « petits risques ».</p></li>
-      <li data-r><span class="yr">2020</span><h3>La pandémie</h3><p>L’espérance de vie tombe de 81,8 à 80,8 ans, avant de dépasser son niveau d’avant-crise en 2023.</p></li>
-    </ol>
-    <p class="srcl">INAMI, <a href="https://www.inami.fgov.be/SiteCollectionDocuments/brochure-50-inami.pdf" target="_blank" rel="noopener">brochure des 50 ans de l’INAMI</a> ; Cultures &amp; Santé (2022), <a href="https://cultures-sante.be/wp-content/uploads/2023/11/l-histoire-des-mutualites-en-belgique-guide.pdf" target="_blank" rel="noopener"><i>L’histoire des mutualités en Belgique</i></a> ; Eurostat, demo_mlexpec.</p>
-    <h3 class="sub" data-r>Trois idées reçues</h3>
-    <div class="myths">
-      <article data-r style="--rot:-1deg"><span class="tag u">Idée reçue</span><h4>« On vit plus longtemps, donc en meilleure santé. »</h4><p><b>Les données ne le montrent pas.</b> Depuis 2008, l’espérance de vie a gagné 2,6 ans, l’espérance de vie en bonne santé à peine 0,2 an. Une rupture de série en 2019 empêche toutefois de mesurer l’écart exactement : on peut dire que les années en bonne santé n’ont pas suivi le même rythme, pas chiffrer précisément de combien.</p></article>
-      <article data-r style="--rot:1deg"><span class="tag u">Idée reçue</span><h4>« En Belgique, les soins sont presque gratuits. »</h4><p><b>Faux.</b> Les ménages paient directement 21,8 % des dépenses de santé, plus que la moyenne de l’Union (15,2 %). Le renoncement aux soins est une autre mesure : peu de personnes déclarent y renoncer (0,9 % en 2025). Les plafonds de dépenses limitent la facture des plus gros consommateurs de soins.</p></article>
-      <article data-r style="--rot:-.5deg"><span class="tag u">Idée reçue</span><h4>« Notre santé dépend surtout des hôpitaux et des médecins. »</h4><p><b>En partie seulement.</b> Les décès évitables par la prévention sont plus de deux fois plus nombreux que ceux évitables par les soins. Les comportements et les conditions de vie pèsent lourd. <a href="#recherche">Voir la recherche</a>.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- 4. Fiche 01 : vivre plus longtemps -->
+<section class="da-ch" id="ch1" aria-labelledby="dt1"><div class="da-plateau da-orange"><p class="da-chn">01</p><h2 class="da-h" id="dt1">Le constat</h2><p class="da-fig da-figl"><span class="sr">82,4 ans</span><span aria-hidden="true">82,4 ans</span></p><p class="da-fig-cap">d’espérance de vie à la naissance en 2024, contre 81,5 dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat demo_mlexpec</p></div></section>
 <section class="sec papier" id="f-vie" aria-labelledby="tE">
   <div class="wrap">
     <span class="kick" data-r>Fiche 01 · fait</span>
@@ -1097,8 +1152,6 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">L’espérance de vie en bonne santé</p><div class="cw-yes"><h4>Ce qu’elle permet de dire</h4><ul><li>Combien d’années, en moyenne, sont vécues sans limitation déclarée dans les activités habituelles.</li><li>Si les années de vie gagnées sont vécues en bonne ou en moins bonne santé.</li></ul></div><div class="cw-no"><h4>Ce qu’elle ne permet pas de dire</h4><ul><li>Une mesure médicale de la santé : elle repose sur une seule question d’enquête, à laquelle on répond selon ses attentes et sa culture.</li><li>Une comparaison sûre entre pays : la traduction de la question et la façon d’y répondre varient.</li><li>Quelles maladies limitent les personnes.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les maladies chroniques déclarées (enquête de santé de Sciensano).</li><li>L’espérance de vie en bonne santé selon le diplôme (fiche 03).</li></ul></div></div>
   </div>
 </section>
-
-<!-- 5. Fiche 02 : coût et accès -->
 <section class="sec brun grain" id="f-cout" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1114,8 +1167,7 @@ html{overflow-x:clip}
     <div class="trap dark-trap" data-r><span class="note">attention</span><p>Le saut de 2020 (11,45 % du PIB) vient en partie de la chute du PIB pendant la pandémie, pas seulement de la hausse des dépenses : un ratio bouge quand son dénominateur bouge.</p></div>
   </div>
 </section>
-
-<!-- 6. Fiche 03 : évitable et inégal -->
+<section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig da-figl"><span class="sr">63,9 ans</span><span aria-hidden="true">63,9 ans</span></p><p class="da-fig-cap">d’espérance de vie en bonne santé, contre 65,2 dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat hlth_hlye, 2024</p></div></section>
 <section class="band grain" id="f-evitable" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
     <span class="kick dark" data-r>Fiche 03 · fait</span>
@@ -1136,8 +1188,6 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">La mortalité évitable</p><div class="cw-yes"><h4>Ce qu’elle permet de dire</h4><ul><li>Combien de décès avant 75 ans relèvent de causes que la prévention ou les soins peuvent en principe éviter.</li><li>Où se situent les marges de progrès : prévention, soins, ou les deux.</li></ul></div><div class="cw-no"><h4>Ce qu’elle ne permet pas de dire</h4><ul><li>Que chacun de ces décès aurait pu être évité : la liste repose sur un consensus d’experts, par grandes causes.</li><li>Quelle politique de prévention fonctionne.</li><li>La qualité de vie des personnes qui survivent.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les causes principales (cancer du poumon, maladies cardiaques, alcool).</li><li>Les écarts entre Régions et entre groupes sociaux.</li></ul></div></div>
   </div>
 </section>
-
-<!-- 6b. Fiche 04 : ce que paie le patient, qui soigne -->
 <section class="sec papier" id="f-moyens" aria-labelledby="tMo">
   <div class="wrap">
     <span class="kick" data-r>Fiche 04 · fait</span>
@@ -1164,9 +1214,30 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« Peu de médecins, donc des soins de moins bonne qualité. » La mortalité évitable par les soins est nettement plus basse en Belgique que dans l’Union (fiche 03). Le nombre de médecins compte, mais aussi leur répartition, le rôle des infirmiers et l’organisation des soins.</p></div>
   </div>
 </section>
-
-
-<!-- Ce dossier en Europe : chiffres et questions par pays, comparateur -->
+<section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">11,1 %</span><span aria-hidden="true">11,1 %</span></p><p class="da-fig-cap">du PIB consacré à la santé en 2024 (Union : 9,9 % en 2023).</p><p class="da-note da-n-src">✓ Eurostat hlth_sha11_hf</p></div></section>
+<section class="sec brun grain" id="histoire" aria-labelledby="tH">
+  <div class="wrap">
+    <span class="kick" data-r>Histoire · des mutualités à l’INAMI</span>
+    <h2 class="giant" id="tH" data-r>Douze ans de vie <span>gagnés en soixante ans.</span></h2>
+    <p class="lede" data-r>Un nouveau-né de 1960 pouvait espérer vivre 69,7 ans ; un nouveau-né de 2024, 82,4 ans. La hausse a été presque continue, à une exception près : la pandémie de 2020, qui a fait perdre un an d’espérance de vie, rattrapé depuis.</p>
+    <div class="chart" id="leChart" data-periods="2020|pandémie" data-yt="Années de vie" data-xt="Année"></div>
+    <p class="srcl">Espérance de vie à la naissance, en années, Belgique 1960-2024 et Union 2002-2024. Source : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table?lang=fr" target="_blank" rel="noopener">demo_mlexpec</a> (ruptures de série en 2011 et 2014), consulté le 11 octobre 2026.</p>
+    <ol class="epochs">
+      <li data-r><span class="yr">1894</span><h3>Les mutualités</h3><p>Une loi encadre les sociétés mutualistes, nées au XIX<sup>e</sup> siècle de l’entraide ouvrière ; elles peuvent se regrouper en fédérations à partir de 1898.</p></li>
+      <li data-r><span class="yr">1945</span><h3>L’assurance obligatoire</h3><p>Avec la sécurité sociale créée à la Libération, l’assurance maladie-invalidité devient obligatoire pour les salariés.</p></li>
+      <li data-r><span class="yr">1964</span><h3>L’INAMI</h3><p>La loi du 9 août 1963 crée l’INAMI, qui fonctionne depuis le 1<sup>er</sup> janvier 1964. La même année, une grève des médecins se conclut par l’« accord de la Saint-Jean ».</p></li>
+      <li data-r><span class="yr">2000-2008</span><h3>Protéger les plus malades</h3><p>Le maximum à facturer plafonne la part des soins payée par chaque ménage ; en 2008, les indépendants sont couverts aussi pour les « petits risques ».</p></li>
+      <li data-r><span class="yr">2020</span><h3>La pandémie</h3><p>L’espérance de vie tombe de 81,8 à 80,8 ans, avant de dépasser son niveau d’avant-crise en 2023.</p></li>
+    </ol>
+    <p class="srcl">INAMI, <a href="https://www.inami.fgov.be/SiteCollectionDocuments/brochure-50-inami.pdf" target="_blank" rel="noopener">brochure des 50 ans de l’INAMI</a> ; Cultures &amp; Santé (2022), <a href="https://cultures-sante.be/wp-content/uploads/2023/11/l-histoire-des-mutualites-en-belgique-guide.pdf" target="_blank" rel="noopener"><i>L’histoire des mutualités en Belgique</i></a> ; Eurostat, demo_mlexpec.</p>
+    <h3 class="sub" data-r>Trois idées reçues</h3>
+    <div class="myths">
+      <article data-r style="--rot:-1deg"><span class="tag u">Idée reçue</span><h4>« On vit plus longtemps, donc en meilleure santé. »</h4><p><b>Les données ne le montrent pas.</b> Depuis 2008, l’espérance de vie a gagné 2,6 ans, l’espérance de vie en bonne santé à peine 0,2 an. Une rupture de série en 2019 empêche toutefois de mesurer l’écart exactement : on peut dire que les années en bonne santé n’ont pas suivi le même rythme, pas chiffrer précisément de combien.</p></article>
+      <article data-r style="--rot:1deg"><span class="tag u">Idée reçue</span><h4>« En Belgique, les soins sont presque gratuits. »</h4><p><b>Faux.</b> Les ménages paient directement 21,8 % des dépenses de santé, plus que la moyenne de l’Union (15,2 %). Le renoncement aux soins est une autre mesure : peu de personnes déclarent y renoncer (0,9 % en 2025). Les plafonds de dépenses limitent la facture des plus gros consommateurs de soins.</p></article>
+      <article data-r style="--rot:-.5deg"><span class="tag u">Idée reçue</span><h4>« Notre santé dépend surtout des hôpitaux et des médecins. »</h4><p><b>En partie seulement.</b> Les décès évitables par la prévention sont plus de deux fois plus nombreux que ceux évitables par les soins. Les comportements et les conditions de vie pèsent lourd. <a href="#recherche">Voir la recherche</a>.</p></article>
+    </div>
+  </div>
+</section>
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
     <span class="kick" data-r>Ce dossier en Europe · 27 pays</span>
@@ -1184,54 +1255,20 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
-
-<!-- 7. Recherche -->
-<section class="sec papier" id="recherche" aria-labelledby="tR">
+<section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">21,8 %</span><span aria-hidden="true">21,8 %</span></p><p class="da-fig-cap">des dépenses de santé payées directement par les ménages (Union : 15,2 % en 2023).</p><p class="da-note da-n-src">✓ Eurostat hlth_sha11_hf, 2024</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
+<section class="sec papier" aria-labelledby="tC">
   <div class="wrap">
-    <span class="kick" data-r>Recherche · ce que savent les chercheurs</span>
-    <h2 class="giant" id="tR" data-r>Trois questions, <span>trois niveaux de preuve.</span></h2>
-    <p class="lede" data-r>Chaque conclusion porte un badge (adapté de la grille du GIEC) et chaque étude est désignée par sa méthode : pour les évaluations d’impact, du plus fragile au plus solide, corrélation simple, comparaison avant-après, groupes comparables, expérience naturelle, tirage au sort ; pour les autres, son type (méta-analyse, revue, statistique officielle, étude descriptive…). <a href="index.html#methode">Voir la méthode</a>.</p>
-    <div class="legend-badges" data-r><span class="bdg b-et">Établi</span><span class="bdg b-ma">Convergent</span><span class="bdg b-de">Débattu</span><span class="bdg b-pe">Peu étudié</span></div>
-    <div id="rq" class="rq-light"></div>
-  <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
-</section>
-
-<!-- V2 · Du chiffre à la décision -->
-<section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
-  <div class="wrap">
-    <span class="kick" data-r>Du chiffre à la décision</span>
-    <h2 class="giant" id="tDc" data-r>Quatre leviers, <span>et aucun sans contrepartie.</span></h2>
-    <p class="lede" data-r>Maîtriser les dépenses, garantir l’accès, améliorer la santé : ces trois objectifs se contredisent souvent. Pour chaque levier : le mécanisme, ce que l’on sait (et de quelle nature : effet mesuré, constat, simulation…), ce qui reste incertain, et les coûts et risques. Le site ne recommande aucune combinaison.</p>
-    <div class="opts4"><article class="opt" data-r><h3>Faire payer davantage le patient</h3><dl><dt>Le mécanisme</dt><dd>Augmenter le ticket modérateur pour réduire la consommation de soins.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> Dans une expérience aléatoire aux États-Unis (RAND), payer une partie des soins a réduit les dépenses de 20 à 30 %, sans effet sur la santé moyenne, mais au détriment des plus pauvres et des plus malades (tension artérielle, vue).</dd><dt>Ce qui reste incertain</dt><dd>La transposition à la Belgique, où la part payée par les ménages est déjà élevée.</dd><dt>Coûts et risques</dt><dd>L’accès des plus modestes et des malades chroniques.</dd></dl></article><article class="opt" data-r><h3>Rendre les soins plus accessibles</h3><dl><dt>Le mécanisme</dt><dd>Réduire ce que paient les patients (tiers payant, plafonds, meilleure couverture).</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> En Oregon, gagner une assurance par tirage au sort a augmenté le recours aux soins, quasi supprimé les dépenses catastrophiques et réduit la dépression ; aucun effet statistiquement détecté sur la tension ou le cholestérol en deux ans, ce qui ne prouve pas l’absence d’effet.</dd><dt>Ce qui reste incertain</dt><dd>Les effets sur la santé physique à long terme.</dd><dt>Coûts et risques</dt><dd>Un coût plus élevé pour la collectivité.</dd></dl></article><article class="opt" data-r><h3>Investir dans la prévention</h3><dl><dt>Le mécanisme</dt><dd>Taxes sur le tabac et l’alcool, dépistage, vaccination, sécurité routière.</dd><dt>Ce que l’on sait</dt><dd><span class="ev syn">synthèse</span> Le Centre international de recherche sur le cancer (OMS) conclut que les hausses de taxes qui augmentent le prix du tabac réduisent sa consommation, y compris chez les jeunes.</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> Les économies réalisées : des personnes qui vivent plus longtemps consomment aussi des soins plus tard.</dd><dt>Coûts et risques</dt><dd>Une part de liberté individuelle, et un poids proportionnellement plus lourd pour les fumeurs à petit revenu.</dd></dl></article><article class="opt" data-r><h3>Agir sur les conditions de vie</h3><dl><dt>Le mécanisme</dt><dd>Logement, éducation, revenus, conditions de travail : réduire les écarts sociaux de santé.</dd><dt>Ce que l’on sait</dt><dd><span class="ev obs">constat</span> L’écart d’espérance de vie en bonne santé à 25 ans atteint 10 à 13 ans selon le diplôme (Renard et al., 2019).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> Quelles politiques réduisent effectivement ces écarts, et en combien de temps.</dd><dt>Coûts et risques</dt><dd>Des moyens importants pour des effets lents et difficiles à mesurer.</dd></dl></article></div>
-    <div class="trade" data-r><h3 class="sub">Les arbitrages : on ne peut pas tout maximiser à la fois</h3><table><thead><tr><th scope="col">Si l’on privilégie…</th><th scope="col">… on prend le risque de sacrifier</th></tr></thead><tbody><tr><td>La maîtrise des dépenses</td><td>L’accès aux soins des plus modestes</td></tr><tr><td>La gratuité des soins</td><td>L’équilibre des comptes de l’assurance maladie</td></tr><tr><td>La prévention par les taxes</td><td>Le pouvoir d’achat des ménages modestes</td></tr><tr><td>La liberté de choix du patient et du médecin</td><td>La coordination et le contrôle des coûts</td></tr></tbody></table></div>
-    <p class="maj">« Documenté » signifie établi par des études ou des statistiques officielles ; « hypothèse » signifie plausible mais non démontré. Les effets cités viennent de la partie Recherche et des fiches, avec leurs sources.</p>
-  
-    <div class="sols" data-r><h3 class="sub">Ce que proposent des chercheurs de bords différents</h3><p class="sols-n">Pour chaque piste : qui la défend, ce que la preuve en dit, et sa limite. L’orientation qualifie la proposition, pas la personne : un même chercheur peut défendre des idées classées différemment selon les sujets. Références ouvertes à la source le 14 octobre 2026.</p><div class="sols-t"><table><thead><tr><th scope="col">Orientation</th><th scope="col">Proposition</th><th scope="col">Chercheurs</th><th scope="col">Ce que dit la preuve</th><th scope="col">Limite</th></tr></thead><tbody><tr><th scope="row">Prévention par la fiscalité</th><td>Taxer les boissons sucrées</td><td><a href="https://www.epistemonikos.org/en/documents/18b8bc361fad6fb375459635197cd749610948f7" target="_blank" rel="noopener">Teng et al. 2019</a>, <i>Obesity Reviews</i> 20(9)</td><td>Méta-analyse de 17 études dans 6 juridictions : une taxe de 10 % est associée à environ −10 % d’achats et de consommation</td><td>Forte hétérogénéité entre études ; effet sur l’obésité elle-même moins établi</td></tr><tr><th scope="row">Concurrence régulée (libéral)</th><td>Assureurs en concurrence encadrée, modèle néerlandais</td><td><a href="https://ideas.repec.org/a/cup/hecopl/v6y2011i01p109-123_00.html" target="_blank" rel="noopener">Schut et van de Ven 2011</a>, <i>Health Economics, Policy and Law</i> 6(1)</td><td>La concurrence touche hôpitaux, médicaments et soins de première ligne</td><td>Pas encore d’effet significatif sur les indicateurs globaux de performance selon les auteurs</td></tr><tr><th scope="row">Responsabilisation du patient</th><td>Tickets modérateurs (co-paiements)</td><td><a href="https://www.rand.org/pubs/research_briefs/RB9174.html" target="_blank" rel="noopener">RAND Health Insurance Experiment</a></td><td>Les co-paiements réduisent le recours aux soins, avec peu d’effet sur la santé de la personne moyenne</td><td>Effets moins favorables pour les plus pauvres et les plus malades ; contexte américain des années 1970-80</td></tr><tr><th scope="row">Accès universel (social)</th><td>Élargir la couverture publique</td><td><a href="https://www.povertyactionlab.org/es/node/1825" target="_blank" rel="noopener">Expérience de l’Oregon</a> (tirage au sort Medicaid)</td><td>Plus de recours aux soins, moins de difficultés financières et de dépression</td><td>Pas d’effet mesurable sur plusieurs indicateurs physiques à court terme ; système américain</td></tr></tbody></table></div></div>
-  </div>
-</section>
-<section class="band grain idlink idnext" aria-labelledby="tId"><div class="wrap"><h2 id="tId">Et les idées ?</h2><p>Ce que les chiffres ne tranchent pas, les auteurs l’interprètent : les analyses de Kenneth Arrow, Thomas McKeown, Michael Grossman, Julian Tudor Hart et Archibald Cochrane, et les grandes lectures du débat, avec leurs critiques.</p><p><a class="idgo" href="idees-sante.html">Lire « Idées et interprétations » sur ce thème →</a></p></div></section>
-
-
-
-
-
-
-<!-- 9. Qui décide -->
-<section class="band grain qui" style="background:var(--pink)" aria-labelledby="tQ">
-  <div class="wrap">
-    <h2 id="tQ" data-r>Qui décide <span>de la santé ?</span></h2>
-    <p class="lede ink" data-r>En Belgique, la santé est partagée entre l’État fédéral, qui finance l’essentiel des soins, et les entités fédérées, chargées notamment de la prévention. Les mutualités et les représentants des soignants participent à la gestion de l’assurance maladie.</p>
-    <div class="levels">
-      <div class="lv" data-r style="--rot:-1deg"><h3>État fédéral</h3><ul><li>Assurance maladie-invalidité (INAMI) : remboursements et indemnités</li><li>Financement des hôpitaux, prix des médicaments</li><li>Exercice des professions de santé</li></ul></div>
-      <div class="lv" data-r style="--rot:1deg"><h3>Mutualités et soignants</h3><ul><li>Remboursement aux affiliés</li><li>Accords tarifaires entre mutualités et prestataires, au sein de l’INAMI</li></ul></div>
-      <div class="lv" data-r style="--rot:-.5deg"><h3>Communautés et Régions</h3><ul><li>Prévention et promotion de la santé (dépistage, vaccination)</li><li>Normes des hôpitaux, maisons de repos, première ligne</li></ul></div>
-      <div class="lv" data-r style="--rot:1.5deg"><h3>Union européenne</h3><ul><li>Autorisation des médicaments, coordination face aux crises sanitaires</li><li>L’organisation des soins reste une compétence nationale</li></ul></div>
+    <span class="kick" data-r>Avant les chiffres · les définitions</span>
+    <h2 class="giant" id="tC" data-r>Trois façons <span>de mesurer la santé.</span></h2>
+    <p class="lede" data-r>La santé d’une population ne se résume pas à un seul chiffre. Trois indicateurs européens, calculés de la même façon dans tous les pays, éclairent chacun une facette différente.</p>
+    <div class="count3">
+      <article data-r><span class="tag e">Durée</span><h3>L’espérance de vie</h3><p class="who">Eurostat, d’après les décès et la population</p><p>Le nombre moyen d’années qu’<b>un nouveau-né vivrait</b> si les risques de décès de l’année se maintenaient toute sa vie. Ce n’est pas une prévision : c’est un résumé de la mortalité d’une année.</p><p class="use">Sert à : comparer la mortalité entre pays et dans le temps.</p></article>
+      <article data-r><span class="tag p">Qualité</span><h3>L’espérance de vie en bonne santé</h3><p class="who">Eurostat, d’après la mortalité et l’enquête SILC</p><p>Les années vécues <b>sans limitation</b> dans les activités habituelles, selon ce que déclarent les personnes. L’indicateur dépend donc aussi de la manière dont chacun perçoit sa santé.</p><p class="use">Sert à : savoir si les années gagnées sont vécues en bonne santé.</p></article>
+      <article data-r><span class="tag u">Efficacité</span><h3>La mortalité évitable</h3><p class="who">Eurostat, d’après une liste OCDE-Eurostat de causes</p><p>Les décès avant 75 ans qui auraient pu être évités par la <b>prévention</b> (tabac, alcool, accidents, certains cancers) ou par des <b>soins</b> efficaces et à temps (infections, certaines maladies cardiaques).</p><p class="use">Sert à : distinguer ce qui relève de la prévention et ce qui relève des soins.</p></article>
     </div>
-    <p class="srcl ink">Répartition des compétences : <a href="https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_05_00.pdf" target="_blank" rel="noopener">Chambre des représentants, fiche 05.00 « La répartition des compétences » (2024)</a> (sécurité sociale fédérale ; politique de soins, première ligne et éducation à la santé communautaires). Hôpitaux : normes d’agrément fixées par les entités fédérées, législation organique et financement fédéraux : <a href="https://fr.const-court.be/public/f/2019/2019-001f.pdf" target="_blank" rel="noopener">Cour constitutionnelle, arrêt 1/2019</a>. Tableau simplifié.</p>
+    <p class="hand-note note" data-r>→ un pays peut bien soigner et mal prévenir, ou l’inverse</p>
   </div>
 </section>
-
-<!-- 10. Limites -->
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1246,8 +1283,6 @@ html{overflow-x:clip}
     </ol>
   </div>
 </section>
-
-<!-- Liens : pour comprendre, il faut aussi examiner -->
 <section class="sec papier see" aria-labelledby="tSee">
   <div class="wrap">
     <span class="kick" data-r>Prolongements</span>
@@ -1257,8 +1292,42 @@ html{overflow-x:clip}
     
   </div>
 </section>
-
-<!-- V2 · Vérifier sa compréhension -->
+<section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-sante.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
+<section class="sec papier" id="recherche" aria-labelledby="tR">
+  <div class="wrap">
+    <span class="kick" data-r>Recherche · ce que savent les chercheurs</span>
+    <h2 class="giant" id="tR" data-r>Trois questions, <span>trois niveaux de preuve.</span></h2>
+    <p class="lede" data-r>Chaque conclusion porte un badge (adapté de la grille du GIEC) et chaque étude est désignée par sa méthode : pour les évaluations d’impact, du plus fragile au plus solide, corrélation simple, comparaison avant-après, groupes comparables, expérience naturelle, tirage au sort ; pour les autres, son type (méta-analyse, revue, statistique officielle, étude descriptive…). <a href="index.html#methode">Voir la méthode</a>.</p>
+    <div class="legend-badges" data-r><span class="bdg b-et">Établi</span><span class="bdg b-ma">Convergent</span><span class="bdg b-de">Débattu</span><span class="bdg b-pe">Peu étudié</span></div>
+    <div id="rq" class="rq-light"></div>
+  <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
+</section>
+<section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
+  <div class="wrap">
+    <span class="kick" data-r>Du chiffre à la décision</span>
+    <h2 class="giant" id="tDc" data-r>Quatre leviers, <span>et aucun sans contrepartie.</span></h2>
+    <p class="lede" data-r>Maîtriser les dépenses, garantir l’accès, améliorer la santé : ces trois objectifs se contredisent souvent. Pour chaque levier : le mécanisme, ce que l’on sait (et de quelle nature : effet mesuré, constat, simulation…), ce qui reste incertain, et les coûts et risques. Le site ne recommande aucune combinaison.</p>
+    <div class="opts4"><article class="opt" data-r><h3>Faire payer davantage le patient</h3><dl><dt>Le mécanisme</dt><dd>Augmenter le ticket modérateur pour réduire la consommation de soins.</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> Dans une expérience aléatoire aux États-Unis (RAND), payer une partie des soins a réduit les dépenses de 20 à 30 %, sans effet sur la santé moyenne, mais au détriment des plus pauvres et des plus malades (tension artérielle, vue).</dd><dt>Ce qui reste incertain</dt><dd>La transposition à la Belgique, où la part payée par les ménages est déjà élevée.</dd><dt>Coûts et risques</dt><dd>L’accès des plus modestes et des malades chroniques.</dd></dl></article><article class="opt" data-r><h3>Rendre les soins plus accessibles</h3><dl><dt>Le mécanisme</dt><dd>Réduire ce que paient les patients (tiers payant, plafonds, meilleure couverture).</dd><dt>Ce que l’on sait</dt><dd><span class="ev mes">effet mesuré</span> En Oregon, gagner une assurance par tirage au sort a augmenté le recours aux soins, quasi supprimé les dépenses catastrophiques et réduit la dépression ; aucun effet statistiquement détecté sur la tension ou le cholestérol en deux ans, ce qui ne prouve pas l’absence d’effet.</dd><dt>Ce qui reste incertain</dt><dd>Les effets sur la santé physique à long terme.</dd><dt>Coûts et risques</dt><dd>Un coût plus élevé pour la collectivité.</dd></dl></article><article class="opt" data-r><h3>Investir dans la prévention</h3><dl><dt>Le mécanisme</dt><dd>Taxes sur le tabac et l’alcool, dépistage, vaccination, sécurité routière.</dd><dt>Ce que l’on sait</dt><dd><span class="ev syn">synthèse</span> Le Centre international de recherche sur le cancer (OMS) conclut que les hausses de taxes qui augmentent le prix du tabac réduisent sa consommation, y compris chez les jeunes.</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> Les économies réalisées : des personnes qui vivent plus longtemps consomment aussi des soins plus tard.</dd><dt>Coûts et risques</dt><dd>Une part de liberté individuelle, et un poids proportionnellement plus lourd pour les fumeurs à petit revenu.</dd></dl></article><article class="opt" data-r><h3>Agir sur les conditions de vie</h3><dl><dt>Le mécanisme</dt><dd>Logement, éducation, revenus, conditions de travail : réduire les écarts sociaux de santé.</dd><dt>Ce que l’on sait</dt><dd><span class="ev obs">constat</span> L’écart d’espérance de vie en bonne santé à 25 ans atteint 10 à 13 ans selon le diplôme (Renard et al., 2019).</dd><dt>Ce qui reste incertain</dt><dd><span class="ev hyp">hypothèse</span> Quelles politiques réduisent effectivement ces écarts, et en combien de temps.</dd><dt>Coûts et risques</dt><dd>Des moyens importants pour des effets lents et difficiles à mesurer.</dd></dl></article></div>
+    <div class="trade" data-r><h3 class="sub">Les arbitrages : on ne peut pas tout maximiser à la fois</h3><table><thead><tr><th scope="col">Si l’on privilégie…</th><th scope="col">… on prend le risque de sacrifier</th></tr></thead><tbody><tr><td>La maîtrise des dépenses</td><td>L’accès aux soins des plus modestes</td></tr><tr><td>La gratuité des soins</td><td>L’équilibre des comptes de l’assurance maladie</td></tr><tr><td>La prévention par les taxes</td><td>Le pouvoir d’achat des ménages modestes</td></tr><tr><td>La liberté de choix du patient et du médecin</td><td>La coordination et le contrôle des coûts</td></tr></tbody></table></div>
+    <p class="maj">« Documenté » signifie établi par des études ou des statistiques officielles ; « hypothèse » signifie plausible mais non démontré. Les effets cités viennent de la partie Recherche et des fiches, avec leurs sources.</p>
+  
+    <div class="sols" data-r><h3 class="sub">Ce que proposent des chercheurs de bords différents</h3><p class="sols-n">Pour chaque piste : qui la défend, ce que la preuve en dit, et sa limite. L’orientation qualifie la proposition, pas la personne : un même chercheur peut défendre des idées classées différemment selon les sujets. Références ouvertes à la source le 14 octobre 2026.</p><div class="sols-t"><table><thead><tr><th scope="col">Orientation</th><th scope="col">Proposition</th><th scope="col">Chercheurs</th><th scope="col">Ce que dit la preuve</th><th scope="col">Limite</th></tr></thead><tbody><tr><th scope="row">Prévention par la fiscalité</th><td>Taxer les boissons sucrées</td><td><a href="https://www.epistemonikos.org/en/documents/18b8bc361fad6fb375459635197cd749610948f7" target="_blank" rel="noopener">Teng et al. 2019</a>, <i>Obesity Reviews</i> 20(9)</td><td>Méta-analyse de 17 études dans 6 juridictions : une taxe de 10 % est associée à environ −10 % d’achats et de consommation</td><td>Forte hétérogénéité entre études ; effet sur l’obésité elle-même moins établi</td></tr><tr><th scope="row">Concurrence régulée (libéral)</th><td>Assureurs en concurrence encadrée, modèle néerlandais</td><td><a href="https://ideas.repec.org/a/cup/hecopl/v6y2011i01p109-123_00.html" target="_blank" rel="noopener">Schut et van de Ven 2011</a>, <i>Health Economics, Policy and Law</i> 6(1)</td><td>La concurrence touche hôpitaux, médicaments et soins de première ligne</td><td>Pas encore d’effet significatif sur les indicateurs globaux de performance selon les auteurs</td></tr><tr><th scope="row">Responsabilisation du patient</th><td>Tickets modérateurs (co-paiements)</td><td><a href="https://www.rand.org/pubs/research_briefs/RB9174.html" target="_blank" rel="noopener">RAND Health Insurance Experiment</a></td><td>Les co-paiements réduisent le recours aux soins, avec peu d’effet sur la santé de la personne moyenne</td><td>Effets moins favorables pour les plus pauvres et les plus malades ; contexte américain des années 1970-80</td></tr><tr><th scope="row">Accès universel (social)</th><td>Élargir la couverture publique</td><td><a href="https://www.povertyactionlab.org/es/node/1825" target="_blank" rel="noopener">Expérience de l’Oregon</a> (tirage au sort Medicaid)</td><td>Plus de recours aux soins, moins de difficultés financières et de dépression</td><td>Pas d’effet mesurable sur plusieurs indicateurs physiques à court terme ; système américain</td></tr></tbody></table></div></div>
+  </div>
+</section>
+<section class="band grain idlink idnext" aria-labelledby="tId"><div class="wrap"><h2 id="tId">Et les idées ?</h2><p>Ce que les chiffres ne tranchent pas, les auteurs l’interprètent : les analyses de Kenneth Arrow, Thomas McKeown, Michael Grossman, Julian Tudor Hart et Archibald Cochrane, et les grandes lectures du débat, avec leurs critiques.</p><p><a class="idgo" href="idees-sante.html">Lire « Idées et interprétations » sur ce thème →</a></p></div></section>
+<section class="band grain qui" style="background:var(--pink)" aria-labelledby="tQ">
+  <div class="wrap">
+    <h2 id="tQ" data-r>Qui décide <span>de la santé ?</span></h2>
+    <p class="lede ink" data-r>En Belgique, la santé est partagée entre l’État fédéral, qui finance l’essentiel des soins, et les entités fédérées, chargées notamment de la prévention. Les mutualités et les représentants des soignants participent à la gestion de l’assurance maladie.</p>
+    <div class="levels">
+      <div class="lv" data-r style="--rot:-1deg"><h3>État fédéral</h3><ul><li>Assurance maladie-invalidité (INAMI) : remboursements et indemnités</li><li>Financement des hôpitaux, prix des médicaments</li><li>Exercice des professions de santé</li></ul></div>
+      <div class="lv" data-r style="--rot:1deg"><h3>Mutualités et soignants</h3><ul><li>Remboursement aux affiliés</li><li>Accords tarifaires entre mutualités et prestataires, au sein de l’INAMI</li></ul></div>
+      <div class="lv" data-r style="--rot:-.5deg"><h3>Communautés et Régions</h3><ul><li>Prévention et promotion de la santé (dépistage, vaccination)</li><li>Normes des hôpitaux, maisons de repos, première ligne</li></ul></div>
+      <div class="lv" data-r style="--rot:1.5deg"><h3>Union européenne</h3><ul><li>Autorisation des médicaments, coordination face aux crises sanitaires</li><li>L’organisation des soins reste une compétence nationale</li></ul></div>
+    </div>
+    <p class="srcl ink">Répartition des compétences : <a href="https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_05_00.pdf" target="_blank" rel="noopener">Chambre des représentants, fiche 05.00 « La répartition des compétences » (2024)</a> (sécurité sociale fédérale ; politique de soins, première ligne et éducation à la santé communautaires). Hôpitaux : normes d’agrément fixées par les entités fédérées, législation organique et financement fédéraux : <a href="https://fr.const-court.be/public/f/2019/2019-001f.pdf" target="_blank" rel="noopener">Cour constitutionnelle, arrêt 1/2019</a>. Tableau simplifié.</p>
+  </div>
+</section>
 <section class="sec papier check" aria-labelledby="tCk">
   <div class="wrap">
     <span class="kick" data-r>Vérifier sa compréhension · questions de transfert</span>
@@ -1268,8 +1337,6 @@ html{overflow-x:clip}
 <div class="qz" data-ok="b" data-r><p class="qq">2. Deux pays ont la même espérance de vie, 82 ans. Dans le pays A, l’espérance de vie en bonne santé est de 70 ans ; dans le pays B, de 62 ans. Que peut-on en dire ?</p><div class="qopts" role="group" aria-label="Réponses possibles"><button type="button" data-k="a" aria-pressed="false">Les deux pays ont la même santé, puisqu’on y vit aussi longtemps.</button><button type="button" data-k="b" aria-pressed="false">Dans le pays B, on déclare plus d’années de limitation ; il faut vérifier si cela vient de la santé réelle ou de la manière de répondre à l’enquête.</button><button type="button" data-k="c" aria-pressed="false">Le pays A dépense forcément plus pour la santé.</button></div><p class="qfb" data-k="a" hidden><b>Pas tout à fait.</b> La durée de vie ne dit rien de la qualité des années vécues.</p><p class="qfb" data-k="b" hidden><b>Exact.</b> L’écart peut refléter une vraie différence de santé, mais aussi des façons différentes de percevoir et de déclarer ses limitations.</p><p class="qfb" data-k="c" hidden><b>Pas tout à fait.</b> Rien ne relie directement cet indicateur à la dépense.</p><p class="qmech" hidden><b>Le mécanisme à retenir :</b> un indicateur fondé sur des déclarations mesure aussi la manière de répondre. On le recoupe avec des données objectives (maladies diagnostiquées, mortalité).</p><p class="qlive" aria-live="polite"></p></div>
   </div>
 </section>
-
-<!-- Voir et discuter -->
 <section class="sec papier pens" id="voir" aria-labelledby="tVo">
   <div class="wrap">
     <span class="kick" data-r>Voir et discuter · documentaire</span>
@@ -1284,8 +1351,6 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres espagnols, reformulés en français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
-
-<!-- 11. Citer -->
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1301,8 +1366,6 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
-
-<!-- 12. Sources -->
 <section class="sec brun" id="sources" aria-labelledby="tB">
   <div class="wrap">
     <span class="kick">Sources · consultées le 11 octobre 2026</span>
@@ -1518,6 +1581,38 @@ var CJD={t:{},
   (function(){
   })();
 })();
+
+try{
+(function(){
+var D=document,red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* un seul moment orchestré : le crayon */
+requestAnimationFrame(function(){requestAnimationFrame(function(){var o=D.querySelector('.da-open');if(o)o.classList.add('da-drawn')})});
+/* progression */
+var bar=D.getElementById('da-prog');
+if(bar)addEventListener('scroll',function(){var h=D.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+/* rail */
+var links=[].slice.call(D.querySelectorAll('.da-rail a'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(l){l.classList.toggle('da-on',l.dataset.c===e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+D.querySelectorAll('.da-ch').forEach(function(s){io.observe(s)});
+/* 100 personnes */
+var P=D.getElementById('da-people');if(P){for(var i=0;i<100;i++)P.appendChild(D.createElement('i'));
+var dots=P.children;
+function state(s){for(var i=0;i<100;i++){dots[i].className=(s>=1&&i<73)?'da-e':(s>=2&&i<76?'da-g':'')}}
+state(red?2:0);
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){D.querySelectorAll('.da-step').forEach(function(x){x.classList.toggle('da-on',x===e.target)});state(+e.target.dataset.s)}})},{rootMargin:'-45% 0px -45% 0px'});
+D.querySelectorAll('.da-step').forEach(function(s){so.observe(s)});}
+/* piste 1993-2025 */
+var sp=D.querySelector('.da-span');if(sp&&!red){sp.style.setProperty('--k',0);new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){sp.style.setProperty('--k',1);o.disconnect()}})},{threshold:.6}).observe(D.querySelector('.da-track'))}
+/* vrai ou faux */
+D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  q.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  var a=q.querySelector('.da-ans');a.hidden=false;
+  if(q.dataset.ans==='faux')q.querySelector('.da-stmt').classList.add('da-struck');
+  var lead=a.querySelector('b');lead.textContent=(b.dataset.v===q.dataset.ans?'Bien vu : faux.':'Non : c’est faux.');
+})})});
+})();
+
+}catch(err){if(window.console)console.warn('DA',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),
