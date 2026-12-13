@@ -9,7 +9,7 @@ PLANS = {
     'emploi': {
         'avant': ['q0', 't2min', 'Deux rubriques'],
         'ch1': ['tE', 'tEc', 'tEu'],
-        'ch2': ['tH', 'tQl'],
+        'ch2': ['tH', 'tDw', 'tQl'],
         'ch3': ['tI', 'tD', 'tRv'],
         'ch4': ['tC', 'tM', 'tSee'],
         'ch5': ['tR', 'tDc', 'tId', 'tQ', 'tCk', 'tK', 'tB'],
@@ -132,7 +132,7 @@ def apply_generic(body, name):
             avant.append(s)
         elif i.startswith('f-') and i != 'f-europe':
             fiches.append(s)
-        elif k == 'tH' or i in ('f-europe', 'europe'):
+        elif k in ('tH', 'tDw') or i in ('f-europe', 'europe'):
             temps.append(s)
         elif k in DEBATS:
             debats[k] = debats.get(k, '') + s

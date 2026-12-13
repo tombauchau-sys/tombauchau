@@ -1,0 +1,87 @@
+{
+ "_source": [
+  "Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)",
+  "https://library.oapen.org/handle/20.500.12657/105605"
+ ],
+ "finances": [
+  {
+   "date": "1993-1999",
+   "p": "300",
+   "texte": "Pour entrer dans la zone euro, la Belgique doit montrer qu’elle respecte les critères du traité de Maastricht, dont une dette publique de 60 % au plus. En octobre 1996, la dette atteint 127 % du produit national brut. Les gouvernements Dehaene mènent une politique d’austérité : le déficit passe de 3,9 % en 1995 à 1,3 % en 1998 et 1999, et la dette redescend à 118 %. La Belgique entre dans l’euro sans remplir tous les critères, au prix de tensions sociales répétées. Ces chiffres sont ceux de l’époque, cités par l’auteur ; les séries d’Eurostat utilisées dans ce dossier ont été révisées depuis et peuvent différer."
+  }
+ ],
+ "fiscalite": [
+  {
+   "date": "2001",
+   "p": "321",
+   "texte": "Accord du Lambermont (23 janvier 2001), pendant la cinquième réforme de l’État : les Régions peuvent désormais ajouter ou retrancher des centimes à l’impôt des personnes physiques, dans une marge limitée à 3,25 % jusqu’en 2003."
+  },
+  {
+   "date": "2011-2014",
+   "p": "330",
+   "texte": "Sixième réforme de l’État et nouvelle loi spéciale de financement : les Régions reçoivent une autonomie fiscale plafonnée (10,736 milliards d’euros en 2012), sous la forme d’additionnels à l’impôt des personnes physiques perçus selon le lieu de résidence, l’impôt fédéral diminuant d’autant. Le mécanisme de solidarité envers les Régions dont l’impôt par habitant est plus faible est maintenu sous une forme modifiée, avec une transition de dix ans."
+  }
+ ],
+ "emploi": [
+  {
+   "date": "2011-2014",
+   "p": "330",
+   "texte": "Sixième réforme de l’État : les Régions reçoivent le contrôle de la disponibilité des chômeurs (active et passive) et les sanctions, ainsi que des politiques pour des groupes ciblés."
+  }
+ ],
+ "sante": [
+  {
+   "date": "2002",
+   "p": "320-321",
+   "texte": "Loi sur l’euthanasie, votée à la Chambre par 86 voix contre 51 et 10 abstentions. La demande doit venir d’une personne majeure ou mineure émancipée, capable et consciente, et être volontaire, réfléchie et répétée ; la situation médicale doit être sans issue, avec une souffrance constante et insupportable. En 2014, la loi est étendue aux mineurs, dans un cadre très strict."
+  },
+  {
+   "date": "2011-2014",
+   "p": "330",
+   "texte": "Sixième réforme de l’État : la prévention, la première ligne de soins, les maisons de repos et de soins et une partie des soins de santé mentale passent aux entités fédérées."
+  }
+ ],
+ "justice": [
+  {
+   "date": "1996",
+   "p": "301",
+   "texte": "Affaire Dutroux : le 20 octobre 1996, la Marche blanche réunit entre 200 000 et 300 000 personnes à Bruxelles, une mobilisation silencieuse, sans revendication précise ni organisation par les partis ou les syndicats. Elle laisse une défiance inédite envers l’État et ses institutions."
+  },
+  {
+   "date": "2011-2014",
+   "p": "330",
+   "texte": "Sixième réforme de l’État : les Communautés (à Bruxelles, la Commission communautaire commune) deviennent compétentes pour les mesures à l’égard des mineurs qui ont commis un fait qualifié infraction, le dessaisissement et le placement en institution fermée."
+  }
+ ],
+ "education": [
+  {
+   "date": "1996",
+   "p": "301",
+   "texte": "Faute d’un financement suffisant des Communautés depuis 1988, la Communauté française réduit ses dépenses, dont les salaires des enseignants. Le décret du 2 avril 1996 prévoit la fermeture ou la fusion des écoles de moins de 400 élèves et la suppression de 2 800 à 3 000 emplois : les enseignants font grève et manifestent toute l’année scolaire."
+  },
+  {
+   "date": "1999",
+   "p": "321",
+   "texte": "Accord de la Saint-Éloi (1er décembre 1999) : l’argent partagé entre Communautés pour l’enseignement est réparti selon le nombre d’élèves de 6 à 17 ans, et non plus selon une clé fixe datant de 1988. La Communauté française reçoit environ 62 millions d’euros de plus en 2000 ; la répartition passe à 57,08 % pour la Communauté flamande et 42,92 % pour la Communauté française."
+  }
+ ],
+ "inegalites": [
+  {
+   "date": "2011-2014",
+   "p": "330",
+   "texte": "Sixième réforme de l’État : les allocations familiales, les primes de naissance et d’adoption passent aux Communautés (à Bruxelles, à la Commission communautaire commune). Les moyens sont répartis selon la population de 0 à 18 ans."
+  }
+ ],
+ "immigration": [
+  {
+   "date": "Après les années 1980",
+   "p": "373",
+   "texte": "Dans les années 1980, des responsables politiques commencent à présenter l’immigration comme un problème. La progression du Front national et du Vlaams Blok conduit ensuite les dirigeants des partis démocratiques à éviter tacitement d’en faire un thème central des campagnes. Tous les partis démocratiques francophones soutiennent le droit de vote des étrangers non européens aux élections communales."
+  },
+  {
+   "date": "Décembre 2018",
+   "p": "337",
+   "texte": "La N-VA quitte le gouvernement fédéral en raison de la décision de la Belgique de signer le Pacte mondial des Nations unies pour des migrations sûres, ordonnées et régulières."
+  }
+ ]
+}

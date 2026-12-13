@@ -1,6 +1,7 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('13 décembre 2026', [
+        'Repères tirés du manuel de Pascal Delwit (Éditions de l’Université de Bruxelles, 2025, relu par les pairs), avec la page citée : contexte politique ajouté à plusieurs gouvernements (Verhofstadt I et II, Leterme II, Di Rupo, Michel I, De Croo, De Wever) et nouvelle rubrique « Dans l’histoire politique belge » dans huit dossiers (finances, fiscalité, emploi, santé, justice, éducation, inégalités, immigration). Aucun chiffre ni statut des relevés n’est modifié.',
         'Gouvernements : nouvelle présentation (ouverture, titres) et annotations du vérificateur sur les relevés d’engagements : ✓ adopté, souligné en partie, barré abandonné ou reporté, ? non retrouvé. Aucun contenu modifié.',
         'Accueil : les données de la carte (contours, chiffres et textes des 27 pays) sont chargées dans un fichier séparé après l’affichage de la page, qui passe de 363 Ko à 216 Ko compressés ; le contenu est inchangé. Fiche pays : les grands chiffres ne débordent plus sur la colonne voisine.',
         'Les onze dossiers adoptent une nouvelle présentation en cinq chapitres, chacun ouvert par un chiffre clé avec sa source. Toutes les fiches, graphiques et sources sont repris sans modification ; le badge de vérification reste en tête de chaque dossier. Le dossier Emploi reçoit en plus une grille animée de 100 personnes et un « Vrai ou faux ».',
