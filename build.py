@@ -451,7 +451,7 @@ def build_home():
         body = body.replace(f'__MES_{_g}__', MES.group_block(_g))
     body = body.replace('__ACTU_LIST__', ACT.home_list()).replace('__ACTU_MAJ__', ACT.load()['maj_txt']).replace('__IDEES_SECTION__', idees_section())
     js = src[src.index('<script>', src.index('<nav class="top"')):]  # script principal (le premier <script> est celui de la page d’entrée)
-    pre = js[:js.index("  /* Lettres à faire monter */")].replace("var MAP=__MAP__;", "var MAP=__MAP__,DATA=__DATA__;")
+    pre = js[:js.index("  /* Lettres à faire monter */")].replace("var MAP=__MAP__;", "")
     letters = """  /* Lettres à faire monter */
   (function(){var n=D.getElementById('fw'),t=n.textContent;n.textContent='';t.split('').forEach(function(c,i){var s=D.createElement('span');s.className='ch';s.textContent=c===' '?' ':c;s.setAttribute('aria-hidden','true');s.style.transitionDelay=(i*0.045)+'s';n.appendChild(s)})})();
 """
@@ -459,10 +459,20 @@ def build_home():
     start = "  function startHero(){var a=D.getElementById('atlas');a.classList.add('go')}\n"
     mid = js[js.index("  /* Bandeau défilant"):js.index("  /* Carte */")].replace("io.observe(D.getElementById('frame'));", "").replace(
         "e.target.closest('a,button,[data-cursor],.c,.tile')", "e.target.closest('a,button,input,[data-cursor],.c,.tile')")
-    out = head + add + '</style>\n\n' + gate_html + body + '\n' + pre + letters + gate + start + mid + read('accueil/app.js') + '})();\n</script>\n'
-    out = (out.replace('__MAP__', read('geo/map.json'))
-              .replace('__WORLD__', read('geo/world.json'))
-              .replace('__DATA__', read('data/cj-data.json')).replace('__PT__', read('data/pays-textes.json')))
+    # Données de la carte (contours, chiffres, textes par pays) : fichier séparé, chargé après l’affichage de la page
+    atlas = '{"m":' + read('geo/map.json').strip() + ',"d":' + read('data/cj-data.json').strip() + ',"p":' + read('data/pays-textes.json').strip() + '}'
+    json.loads(atlas)
+    (ROOT / 'donnees').mkdir(exist_ok=True)
+    (ROOT / 'donnees' / 'atlas.json').write_text(atlas, encoding='utf-8')
+    import hashlib
+    ver = hashlib.sha1(atlas.encode('utf-8')).hexdigest()[:10]
+    app = read('accueil/app.js').replace('  var PT=__PT__;\n', '')
+    loader = ("  function atlasInit(MAP,DATA,PT){\n" + app + "  }\n"
+              "  (function(){var box=D.getElementById('atlas');function fail(){if(box&&!D.getElementById('atlas-err'))box.insertAdjacentHTML('afterbegin','<p id=\"atlas-err\" role=\"alert\" style=\"padding:12px 0\">Les données de la carte n’ont pas pu être chargées. Rechargez la page pour réessayer.</p>')}\n"
+              "  try{fetch('donnees/atlas.json?v=" + ver + "').then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){atlasInit(j.m,j.d,j.p)}).catch(fail)}catch(e){fail()}})();\n")
+    out = head + add + '</style>\n\n' + gate_html + body + '\n' + pre + letters + gate + start + mid + loader + '})();\n</script>\n'
+    out = out.replace('__WORLD__', read('geo/world.json'))
+    assert '__MAP__' not in out and '__DATA__' not in out and '__PT__' not in out
     titles = {'emploi': 'Emploi et inactivité', 'finances': 'Finances publiques', 'pensions': 'Pensions et vieillissement', 'immigration': 'Immigration et asile', 'justice': 'Justice et sécurité', 'sante': 'Santé', 'education': 'Éducation', 'inegalites': 'Inégalités et pauvreté', 'climat': 'Climat et énergie', 'logement': 'Logement', 'fiscalite': 'Fiscalité'}
     groups = [{'t': titles[n], 'href': '__' + n.upper() + '__', 'ind': DOSSIER_IND[n]} for n in titles]
     allids = sorted({i for n in titles for i in DOSSIER_IND[n]})

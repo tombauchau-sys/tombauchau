@@ -1,6 +1,7 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('13 décembre 2026', [
+        'Accueil : les données de la carte (contours, chiffres et textes des 27 pays) sont chargées dans un fichier séparé après l’affichage de la page, qui passe de 363 Ko à 216 Ko compressés ; le contenu est inchangé. Fiche pays : les grands chiffres ne débordent plus sur la colonne voisine.',
         'Les onze dossiers adoptent une nouvelle présentation en cinq chapitres, chacun ouvert par un chiffre clé avec sa source. Toutes les fiches, graphiques et sources sont repris sans modification ; le badge de vérification reste en tête de chaque dossier. Le dossier Emploi reçoit en plus une grille animée de 100 personnes et un « Vrai ou faux ».',
         'Gouvernements, De Wever : l’économie de 30 % sur les cabinets passe à « adopté », sur la base de la réponse du Premier ministre en commission (rapport DOC 56 0854/011), présentée comme l’évaluation du gouvernement lui-même. Constats précisés pour les indemnités de sortie (De Wever) et les 450 millions (Leterme II), qui restent non retrouvés.',
         'Gouvernements, Wilmès II et De Croo : relevé systématique des engagements chiffrés du discours lu à la Chambre (17 mars 2020 : 4 engagements ; 1er octobre 2020 : 8 engagements). Tous les gouvernements fédéraux depuis 1999 disposent désormais d’un relevé ou de la mention qu’ils n’ont pas présenté de déclaration.',
