@@ -1,5 +1,8 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('13 décembre 2026', [
+        'Gouvernements, Di Rupo et Michel I : relevé systématique des engagements chiffrés du discours lu à la Chambre (7 décembre 2011 : 6 engagements ; 14 octobre 2014 : 15 engagements). Michel II et Wilmès I n’ont présenté aucune déclaration à la Chambre : leur fiche le précise, sans relevé.',
+    ]),
     ('12 décembre 2026', [
         'Gouvernements, Van Rompuy et Leterme II : relevé systématique des engagements chiffrés du discours lu à la Chambre (31 décembre 2008 : 2 engagements ; 25 novembre 2009 : 6 engagements). Objectif d’aide au développement exprimé en revenu national brut, référence de la loi-programme de 2002.',
         'Gouvernements, Verhofstadt III et Leterme I : relevé systématique des engagements chiffrés du discours lu à la Chambre (21 décembre 2007 : 9 engagements ; 20 mars 2008 : 10 engagements). Règle précisée : « reporté » signifie qu’une source officielle montre que la mesure n’a été adoptée que par un gouvernement suivant.',

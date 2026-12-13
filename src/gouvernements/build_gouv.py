@@ -154,6 +154,10 @@ def card(g, P, i, n, today):
     # annoncé et réalisé
     if g.get('compare'):
         h.append(compare(g['compare'], {m['titre']: m['src'] for m in g['mesures']}))
+    elif g.get('sans_decl'):
+        sd = g['sans_decl']
+        h.append('<section class="gv-sec gv-ar"><h3>Annoncé et réalisé</h3><p>' + H.escape(sd['texte']) + ' '
+                 + ' · '.join(ext(*x) for x in sd['src']) + '</p></section>')
     # repères chiffrés
     if g.get('bilan'):
         b_ = g['bilan']

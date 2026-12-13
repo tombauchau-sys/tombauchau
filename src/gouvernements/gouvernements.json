@@ -4010,7 +4010,91 @@
       "taxe de 5,15 % sur les dividendes des grandes sociétés qui paient peu d’impôt, adoptée en juillet 2013 ; l’accord n’en parle pas.",
       "« Fairness tax » et TVA sur les avocats"
      ]
-    ]
+    ],
+    "decl": {
+     "date": "7 décembre 2011",
+     "src": [
+      "Chambre, compte rendu intégral CRIV 53 PLEN 057",
+      "https://www.lachambre.be/doc/PCRI/pdf/53/ip057.pdf"
+     ],
+     "pages": "p. 6-17 ; la copie du CRISP est le compte rendu analytique (résumé) de la même séance",
+     "etat": "12 décembre 2026",
+     "items": [
+      {
+       "statut": "chiffre",
+       "p": "9",
+       "eng": "Ramener le déficit de l’ensemble des pouvoirs publics à 2,8 % du PIB dès 2012.",
+       "constat": "Selon les chiffres actuels d’Eurostat : −4,3 % du PIB en 2012, −3,2 % en 2013, −3,2 % en 2014.",
+       "src": [
+        [
+         "Eurostat, solde public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&unit=PC_GDP&na_item=B9&sector=S13&sinceTimePeriod=2009&untilTimePeriod=2016&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "9",
+       "eng": "Atteindre l’équilibre budgétaire en 2015.",
+       "constat": "Échéance postérieure au mandat. Selon les chiffres actuels d’Eurostat : −2,5 % du PIB en 2015.",
+       "src": [
+        [
+         "Eurostat, solde public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&unit=PC_GDP&na_item=B9&sector=S13&sinceTimePeriod=2009&untilTimePeriod=2016&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "9",
+       "eng": "Un effort de 11,3 milliards d’euros pour l’État fédéral en 2012.",
+       "constat": "Inscrit au budget 2012 : « un effort budgétaire de l’ordre de 11,3 milliards EUR » pour l’entité I, corrections techniques comprises (10,4 milliards hors ces corrections).",
+       "src": [
+        [
+         "Chambre, exposé général du budget 2012 (DOC 53 1942/001), p. 8 et 13",
+         "https://www.dekamer.be/FLWB/Pdf/53/1942/53K1942001.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "9",
+       "eng": "Atteindre un taux d’emploi de 73,2 % en 2020 (Programme national de réforme), soit plus de 5 points de plus qu’en 2011.",
+       "constat": "Échéance postérieure au mandat. Taux d’emploi des 20-64 ans (Eurostat) : 67,3 % en 2011, 67,3 % en 2014, 69,7 % en 2020 (rupture de série en 2017).",
+       "src": [
+        [
+         "Eurostat, taux d’emploi (lfsi_emp_a)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?geo=BE&age=Y20-64&sex=T&unit=PC_POP&indic_em=EMP_LFS&sinceTimePeriod=2010&untilTimePeriod=2021&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "10",
+       "eng": "Maintenir l’âge légal de la pension à 65 ans, tout en encourageant à travailler plus longtemps entre 50 et 65 ans.",
+       "constat": "L’âge légal reste à 65 ans pendant le mandat. La loi du 28 décembre 2011 relève l’âge de la pension anticipée de 60 ans en 2012 à 62 ans en 2016 et porte la condition de carrière de 35 à 40 ans.",
+       "src": [
+        [
+         "Chambre, projet de loi DOC 53 2823/001",
+         "https://www.lachambre.be/FLWB/pdf/53/2823/53K2823001.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "13",
+       "eng": "Faire passer les moyens propres des Régions et des Communautés d’environ 46 à environ 63 milliards d’euros (près de 40 %), par une nouvelle loi spéciale de financement.",
+       "constat": "Sixième réforme de l’État et nouvelle loi spéciale de financement : les transferts de compétences représentent 16,898 milliards d’euros, ce qui correspond à l’écart annoncé ; les Régions reçoivent une autonomie fiscale plafonnée (10,736 milliards en 2012).",
+       "src": [
+        [
+         "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 330",
+         "https://library.oapen.org/handle/20.500.12657/105605"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : « 1 200 euros par mois » gagnés dans certains secteurs (constat) ; majorité « des deux tiers » requise pour les réformes institutionnelles (règle constitutionnelle) ; « huit partis » signataires et « dix-huit mois » de crise (rappels) ; « cent pour cent » (expression)."
+    }
    },
    "sieges_src": [
     [
@@ -4851,7 +4935,205 @@
       "jusqu’à 6 000 € par an pour le travail associatif et l’économie collaborative ; absents de l’accord.",
       "Revenus complémentaires exonérés (« travail associatif »)"
      ]
-    ]
+    ],
+    "decl": {
+     "date": "14 octobre 2014",
+     "src": [
+      "Chambre, compte rendu intégral CRIV 54 PLEN 007",
+      "https://www.lachambre.be/doc/PCRI/pdf/54/ip007.pdf"
+     ],
+     "pages": "p. 11-21 (discours alternant néerlandais et français ; les deux langues sont relevées)",
+     "etat": "12 décembre 2026",
+     "items": [
+      {
+       "statut": "non",
+       "p": "11-12",
+       "eng": "Pas de nouvelle réforme de l’État au cours des cinq prochaines années.",
+       "constat": "Aucune source officielle consultée ne dresse ce constat. Aucune loi de réforme de l’État de cette période n’a été trouvée, mais l’absence d’un texte ne peut pas être prouvée par une recherche.",
+       "src": []
+      },
+      {
+       "statut": "adopte",
+       "p": "12",
+       "eng": "La pression fiscale et parafiscale globale n’augmentera pas.",
+       "constat": "Impôts et cotisations sociales selon Eurostat : 48,0 % du PIB en 2014, 47,2 % en 2018, 45,6 % en 2019.",
+       "src": [
+        [
+         "Eurostat, recettes fiscales (gov_10a_taxag)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?geo=BE&unit=PC_GDP&na_item=D2_D5_D91_D61_M_D995&sector=S13_S212&sinceTimePeriod=2013&untilTimePeriod=2019&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "13",
+       "eng": "Atteindre l’équilibre budgétaire structurel en 2018.",
+       "constat": "Solde nominal selon les chiffres actuels d’Eurostat : −1,0 % du PIB en 2018 (−0,8 % en 2017, −2,0 % en 2019). Le solde structurel, corrigé de la conjoncture, n’est pas mesuré ici.",
+       "src": [
+        [
+         "Eurostat, solde public (gov_10dd_edpt1)",
+         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&unit=PC_GDP&na_item=B9&sector=S13&sinceTimePeriod=2014&untilTimePeriod=2019&format=JSON&lang=fr"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "13",
+       "eng": "Une baisse historique du coût du travail de 4 milliards d’euros.",
+       "constat": "Selon l’estimation de l’ONSS publiée par le Conseil central de l’économie, le tax shift réduit les cotisations patronales nettes de 3 023,5 millions d’euros en 2019 et de 2 498,0 millions en 2020, par rapport à la législation de 2015. Les autres mesures éventuellement comprises dans les 4 milliards ne sont pas chiffrées ici.",
+       "src": [
+        [
+         "Conseil central de l’économie, note CCE 2021-0317 (estimation ONSS du coût du tax shift)",
+         "https://www.ccecrb.fgov.be/dpics/fichiers/2021-02-04-02-52-21_doc210317.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "partiel",
+       "p": "13",
+       "eng": "Supprimer avant la fin de la législature le handicap salarial accumulé depuis 1996.",
+       "constat": "Hors effets du tax shift, le handicap des coûts salariaux accumulé depuis 1996 « s’élève désormais à 0,9 pourcent » en 2018, selon le rapport technique de janvier 2019 du Conseil central de l’économie. Les chiffres incluant les baisses de cotisations du tax shift ne sont pas relevés ici.",
+       "src": [
+        [
+         "Conseil central de l’économie, rapport technique CCE 2019-0100, p. 12",
+         "https://www.ccecrb.fgov.be/dpics/fichiers/2019-02-06-01-39-41_RTCCE20190100.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "13",
+       "eng": "Faire baisser les cotisations patronales de 33 % à 25 %, avec ancrage légal.",
+       "constat": "Taux de base (catégories 1 et 3, avec cotisation de modération salariale) : 30 % à partir du 1er avril 2016, 25 % à partir du 1er janvier 2018.",
+       "src": [
+        [
+         "Conseil central de l’économie, note CCE 2018-3357",
+         "https://www.ccecrb.fgov.be/dpics/fichiers/2021-02-04-02-49-38_doc183357.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "14",
+       "eng": "Dès 2015, augmenter les frais professionnels forfaitaires déductibles de 250 euros en moyenne par an et par contribuable.",
+       "constat": "Loi-programme du 19 décembre 2014 : forfait relevé en 2015 et 2016 ; selon le Premier ministre, le salaire net augmente en moyenne de 276 euros par an à partir de 2016.",
+       "src": [
+        [
+         "Chambre, projet de loi-programme DOC 54 0672/001",
+         "https://www.dekamer.be/FLWB/PDF/54/0672/54K0672001.pdf"
+        ],
+        [
+         "Premier ministre, communiqué du 27 novembre 2014",
+         "https://archive.premier.be/fr/printpdf/2830"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "15",
+       "eng": "Maintenir l’âge légal de la pension à 65 ans pendant la législature ; le porter à 67 ans à partir de 2030 ; relever les conditions de la pension anticipée à partir de 2017 et 2018.",
+       "constat": "Loi du 10 août 2015 : âge légal porté à 66 ans en 2025 et à 67 ans en 2030, inchangé auparavant ; conditions d’âge et de carrière de la pension anticipée relevées par étapes.",
+       "src": [
+        [
+         "Chambre, dossier DOC 54 1180",
+         "https://www.dekamer.be/FLWB/html/54/F/54K1180.html"
+        ],
+        [
+         "Chambre, amendements DOC 54 1180/002",
+         "https://www.dekamer.be/FLWB/PDF/54/1180/54K1180002.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "15",
+       "eng": "Garantir aux soins de santé une croissance de 1,5 % au-delà de l’inflation (2,2 % l’an prochain, 1,2 milliard d’euros de plus).",
+       "constat": "Loi-programme du 19 décembre 2014 : à partir de 2016, l’objectif budgétaire des soins de santé croît d’une norme réelle de 1,5 %, plus l’indexation ; objectif 2015 fixé à 23,85 milliards d’euros. Le chiffre de 2,2 % pour 2015 n’a pas été vérifié.",
+       "src": [
+        [
+         "INAMI, Bulletin d’information 2015/1, évolution de la législation",
+         "https://www.inami.fgov.be/SiteCollectionDocuments/bi2015_1_legislation_evolution.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "15-16",
+       "eng": "Porter les allocations sociales minimales au niveau du seuil de pauvreté européen.",
+       "constat": "Aucune évaluation officielle comparant les minima sociaux de fin de législature au seuil de pauvreté n’a encore été consultée.",
+       "src": []
+      },
+      {
+       "statut": "partiel",
+       "p": "15-16",
+       "eng": "Affecter à plus de 100 % les enveloppes bien-être 2015-2018 et 2019-2020 (1,2 milliard d’euros).",
+       "constat": "Enveloppe fixée à 319,5 millions d’euros en 2015 et 627,2 millions en 2016. Le 20 octobre 2016, le gouvernement la réduit de 161 millions d’euros en 2017 et en 2018 (24 % de l’enveloppe 2018), qui tombe à 169,9 millions pour 2017 et 506,8 millions pour 2018.",
+       "src": [
+        [
+         "Premier ministre, communiqué (enveloppe bien-être 2015-2016)",
+         "https://archive.premier.be/fr/printpdf/3036"
+        ],
+        [
+         "Conseil central de l’économie, avis CCE 2017-0708",
+         "https://ccecrb.fgov.be/dpics/fichiers/fr/doc17-708.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "16",
+       "eng": "Prolonger Doel 1 et 2 (au-delà du 31 mars 2015 et du 31 mars 2016), sans dépasser 2025.",
+       "constat": "Loi du 28 juin 2015 : arrêt de Doel 1 le 15 février 2025 et de Doel 2 le 1er décembre 2025. La Cour constitutionnelle l’annule en 2020 (arrêt n° 34/2020) faute d’évaluation environnementale, en maintenant ses effets jusqu’à une loi de réparation.",
+       "src": [
+        [
+         "Chambre, dossier DOC 54 0967",
+         "https://www.dekamer.be/FLWB/html/54/F/54K0967.html"
+        ],
+        [
+         "Chambre, projet de loi DOC 55 2846/001 (2022)",
+         "https://www.dekamer.be/FLWB/pdf/55/2846/55K2846001.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "non",
+       "p": "19",
+       "eng": "Réduire de 50 % entre 2010 et 2020 le nombre de tués et de blessés graves sur les routes.",
+       "constat": "En 2020, 499 personnes décèdent dans les 30 jours et 2 968 sont gravement blessées (Statbel, année marquée par les confinements). Le chiffre de référence de 2010 pour la Belgique n’a pas été retrouvé dans une source officielle consultée.",
+       "src": [
+        [
+         "IWEPS, fiche sécurité routière (données Statbel 2020)",
+         "https://www.iweps.be/wp-content/uploads/2021/09/M002-SECU.ROUT-092021_full1.pdf"
+        ]
+       ]
+      },
+      {
+       "statut": "adopte",
+       "p": "19",
+       "eng": "Appliquer immédiatement l’ordonnance du tribunal de Bruxelles sur les nuisances aériennes et instaurer un moratoire sur les modifications de routes aériennes du 6 février 2014.",
+       "constat": "Le 23 octobre 2014, neuf jours après la déclaration, le Conseil des ministres décide de revenir à la situation d’avant le 6 février 2014 et indique respecter l’ordonnance du tribunal du 31 juillet 2014. La date du retour effectif aux anciennes routes n’est pas établie ici par une source officielle.",
+       "src": [
+        [
+         "Premier ministre, décisions du Conseil des ministres du 23 octobre 2014",
+         "https://archive.premier.be/fr/printpdf/2474"
+        ]
+       ]
+      },
+      {
+       "statut": "chiffre",
+       "p": "20",
+       "eng": "Tendre, dans la mesure des possibilités budgétaires, vers une aide au développement de 0,7 % du revenu national brut.",
+       "constat": "Selon l’OCDE, l’aide publique au développement reste autour de 0,42 % du RNB de 2015 à 2019.",
+       "src": [
+        [
+         "OCDE, examen par les pairs de la Belgique 2020",
+         "https://www.oecd.org/en/publications/oecd-development-co-operation-peer-reviews-belgium-2020_026f1aad-en"
+        ]
+       ]
+      }
+     ],
+     "exclus": "Exclus par la règle : « 3 » engagements préalables et « 4 » partenaires (annonce de structure) ; 10 000 nouveaux pensionnés par mois, budget des pensions passé de 25 à 37 milliards, « près de 15 % » de Belges sous le seuil de pauvreté, plus de 350 jeunes partis en Irak et en Syrie, affaires fixées « pour 2017 » (constats) ; saut d’index et loi de 1996 (aucune valeur dans le discours) ; plan d’action pauvreté et réformes sans valeur ni date."
+    }
    },
    "contexte": [
     {
@@ -5065,7 +5347,16 @@
      "url": "https://doi.org/10.1057/s41295-025-00444-5",
      "note": "Comment la presse française a couvert la crise de 541 jours et celle de 2018-2020, ouverte par le Pacte de Marrakech."
     }
-   ]
+   ],
+   "sans_decl": {
+    "texte": "Pas de relevé systématique : ce gouvernement, formé le 9 décembre 2018 après le départ de la N-VA et minoritaire (52 sièges sur 150), n’a pas présenté de déclaration au Parlement ni demandé de vote de confiance, malgré les demandes de l’opposition ; le Premier ministre présente sa démission le 18 décembre, acceptée par le Roi le 21 décembre 2018. La règle ne porte que sur les déclarations lues à la Chambre.",
+    "src": [
+     [
+      "CRISP, contextualisation du gouvernement Michel II",
+      "https://www.crisp.be/"
+     ]
+    ]
+   }
   },
   {
    "id": "wilmes-1",
@@ -5166,7 +5457,16 @@
      "url": "https://doi.org/10.1080/01402382.2020.1750834",
      "note": "Défaite des partis de la coalition sortante en 2019 et difficulté croissante de former des coalitions."
     }
-   ]
+   ],
+   "sans_decl": {
+    "texte": "Pas de relevé systématique : Sophie Wilmès devient Première ministre le 27 octobre 2019, à la tête d’un gouvernement chargé de « la poursuite de l’expédition des affaires courantes » ; elle n’a pas demandé la confiance à la Chambre. La règle ne porte que sur les déclarations lues à la Chambre.",
+    "src": [
+     [
+      "CRISP, contextualisation du gouvernement Wilmès I",
+      "https://www.crisp.be/"
+     ]
+    ]
+   }
   },
   {
    "id": "wilmes-2",
