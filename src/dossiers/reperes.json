@@ -110,6 +110,10 @@
      "pob",
      "35-36, 47"
     ]
+   ],
+   "loi": [
+    "loi spéciale du 16 janvier 1989, version consolidée (Wallex)",
+    "https://wallex.wallonie.be/eli/loi-decret/1989/01/16/1989021010/2023/06/25"
    ]
   },
   {
@@ -139,7 +143,11 @@
      "39, 48"
     ]
    ],
-   "ecart": "Durée de la transition : dix ans selon Delwit (p. 330), de dix à vingt ans selon Deschouwer et al. (p. 39)."
+   "ecart": "Durée de la transition : dix ans selon Delwit (p. 330), de dix à vingt ans selon Deschouwer et al. (p. 39). Le texte officiel tranche : la loi spéciale prévoit un mécanisme de transition de 2015 à 2033.",
+   "loi": [
+    "loi spéciale du 6 janvier 2014 (Wallex)",
+    "https://wallex.wallonie.be/contents/acts/47/47308/1.html"
+   ]
   }
  ],
  "emploi": [
@@ -302,13 +310,17 @@
    ]
   },
   {
-   "date": "2026",
-   "texte": "Le gouvernement De Wever limite le droit aux allocations de chômage à 24 mois au maximum. Jusque-là, elles étaient versées sans limite de durée, sauf refus d’un emploi convenable.",
+   "date": "2025-2026",
+   "texte": "La loi-programme du 18 juillet 2025 limite dans le temps les allocations de chômage, à deux ans au maximum, à partir du 1er mars 2026 ; les travailleurs ayant un long passé professionnel en restent exemptés. Jusque-là, les allocations après un emploi n’avaient pas de durée maximale, sauf refus d’un emploi convenable. Le 10 septembre 2026, la Cour constitutionnelle confirme la réforme dans son ensemble, mais annule une partie du régime transitoire.",
    "refs": [
     [
      "pob",
      "143"
     ]
+   ],
+   "loi": [
+    "ONEM, réforme de l’assurance chômage",
+    "https://www.onem.be/reforme-de-la-reglementation-du-chomage"
    ]
   }
  ],
@@ -335,7 +347,7 @@
   },
   {
    "date": "1990",
-   "texte": "La proposition de loi Lallemand–Herman-Michielsens dépénalise l’avortement sous conditions, malgré l’opposition du CVP. Le roi Baudouin refuse de la signer : il est déclaré dans l’impossibilité de régner pendant une journée, ce qui permet de promulguer la loi sans lui. Selon Deschouwer et al., la loi autorise l’avortement jusqu’à 12 semaines de grossesse ; tous les ministres, y compris sociaux-chrétiens, signent le texte, et le roi est déclaré de nouveau apte à régner le lendemain.",
+   "texte": "La proposition de loi Lallemand–Herman-Michielsens dépénalise l’avortement sous conditions, malgré l’opposition du CVP. Le roi Baudouin refuse de la signer : il est déclaré dans l’impossibilité de régner pendant une journée, ce qui permet de promulguer la loi sans lui. Selon Deschouwer et al., la loi autorise l’avortement jusqu’à 12 semaines de grossesse ; tous les ministres, y compris sociaux-chrétiens, signent le texte.",
    "refs": [
     [
      "dw",
@@ -345,6 +357,10 @@
      "pob",
      "105, 115"
     ]
+   ],
+   "loi": [
+    "loi du 3 avril 1990 relative à l’interruption de grossesse (SPF Santé publique)",
+    "https://www.health.belgium.be/fr/organisation-politique/reglementation-documents-politique/loi-3-avril-1990"
    ]
   },
   {
@@ -365,6 +381,10 @@
      "dw",
      "320-321"
     ]
+   ],
+   "loi": [
+    "loi du 28 mai 2002 relative à l’euthanasie (Justel)",
+    "http://www.ejustice.just.fgov.be/eli/loi/2002/05/28/2002009590/justel"
    ]
   },
   {
@@ -551,6 +571,10 @@
      "pob",
      "5, 24"
     ]
+   ],
+   "loi": [
+    "loi du 29 mai 1959, version consolidée (Gallilex)",
+    "https://gallilex.cfwb.be/document/pdf/05108_071.pdf"
    ]
   },
   {
@@ -646,7 +670,11 @@
      "139, 141"
     ]
    ],
-   "ecart": "Delwit (p. 176-177) décrit un texte adopté par le gouvernement sous pouvoirs spéciaux, sans débat au Parlement ; Deschouwer et al. (p. 141) parlent d’une première loi votée par le Parlement en décembre 1944. Les deux livres s’accordent sur l’origine : un « pacte social » préparé pendant l’Occupation par les responsables des partis, des syndicats et des employeurs. Le texte officiel tranche : c’est l’<a href=\"https://wallex.wallonie.be/eli/arrete/1944/12/28/1944122850\" rel=\"noopener\">arrêté-loi du 28 décembre 1944</a>, pris en vertu des pouvoirs extraordinaires accordés au Roi, et non une loi votée par le Parlement."
+   "ecart": "Delwit (p. 176-177) décrit un texte adopté par le gouvernement sous pouvoirs spéciaux, sans débat au Parlement ; Deschouwer et al. (p. 141) parlent d’une première loi votée par le Parlement en décembre 1944. Les deux livres s’accordent sur l’origine : un « pacte social » préparé pendant l’Occupation par les responsables des partis, des syndicats et des employeurs. Le texte officiel tranche : c’est l’<a href=\"https://wallex.wallonie.be/eli/arrete/1944/12/28/1944122850\" rel=\"noopener\">arrêté-loi du 28 décembre 1944</a>, pris en vertu des pouvoirs extraordinaires accordés au Roi, et non une loi votée par le Parlement.",
+   "loi": [
+    "arrêté-loi du 28 décembre 1944 (Wallex)",
+    "https://wallex.wallonie.be/eli/arrete/1944/12/28/1944122850"
+   ]
   },
   {
    "date": "1966",
@@ -746,6 +774,10 @@
      "pob",
      "115"
     ]
+   ],
+   "loi": [
+    "projet de loi, Chambre, DOC 51 0578/001",
+    "https://www.dekamer.be/FLWB/Pdf/51/0578/51K0578001.pdf"
    ]
   },
   {
@@ -786,7 +818,7 @@
   },
   {
    "date": "2014-2019",
-   "texte": "Le gouvernement Michel relève l’âge légal de la pension de 65 à 67 ans. L’âge minimum de la prépension (« pension de pont » en entreprise) a déjà été relevé progressivement jusqu’à 60 ans, pour faire travailler plus longtemps les 55-64 ans.",
+   "texte": "Le gouvernement Michel fait voter le relèvement de l’âge légal de la pension : 66 ans en 2025, puis 67 ans en 2030 (loi du 10 août 2015). L’âge minimum de la prépension (« pension de pont » en entreprise) a déjà été relevé progressivement jusqu’à 60 ans, pour faire travailler plus longtemps les 55-64 ans.",
    "refs": [
     [
      "pob",

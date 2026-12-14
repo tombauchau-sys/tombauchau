@@ -668,7 +668,8 @@ def build_dossier(name):
             return ' ; '.join(f'{SR[k][0]}, p. {pg}' for k, pg in x['refs'])
         def _li(x):
             e = f'<span class="dw-e"><b>Les sources divergent.</b> {x["ecart"]}</span>' if x.get('ecart') else ''
-            return f'<li><b>{x["date"]}</b> {x["texte"]} <span class="dw-p">({_refs(x)})</span>{e}</li>'
+            lo = f' · texte officiel : <a href="{x["loi"][1]}" rel="noopener">{x["loi"][0]}</a>' if x.get('loi') else ''
+            return f'<li><b>{x["date"]}</b> {x["texte"]} <span class="dw-p">({_refs(x)}{lo})</span>{e}</li>'
         used = [k for k in SR if any(r[0] == k for x in rp[name] for r in x['refs'])]
         srcs = ' ; '.join(f'<a href="{SR[k][2]}" rel="noopener">{SR[k][1]}</a>' for k in used)
         sec = ('<section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span>'
