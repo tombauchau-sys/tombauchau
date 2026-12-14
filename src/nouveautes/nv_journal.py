@@ -1,6 +1,7 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('14 décembre 2026', [
+        'Repères : liens vers les textes officiels des grandes lois citées (Justel, Wallex, Gallilex, Chambre, ONEM). Correction : la réforme du chômage est décrite d’après l’ONEM (loi-programme du 18 juillet 2025, en vigueur le 1er mars 2026, arrêt de la Cour constitutionnelle du 10 septembre 2026) ; calendrier de l’âge de la pension précisé (66 ans en 2025, 67 ans en 2030).',
         'Repères d’histoire politique croisés avec un second manuel universitaire (Deschouwer, Caluwaerts, Meier, Reuchamps, Sinardet et van Haute, The Politics of Belgium, Routledge, 2026) : 29 repères confirmés, 12 nouveaux, et les désaccords entre auteurs signalés. Contexte complété sur la page Gouvernements.',
         'Lecture en deux couches : dans chaque chapitre des dossiers, la rubrique principale reste ouverte et les autres se déplient d’un clic ; sur l’accueil, la fiche Belgique se déplie après les huit chiffres clés. Rien n’est retiré.',
         'Les pages « Idées et interprétations » adoptent la nouvelle présentation des dossiers.',
