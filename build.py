@@ -660,17 +660,25 @@ def build_dossier(name):
     body = add_cite(body, DOSSIERS[name][0].split(' · ')[0], 'dossier-' + name + '.html', 'dossier')
     cmp = cmp_script(DOSSIER_IND[name], 'CJC.dossier({ind:' + json.dumps(DOSSIER_IND[name]) + '});')
     body = body.replace('<main id="top">', '<main id="top">\n' + dsub(name, 'donnees'), 1)
-    # Repères tirés de Delwit (2025, relu par les pairs) : histoire politique liée au thème, page par page
-    dw = json.loads(read('dossiers/delwit.json'))
-    if dw.get(name):
-        src_lab, src_url = dw['_source']
-        li = ''.join(f'<li><b>{x["date"]}</b> {x["texte"]} <span class="dw-p">(p. {x["p"]})</span></li>' for x in dw[name])
+    # Repères d’histoire politique tirés de manuels universitaires (Delwit 2025 ; Deschouwer et al. 2026), croisés page par page
+    rp = json.loads(read('dossiers/reperes.json'))
+    if rp.get(name):
+        SR = rp['_sources']
+        def _refs(x):
+            return ' ; '.join(f'{SR[k][0]}, p. {pg}' for k, pg in x['refs'])
+        def _li(x):
+            e = f'<span class="dw-e"><b>Les sources divergent.</b> {x["ecart"]}</span>' if x.get('ecart') else ''
+            return f'<li><b>{x["date"]}</b> {x["texte"]} <span class="dw-p">({_refs(x)})</span>{e}</li>'
+        used = [k for k in SR if any(r[0] == k for x in rp[name] for r in x['refs'])]
+        srcs = ' ; '.join(f'<a href="{SR[k][2]}" rel="noopener">{SR[k][1]}</a>' for k in used)
         sec = ('<section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span>'
-               '<h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l">' + li + '</ul>'
-               f'<p class="dw-s">Source : <a href="{src_url}" rel="noopener">{src_lab}</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>\n')
+               '<h2 class="sub" id="tDw">Dans l’histoire politique belge</h2>'
+               '<p class="dw-i">Ces repères viennent de manuels universitaires, page citée. Quand deux auteurs racontent un fait différemment, l’écart est indiqué.</p>'
+               '<ul class="dw-l">' + ''.join(_li(x) for x in rp[name]) + '</ul>'
+               f'<p class="dw-s">Sources : {srcs}. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>\n')
         ih = body.index('id="histoire"'); jh = body.index('</section>', ih) + len('</section>')
         body = body[:jh] + '\n' + sec + body[jh:]
-        head = head.replace('</style>', '.dw-l{padding-left:1.1em;max-width:72ch}.dw-l li{margin:0 0 14px;line-height:1.55}.dw-l b{font-family:var(--serif);font-weight:400;font-size:1.15em;margin-right:6px}.dw-p,.dw-s{font-size:14px;color:var(--grey)}.dw-s a{color:inherit}</style>', 1)
+        head = head.replace('</style>', '.dw-l{padding-left:1.1em;max-width:72ch}.dw-l li{margin:0 0 14px;line-height:1.55}.dw-l b{font-family:var(--serif);font-weight:400;font-size:1.15em;margin-right:6px}.dw-p,.dw-s,.dw-i{font-size:14px;color:var(--grey)}.dw-i{max-width:72ch;margin:0 0 18px}.dw-s a{color:inherit}.dw-e{display:block;margin-top:6px;padding:6px 0 6px 12px;border-left:2px solid #B02E1B;font-size:15px}.dw-e b{font:600 15px var(--sans);font-size:inherit;margin-right:4px}</style>', 1)
     # Direction artistique v1 (crayon du vérificateur), dossier par dossier
     sys.path.insert(0, str(SRC / 'dossiers' / 'da'))
     import apply as DA

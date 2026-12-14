@@ -389,6 +389,16 @@
    "complet": false,
    "contexte": [
     {
+     "date": "Mai-juin 1999",
+     "texte": "Crise de la dioxine dans la chaîne alimentaire, juste avant les élections : l’accord y consacre son dernier chapitre.",
+     "src": [
+      [
+       "Accord, chapitre 12",
+       "https://www.lachambre.be/FLWB/PDF/50/0020/50K0020001.pdf"
+      ]
+     ]
+    },
+    {
      "date": "13 juin 1999",
      "texte": "Élections de rupture : pour la première fois depuis le suffrage universel, la famille libérale devient la première force politique du pays. Socialistes et sociaux-chrétiens ne totalisent plus que 39,9 % des voix, contre 49,4 % en 1995.",
      "src": [
@@ -400,21 +410,15 @@
     },
     {
      "date": "Juillet 1999",
-     "texte": "Coalition « arc-en-ciel » de socialistes, libéraux et écologistes : socialistes et libéraux gouvernent sans les sociaux-chrétiens pour la première fois depuis 1958. Guy Verhofstadt est le premier Premier ministre libéral depuis 1938, et le premier libéral flamand depuis l’élargissement du suffrage.",
+     "texte": "Coalition « arc-en-ciel » de socialistes, libéraux et écologistes : socialistes et libéraux gouvernent sans les sociaux-chrétiens pour la première fois depuis 1958. Guy Verhofstadt est le premier Premier ministre libéral depuis 1938, et le premier libéral flamand depuis l’élargissement du suffrage. Selon Deschouwer et al., la volonté de gouverner sans les sociaux-chrétiens permet de conclure la négociation en 29 jours, la formation la plus rapide depuis 1968.",
      "src": [
       [
        "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 304",
        "https://library.oapen.org/handle/20.500.12657/105605"
-      ]
-     ]
-    },
-    {
-     "date": "Mai-juin 1999",
-     "texte": "Crise de la dioxine dans la chaîne alimentaire, juste avant les élections : l’accord y consacre son dernier chapitre.",
-     "src": [
+      ],
       [
-       "Accord, chapitre 12",
-       "https://www.lachambre.be/FLWB/PDF/50/0020/50K0020001.pdf"
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 111, 114",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     },
@@ -1637,12 +1641,12 @@
    ],
    "contexte": [
     {
-     "date": "2003-2007",
-     "texte": "Socialistes et libéraux gouvernent à nouveau ensemble, mais dans un contexte différent de 1999-2003 : conjoncture moins favorable et nouvelles tensions linguistiques autour de l’arrondissement électoral et judiciaire de Bruxelles-Hal-Vilvorde.",
+     "date": "18 mai 2003",
+     "texte": "Aux élections, la coalition sortante gagne 0,45 % des voix : c’est le meilleur résultat jamais obtenu par une coalition sortante en Belgique, mais les deux partis verts perdent lourdement.",
      "src": [
       [
-       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 325",
-       "https://library.oapen.org/handle/20.500.12657/105605"
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 114",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     },
@@ -1652,6 +1656,16 @@
      "src": [
       [
        "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 320",
+       "https://library.oapen.org/handle/20.500.12657/105605"
+      ]
+     ]
+    },
+    {
+     "date": "2003-2007",
+     "texte": "Socialistes et libéraux gouvernent à nouveau ensemble, mais dans un contexte différent de 1999-2003 : conjoncture moins favorable et nouvelles tensions linguistiques autour de l’arrondissement électoral et judiciaire de Bruxelles-Hal-Vilvorde.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 325",
        "https://library.oapen.org/handle/20.500.12657/105605"
       ]
      ]
@@ -1959,11 +1973,15 @@
    "contexte": [
     {
      "date": "Juin-décembre 2007",
-     "texte": "Après les élections du 10 juin 2007, il faut environ six mois pour sortir des affaires courantes, avec ce gouvernement intérimaire, et neuf mois pour former un gouvernement de plein exercice.",
+     "texte": "Après les élections du 10 juin 2007, il faut environ six mois pour sortir des affaires courantes, avec ce gouvernement intérimaire, et neuf mois pour former un gouvernement de plein exercice. Deschouwer et al. comptent 194 jours entre les élections et la formation du gouvernement suivant, alors un record.",
      "src": [
       [
        "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 325",
        "https://library.oapen.org/handle/20.500.12657/105605"
+      ],
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 26, 101",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     }
@@ -3687,7 +3705,7 @@
    "contexte": [
     {
      "date": "2010-2011",
-     "texte": "Le gouvernement prête serment 541 jours après les élections du 13 juin 2010. La Belgique est alors soumise, « comme vingt-deux autres États européens », à la procédure européenne de déficit excessif ; l’accord s’engage sur la trajectoire du Programme de stabilité transmis à la Commission européenne.",
+     "texte": "Le gouvernement prête serment 541 jours après les élections du 13 juin 2010. La Belgique est alors soumise, « comme vingt-deux autres États européens », à la procédure européenne de déficit excessif ; l’accord s’engage sur la trajectoire du Programme de stabilité transmis à la Commission européenne. Selon Deschouwer et al., 485 de ces jours ont été consacrés presque uniquement à la négociation de la réforme de l’État.",
      "src": [
       [
        "Chambre, liste des élus du 13 juin 2010",
@@ -3696,16 +3714,10 @@
       [
        "Accord de gouvernement, p. 76",
        "https://www.lachambre.be/kvvcr/pdf_sections/searchlist/Accord_de_Gouvernement_1er_decembre_2011.pdf"
-      ]
-     ]
-    },
-    {
-     "date": "2012",
-     "texte": "Le budget 2012 prévoit « un effort budgétaire de l’ordre de 11,3 milliards EUR (y compris une série de corrections techniques) » pour le pouvoir fédéral et la sécurité sociale.",
-     "src": [
+      ],
       [
-       "Chambre, budget 2012, exposé général (DOC 53 1942/001)",
-       "https://www.dekamer.be/FLWB/Pdf/53/1942/53K1942001.pdf"
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 38, 101",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     },
@@ -3726,6 +3738,20 @@
       [
        "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 359",
        "https://library.oapen.org/handle/20.500.12657/105605"
+      ],
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 34",
+       "https://doi.org/10.4324/9781003586289"
+      ]
+     ]
+    },
+    {
+     "date": "2012",
+     "texte": "Le budget 2012 prévoit « un effort budgétaire de l’ordre de 11,3 milliards EUR (y compris une série de corrections techniques) » pour le pouvoir fédéral et la sécurité sociale.",
+     "src": [
+      [
+       "Chambre, budget 2012, exposé général (DOC 53 1942/001)",
+       "https://www.dekamer.be/FLWB/Pdf/53/1942/53K1942001.pdf"
       ]
      ]
     }
@@ -5234,11 +5260,15 @@
    "contexte": [
     {
      "date": "Octobre 2014",
-     "texte": "Le gouvernement est formé 139 jours après les élections du 25 mai 2014. Le MR y est le seul parti francophone.",
+     "texte": "Le gouvernement est formé 139 jours après les élections du 25 mai 2014. Le MR y est le seul parti francophone. Il dispose d’une majorité à la Chambre, mais pas dans le groupe linguistique francophone.",
      "src": [
       [
        "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 325, 367",
        "https://library.oapen.org/handle/20.500.12657/105605"
+      ],
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 109",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     },
@@ -5249,6 +5279,16 @@
       [
        "CGRA, statistiques d’asile de février 2016",
        "https://www.cgra.be/fr/actualite/les-statistiques-dasile-du-mois-de-fevrier-2016"
+      ]
+     ]
+    },
+    {
+     "date": "2015",
+     "texte": "L’âge légal de la pension est relevé de 65 à 67 ans.",
+     "src": [
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 143",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     },
@@ -5269,6 +5309,10 @@
       [
        "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 337",
        "https://library.oapen.org/handle/20.500.12657/105605"
+      ],
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 119",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     }
@@ -5534,11 +5578,15 @@
    "contexte": [
     {
      "date": "2019-2020",
-     "texte": "Après les élections du 26 mai 2019, aucune majorité ne se dégage : le gouvernement de plein exercice suivant ne prête serment que le 1er octobre 2020, 493 jours après le scrutin.",
+     "texte": "Après les élections du 26 mai 2019, aucune majorité ne se dégage : le gouvernement de plein exercice suivant ne prête serment que le 1er octobre 2020, 493 jours après le scrutin. Ce gouvernement en affaires courantes est toujours en fonction quand la pandémie de Covid-19 éclate.",
      "src": [
       [
        "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 326",
        "https://library.oapen.org/handle/20.500.12657/105605"
+      ],
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 117",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     }
@@ -6017,22 +6065,26 @@
    },
    "contexte": [
     {
-     "date": "1er octobre 2020",
-     "texte": "Le gouvernement prête serment 493 jours après les élections du 26 mai 2019. Il réunit sept partis, un nombre jamais atteint.",
-     "src": [
-      [
-       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 326",
-       "https://library.oapen.org/handle/20.500.12657/105605"
-      ]
-     ]
-    },
-    {
      "date": "2020",
      "texte": "Le gouvernement prête serment en pleine crise du Covid-19 : l’accord s’ouvre sur la gestion de la crise sanitaire (commissaire Covid, plan pandémie, stocks stratégiques).",
      "src": [
       [
        "Accord de gouvernement, chapitre 1",
        "https://www.lachambre.be/FLWB/PDF/55/0020/55K0020001.pdf"
+      ]
+     ]
+    },
+    {
+     "date": "1er octobre 2020",
+     "texte": "Le gouvernement prête serment 493 jours après les élections du 26 mai 2019. Il réunit sept partis, un nombre jamais atteint.",
+     "src": [
+      [
+       "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 326",
+       "https://library.oapen.org/handle/20.500.12657/105605"
+      ],
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 103",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     },
@@ -7242,6 +7294,16 @@
      ]
     },
     {
+     "date": "3 février 2025",
+     "texte": "Pour la première fois, un parti régionaliste, la N-VA, dirige le gouvernement fédéral. La coalition suit un principe nouveau, la coalition « miroir » : elle réunit les partis qui gouvernent la Flandre et la Wallonie.",
+     "src": [
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 113",
+       "https://doi.org/10.4324/9781003586289"
+      ]
+     ]
+    },
+    {
      "date": "6 novembre 2025",
      "texte": "Le Premier ministre fait part au Roi de « désaccords persistants » au sein du gouvernement sur le budget, les partenaires souhaitant « poursuivre le travail ». Le Roi demande « de doter le pays au plus vite d’une trajectoire budgétaire claire pour les années à venir ».",
      "src": [
@@ -7258,6 +7320,16 @@
       [
        "Ministre du Budget, novembre 2025",
        "https://vanpeteghem.belgium.be/fr/actualites/accord-sur-un-budget-pluriannuel-equitable-qui-repartit-les-charges-de-maniere-juste-et"
+      ]
+     ]
+    },
+    {
+     "date": "2026",
+     "texte": "Le droit aux allocations de chômage est limité à 24 mois au maximum.",
+     "src": [
+      [
+       "Deschouwer et al., The Politics of Belgium, 3e éd. (Routledge, 2026), p. 143",
+       "https://doi.org/10.4324/9781003586289"
       ]
      ]
     },

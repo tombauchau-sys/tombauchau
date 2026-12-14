@@ -1,0 +1,856 @@
+{
+ "_sources": {
+  "dw": [
+   "Delwit",
+   "Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)",
+   "https://library.oapen.org/handle/20.500.12657/105605"
+  ],
+  "pob": [
+   "Deschouwer et al.",
+   "Deschouwer, Caluwaerts, Meier, Reuchamps, Sinardet et van Haute, The Politics of Belgium. Governing a Divided Society, 3e éd. (Routledge, 2026, ouvrage universitaire en accès libre)",
+   "https://doi.org/10.4324/9781003586289"
+  ]
+ },
+ "finances": [
+  {
+   "date": "1831-1914",
+   "texte": "À l’indépendance, les dépenses de l’État ne représentent que 7 à 8 % du produit national brut. Il n’y a que cinq ministères en 1831, et pas plus de dix à la veille de la Première Guerre mondiale.",
+   "refs": [
+    [
+     "dw",
+     "69"
+    ]
+   ]
+  },
+  {
+   "date": "Années 1930",
+   "texte": "Un tiers des banques font faillite pendant la crise, dont la Banque belge du travail, liée au Parti ouvrier. En 1935, le franc est dévalué de 28 %.",
+   "refs": [
+    [
+     "dw",
+     "124, 134"
+    ]
+   ]
+  },
+  {
+   "date": "1944",
+   "texte": "Opération Gutt : en octobre 1944, les billets de 100 francs et plus sont retirés et doivent être déclarés. Chaque ménage peut en échanger 2 000 francs ; le reste est bloqué en banque. Environ 40 % de la monnaie en circulation est ainsi retirée, et les enrichissements réalisés pendant la guerre sont lourdement taxés.",
+   "refs": [
+    [
+     "dw",
+     "174-175"
+    ]
+   ]
+  },
+  {
+   "date": "1980-1987",
+   "texte": "En juillet 1980, le déficit de l’État (230 milliards de francs, environ 5,7 milliards d’euros) risque de monter à 730 milliards en 1985 si rien ne change. Le gouvernement Martens-Gol (1981-1985) mène une austérité sévère.",
+   "refs": [
+    [
+     "dw",
+     "261-264"
+    ],
+    [
+     "pob",
+     "24, 117"
+    ]
+   ],
+   "ecart": "Delwit (p. 264) présente ce gouvernement comme le premier depuis 1965 à aller au bout de sa législature ; Deschouwer et al. (p. 24) écrivent qu’aucun gouvernement n’y parvient entre 1965 et 1991. Le site ne retient donc pas cette affirmation."
+  },
+  {
+   "date": "1993-1999",
+   "texte": "Pour entrer dans la zone euro, la Belgique doit montrer qu’elle respecte les critères du traité de Maastricht, dont une dette publique de 60 % au plus. En octobre 1996, la dette atteint 127 % du produit national brut. Les gouvernements Dehaene mènent une politique d’austérité : le déficit passe de 3,9 % en 1995 à 1,3 % en 1998 et 1999, et la dette redescend à 118 %. La Belgique entre dans l’euro sans remplir tous les critères, au prix de tensions sociales répétées. Ces chiffres sont ceux de l’époque, cités par l’auteur ; les séries d’Eurostat utilisées dans ce dossier ont été révisées depuis et peuvent différer. Deschouwer et al. situent le sommet de la dette à 138 % du PIB en 1993 ; à la signature du traité, en février 1992, le déficit atteint 7 % du PIB. La dette repasse sous 100 % en 2004.",
+   "refs": [
+    [
+     "dw",
+     "300"
+    ],
+    [
+     "pob",
+     "145, 157"
+    ]
+   ]
+  },
+  {
+   "date": "2008-2025",
+   "texte": "La crise bancaire de 2008, où plusieurs grandes banques doivent être sauvées, fait remonter la dette au-dessus de 100 % du PIB. La pandémie de Covid-19, puis la crise de l’énergie et l’inflation (qui relève automatiquement salaires et allocations par l’indexation) creusent encore les comptes publics.",
+   "refs": [
+    [
+     "pob",
+     "145"
+    ]
+   ]
+  }
+ ],
+ "fiscalite": [
+  {
+   "date": "1831-1893",
+   "texte": "Sous le suffrage censitaire, seuls votent les hommes qui paient un montant minimal d’impôt direct (entre 20 et 100 florins selon la Constitution). En 1846, il y a moins de 47 000 électeurs. En 1848, le cens est uniformisé à 20 florins (42 francs).",
+   "refs": [
+    [
+     "dw",
+     "32, 66, 80"
+    ],
+    [
+     "pob",
+     "16, 18"
+    ]
+   ],
+   "ecart": "Les chiffres diffèrent selon la date et l’élection retenues : Deschouwer et al. comptent 55 000 électeurs sur 3,8 millions d’habitants en 1831, et 79 000 (environ 2 % de la population) après la réforme de 1848."
+  },
+  {
+   "date": "1989",
+   "texte": "Loi spéciale de financement de la troisième réforme de l’État : une partie des impôts perçus par l’État fédéral est reversée aux Régions, dont l’impôt des personnes physiques selon le lieu de résidence du contribuable. Selon Deschouwer et al., la part de TVA versée aux Communautés part du niveau de 1989, puis évolue avec le revenu national et le nombre d’élèves ; à Bruxelles, l’impôt des personnes physiques est réparti à 80 % pour la Communauté française et 20 % pour la Communauté flamande.",
+   "refs": [
+    [
+     "dw",
+     "272"
+    ],
+    [
+     "pob",
+     "35-36, 47"
+    ]
+   ]
+  },
+  {
+   "date": "2001",
+   "texte": "Accord du Lambermont (23 janvier 2001), pendant la cinquième réforme de l’État : les Régions peuvent désormais ajouter ou retrancher des centimes à l’impôt des personnes physiques, dans une marge limitée à 3,25 % jusqu’en 2003.",
+   "refs": [
+    [
+     "dw",
+     "321"
+    ],
+    [
+     "pob",
+     "37"
+    ]
+   ]
+  },
+  {
+   "date": "2011-2014",
+   "texte": "Sixième réforme de l’État et nouvelle loi spéciale de financement : les Régions reçoivent une autonomie fiscale plafonnée (10,736 milliards d’euros en 2012), sous la forme d’additionnels à l’impôt des personnes physiques perçus selon le lieu de résidence, l’impôt fédéral diminuant d’autant. Le mécanisme de solidarité envers les Régions dont l’impôt par habitant est plus faible est maintenu sous une forme modifiée, avec une transition de dix ans. Deschouwer et al. précisent que l’État fédéral réduit sa propre part de l’impôt des personnes physiques d’environ 25 % pour laisser cette marge aux Régions, qui décident ainsi de plus de 70 % de leurs recettes.",
+   "refs": [
+    [
+     "dw",
+     "330"
+    ],
+    [
+     "pob",
+     "39, 48"
+    ]
+   ],
+   "ecart": "Durée de la transition : dix ans selon Delwit (p. 330), de dix à vingt ans selon Deschouwer et al. (p. 39)."
+  }
+ ],
+ "emploi": [
+  {
+   "date": "1866-1921",
+   "texte": "Pendant près d’un siècle, le Code pénal punit les grèves et les « coalitions » ouvrières : l’article 310, adopté en 1866, est durci en 1892 (de un mois à deux ans de prison). Il n’est abrogé que le 24 mai 1921.",
+   "refs": [
+    [
+     "dw",
+     "69-71, 121"
+    ]
+   ]
+  },
+  {
+   "date": "1887-1905",
+   "texte": "Après les émeutes de 1886, premières lois sociales : interdiction du paiement des salaires en nature (1887), interdiction du travail industriel des enfants de moins de 10 ans et journée limitée à douze heures pour les jeunes (1889), contrat de travail (1900), réparation des accidents du travail (1903), repos du dimanche (1905). À l’usine, la journée dure alors douze à treize heures.",
+   "refs": [
+    [
+     "dw",
+     "73"
+    ],
+    [
+     "pob",
+     "20"
+    ]
+   ]
+  },
+  {
+   "date": "1900-1913",
+   "texte": "À Gand, le libéral Louis Varlez lance en 1900 une assurance chômage : les travailleurs assurés par leur syndicat sont indemnisés par une caisse communale jusqu’à soixante jours. En 1913, 101 communes, dont toutes celles de plus de 35 000 habitants, subventionnent plus de 400 caisses syndicales.",
+   "refs": [
+    [
+     "dw",
+     "75"
+    ],
+    [
+     "pob",
+     "3"
+    ]
+   ]
+  },
+  {
+   "date": "1919-1921",
+   "texte": "Création des commissions paritaires, où patrons et syndicats négocient des conventions collectives, puis journée de huit heures en 1921.",
+   "refs": [
+    [
+     "dw",
+     "121"
+    ]
+   ]
+  },
+  {
+   "date": "1929-1935",
+   "texte": "Crise des années 1930 : l’indice de production passe de 100 en 1929 à 69 en 1932, et plus de 200 000 travailleurs sont au chômage au début de 1934. En 1935, le gouvernement dévalue le franc de 28 % ; le chômage recule ensuite.",
+   "refs": [
+    [
+     "dw",
+     "123, 134"
+    ]
+   ]
+  },
+  {
+   "date": "1944-1948",
+   "texte": "L’assurance chômage devient obligatoire avec la sécurité sociale de la Libération. En 1948, l’adaptation automatique des salaires à l’indice des prix à la consommation est instaurée. Aujourd’hui encore, les syndicats versent les allocations à leurs affiliés : ils agissent comme sous-traitants de l’État, qui leur rembourse ces montants et leurs frais.",
+   "refs": [
+    [
+     "dw",
+     "121, 177"
+    ],
+    [
+     "pob",
+     "141, 143"
+    ]
+   ]
+  },
+  {
+   "date": "1960-1961",
+   "texte": "La « loi unique » d’austérité du gouvernement Eyskens provoque une grande grève pendant l’hiver. La FGTB refuse d’appeler à la grève générale par 496 487 voix contre 475 823, un vote qui suit largement la frontière entre Flamands et Wallons : André Renard mène alors la grève en Wallonie. Avec celles de 1977 et 1983, c’est l’une des rares grèves générales d’après-guerre.",
+   "refs": [
+    [
+     "dw",
+     "205-206"
+    ],
+    [
+     "pob",
+     "24"
+    ]
+   ]
+  },
+  {
+   "date": "1960-1976",
+   "texte": "Le centre de gravité économique passe à la Flandre. Au début des années 1960, 63,4 % des chômeurs indemnisés vivent en Flandre et 23,2 % en Wallonie ; en 1970, ces parts sont de 45,5 % et 47,3 %. Le dernier charbonnage wallon, à Hensies, ferme en mars 1976. Selon Deschouwer et al., la Flandre produisait 45 % du PIB belge en 1955, et plus de 60 % aujourd’hui.",
+   "refs": [
+    [
+     "dw",
+     "209-210"
+    ],
+    [
+     "pob",
+     "148"
+    ]
+   ]
+  },
+  {
+   "date": "1975-1983",
+   "texte": "Après les chocs pétroliers, le taux de chômage passe de 4,3 % en 1975 à 12,9 % en 1983 ; l’inflation atteint 15,7 % en 1974. Ces chiffres d’époque, cités par l’auteur, ne sont pas directement comparables à la série Eurostat de ce dossier.",
+   "refs": [
+    [
+     "dw",
+     "260"
+    ]
+   ]
+  },
+  {
+   "date": "1982-1983",
+   "texte": "Le gouvernement Martens-Gol gouverne par pouvoirs spéciaux (près de deux cents arrêtés royaux), dévalue le franc de 8,5 % le 22 février 1982 et suspend trois hausses de l’index. Le plan Gandois pour la sidérurgie wallonne réduit la capacité de 7,6 à 4,5 millions de tonnes, au prix d’environ 8 000 emplois.",
+   "refs": [
+    [
+     "dw",
+     "262"
+    ]
+   ]
+  },
+  {
+   "date": "1994-1996",
+   "texte": "L’« indice santé », qui exclut l’essence, le diesel, le tabac et l’alcool, remplace l’indice des prix pour indexer les salaires (1994). La loi du 26 juillet 1996 sur la compétitivité encadre les hausses de salaires. Une loi de 1989 limite déjà les hausses de salaires au-delà de l’indexation selon l’évolution chez les trois voisins ; depuis 1996, la « norme salariale » est fixée pour deux ans par les partenaires sociaux, ou à défaut par le gouvernement.",
+   "refs": [
+    [
+     "dw",
+     "300"
+    ],
+    [
+     "pob",
+     "140-141"
+    ]
+   ]
+  },
+  {
+   "date": "2011-2014",
+   "texte": "Sixième réforme de l’État : les Régions reçoivent le contrôle de la disponibilité des chômeurs (active et passive) et les sanctions, ainsi que des politiques pour des groupes ciblés. Elles reçoivent aussi l’activation et la formation des demandeurs d’emploi et les titres-services (VDAB, Forem, Actiris) ; le droit du travail, la fixation des salaires et la sécurité sociale restent fédéraux.",
+   "refs": [
+    [
+     "dw",
+     "330"
+    ],
+    [
+     "pob",
+     "39, 41"
+    ]
+   ]
+  },
+  {
+   "date": "2024",
+   "texte": "Élections sociales : la CSC (chrétienne) obtient 49,84 % des voix aux conseils d’entreprise, la FGTB (socialiste) 34,94 % et la CGSLB (libérale) 13,87 %. Le syndicat chrétien arrive en tête dans les trois Régions, y compris en Wallonie.",
+   "refs": [
+    [
+     "pob",
+     "140"
+    ]
+   ]
+  },
+  {
+   "date": "2026",
+   "texte": "Le gouvernement De Wever limite le droit aux allocations de chômage à 24 mois au maximum. Jusque-là, elles étaient versées sans limite de durée, sauf refus d’un emploi convenable.",
+   "refs": [
+    [
+     "pob",
+     "143"
+    ]
+   ]
+  }
+ ],
+ "sante": [
+  {
+   "date": "1885",
+   "texte": "L’espérance de vie en Belgique est inférieure à 45 ans. Accidents du travail, poussières et produits toxiques rendent les maladies fréquentes chez les ouvriers.",
+   "refs": [
+    [
+     "dw",
+     "72"
+    ]
+   ]
+  },
+  {
+   "date": "1963-1964",
+   "texte": "Le ministre Edmond Leburton étend l’assurance maladie aux indépendants et aux étudiants, et veut rapprocher les honoraires des médecins des remboursements. Au printemps 1964 a lieu la première grève des médecins ; les accords de la Saint-Jean (25 juin 1964) y mettent fin.",
+   "refs": [
+    [
+     "dw",
+     "215"
+    ]
+   ]
+  },
+  {
+   "date": "1990",
+   "texte": "La proposition de loi Lallemand–Herman-Michielsens dépénalise l’avortement sous conditions, malgré l’opposition du CVP. Le roi Baudouin refuse de la signer : il est déclaré dans l’impossibilité de régner pendant une journée, ce qui permet de promulguer la loi sans lui. Selon Deschouwer et al., la loi autorise l’avortement jusqu’à 12 semaines de grossesse ; tous les ministres, y compris sociaux-chrétiens, signent le texte, et le roi est déclaré de nouveau apte à régner le lendemain.",
+   "refs": [
+    [
+     "dw",
+     "272, 423"
+    ],
+    [
+     "pob",
+     "105, 115"
+    ]
+   ]
+  },
+  {
+   "date": "1999",
+   "texte": "Crise de la dioxine dans l’élevage de poulets, mal gérée, peu avant les élections : les ministres de l’Agriculture (Karel Pinxten) et de la Santé publique (Marcel Colla) démissionnent.",
+   "refs": [
+    [
+     "dw",
+     "301, 316"
+    ]
+   ]
+  },
+  {
+   "date": "2002",
+   "texte": "Loi sur l’euthanasie, votée à la Chambre par 86 voix contre 51 et 10 abstentions. La demande doit venir d’une personne majeure ou mineure émancipée, capable et consciente, et être volontaire, réfléchie et répétée ; la situation médicale doit être sans issue, avec une souffrance constante et insupportable. En 2014, la loi est étendue aux mineurs, dans un cadre très strict.",
+   "refs": [
+    [
+     "dw",
+     "320-321"
+    ]
+   ]
+  },
+  {
+   "date": "2011-2014",
+   "texte": "Sixième réforme de l’État : la prévention, la première ligne de soins, les maisons de repos et de soins et une partie des soins de santé mentale passent aux entités fédérées. Les moyens pour les soins aux personnes âgées sont répartis selon le nombre d’habitants de plus de 80 ans. Pendant la pandémie de Covid-19, cet éclatement des compétences a compliqué la gestion de crise, et des appels à refédéraliser une partie des soins de santé se sont fait entendre.",
+   "refs": [
+    [
+     "dw",
+     "330"
+    ],
+    [
+     "pob",
+     "39, 41-42, 48"
+    ]
+   ]
+  }
+ ],
+ "justice": [
+  {
+   "date": "1810",
+   "texte": "La période française laisse des codes durables : procédure civile (1806), commerce (1807), instruction criminelle (1808) et code pénal (1810).",
+   "refs": [
+    [
+     "dw",
+     "22"
+    ]
+   ]
+  },
+  {
+   "date": "1860-1878",
+   "texte": "Deux hommes sont condamnés à mort et exécutés en 1860 sans avoir pu se défendre : ils ne parlaient pas le français, les juges pas le néerlandais. Ils seront reconnus innocents. Cette affaire accélère les lois de 1872 et 1878 sur l’emploi des langues devant les tribunaux et dans l’administration.",
+   "refs": [
+    [
+     "pob",
+     "20"
+    ]
+   ]
+  },
+  {
+   "date": "1984",
+   "texte": "Création de la Cour d’arbitrage, chargée de trancher les conflits entre lois fédérales, décrets et ordonnances régionales ou communautaires. Elle est devenue la Cour constitutionnelle. Elle prend le nom de Cour constitutionnelle en 2007 ; elle compte douze juges, six néerlandophones et six francophones, pour moitié juristes de carrière et pour moitié anciens parlementaires.",
+   "refs": [
+    [
+     "dw",
+     "259, 403"
+    ],
+    [
+     "pob",
+     "49"
+    ]
+   ]
+  },
+  {
+   "date": "1993",
+   "texte": "Une loi permet aux juridictions belges de juger les crimes contre l’humanité, quel que soit le lieu où ils ont été commis.",
+   "refs": [
+    [
+     "pob",
+     "162"
+    ]
+   ]
+  },
+  {
+   "date": "1996",
+   "texte": "Affaire Dutroux : le 20 octobre 1996, la Marche blanche réunit entre 200 000 et 300 000 personnes à Bruxelles, une mobilisation silencieuse, sans revendication précise ni organisation par les partis ou les syndicats. Elle laisse une défiance inédite envers l’État et ses institutions. En 1996-1997, une commission d’enquête de la Chambre, la « commission Dutroux », cherche à comprendre pourquoi les services de police ne l’ont pas identifié et arrêté plus tôt.",
+   "refs": [
+    [
+     "dw",
+     "301"
+    ],
+    [
+     "pob",
+     "131"
+    ]
+   ]
+  },
+  {
+   "date": "1998",
+   "texte": "Le 23 avril 1998, Marc Dutroux s’évade du palais de justice de Neufchâteau : le ministre de l’Intérieur (Johan Vande Lanotte) et le ministre de la Justice (Stefaan De Clerck) démissionnent.",
+   "refs": [
+    [
+     "dw",
+     "316"
+    ]
+   ]
+  },
+  {
+   "date": "2011-2014",
+   "texte": "Sixième réforme de l’État : les Communautés (à Bruxelles, la Commission communautaire commune) deviennent compétentes pour les mesures à l’égard des mineurs qui ont commis un fait qualifié infraction, le dessaisissement et le placement en institution fermée. Deschouwer et al. citent aussi l’exécution des peines de travail et l’aide aux victimes, transférées aux entités fédérées.",
+   "refs": [
+    [
+     "dw",
+     "330"
+    ],
+    [
+     "pob",
+     "41-42"
+    ]
+   ]
+  }
+ ],
+ "education": [
+  {
+   "date": "1830-1831",
+   "texte": "Le Congrès national inscrit la liberté totale de l’enseignement dans la Constitution, après avoir rejeté de justesse, par 76 voix contre 71, un contrôle par des autorités élues.",
+   "refs": [
+    [
+     "dw",
+     "36"
+    ],
+    [
+     "pob",
+     "16"
+    ]
+   ]
+  },
+  {
+   "date": "1834",
+   "texte": "En réponse à l’université catholique de Louvain, la franc-maçonnerie fonde à Bruxelles une université libre et non confessionnelle, l’actuelle ULB. Toutes les universités du pays enseignent alors en français.",
+   "refs": [
+    [
+     "pob",
+     "17"
+    ]
+   ]
+  },
+  {
+   "date": "1879-1884",
+   "texte": "« Loi de malheur » : la loi Van Humbeeck retire le cours de religion du programme de l’école primaire. L’Église réplique : environ un tiers des instituteurs des écoles officielles démissionnent en quelques années, et 3 385 écoles catholiques sont ouvertes entre 1879 et 1884. Chaque commune doit avoir une école publique et ne peut plus subventionner d’école catholique ; l’Église refuse la communion aux instituteurs de l’État et ouvre une école catholique dans chaque paroisse. Au nord du pays, les écoles publiques se vident presque complètement ; au sud, elles se maintiennent.",
+   "refs": [
+    [
+     "dw",
+     "47-48"
+    ],
+    [
+     "pob",
+     "18-19"
+    ]
+   ]
+  },
+  {
+   "date": "1883-1895",
+   "texte": "Un projet d’instruction obligatoire de 6 à 12 ans est bloqué en 1883. Revenus au pouvoir, les catholiques rétablissent en 1895 le cours de religion obligatoire, sauf refus du père, et subventionnent les écoles libres qui suivent le programme légal.",
+   "refs": [
+    [
+     "dw",
+     "51, 60"
+    ]
+   ]
+  },
+  {
+   "date": "1930-1932",
+   "texte": "L’université de Gand devient néerlandophone (1930). En 1932, les lois linguistiques imposent le néerlandais dans toutes les écoles de Flandre, publiques et catholiques, et le français en Wallonie ; seuls les parents bruxellois gardent le choix de la langue.",
+   "refs": [
+    [
+     "pob",
+     "23"
+    ]
+   ]
+  },
+  {
+   "date": "1950-1958",
+   "texte": "Seconde guerre scolaire : le gouvernement catholique homogène finance l’enseignement secondaire libre (300 millions de francs dès 1950) et adopte les lois Harmel (1952) ; la majorité socialiste-libérale suivante réduit ces subventions (projet Collard, 1955). Deux manifestations catholiques réunissent chacune 200 000 personnes, en 1955 et en 1958. L’enseignement libre forme alors 56 % des jeunes.",
+   "refs": [
+    [
+     "dw",
+     "200-202"
+    ],
+    [
+     "pob",
+     "24, 57"
+    ]
+   ]
+  },
+  {
+   "date": "1958-1959",
+   "texte": "Le Pacte scolaire garantit la gratuité de l’enseignement gardien, primaire et secondaire dans les écoles de l’État et dans celles qu’il subventionne, ainsi que le libre choix des parents. Au congrès socialiste, 231 délégués votent contre (659 pour). La loi est signée le 29 mai 1959 ; seuls les communistes s’y sont opposés à la Chambre.",
+   "refs": [
+    [
+     "dw",
+     "202-203"
+    ],
+    [
+     "pob",
+     "5, 24"
+    ]
+   ]
+  },
+  {
+   "date": "1960-1963",
+   "texte": "Le ministère de l’Éducation est scindé selon la langue (1960). En 1963, la frontière linguistique est figée ; dans six communes de la périphérie bruxelloise, les francophones obtiennent un enseignement primaire en français lorsqu’un nombre minimum de parents le demande.",
+   "refs": [
+    [
+     "pob",
+     "31-32"
+    ]
+   ]
+  },
+  {
+   "date": "1968",
+   "texte": "L’affaire de Louvain : la demande flamande de déplacer la section francophone de l’université catholique de Louvain fait tomber le gouvernement Vanden Boeynants.",
+   "refs": [
+    [
+     "dw",
+     "240"
+    ]
+   ]
+  },
+  {
+   "date": "1988-1989",
+   "texte": "Troisième réforme de l’État : l’enseignement et son budget passent aux Communautés, dont les moyens sont répartis selon le nombre d’élèves. Les budgets des Communautés et des Régions représentent alors environ 32 % du budget national.",
+   "refs": [
+    [
+     "dw",
+     "271-272"
+    ],
+    [
+     "pob",
+     "35-36, 47"
+    ]
+   ]
+  },
+  {
+   "date": "1996",
+   "texte": "Faute d’un financement suffisant des Communautés depuis 1988, la Communauté française réduit ses dépenses, dont les salaires des enseignants. Le décret du 2 avril 1996 prévoit la fermeture ou la fusion des écoles de moins de 400 élèves et la suppression de 2 800 à 3 000 emplois : les enseignants font grève et manifestent toute l’année scolaire.",
+   "refs": [
+    [
+     "dw",
+     "301"
+    ]
+   ]
+  },
+  {
+   "date": "1999",
+   "texte": "Accord de la Saint-Éloi (1er décembre 1999) : l’argent partagé entre Communautés pour l’enseignement est réparti selon le nombre d’élèves de 6 à 17 ans, et non plus selon une clé fixe datant de 1988. La Communauté française reçoit environ 62 millions d’euros de plus en 2000 ; la répartition passe à 57,08 % pour la Communauté flamande et 42,92 % pour la Communauté française. En 2001, la cinquième réforme de l’État augmente encore les moyens des Communautés, à la demande des francophones confrontés aux difficultés budgétaires de l’enseignement.",
+   "refs": [
+    [
+     "dw",
+     "321"
+    ],
+    [
+     "pob",
+     "37"
+    ]
+   ]
+  },
+  {
+   "date": "1999",
+   "texte": "La déclaration de Bologne, qui crée l’espace européen de l’enseignement supérieur, est signée pour la Belgique par trois ministres : ceux des Communautés flamande, française et germanophone.",
+   "refs": [
+    [
+     "pob",
+     "160"
+    ]
+   ]
+  }
+ ],
+ "inegalites": [
+  {
+   "date": "1920-1930",
+   "texte": "Les allocations familiales, d’abord versées volontairement par des employeurs à partir de 1920, touchent en 1927 450 000 salariés du privé et 230 000 fonctionnaires. La loi du 4 août 1930 les étend à tous les salariés.",
+   "refs": [
+    [
+     "dw",
+     "121"
+    ]
+   ]
+  },
+  {
+   "date": "1944",
+   "texte": "La sécurité sociale des salariés est créée en décembre 1944 par un texte du gouvernement, sous pouvoirs spéciaux, sans débat au Parlement. Elle rend obligatoire l’assurance maladie, invalidité et chômage, et crée l’Office national de sécurité sociale (ONSS) pour percevoir les cotisations.",
+   "refs": [
+    [
+     "dw",
+     "176-177"
+    ],
+    [
+     "pob",
+     "139, 141"
+    ]
+   ],
+   "ecart": "Delwit (p. 176-177) décrit un texte adopté par le gouvernement sous pouvoirs spéciaux, sans débat au Parlement ; Deschouwer et al. (p. 141) parlent d’une première loi votée par le Parlement en décembre 1944. Les deux livres s’accordent sur l’origine : un « pacte social » préparé pendant l’Occupation par les responsables des partis, des syndicats et des employeurs."
+  },
+  {
+   "date": "1966",
+   "texte": "Grève des ouvrières de la Fabrique nationale à Herstal, qui gagnent en moyenne 25 % de moins que les hommes : « à travail égal, salaire égal ». Elle dure douze semaines et n’obtient qu’en partie satisfaction, mais met l’égalité salariale à l’agenda.",
+   "refs": [
+    [
+     "dw",
+     "234"
+    ]
+   ]
+  },
+  {
+   "date": "2011-2014",
+   "texte": "Sixième réforme de l’État : les allocations familiales, les primes de naissance et d’adoption passent aux Communautés (à Bruxelles, à la Commission communautaire commune). Les moyens sont répartis selon la population de 0 à 18 ans. Selon Deschouwer et al., c’est la première grande branche de la sécurité sociale à quitter le niveau fédéral. En pratique, quatre régimes en découlent : flamand, wallon, bruxellois et germanophone.",
+   "refs": [
+    [
+     "dw",
+     "330"
+    ],
+    [
+     "pob",
+     "40, 47"
+    ]
+   ]
+  }
+ ],
+ "immigration": [
+  {
+   "date": "1840-1850",
+   "texte": "La Belgique est alors un pays d’émigration : après la maladie de la pomme de terre de 1845-1846, des milliers de Belges partent, vers la Wallonie, le nord de la France ou plus loin, avec l’encouragement des autorités.",
+   "refs": [
+    [
+     "dw",
+     "65-66"
+    ]
+   ]
+  },
+  {
+   "date": "1945",
+   "texte": "« Bataille du charbon » : faute de main-d’œuvre, le gouvernement Van Acker fait travailler des prisonniers allemands et recrute des travailleurs étrangers.",
+   "refs": [
+    [
+     "dw",
+     "175"
+    ]
+   ]
+  },
+  {
+   "date": "Fin des années 1960",
+   "texte": "Des travailleurs immigrés, qui se sentent exclus de la concertation sociale, mènent des grèves spontanées, notamment dans les mines du Limbourg et chez Citroën, Michelin et Caterpillar.",
+   "refs": [
+    [
+     "dw",
+     "235"
+    ]
+   ]
+  },
+  {
+   "date": "Après les années 1980",
+   "texte": "Dans les années 1980, des responsables politiques commencent à présenter l’immigration comme un problème. La progression du Front national et du Vlaams Blok conduit ensuite les dirigeants des partis démocratiques à éviter tacitement d’en faire un thème central des campagnes. Tous les partis démocratiques francophones soutiennent le droit de vote des étrangers non européens aux élections communales.",
+   "refs": [
+    [
+     "dw",
+     "373"
+    ]
+   ]
+  },
+  {
+   "date": "1985-1992",
+   "texte": "Le Vlaams Blok fait de l’immigration le cœur de ses campagnes à partir de 1985. À Anvers, il passe de 2 à 10 sièges au conseil communal en 1988. En 1992, il publie un programme de 70 propositions sur les étrangers, que l’auteur qualifie de racistes. Après ce succès à Anvers et la progression du parti aux élections législatives de 1991, tous les partis néerlandophones s’engagent à ne jamais négocier avec lui : c’est le « cordon sanitaire ».",
+   "refs": [
+    [
+     "dw",
+     "287-289"
+    ],
+    [
+     "pob",
+     "63, 113"
+    ]
+   ]
+  },
+  {
+   "date": "Fin des années 1990",
+   "texte": "Le ministre de l’Intérieur Louis Tobback démissionne après la mort de Semira Adamu, une demandeuse d’asile décédée pendant son expulsion.",
+   "refs": [
+    [
+     "dw",
+     "316"
+    ]
+   ]
+  },
+  {
+   "date": "2003-2004",
+   "texte": "Le droit de vote des étrangers non européens aux élections communales est adopté au Parlement par les socialistes, les libéraux francophones et les écologistes, contre l’avis des libéraux flamands pourtant membres du gouvernement, qui avaient laissé la question au Parlement faute d’accord.",
+   "refs": [
+    [
+     "pob",
+     "115"
+    ]
+   ]
+  },
+  {
+   "date": "Décembre 2018",
+   "texte": "La N-VA quitte le gouvernement fédéral en raison de la décision de la Belgique de signer le Pacte mondial des Nations unies pour des migrations sûres, ordonnées et régulières.",
+   "refs": [
+    [
+     "dw",
+     "337"
+    ],
+    [
+     "pob",
+     "64, 119"
+    ]
+   ]
+  }
+ ],
+ "pensions": [
+  {
+   "date": "1924-1925",
+   "texte": "La pension obligatoire est fixée à 65 ans pour les ouvriers puis les employés. Mais l’espérance de vie des hommes n’est alors que d’environ 56 ans : peu de travailleurs en profitent réellement.",
+   "refs": [
+    [
+     "dw",
+     "121"
+    ]
+   ]
+  },
+  {
+   "date": "2011-2014",
+   "texte": "Le gouvernement Di Rupo réforme les pensions et les allocations de chômage ; selon l’auteur, ces mesures sont difficiles à accepter pour le Parti socialiste, pourtant à la tête du gouvernement.",
+   "refs": [
+    [
+     "dw",
+     "359"
+    ]
+   ]
+  },
+  {
+   "date": "2014-2019",
+   "texte": "Le gouvernement Michel relève l’âge légal de la pension de 65 à 67 ans. L’âge minimum de la prépension (« pension de pont » en entreprise) a déjà été relevé progressivement jusqu’à 60 ans, pour faire travailler plus longtemps les 55-64 ans.",
+   "refs": [
+    [
+     "pob",
+     "143"
+    ]
+   ]
+  }
+ ],
+ "logement": [
+  {
+   "date": "1994",
+   "texte": "L’« indice santé », qui exclut l’essence, le diesel, le tabac et l’alcool, remplace l’indice des prix à la consommation pour indexer les salaires et les loyers.",
+   "refs": [
+    [
+     "dw",
+     "300"
+    ]
+   ]
+  }
+ ],
+ "climat": [
+  {
+   "date": "1980",
+   "texte": "Deuxième réforme de l’État : les nouvelles Régions flamande et wallonne reçoivent l’environnement, la politique de l’eau, la conservation de la nature et l’énergie, à côté de l’aménagement du territoire et du logement. Aujourd’hui encore, l’État fédéral garde le nucléaire et les grands réseaux de transport d’électricité, tandis que les Régions s’occupent des énergies renouvelables et de la distribution : une politique de l’énergie partagée entre niveaux de pouvoir, que certains proposent de refédéraliser.",
+   "refs": [
+    [
+     "dw",
+     "259"
+    ],
+    [
+     "pob",
+     "41-42"
+    ]
+   ]
+  },
+  {
+   "date": "1993",
+   "texte": "Pour soutenir la quatrième réforme de l’État, Ecolo et Agalev obtiennent le vote d’écotaxes sur quatre catégories de produits : emballages jetables, produits jetables, papier non recyclé et pesticides non agricoles.",
+   "refs": [
+    [
+     "dw",
+     "284, 299"
+    ]
+   ]
+  },
+  {
+   "date": "2014-2019",
+   "texte": "Les marches pour le climat reprennent, et un mouvement d’élèves et d’étudiants se fait entendre sur les émissions de CO2 et le réchauffement.",
+   "refs": [
+    [
+     "dw",
+     "355"
+    ]
+   ]
+  },
+  {
+   "date": "2023",
+   "texte": "La Région de Bruxelles-Capitale installe une assemblée citoyenne pour le climat.",
+   "refs": [
+    [
+     "pob",
+     "136"
+    ]
+   ]
+  }
+ ]
+}
