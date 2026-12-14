@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Santé en Belgique : espérance de vie, soins">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/sante.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Santé en Belgique : espérance de vie, soins · Au plus Juste", "url": "https://auplusjuste.be/dossier-sante.html", "description": "Santé en Belgique : espérance de vie, années en bonne santé, dépenses, accès aux soins, mortalité évitable. Chiffres vérifiés et sources.", "inLanguage": "fr", "dateModified": "2026-12-13", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Santé en Belgique : espérance de vie, soins · Au plus Juste", "url": "https://auplusjuste.be/dossier-sante.html", "description": "Santé en Belgique : espérance de vie, années en bonne santé, dépenses, accès aux soins, mortalité évitable. Chiffres vérifiés et sources.", "inLanguage": "fr", "dateModified": "2026-12-14", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
 <title>Santé en Belgique : espérance de vie, soins · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -945,6 +945,22 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -1152,6 +1168,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">L’espérance de vie en bonne santé</p><div class="cw-yes"><h4>Ce qu’elle permet de dire</h4><ul><li>Combien d’années, en moyenne, sont vécues sans limitation déclarée dans les activités habituelles.</li><li>Si les années de vie gagnées sont vécues en bonne ou en moins bonne santé.</li></ul></div><div class="cw-no"><h4>Ce qu’elle ne permet pas de dire</h4><ul><li>Une mesure médicale de la santé : elle repose sur une seule question d’enquête, à laquelle on répond selon ses attentes et sa culture.</li><li>Une comparaison sûre entre pays : la traduction de la question et la façon d’y répondre varient.</li><li>Quelles maladies limitent les personnes.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les maladies chroniques déclarées (enquête de santé de Sciensano).</li><li>L’espérance de vie en bonne santé selon le diplôme (fiche 03).</li></ul></div></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>11,1 % du PIB pour la santé ; 21,8 % de la dépense payés directement par les ménages.</li></ul></span></summary>
 <section class="sec brun grain" id="f-cout" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1167,6 +1184,7 @@ html{overflow-x:clip}
     <div class="trap dark-trap" data-r><span class="note">attention</span><p>Le saut de 2020 (11,45 % du PIB) vient en partie de la chute du PIB pendant la pandémie, pas seulement de la hausse des dépenses : un ratio bouge quand son dénominateur bouge.</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig da-figl"><span class="sr">63,9 ans</span><span aria-hidden="true">63,9 ans</span></p><p class="da-fig-cap">d’espérance de vie en bonne santé, contre 65,2 dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat hlth_hlye, 2024</p></div></section>
 <section class="band grain" id="f-evitable" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
@@ -1188,6 +1206,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">La mortalité évitable</p><div class="cw-yes"><h4>Ce qu’elle permet de dire</h4><ul><li>Combien de décès avant 75 ans relèvent de causes que la prévention ou les soins peuvent en principe éviter.</li><li>Où se situent les marges de progrès : prévention, soins, ou les deux.</li></ul></div><div class="cw-no"><h4>Ce qu’elle ne permet pas de dire</h4><ul><li>Que chacun de ces décès aurait pu être évité : la liste repose sur un consensus d’experts, par grandes causes.</li><li>Quelle politique de prévention fonctionne.</li><li>La qualité de vie des personnes qui survivent.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les causes principales (cancer du poumon, maladies cardiaques, alcool).</li><li>Les écarts entre Régions et entre groupes sociaux.</li></ul></div></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>21,8 % payés de sa poche, moins de médecins que chez nos voisins.</li></ul></span></summary>
 <section class="sec papier" id="f-moyens" aria-labelledby="tMo">
   <div class="wrap">
     <span class="kick" data-r>Fiche 04 · fait</span>
@@ -1214,6 +1233,7 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« Peu de médecins, donc des soins de moins bonne qualité. » La mortalité évitable par les soins est nettement plus basse en Belgique que dans l’Union (fiche 03). Le nombre de médecins compte, mais aussi leur répartition, le rôle des infirmiers et l’organisation des soins.</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">11,1 %</span><span aria-hidden="true">11,1 %</span></p><p class="da-fig-cap">du PIB consacré à la santé en 2024 (Union : 9,9 % en 2023).</p><p class="da-note da-n-src">✓ Eurostat hlth_sha11_hf</p></div></section>
 <section class="sec brun grain" id="histoire" aria-labelledby="tH">
   <div class="wrap">
@@ -1238,6 +1258,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Dans l’histoire politique belge</li><li>Et ailleurs en Europe ?</li></ul></span></summary>
 <section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span><h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l"><li><b>1885</b> L’espérance de vie en Belgique est inférieure à 45 ans. Accidents du travail, poussières et produits toxiques rendent les maladies fréquentes chez les ouvriers. <span class="dw-p">(p. 72)</span></li><li><b>1963-1964</b> Le ministre Edmond Leburton étend l’assurance maladie aux indépendants et aux étudiants, et veut rapprocher les honoraires des médecins des remboursements. Au printemps 1964 a lieu la première grève des médecins ; les accords de la Saint-Jean (25 juin 1964) y mettent fin. <span class="dw-p">(p. 215)</span></li><li><b>1990</b> La proposition de loi Lallemand–Herman-Michielsens dépénalise l’avortement sous conditions, malgré l’opposition du CVP. Le roi Baudouin refuse de la signer : il est déclaré dans l’impossibilité de régner pendant une journée, ce qui permet de promulguer la loi sans lui. <span class="dw-p">(p. 272, 423)</span></li><li><b>1999</b> Crise de la dioxine dans l’élevage de poulets, mal gérée, peu avant les élections : les ministres de l’Agriculture (Karel Pinxten) et de la Santé publique (Marcel Colla) démissionnent. <span class="dw-p">(p. 301, 316)</span></li><li><b>2002</b> Loi sur l’euthanasie, votée à la Chambre par 86 voix contre 51 et 10 abstentions. La demande doit venir d’une personne majeure ou mineure émancipée, capable et consciente, et être volontaire, réfléchie et répétée ; la situation médicale doit être sans issue, avec une souffrance constante et insupportable. En 2014, la loi est étendue aux mineurs, dans un cadre très strict. <span class="dw-p">(p. 320-321)</span></li><li><b>2011-2014</b> Sixième réforme de l’État : la prévention, la première ligne de soins, les maisons de repos et de soins et une partie des soins de santé mentale passent aux entités fédérées. <span class="dw-p">(p. 330)</span></li></ul><p class="dw-s">Source : <a href="https://library.oapen.org/handle/20.500.12657/105605" rel="noopener">Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
@@ -1256,6 +1277,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">21,8 %</span><span aria-hidden="true">21,8 %</span></p><p class="da-fig-cap">des dépenses de santé payées directement par les ménages (Union : 15,2 % en 2023).</p><p class="da-note da-n-src">✓ Eurostat hlth_sha11_hf, 2024</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" aria-labelledby="tC">
   <div class="wrap">
@@ -1270,6 +1292,7 @@ html{overflow-x:clip}
     <p class="hand-note note" data-r>→ un pays peut bien soigner et mal prévenir, ou l’inverse</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Six pièges à éviter.</li><li>Pour comprendre, il faut aussi examiner…</li></ul></span></summary>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1293,6 +1316,7 @@ html{overflow-x:clip}
     
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-sante.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
 <section class="sec papier" id="recherche" aria-labelledby="tR">
   <div class="wrap">
@@ -1303,6 +1327,7 @@ html{overflow-x:clip}
     <div id="rq" class="rq-light"></div>
   <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 5 rubriques de plus</b><ul><li>Quatre leviers, et aucun sans contrepartie.</li><li>Et les idées ?</li><li>Qui décide de la santé ?</li><li>Et ailleurs, ça marche comment ?</li><li>Un documentaire, lu de près.</li></ul></span></summary>
 <section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
   <div class="wrap">
     <span class="kick" data-r>Du chiffre à la décision</span>
@@ -1352,6 +1377,7 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres espagnols, reformulés en français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
+</details>
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1614,6 +1640,15 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

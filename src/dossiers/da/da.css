@@ -125,3 +125,19 @@
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}

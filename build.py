@@ -681,6 +681,14 @@ def build_dossier(name):
     return head + nav + body + '<script>' + read('dossiers/cjd.js') + '\n' + js + '\n' + read('dossiers/common.js') + '</script>\n<script>' + cmp + '</script>\n', title, desc
 
 
+IDEES_DA_CSS = '''
+.id-open{min-height:auto;padding-bottom:clamp(40px,7vh,72px)}
+.id-open h1{max-width:18ch;font-size:clamp(44px,6.4vw,104px)}
+.id-open .da-mk{padding:0;margin:0}
+.id-lede{font-size:18px;line-height:1.6;max-width:66ch;margin:26px 0 0}
+.id-lede a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:3px}
+'''
+
 def build_idees(name):
     fiche = read('fiche/fiche-chomage.html')
     css = fiche[fiche.index('<style>') + 7:fiche.index('</style>')] + read('dossiers/dossier.css')
@@ -696,15 +704,20 @@ def build_idees(name):
     q = re.search(r'<h2 id="t2min">(.*?)</h2>', full, re.S).group(1)
     works = re.search(r'(<h3 class="mt">Œuvres citées dans les lectures</h3>\s*<ul>.*?</ul>)', full, re.S)
     fl = '__' + name.upper() + '__'
-    hero = (f'<main id="top">\n<section class="hero brun grain idhero" aria-labelledby="t1"><div class="wrap">'
-            f'<span class="kick" data-r>Idées et interprétations · rubrique théorique</span>'
-            f'<div class="titlebox"><h1 class="title" id="t1">{theme}</h1></div>'
-            f'<p class="lede hq" data-r>{q}</p>'
-            '<p class="lede" data-r>Cette rubrique ne donne pas de chiffres nouveaux : elle présente des analyses et des interprétations. '
+    # ouverture dans la DA « crayon du vérificateur » (14/12/2026)
+    toc = [('penseurs', 'Les penseurs')] if pens else []
+    toc += [('lectures', 'Les lectures'), ('sources', 'Les textes cités')]
+    toc_html = ''.join(f'<li><a href="#{a}"><span>0{k + 1}</span>{t}</a></li>' for k, (a, t) in enumerate(toc))
+    hero = (f'<main id="top">\n<section class="da-open id-open" aria-labelledby="t1">'
+            f'<p class="da-dossier">Idées et interprétations · {theme}</p>'
+            f'<h1 id="t1">{q}</h1>'
+            '<p class="da-claim">Des auteurs et leurs idées, <span class="da-mk">à l’épreuve des faits<svg class="da-under" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 12 C 60 6, 120 16, 180 9 S 270 7, 296 12"/></svg></span>.</p>'
+            '<p class="id-lede">Cette rubrique ne donne pas de chiffres nouveaux : elle présente des analyses et des interprétations. '
             'Chaque auteur est situé dans son époque, son idée est résumée, puis confrontée aux données et à ses critiques ; chaque énoncé porte son statut (fait, résultat d’études, interprétation, jugement normatif). '
             f'Les faits et les données des administrations sont dans le dossier <a href="{fl}">{theme}</a>.</p>'
-            + ('' if pens else '<p class="lede" data-r>Aucun des auteurs de notre liste ne s’applique à ce thème sans lien forcé : seules les lectures des grands courants sont présentées ici.</p>')
-            + '</div></section>\n')
+            + ('' if pens else '<p class="id-lede">Aucun des auteurs de notre liste ne s’applique à ce thème sans lien forcé : seules les lectures des grands courants sont présentées ici.</p>')
+            + f'<ol class="da-toc" aria-label="Parties de la page">{toc_html}</ol>'
+            + '</section>\n')
     tail = ('<section class="sec papier" id="sources" aria-labelledby="tB"><div class="wrap"><span class="kick">Sources</span>'
             '<h2 class="giant" id="tB">Les textes <span>cités.</span></h2>'
             '<p>Les références de chaque auteur figurent dans sa carte (« Sources »).</p>'
@@ -714,6 +727,9 @@ def build_idees(name):
             f'<footer><div class="meta"><span>Au plus Juste · Idées et interprétations · {theme}</span><span><a href="mailto:contact@auplusjuste.be?subject=Id%C3%A9es%20%E2%80%93%20{name}">Signaler une erreur</a> · <a href="__HOME__#idees">Tous les thèmes →</a></span></div><div class="wm" aria-hidden="true">Au plus Juste</div></footer>\n')
     body = hero.replace('</section>\n', '</section>\n' + dsub(name, 'penseurs'), 1) + pens + lect + tail
     _, js = split_js(name)
+    da = SRC / 'dossiers' / 'da'
+    css += (da / 'da.css').read_text(encoding='utf-8') + IDEES_DA_CSS
+    js += '\n' + (da / 'da.js').read_text(encoding='utf-8')
     head = f'<title>{title}</title>\n' + FONTS + '<style>' + css + '</style>\n'
     return head + nav_for('i') + body + '<script>document.documentElement.classList.add("js");\n' + js + '\n' + read('dossiers/common.js') + '</script>\n', title, desc
 

@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Éducation en Belgique : PISA, diplômes">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/education.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Éducation en Belgique : PISA, diplômes · Au plus Juste", "url": "https://auplusjuste.be/dossier-education.html", "description": "Éducation en Belgique : compétences des élèves (PISA), redoublement, décrochage, diplômes et emploi. Chiffres vérifiés, sources et limites.", "inLanguage": "fr", "dateModified": "2026-12-13", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Éducation en Belgique : PISA, diplômes · Au plus Juste", "url": "https://auplusjuste.be/dossier-education.html", "description": "Éducation en Belgique : compétences des élèves (PISA), redoublement, décrochage, diplômes et emploi. Chiffres vérifiés, sources et limites.", "inLanguage": "fr", "dateModified": "2026-12-14", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
 <title>Éducation en Belgique : PISA, diplômes · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -945,6 +945,22 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -1154,6 +1170,7 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">attention</span><p>Un score PISA a une marge d’erreur de quelques points. En 2022, l’écart de 2 points entre l’enseignement francophone et la moyenne de l’OCDE en mathématiques n’était pas statistiquement significatif : on ne peut pas dire que l’un fait mieux que l’autre.</p></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Un élève sur trois a déjà redoublé.</li></ul></span></summary>
 <section class="sec brun grain" id="f-parcours" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1168,6 +1185,7 @@ html{overflow-x:clip}
     <div class="trap dark-trap" data-r><span class="note">attention</span><p>Le recul du redoublement entre 2018 et 2022 coïncide avec la crise sanitaire, à laquelle l’aSPe attribue en partie la baisse des redoublements. La légère remontée de 2025 invite à ne pas lire ce recul comme une tendance acquise.</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">35 %</span><span aria-hidden="true">35 %</span></p><p class="da-fig-cap">des élèves de 15 ans ont déjà redoublé en Fédération Wallonie-Bruxelles (Flandre : 19 %, OCDE : 8 %).</p><p class="da-note da-n-src">✓ PISA 2025, aSPe ULiège</p></div></section>
 <section class="band grain" id="f-diplome" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
@@ -1185,6 +1203,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">Le taux d’emploi selon le diplôme</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Que les diplômés travaillent beaucoup plus souvent que les peu diplômés.</li><li>Que l’écart est particulièrement grand en Belgique pour les peu diplômés.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Combien le diplôme lui-même rapporte : les diplômés diffèrent aussi par leur milieu, leurs capacités et leurs réseaux.</li><li>Si les emplois occupés correspondent au diplôme.</li><li>Ce qu’il adviendrait si tout le monde était diplômé.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les salaires selon le diplôme.</li><li>Les pénuries de main-d’œuvre par métier.</li></ul></div></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Trois Régions, trois parcours.</li></ul></span></summary>
 <section class="sec papier" id="f-regions" aria-labelledby="tRg">
   <div class="wrap">
     <span class="kick" data-r>Fiche 04 · fait</span>
@@ -1209,6 +1228,7 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« Bruxelles a les meilleures écoles, puisqu’elle a le plus de diplômés. » Le taux de diplômés mesure la population qui habite la Région, pas les élèves qui y ont étudié : une capitale attire de jeunes diplômés. Pour juger les écoles, il faut des données par système d’enseignement, comme PISA (fiche 01).</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">7,3 %</span><span aria-hidden="true">7,3 %</span></p><p class="da-fig-cap">des 18-24 ans ont quitté l’école sans diplôme du secondaire supérieur (Union : 9,1 %).</p><p class="da-note da-n-src">✓ Eurostat edat_lfse_14, 2025</p></div></section>
 <section class="sec brun grain" id="histoire" aria-labelledby="tH">
   <div class="wrap">
@@ -1231,6 +1251,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Dans l’histoire politique belge</li><li>Et ailleurs en Europe ?</li></ul></span></summary>
 <section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span><h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l"><li><b>1830-1831</b> Le Congrès national inscrit la liberté totale de l’enseignement dans la Constitution, après avoir rejeté de justesse, par 76 voix contre 71, un contrôle par des autorités élues. <span class="dw-p">(p. 36)</span></li><li><b>1879-1884</b> « Loi de malheur » : la loi Van Humbeeck retire le cours de religion du programme de l’école primaire. L’Église réplique : environ un tiers des instituteurs des écoles officielles démissionnent en quelques années, et 3 385 écoles catholiques sont ouvertes entre 1879 et 1884. <span class="dw-p">(p. 47-48)</span></li><li><b>1883-1895</b> Un projet d’instruction obligatoire de 6 à 12 ans est bloqué en 1883. Revenus au pouvoir, les catholiques rétablissent en 1895 le cours de religion obligatoire, sauf refus du père, et subventionnent les écoles libres qui suivent le programme légal. <span class="dw-p">(p. 51, 60)</span></li><li><b>1950-1958</b> Seconde guerre scolaire : le gouvernement catholique homogène finance l’enseignement secondaire libre (300 millions de francs dès 1950) et adopte les lois Harmel (1952) ; la majorité socialiste-libérale suivante réduit ces subventions (projet Collard, 1955). Deux manifestations catholiques réunissent chacune 200 000 personnes, en 1955 et en 1958. L’enseignement libre forme alors 56 % des jeunes. <span class="dw-p">(p. 200-202)</span></li><li><b>1958-1959</b> Le Pacte scolaire garantit la gratuité de l’enseignement gardien, primaire et secondaire dans les écoles de l’État et dans celles qu’il subventionne, ainsi que le libre choix des parents. Au congrès socialiste, 231 délégués votent contre (659 pour). La loi est signée le 29 mai 1959 ; seuls les communistes s’y sont opposés à la Chambre. <span class="dw-p">(p. 202-203)</span></li><li><b>1968</b> L’affaire de Louvain : la demande flamande de déplacer la section francophone de l’université catholique de Louvain fait tomber le gouvernement Vanden Boeynants. <span class="dw-p">(p. 240)</span></li><li><b>1988-1989</b> Troisième réforme de l’État : l’enseignement et son budget passent aux Communautés, dont les moyens sont répartis selon le nombre d’élèves. Les budgets des Communautés et des Régions représentent alors environ 32 % du budget national. <span class="dw-p">(p. 271-272)</span></li><li><b>1996</b> Faute d’un financement suffisant des Communautés depuis 1988, la Communauté française réduit ses dépenses, dont les salaires des enseignants. Le décret du 2 avril 1996 prévoit la fermeture ou la fusion des écoles de moins de 400 élèves et la suppression de 2 800 à 3 000 emplois : les enseignants font grève et manifestent toute l’année scolaire. <span class="dw-p">(p. 301)</span></li><li><b>1999</b> Accord de la Saint-Éloi (1er décembre 1999) : l’argent partagé entre Communautés pour l’enseignement est réparti selon le nombre d’élèves de 6 à 17 ans, et non plus selon une clé fixe datant de 1988. La Communauté française reçoit environ 62 millions d’euros de plus en 2000 ; la répartition passe à 57,08 % pour la Communauté flamande et 42,92 % pour la Communauté française. <span class="dw-p">(p. 321)</span></li></ul><p class="dw-s">Source : <a href="https://library.oapen.org/handle/20.500.12657/105605" rel="noopener">Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
@@ -1249,6 +1270,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">52,7 %</span><span aria-hidden="true">52,7 %</span></p><p class="da-fig-cap">des 25-34 ans sont diplômés du supérieur (Union : 44,8 %).</p><p class="da-note da-n-src">✓ Eurostat edat_lfse_03, 2025</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" id="definitions" aria-labelledby="tC">
   <div class="wrap">
@@ -1263,6 +1285,7 @@ html{overflow-x:clip}
     <p class="hand-note note" data-r>→ un système peut diplômer beaucoup tout en voyant baisser les compétences à 15 ans</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Six pièges à éviter.</li><li>Pour comprendre, il faut aussi examiner…</li></ul></span></summary>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1285,6 +1308,7 @@ html{overflow-x:clip}
     <ul class="seegrid"><li data-r><a href="dossier-emploi.html#f-emploi"><span class="k">Dossier</span><h3>Emploi et inactivité</h3></a><p><b>Pourquoi ce lien</b>Le diplôme est l’une des lignes de partage les plus nettes de l’emploi : en 2025, 46,7 % des peu diplômés de 20 à 64 ans travaillent, contre 86,0 % des diplômés du supérieur.</p><p class="lim2"><b>Sa limite</b>L’écart ne mesure pas l’effet propre du diplôme : milieu social, compétences et réseaux comptent aussi.</p></li><li data-r><a href="dossier-immigration.html#f-emploi"><span class="k">Dossier</span><h3>Immigration et asile</h3></a><p><b>Pourquoi ce lien</b>La Banque nationale cite la langue et la reconnaissance des diplômes parmi les freins à l’emploi des immigrés. À l’école, PISA 2025 montre que l’écart lié à l’origine migratoire s’est réduit de moitié dans l’enseignement francophone.</p><p class="lim2"><b>Sa limite</b>Les élèves issus de l’immigration et les adultes immigrés sont deux populations différentes : on ne passe pas de l’une à l’autre.</p></li><li data-r><a href="dossier-sante.html#f-evitable"><span class="k">Dossier</span><h3>Santé</h3></a><p><b>Pourquoi ce lien</b>Le diplôme est aussi lié à la durée de vie : à 25 ans, l’écart d’espérance de vie en bonne santé entre peu diplômés et diplômés du supérieur atteint 10 à 13 ans (2011).</p><p class="lim2"><b>Sa limite</b>C’est une corrélation : revenus, métiers et conditions de vie, liés au diplôme, contribuent à l’écart.</p></li></ul>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-education.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
 <section class="sec papier" id="recherche" aria-labelledby="tR">
   <div class="wrap">
@@ -1295,6 +1319,7 @@ html{overflow-x:clip}
     <div id="rq" class="rq-light"></div>
   <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 5 rubriques de plus</b><ul><li>Quatre leviers, et aucun sans contrepartie.</li><li>Et les idées ?</li><li>Qui décide de l’école ?</li><li>Et ailleurs, ça marche comment ?</li><li>Un documentaire, lu de près.</li></ul></span></summary>
 <section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
   <div class="wrap">
     <span class="kick" data-r>Du chiffre à la décision</span>
@@ -1344,6 +1369,7 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres allemands, reformulés en français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
+</details>
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1612,6 +1638,15 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

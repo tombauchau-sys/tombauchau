@@ -29,3 +29,12 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}

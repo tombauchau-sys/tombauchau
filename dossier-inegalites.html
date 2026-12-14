@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Inégalités et pauvreté en Belgique">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/inegalites.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Inégalités et pauvreté en Belgique · Au plus Juste", "url": "https://auplusjuste.be/dossier-inegalites.html", "description": "Inégalités et pauvreté en Belgique : risque de pauvreté, privations, redistribution, Gini, patrimoine. Chiffres vérifiés, sources et limites.", "inLanguage": "fr", "dateModified": "2026-12-13", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Inégalités et pauvreté en Belgique · Au plus Juste", "url": "https://auplusjuste.be/dossier-inegalites.html", "description": "Inégalités et pauvreté en Belgique : risque de pauvreté, privations, redistribution, Gini, patrimoine. Chiffres vérifiés, sources et limites.", "inLanguage": "fr", "dateModified": "2026-12-14", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
 <title>Inégalités et pauvreté en Belgique · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -945,6 +945,22 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -1152,6 +1168,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">Le taux de risque de pauvreté</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Quelle part des habitants a un revenu nettement inférieur au niveau de vie médian du pays.</li><li>Quels groupes (âge, type de ménage, Région) sont les plus exposés.</li><li>Comment cela évolue, avec une méthode européenne commune.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Si les personnes vivent mal en absolu : le seuil dépend du niveau de vie des autres.</li><li>La situation des personnes absentes de l’enquête : sans-abri, personnes en institution, sans adresse.</li><li>Le patrimoine (logement possédé, épargne) et les coûts du logement.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>La privation matérielle et sociale.</li><li>Le recours à l’aide alimentaire et aux CPAS.</li><li>La pauvreté après coût du logement.</li></ul></div></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Les allocations divisent la pauvreté par deux.</li></ul></span></summary>
 <section class="sec brun grain" id="f-redistribution" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1166,6 +1183,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">Le coefficient de Gini</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>À quel point les revenus disponibles sont inégalement répartis, en un seul nombre.</li><li>Comparer pays et années avec la même méthode.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Où se situe l’inégalité : en haut, au milieu ou en bas de l’échelle.</li><li>Les très hauts revenus, souvent mal captés par les enquêtes.</li><li>Les inégalités de patrimoine, mesurées à part.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Le rapport entre les 20 % les plus aisés et les 20 % les plus modestes.</li><li>Les données fiscales sur les hauts revenus.</li></ul></div></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">23,4</span><span aria-hidden="true">23,4</span></p><p class="da-fig-cap">coefficient de Gini des revenus, le deuxième plus bas de l’Union après la Slovaquie (Union : 29,2).</p><p class="da-note da-n-src">✓ Eurostat ilc_di12, 2025</p></div></section>
 <section class="band grain" id="f-ecarts" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
@@ -1209,6 +1227,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 3 rubriques de plus</b><ul><li>Dans l’histoire politique belge</li><li>3,25 : parmi les écarts de revenus les plus faibles de l’Union.</li><li>Et ailleurs en Europe ?</li></ul></span></summary>
 <section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span><h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l"><li><b>1920-1930</b> Les allocations familiales, d’abord versées volontairement par des employeurs à partir de 1920, touchent en 1927 450 000 salariés du privé et 230 000 fonctionnaires. La loi du 4 août 1930 les étend à tous les salariés. <span class="dw-p">(p. 121)</span></li><li><b>1944</b> La sécurité sociale des salariés est créée en décembre 1944 par un texte du gouvernement, sous pouvoirs spéciaux, sans débat au Parlement. Elle rend obligatoire l’assurance maladie, invalidité et chômage, et crée l’Office national de sécurité sociale (ONSS) pour percevoir les cotisations. <span class="dw-p">(p. 176-177)</span></li><li><b>1966</b> Grève des ouvrières de la Fabrique nationale à Herstal, qui gagnent en moyenne 25 % de moins que les hommes : « à travail égal, salaire égal ». Elle dure douze semaines et n’obtient qu’en partie satisfaction, mais met l’égalité salariale à l’agenda. <span class="dw-p">(p. 234)</span></li><li><b>2011-2014</b> Sixième réforme de l’État : les allocations familiales, les primes de naissance et d’adoption passent aux Communautés (à Bruxelles, à la Commission communautaire commune). Les moyens sont répartis selon la population de 0 à 18 ans. <span class="dw-p">(p. 330)</span></li></ul><p class="dw-s">Source : <a href="https://library.oapen.org/handle/20.500.12657/105605" rel="noopener">Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>
 <section class="sec papier" id="f-europe" aria-labelledby="tIe">
   <div class="wrap">
@@ -1250,6 +1269,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">33,6 %</span><span aria-hidden="true">33,6 %</span></p><p class="da-fig-cap">à risque de pauvreté ou d’exclusion à Bruxelles, contre 11,4 % en Flandre.</p><p class="da-note da-n-src">✓ Eurostat ilc_peps11n, 2025</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" id="definitions" aria-labelledby="tC">
   <div class="wrap">
@@ -1264,6 +1284,7 @@ html{overflow-x:clip}
     <p class="hand-note note" data-r>→ on peut avoir peu de pauvreté monétaire et un patrimoine très concentré</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Six pièges à éviter.</li><li>Pour comprendre, il faut aussi examiner…</li></ul></span></summary>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1286,6 +1307,7 @@ html{overflow-x:clip}
     <ul class="seegrid"><li data-r><a href="dossier-emploi.html#f-emploi"><span class="k">Dossier</span><h3>Emploi et inactivité</h3></a><p><b>Pourquoi ce lien</b>Le travail est la première protection contre la pauvreté : chez les moins de 65 ans, 50,0 % des personnes vivant dans un ménage où l’on ne travaille presque pas sont sous le seuil.</p><p class="lim2"><b>Sa limite</b>L’emploi ne suffit pas toujours : temps partiel, bas salaires et charges de famille peuvent maintenir sous le seuil des ménages qui travaillent.</p></li><li data-r><a href="dossier-pensions.html#f-niveau"><span class="k">Dossier</span><h3>Pensions et vieillissement</h3></a><p><b>Pourquoi ce lien</b>Le risque de pauvreté des 65 ans et plus a fortement baissé (9,3 % en 2025) ; le dossier Pensions montre aussi que les pensions restent basses par rapport aux salaires de fin de carrière.</p><p class="lim2"><b>Sa limite</b>Un revenu au-dessus du seuil n’exclut pas les difficultés, notamment pour les locataires.</p></li><li data-r><a href="dossier-education.html#f-diplome"><span class="k">Dossier</span><h3>Éducation</h3></a><p><b>Pourquoi ce lien</b>Le diplôme compte beaucoup pour l’emploi, donc pour le risque de pauvreté ; l’école reproduit aussi une partie des inégalités sociales.</p><p class="lim2"><b>Sa limite</b>Le diplôme est un marqueur de la position sociale autant qu’une cause : il ne suffit pas à expliquer les écarts.</p></li><li data-r><a href="dossier-logement.html#f-louer"><span class="k">Dossier</span><h3>Logement</h3></a><p><b>Pourquoi ce lien</b>Le taux de pauvreté est calculé avant coût du logement ; or 59,5 % des personnes sous le seuil sont locataires, et 31,3 % d’entre elles consacrent plus de 40 % de leur revenu au logement.</p><p class="lim2"><b>Sa limite</b>La surcharge des coûts du logement repose sur un seuil conventionnel de 40 %.</p></li></ul>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-inegalites.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
 <section class="sec papier" id="recherche" aria-labelledby="tR">
   <div class="wrap">
@@ -1296,6 +1318,7 @@ html{overflow-x:clip}
     <div id="rq" class="rq-light"></div>
   <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 5 rubriques de plus</b><ul><li>Quatre leviers, et aucun sans contrepartie.</li><li>Et les idées ?</li><li>Qui décide de la redistribution ?</li><li>Et ailleurs, ça marche comment ?</li><li>Un documentaire, lu de près.</li></ul></span></summary>
 <section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
   <div class="wrap">
     <span class="kick" data-r>Du chiffre à la décision</span>
@@ -1345,6 +1368,7 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
+</details>
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1638,6 +1662,15 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

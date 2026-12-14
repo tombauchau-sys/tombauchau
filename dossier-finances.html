@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Dette et finances publiques belges">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/finances.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Dette et finances publiques belges · Au plus Juste", "url": "https://auplusjuste.be/dossier-finances.html", "description": "Dette, déficit, dépenses par fonction, intérêts et notes des agences : les finances publiques belges en chiffres vérifiés, avec leurs limites.", "inLanguage": "fr", "dateModified": "2026-12-13", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Dette et finances publiques belges · Au plus Juste", "url": "https://auplusjuste.be/dossier-finances.html", "description": "Dette, déficit, dépenses par fonction, intérêts et notes des agences : les finances publiques belges en chiffres vérifiés, avec leurs limites.", "inLanguage": "fr", "dateModified": "2026-12-14", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
 <title>Dette et finances publiques belges · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -945,6 +945,22 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -1170,6 +1186,7 @@ html{overflow-x:clip}
     <p class="srcl">Dette de chaque niveau de pouvoir, en % du PIB, 2015 et 2025. Les quatre montants font 111,8 %, plus que le total de 108,1 % : quand un niveau de pouvoir prête à un autre, la dette n’est comptée qu’une fois dans le total (on dit qu’elle est « consolidée »). Source : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/bookmark/4408dba3-d825-43eb-a3a3-c36ec464b4f6?lang=fr" target="_blank" rel="noopener">gov_10dd_edpt1</a>, secteurs S1311 à S1314.</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 3 rubriques de plus</b><ul><li>−5,2 % en 2025.</li><li>54,1 % du PIB dépensés.</li><li>14,5 milliards d’intérêts.</li></ul></span></summary>
 <section class="sec papier" id="f-deficit" aria-labelledby="tD">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1216,6 +1233,7 @@ html{overflow-x:clip}
     <p class="srcl">Notes de la dette publique fédérale à long terme, perspective stable pour les trois agences. Source : Agence fédérale de la Dette, <a href="https://www.debtagency.be/fr/datafederalstaterating" target="_blank" rel="noopener">« Rating de la Belgique »</a> (dernières confirmations), consulté le 12 décembre 2026. Abaissement de Fitch du 13 juin 2025 : <a href="https://www.vlaanderen.be/en/finance-flanders/news/fitch-downgrades-flanders-rating" target="_blank" rel="noopener">gouvernement flamand</a>. D’autres agences notent aussi la Belgique (DBRS, Scope…) : la liste complète figure sur la même page. Une note est une <b>opinion</b> d’une entreprise privée sur le risque de défaut, pas un fait mesuré : les trois agences ne donnent d’ailleurs pas la même note. Détail et méthode : fiche pays sur la <a href="index.html#pays-BE">carte</a>.</p>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">−5,2 %</span><span aria-hidden="true">−5,2 %</span></p><p class="da-fig-cap">de déficit, contre −3,1 % dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat gov_10dd_edpt1, 2025</p></div></section>
 <section class="sec papier" id="f-invest" aria-labelledby="tV">
   <div class="wrap">
@@ -1231,6 +1249,7 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« L’État doit gérer son budget comme un ménage. » Un ménage emprunte bien pour acheter une maison, mais un État ne meurt pas, lève l’impôt et refinance sa dette en continu. La comparaison aide à comprendre l’idée d’investir, pas à fixer un niveau de dette.</p></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 3 rubriques de plus</b><ul><li>La « boule de neige » : taux, croissance et solde primaire.</li><li>63 % de la dette détenue à l’étranger.</li><li>4,12 % pour emprunter à dix ans.</li></ul></span></summary>
 <section class="sec brun grain" id="f-dynamique" aria-labelledby="tDy">
   <div class="wrap">
     <span class="kick" data-r>Fiche 06 · fait et calcul</span>
@@ -1296,6 +1315,7 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>Le taux de marché du jour ne s’applique pas à toute la dette : seule la dette nouvelle ou refinancée le paie. C’est pourquoi le taux apparent (2,3 % en 2025) remonte lentement. Ce délai ne dit pas de combien la charge d’intérêts augmentera : cela dépend du calendrier des échéances et des taux futurs, que le site ne prévoit pas.</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig da-figl"><span class="sr">14,5 Md€</span><span aria-hidden="true">14,5 Md€</span></p><p class="da-fig-cap">d’intérêts payés en 2025 : +69 % depuis 2021 en euros courants, +39 % une fois l’inflation déduite.</p><p class="da-note da-n-src">✓ Eurostat gov_10a_main, 2025, provisoire ; IPCH prc_hicp_ainr</p></div></section>
 <section class="sec brun grain" id="histoire" aria-labelledby="tH">
   <div class="wrap">
@@ -1320,6 +1340,7 @@ html{overflow-x:clip}
     <p class="srcl">Intérêts : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/bookmark/f968197e-3373-47a8-a942-ccc85fef2345?lang=fr" target="_blank" rel="noopener">gov_10a_main</a> (D41PAY), en euros courants et en % du PIB.</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 3 rubriques de plus</b><ul><li>Dans l’histoire politique belge</li><li>Quatrième dette, troisième déficit de l’Union en 2025.</li><li>Et ailleurs en Europe ?</li></ul></span></summary>
 <section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span><h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l"><li><b>1831-1914</b> À l’indépendance, les dépenses de l’État ne représentent que 7 à 8 % du produit national brut. Il n’y a que cinq ministères en 1831, et pas plus de dix à la veille de la Première Guerre mondiale. <span class="dw-p">(p. 69)</span></li><li><b>Années 1930</b> Un tiers des banques font faillite pendant la crise, dont la Banque belge du travail, liée au Parti ouvrier. En 1935, le franc est dévalué de 28 %. <span class="dw-p">(p. 124, 134)</span></li><li><b>1944</b> Opération Gutt : en octobre 1944, les billets de 100 francs et plus sont retirés et doivent être déclarés. Chaque ménage peut en échanger 2 000 francs ; le reste est bloqué en banque. Environ 40 % de la monnaie en circulation est ainsi retirée, et les enrichissements réalisés pendant la guerre sont lourdement taxés. <span class="dw-p">(p. 174-175)</span></li><li><b>1980-1987</b> En juillet 1980, le déficit de l’État (230 milliards de francs, environ 5,7 milliards d’euros) risque de monter à 730 milliards en 1985 si rien ne change. Le gouvernement Martens-Gol (1981-1985) mène une austérité sévère ; c’est le premier gouvernement depuis 1965 à aller au bout de sa législature. <span class="dw-p">(p. 261-264)</span></li><li><b>1993-1999</b> Pour entrer dans la zone euro, la Belgique doit montrer qu’elle respecte les critères du traité de Maastricht, dont une dette publique de 60 % au plus. En octobre 1996, la dette atteint 127 % du produit national brut. Les gouvernements Dehaene mènent une politique d’austérité : le déficit passe de 3,9 % en 1995 à 1,3 % en 1998 et 1999, et la dette redescend à 118 %. La Belgique entre dans l’euro sans remplir tous les critères, au prix de tensions sociales répétées. Ces chiffres sont ceux de l’époque, cités par l’auteur ; les séries d’Eurostat utilisées dans ce dossier ont été révisées depuis et peuvent différer. <span class="dw-p">(p. 300)</span></li></ul><p class="dw-s">Source : <a href="https://library.oapen.org/handle/20.500.12657/105605" rel="noopener">Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>
 <section class="sec papier" id="f-europe" aria-labelledby="tEu">
   <div class="wrap">
@@ -1365,6 +1386,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" aria-labelledby="tC">
   <div class="wrap">
@@ -1384,6 +1406,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Huit pièges à éviter.</li><li>Pour comprendre, il faut aussi examiner…</li></ul></span></summary>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1409,6 +1432,7 @@ html{overflow-x:clip}
     
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-finances.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
 <section class="sec papier" id="recherche" aria-labelledby="tR">
   <div class="wrap">
@@ -1419,6 +1443,7 @@ html{overflow-x:clip}
     <div id="rq" class="rq-light"></div>
   <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 5 rubriques de plus</b><ul><li>Réduire la dette : quatre options, aucune gratuite.</li><li>Et les idées ?</li><li>Qui décide du budget ?</li><li>Et ailleurs, ça marche comment ?</li><li>Un documentaire, lu de près.</li></ul></span></summary>
 <section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
   <div class="wrap">
     <span class="kick" data-r>Du chiffre à la décision</span>
@@ -1468,6 +1493,7 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
+</details>
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1920,6 +1946,15 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

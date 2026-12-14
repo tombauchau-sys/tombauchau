@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Pensions et vieillissement en Belgique">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/pensions.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Pensions et vieillissement en Belgique · Au plus Juste", "url": "https://auplusjuste.be/dossier-pensions.html", "description": "Pensions et vieillissement en Belgique : dépenses, niveau des pensions, pauvreté des aînés, âge de départ, réforme. Chiffres vérifiés.", "inLanguage": "fr", "dateModified": "2026-12-13", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Pensions et vieillissement en Belgique · Au plus Juste", "url": "https://auplusjuste.be/dossier-pensions.html", "description": "Pensions et vieillissement en Belgique : dépenses, niveau des pensions, pauvreté des aînés, âge de départ, réforme. Chiffres vérifiés.", "inLanguage": "fr", "dateModified": "2026-12-14", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
 <title>Pensions et vieillissement en Belgique · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -945,6 +945,22 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -1164,6 +1180,7 @@ html{overflow-x:clip}
     <p class="srcl">Dépenses publiques « vieillesse » (fonction COFOG 10.2 : pensions de retraite et services aux personnes âgées), en % du PIB. Belgique 2001-2024, Union 2010-2024 (données disponibles). Source : Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=fr" target="_blank" rel="noopener">gov_10a_exp</a>, mise à jour du 16 septembre 2026. Projection : Comité d’étude sur le vieillissement, rapport de juillet 2026 (<a href="https://www.plan.be/en/publications/ageing-belgium-2070-social-expenditure-rises-until" target="_blank" rel="noopener">page du Bureau fédéral du Plan</a> ; chiffres relus sur le communiqué du Bureau fédéral du Plan du 9 juillet 2026).</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Moins de pauvreté, mais des pensions plus basses qu’ailleurs.</li></ul></span></summary>
 <section class="sec brun grain" id="f-niveau" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1179,6 +1196,7 @@ html{overflow-x:clip}
 <div class="trap dark-trap" data-r><span class="note">attention</span><p>L’écart de pension belge varie fortement d’une année à l’autre (de 23 % à 35 %) : il vient d’une enquête par échantillon. Mieux vaut retenir l’ordre de grandeur, un quart à un tiers de moins pour les femmes, qu’un chiffre annuel précis.</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">31,8</span><span aria-hidden="true">31,8</span></p><p class="da-fig-cap">personnes de 65 ans et plus pour 100 de 15 à 64 ans.</p><p class="da-note da-n-src">✓ Eurostat demo_pjanind, 2025</p></div></section>
 <section class="band grain" id="f-age" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
@@ -1197,6 +1215,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>35,7 ans de travail, 20,6 ans de vie après 65 ans.</li></ul></span></summary>
 <section class="sec papier" id="f-carriere" aria-labelledby="tCa">
   <div class="wrap">
     <span class="kick" data-r>Fiche 04 · fait</span>
@@ -1225,6 +1244,7 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« On vit beaucoup plus longtemps, donc on peut travailler d’autant plus longtemps. » Depuis 2000, l’espérance de vie à 65 ans a gagné moins de trois ans. Et elle est inégale : à 25 ans, l’écart entre peu diplômés et diplômés du supérieur atteignait 6,1 ans chez les hommes et 4,6 ans chez les femmes en 2011 (Renard et al., 2019, <a href="dossier-sante.html#f-evitable">dossier Santé</a>). Un relèvement uniforme de l’âge de la pension pèse donc davantage, en années de retraite, sur ceux qui vivent moins longtemps.</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">9,3 %</span><span aria-hidden="true">9,3 %</span></p><p class="da-fig-cap">des 65 ans et plus à risque de pauvreté, contre 16,3 % dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat ilc_li02, 2025</p></div></section>
 <section class="sec brun grain" id="histoire" aria-labelledby="tH">
   <div class="wrap">
@@ -1250,6 +1270,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Dans l’histoire politique belge</li><li>Et ailleurs en Europe ?</li></ul></span></summary>
 <section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span><h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l"><li><b>1924-1925</b> La pension obligatoire est fixée à 65 ans pour les ouvriers puis les employés. Mais l’espérance de vie des hommes n’est alors que d’environ 56 ans : peu de travailleurs en profitent réellement. <span class="dw-p">(p. 121)</span></li><li><b>2011-2014</b> Le gouvernement Di Rupo réforme les pensions et les allocations de chômage ; selon l’auteur, ces mesures sont difficiles à accepter pour le Parti socialiste, pourtant à la tête du gouvernement. <span class="dw-p">(p. 359)</span></li></ul><p class="dw-s">Source : <a href="https://library.oapen.org/handle/20.500.12657/105605" rel="noopener">Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
@@ -1268,6 +1289,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">48 %</span><span aria-hidden="true">48 %</span></p><p class="da-fig-cap">taux de remplacement, contre 60 % dans l’Union.</p><p class="da-note da-n-src">✓ Eurostat ilc_pnp3, 2025</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
@@ -1283,6 +1305,7 @@ html{overflow-x:clip}
     </ol>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Pour comprendre, il faut aussi examiner…</li></ul></span></summary>
 <section class="sec papier see" aria-labelledby="tSee">
   <div class="wrap">
     <span class="kick" data-r>Prolongements</span>
@@ -1292,6 +1315,7 @@ html{overflow-x:clip}
     
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-pensions.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
 <section class="sec papier" id="recherche" aria-labelledby="tR">
   <div class="wrap">
@@ -1302,6 +1326,7 @@ html{overflow-x:clip}
     <div id="rq" class="rq-light"></div>
   <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 4 rubriques de plus</b><ul><li>Quatre leviers, et aucun sans contrepartie.</li><li>Et les idées ?</li><li>Qui décide des pensions ?</li><li>Et ailleurs, ça marche comment ?</li></ul></span></summary>
 <section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
   <div class="wrap">
     <span class="kick" data-r>Du chiffre à la décision</span>
@@ -1337,6 +1362,7 @@ html{overflow-x:clip}
 <div class="qz" data-ok="b" data-r><p class="qq">2. Le risque de pauvreté des aînés passe de 15 % à 9 % en deux ans. Peut-on en conclure que les pensionnés vivent mieux ?</p><div class="qopts" role="group" aria-label="Réponses possibles"><button type="button" data-k="a" aria-pressed="false">Oui, c’est certain.</button><button type="button" data-k="b" aria-pressed="false">Probablement en partie, mais il faut vérifier : le seuil dépend aussi des revenus du reste de la population, et le logement n’est pas compté.</button><button type="button" data-k="c" aria-pressed="false">Non, cet indicateur ne dit rien des pensionnés.</button></div><p class="qfb" data-k="a" hidden><b>Pas tout à fait.</b> Pas forcément : l’indicateur est relatif et peut bouger sans que la situation des aînés change.</p><p class="qfb" data-k="b" hidden><b>Exact.</b> C’est la lecture prudente : il faut croiser avec la privation matérielle ou les montants des pensions.</p><p class="qfb" data-k="c" hidden><b>Pas tout à fait.</b> Il dit quelque chose d’important, mais pas tout.</p><p class="qmech" hidden><b>Le mécanisme à retenir :</b> un indicateur relatif (« moins de 60 % du revenu médian ») mesure une position par rapport aux autres, pas un niveau de vie absolu. Il faut le lire avec d’autres indicateurs.</p><p class="qlive" aria-live="polite"></p></div>
   </div>
 </section>
+</details>
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1611,6 +1637,15 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

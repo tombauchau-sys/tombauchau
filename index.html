@@ -745,6 +745,24 @@ nav.top .ddp a.ddq{display:block;height:auto;border:0;margin:0 0 12px;padding:6p
 /* fiche pays : les grands nombres ne débordent plus sur la colonne voisine (13/12/2026) */
 .kg{column-gap:22px}.kg>div{min-width:0}.kg .v{font-size:clamp(22px,2.05vw,30px);overflow-wrap:anywhere}
 
+/* DA « crayon du vérificateur » sur l’accueil (14/12/2026) : intertitres en casse normale, fiche pays en deux couches */
+.kicker{text-transform:none!important;letter-spacing:0!important;font-size:14px!important;font-weight:600!important}
+.hm-more{margin:0;border:0}
+.hm-more>summary{list-style:none;cursor:pointer;background:#FFF4E2;color:#1E1914;padding:34px 0 44px}
+.hm-more>summary::-webkit-details-marker{display:none}
+.hm-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 "Instrument Sans",system-ui,sans-serif;border:1.5px solid #1E1914;border-radius:999px;padding:.6em 1.2em .6em .9em;background:#FFF4E2}
+.hm-more>summary b::before{content:'+';font:700 30px/0.6 Caveat,cursive;color:#B02E1B;width:.6em;text-align:center}
+.hm-more[open]>summary b::before{content:'−'}
+.hm-more>summary:hover b{background:#1E1914;color:#FFF4E2}
+.hm-more>summary:hover b::before{color:#F09A3E}
+.hm-more>summary:focus-visible{outline:none}
+.hm-more>summary:focus-visible b{outline:3px solid #B02E1B;outline-offset:3px}
+.hm-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:#5C544B;max-width:80ch}
+.hm-more>summary li::before{content:'—';margin-right:.45em;color:#B02E1B}
+.hm-more[open]>summary ul{display:none}
+.hm-more>summary .w{display:block;max-width:1240px;margin:0 auto}
+.hm-more>summary{padding:34px 20px 44px}@media (max-width:700px){.hm-more>summary{padding:28px 16px 36px}}
+
 .grow{transform:scaleY(0);transition:transform .8s var(--ease)}.play .grow{transform:none}html.calm .grow{transform:none!important}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
@@ -1532,6 +1550,8 @@ html{overflow-x:clip}
       fcell(pc(dt[1]),'de dette publique, % du PIB, '+dt[0],euCmp(0,at(S(EU,'debt'),dt[0]),pc))+
       fcell(spc(df[1]),'de solde public, % du PIB, '+df[0],euCmp(0,at(S(EU,'deficit'),df[0]),spc))+
       '</div><p class="src8">'+srcs(['tps00001','nama_10_gdp','tec00115','tec00118','une_rt_a','teina225'],'PIB par habitant : calcul Au plus Juste')+'</p></div></section>';
+    var MORE=['Ce qui a changé en dix ans','Où va l’argent public ?','La santé financière','La santé sociale','Ce que '+le(c)+' vend et achète'];
+    h+='<details class="da-more hm-more"><summary><span class="w"><b>Toute la fiche '+nm+' : '+MORE.length+' rubriques de plus</b><ul>'+MORE.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul></span></summary>';
     h+=trendSection([c],'dA9');
     /* Budget */
     var tot=at(C[c].cofog.TOTAL,Y1),sp=at(C[c].cofog.GF10,Y1);
@@ -1577,6 +1597,7 @@ html{overflow-x:clip}
       '<div data-r><p class="kicker">Premiers clients en biens, 2024</p><ul class="fn" style="margin-top:8px">'+parts.map(function(p){return '<li style="grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 100px"><span class="nm" style="font-size:22px">'+PN(p[0])+'</span><span class="bar"><span style="width:'+(p[1]/pmx*100).toFixed(1)+'%;--cc:#FFF4E2"></span></span><span class="val">'+eur(p[1])+'</span></li>'}).join('')+'</ul>'+
       '<p class="note" style="font-size:24px;margin-top:14px;transform:rotate(-2deg)">pour voir les flux dans les deux sens, comparez deux pays ↑</p></div></div>'+
       '<p class="src" style="color:var(--line);margin-top:18px">'+srcs(['DS-045409','nama_10_gdp'])+' Les partenaires restent en 2024 ; le détail par produit ci-dessous porte sur 2025.</p>'+tpBlock(c)+'</div></section>';
+    h+='</details>';
     dos.innerHTML=h;afterRender();
     /* Graphiques */
     var EUc='#A69C8F';
@@ -1676,6 +1697,7 @@ html{overflow-x:clip}
     var KS={kDebt:['teina225'],kUnemp:['une_rt_a'],kArope:['ilc_peps01n'],kSoc:['gov_10a_exp|'+BK.gf10]};Object.keys(KS).forEach(function(id){D.getElementById(id).insertAdjacentHTML('beforeend','<p class="src">'+srcs(KS[id])+'</p>')});
   }
   function afterRender(){
+    dos.querySelectorAll('details.hm-more').forEach(function(d){d.addEventListener('toggle',function(){if(!d.open)return;d.querySelectorAll('.drawline').forEach(function(p){try{var L=p.getTotalLength();if(L>0)p.style.setProperty('--len',Math.ceil(L+4))}catch(e){}})})});
     dos.querySelectorAll('[data-r]').forEach(function(n){io2.observe(n)});
     dos.querySelectorAll('.drawline').forEach(function(p){if(!p.style.getPropertyValue('--len')){try{p.style.setProperty('--len',Math.ceil(p.getTotalLength()+4))}catch(e){}}});
   }

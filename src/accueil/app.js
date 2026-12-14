@@ -314,6 +314,8 @@
       fcell(pc(dt[1]),'de dette publique, % du PIB, '+dt[0],euCmp(0,at(S(EU,'debt'),dt[0]),pc))+
       fcell(spc(df[1]),'de solde public, % du PIB, '+df[0],euCmp(0,at(S(EU,'deficit'),df[0]),spc))+
       '</div><p class="src8">'+srcs(['tps00001','nama_10_gdp','tec00115','tec00118','une_rt_a','teina225'],'PIB par habitant : calcul Au plus Juste')+'</p></div></section>';
+    var MORE=['Ce qui a changé en dix ans','Où va l’argent public ?','La santé financière','La santé sociale','Ce que '+le(c)+' vend et achète'];
+    h+='<details class="da-more hm-more"><summary><span class="w"><b>Toute la fiche '+nm+' : '+MORE.length+' rubriques de plus</b><ul>'+MORE.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul></span></summary>';
     h+=trendSection([c],'dA9');
     /* Budget */
     var tot=at(C[c].cofog.TOTAL,Y1),sp=at(C[c].cofog.GF10,Y1);
@@ -359,6 +361,7 @@
       '<div data-r><p class="kicker">Premiers clients en biens, 2024</p><ul class="fn" style="margin-top:8px">'+parts.map(function(p){return '<li style="grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 100px"><span class="nm" style="font-size:22px">'+PN(p[0])+'</span><span class="bar"><span style="width:'+(p[1]/pmx*100).toFixed(1)+'%;--cc:#FFF4E2"></span></span><span class="val">'+eur(p[1])+'</span></li>'}).join('')+'</ul>'+
       '<p class="note" style="font-size:24px;margin-top:14px;transform:rotate(-2deg)">pour voir les flux dans les deux sens, comparez deux pays ↑</p></div></div>'+
       '<p class="src" style="color:var(--line);margin-top:18px">'+srcs(['DS-045409','nama_10_gdp'])+' Les partenaires restent en 2024 ; le détail par produit ci-dessous porte sur 2025.</p>'+tpBlock(c)+'</div></section>';
+    h+='</details>';
     dos.innerHTML=h;afterRender();
     /* Graphiques */
     var EUc='#A69C8F';
@@ -458,6 +461,7 @@
     var KS={kDebt:['teina225'],kUnemp:['une_rt_a'],kArope:['ilc_peps01n'],kSoc:['gov_10a_exp|'+BK.gf10]};Object.keys(KS).forEach(function(id){D.getElementById(id).insertAdjacentHTML('beforeend','<p class="src">'+srcs(KS[id])+'</p>')});
   }
   function afterRender(){
+    dos.querySelectorAll('details.hm-more').forEach(function(d){d.addEventListener('toggle',function(){if(!d.open)return;d.querySelectorAll('.drawline').forEach(function(p){try{var L=p.getTotalLength();if(L>0)p.style.setProperty('--len',Math.ceil(L+4))}catch(e){}})})});
     dos.querySelectorAll('[data-r]').forEach(function(n){io2.observe(n)});
     dos.querySelectorAll('.drawline').forEach(function(p){if(!p.style.getPropertyValue('--len')){try{p.style.setProperty('--len',Math.ceil(p.getTotalLength()+4))}catch(e){}}});
   }

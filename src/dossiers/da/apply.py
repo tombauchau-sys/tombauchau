@@ -73,12 +73,38 @@ def apply(body, name):
     parts = [_anchors(ouv)] + [S[k] for k in plan['avant']]
     for k in ('ch1', 'ch2', 'ch3', 'ch4', 'ch5'):
         parts.append(c5 if k == 'ch5' else chap(k))
-        parts += [S[k2] for k2 in plan[k]]
+        parts += _fold([S[k2] for k2 in plan[k]])
     return body[:m0] + pre + rail + '\n' + '\n'.join(parts) + post + body[m1:]
 
 
 # ---------- plan générique pour les autres dossiers ----------
 import html as _h
+
+
+# ---------- lecture en deux couches : une rubrique ouverte par chapitre, le reste repliable ----------
+def _stitle(s):
+    k = _key(s)
+    m = re.search(r'id="' + re.escape(k) + r'"[^>]*>(.*?)</h[1-6]>', s, re.S)
+    t = _txt(m.group(1)) if m else k
+    t = re.sub(r'^Histoire\s*·\s*', 'Histoire : ', t)
+    return t[0].upper() + t[1:] if t else t
+
+TOUJOURS = ('tK', 'tB')  # citer le dossier, d’où viennent les chiffres : jamais repliés
+
+def _fold(secs, keep=1):
+    secs = [x for x in secs if x]
+    fin = [x for x in secs if _key(x) in TOUJOURS]
+    secs = [x for x in secs if _key(x) not in TOUJOURS]
+    if fin:
+        return _fold(secs, keep) + fin
+    if len(secs) <= keep:
+        return secs
+    rest = secs[keep:]
+    titres = [_stitle(x) for x in rest]
+    n = len(rest)
+    lab = f'Approfondir : {n} rubrique{"s" if n > 1 else ""} de plus'
+    li = ''.join(f'<li>{_h.escape(t)}</li>' for t in titres)
+    return secs[:keep] + [f'<details class="da-more"><summary><span class="wrap"><b>{lab}</b><ul>{li}</ul></span></summary>\n' + '\n'.join(rest) + '\n</details>']
 
 def _anchors(ouv):
     """Garde les ancres d’origine (#dossier, #tS, #approfondir), utilisées par de nombreux liens internes."""
@@ -157,10 +183,10 @@ def apply_generic(body, name):
              f'<div class="da-doors"><a href="idees-{name}.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a>'
              '<a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div>')
     parts = [_anchors(ouv)] + avant
-    parts += [_plateau(1, f(0))] + fiches[:half]
-    parts += [_plateau(2, f(1))] + fiches[half:]
-    parts += [_plateau(3, f(2))] + temps
-    parts += [_plateau(4, f(3), say4)] + lire
-    parts += [_plateau(5, None, doors)] + [debats[k] for k in DEBATS if k in debats]
+    parts += [_plateau(1, f(0))] + _fold(fiches[:half])
+    parts += [_plateau(2, f(1))] + _fold(fiches[half:])
+    parts += [_plateau(3, f(2))] + _fold(temps)
+    parts += [_plateau(4, f(3), say4)] + _fold(lire)
+    parts += [_plateau(5, None, doors)] + _fold([debats[k] for k in DEBATS if k in debats])
     used = sum(map(len, parts[1:]))
     return body[:m0] + pre + rail + '\n' + '\n'.join(parts) + post + body[m1:]

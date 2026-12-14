@@ -465,3 +465,21 @@ nav.top .ddp a.ddq{display:block;height:auto;border:0;margin:0 0 12px;padding:6p
 
 /* fiche pays : les grands nombres ne débordent plus sur la colonne voisine (13/12/2026) */
 .kg{column-gap:22px}.kg>div{min-width:0}.kg .v{font-size:clamp(22px,2.05vw,30px);overflow-wrap:anywhere}
+
+/* DA « crayon du vérificateur » sur l’accueil (14/12/2026) : intertitres en casse normale, fiche pays en deux couches */
+.kicker{text-transform:none!important;letter-spacing:0!important;font-size:14px!important;font-weight:600!important}
+.hm-more{margin:0;border:0}
+.hm-more>summary{list-style:none;cursor:pointer;background:#FFF4E2;color:#1E1914;padding:34px 0 44px}
+.hm-more>summary::-webkit-details-marker{display:none}
+.hm-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 "Instrument Sans",system-ui,sans-serif;border:1.5px solid #1E1914;border-radius:999px;padding:.6em 1.2em .6em .9em;background:#FFF4E2}
+.hm-more>summary b::before{content:'+';font:700 30px/0.6 Caveat,cursive;color:#B02E1B;width:.6em;text-align:center}
+.hm-more[open]>summary b::before{content:'−'}
+.hm-more>summary:hover b{background:#1E1914;color:#FFF4E2}
+.hm-more>summary:hover b::before{color:#F09A3E}
+.hm-more>summary:focus-visible{outline:none}
+.hm-more>summary:focus-visible b{outline:3px solid #B02E1B;outline-offset:3px}
+.hm-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:#5C544B;max-width:80ch}
+.hm-more>summary li::before{content:'—';margin-right:.45em;color:#B02E1B}
+.hm-more[open]>summary ul{display:none}
+.hm-more>summary .w{display:block;max-width:1240px;margin:0 auto}
+.hm-more>summary{padding:34px 20px 44px}@media (max-width:700px){.hm-more>summary{padding:28px 16px 36px}}

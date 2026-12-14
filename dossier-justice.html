@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Justice, criminalité et prisons en Belgique">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/justice.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Justice, criminalité et prisons en Belgique · Au plus Juste", "url": "https://auplusjuste.be/dossier-justice.html", "description": "Justice et sécurité en Belgique : criminalité enregistrée, chiffre noir, prisons surpeuplées, récidive. Chiffres vérifiés et sources.", "inLanguage": "fr", "dateModified": "2026-12-13", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Justice, criminalité et prisons en Belgique · Au plus Juste", "url": "https://auplusjuste.be/dossier-justice.html", "description": "Justice et sécurité en Belgique : criminalité enregistrée, chiffre noir, prisons surpeuplées, récidive. Chiffres vérifiés et sources.", "inLanguage": "fr", "dateModified": "2026-12-14", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
 <title>Justice, criminalité et prisons en Belgique · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -945,6 +945,22 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -1157,6 +1173,7 @@ html{overflow-x:clip}
     <p class="srcl">Sources : Police fédérale, <a href="https://www.police.be/statistiques/fr/moniteur-de-securite/moniteur-de-securite-2024" target="_blank" rel="noopener">Moniteur de sécurité 2024</a> (149 388 répondants de 15 ans et plus ; rapport fédéral, tableaux de déclaration 4.8) et <a href="https://www.police.be/5998/fr/node/26230" target="_blank" rel="noopener">Moniteur de sécurité 2021</a> ; Eurostat, crim_off_cat (ICCS 0101). En 2024 : Belgique 1,40, France 1,28, Allemagne 0,83, Pays-Bas 0,67 homicide pour 100 000 habitants. Ces comparaisons restent fragiles : les pays n’enregistrent pas tous les faits de la même manière.</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Plus de détenus que de places.</li></ul></span></summary>
 <section class="sec brun grain" id="f-prison" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1174,6 +1191,7 @@ html{overflow-x:clip}
     <div class="trap dark-trap" data-r><span class="note">attention</span><p>Ce que nous n’avons pas pu vérifier : l’idée, répandue, que les personnes sans adresse stable sont plus souvent placées en détention préventive. Elle est plausible, mais nous n’avons pas trouvé de chiffre belge récent pour l’étayer. Le Conseil de l’Europe classe la Belgique parmi les pays où la part de détenus sans condamnation définitive est la plus élevée (plus de 25 % au-dessus de la médiane européenne, qui est de 25,9 %).</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">1,40</span><span aria-hidden="true">1,40</span></p><p class="da-fig-cap">homicide volontaire enregistré pour 100 000 habitants en 2024.</p><p class="da-note da-n-src">✓ Eurostat crim_off_cat</p></div></section>
 <section class="band grain" id="f-recidive" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
@@ -1215,6 +1233,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 3 rubriques de plus</b><ul><li>Dans l’histoire politique belge</li><li>106 détenus pour 100 000 habitants.</li><li>Et ailleurs en Europe ?</li></ul></span></summary>
 <section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span><h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l"><li><b>1810</b> La période française laisse des codes durables : procédure civile (1806), commerce (1807), instruction criminelle (1808) et code pénal (1810). <span class="dw-p">(p. 22)</span></li><li><b>1984</b> Création de la Cour d’arbitrage, chargée de trancher les conflits entre lois fédérales, décrets et ordonnances régionales ou communautaires. Elle est devenue la Cour constitutionnelle. <span class="dw-p">(p. 259, 403)</span></li><li><b>1996</b> Affaire Dutroux : le 20 octobre 1996, la Marche blanche réunit entre 200 000 et 300 000 personnes à Bruxelles, une mobilisation silencieuse, sans revendication précise ni organisation par les partis ou les syndicats. Elle laisse une défiance inédite envers l’État et ses institutions. <span class="dw-p">(p. 301)</span></li><li><b>1998</b> Le 23 avril 1998, Marc Dutroux s’évade du palais de justice de Neufchâteau : le ministre de l’Intérieur (Johan Vande Lanotte) et le ministre de la Justice (Stefaan De Clerck) démissionnent. <span class="dw-p">(p. 316)</span></li><li><b>2011-2014</b> Sixième réforme de l’État : les Communautés (à Bruxelles, la Commission communautaire commune) deviennent compétentes pour les mesures à l’égard des mineurs qui ont commis un fait qualifié infraction, le dessaisissement et le placement en institution fermée. <span class="dw-p">(p. 330)</span></li></ul><p class="dw-s">Source : <a href="https://library.oapen.org/handle/20.500.12657/105605" rel="noopener">Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>
 <section class="sec brun grain" id="f-europe" aria-labelledby="tJe">
   <div class="wrap">
@@ -1248,6 +1267,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">15,6 %</span><span aria-hidden="true">15,6 %</span></p><p class="da-fig-cap">des victimes de violences sexuelles hors famille ont signalé les faits à la police.</p><p class="da-note da-n-src">✓ Moniteur de sécurité 2024</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" aria-labelledby="tC">
   <div class="wrap">
@@ -1262,6 +1282,7 @@ html{overflow-x:clip}
     <p class="hand-note note" data-r>→ un même phénomène peut monter dans une source et baisser dans une autre</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Six pièges à éviter.</li><li>Pour comprendre, il faut aussi examiner…</li></ul></span></summary>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1284,6 +1305,7 @@ html{overflow-x:clip}
     <ul class="seegrid"><li data-r><a href="dossier-immigration.html#definitions"><span class="k">Dossier</span><h3>Immigration et asile</h3></a><p><b>Pourquoi ce lien</b>Étranger, né à l’étranger, demandeur d’asile : ces définitions sont nécessaires pour lire correctement la part d’étrangers en prison.</p><p class="lim2"><b>Sa limite</b>Le dossier Immigration ne traite pas de la délinquance ; il donne le cadre et les chiffres de population nécessaires à la comparaison.</p></li></ul>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-justice.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
 <section class="sec papier" id="recherche" aria-labelledby="tR">
   <div class="wrap">
@@ -1294,6 +1316,7 @@ html{overflow-x:clip}
     <div id="rq" class="rq-light"></div>
   <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 5 rubriques de plus</b><ul><li>Quatre leviers, et aucun sans contrepartie.</li><li>Et les idées ?</li><li>Qui décide de la justice et de la sécurité ?</li><li>Et ailleurs, ça marche comment ?</li><li>Un documentaire, lu de près.</li></ul></span></summary>
 <section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
   <div class="wrap">
     <span class="kick" data-r>Du chiffre à la décision</span>
@@ -1343,6 +1366,7 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres anglais, reformulés en français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
+</details>
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1659,6 +1683,15 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Logement en Belgique : prix, loyers">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/logement.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Logement en Belgique : prix, loyers · Au plus Juste", "url": "https://auplusjuste.be/dossier-logement.html", "description": "Logement en Belgique : prix, rapport prix/revenu, propriétaires et locataires, coût du logement, logement social. Chiffres vérifiés.", "inLanguage": "fr", "dateModified": "2026-12-13", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Logement en Belgique : prix, loyers · Au plus Juste", "url": "https://auplusjuste.be/dossier-logement.html", "description": "Logement en Belgique : prix, rapport prix/revenu, propriétaires et locataires, coût du logement, logement social. Chiffres vérifiés.", "inLanguage": "fr", "dateModified": "2026-12-14", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
 <title>Logement en Belgique : prix, loyers · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -945,6 +945,22 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -1159,6 +1175,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">L’indice des prix des logements</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>De combien le prix d’un logement comparable a augmenté.</li><li>Comparer la Belgique aux autres pays avec une méthode commune.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Si l’achat est abordable : il faut le rapporter aux revenus et aux taux d’intérêt.</li><li>Les écarts entre une commune bruxelloise et un village ardennais.</li><li>Ce que paient les locataires.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les prix par commune (Statbel).</li><li>Le nombre d’années de revenu nécessaires pour acheter.</li></ul></div></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Le poids du logement tombe sur les locataires.</li></ul></span></summary>
 <section class="sec brun grain" id="f-louer" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1170,6 +1187,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">Le taux de surcharge des coûts du logement</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Pour quelle part de la population le logement pèse très lourd dans le budget.</li><li>Quels groupes sont les plus touchés : locataires, ménages pauvres, familles monoparentales.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>La situation des personnes sans logement, absentes de l’enquête.</li><li>Ceux qui paient peu parce qu’ils vivent dans un logement trop petit ou insalubre.</li><li>Le seuil de 40 % est une convention : à 35 % ou 45 %, les chiffres changeraient.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Le revenu disponible après coût du logement.</li><li>Les loyers moyens par commune.</li></ul></div></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig"><span class="sr">25,4 %</span><span aria-hidden="true">25,4 %</span></p><p class="da-fig-cap">des locataires du marché privé consacrent plus de 40 % de leur revenu au logement, contre 0,9 % des propriétaires qui remboursent un emprunt.</p><p class="da-note da-n-src">✓ Eurostat ilc_lvho07c, 2025</p></div></section>
 <section class="band grain" id="f-jeunes" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
@@ -1187,6 +1205,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">La part des jeunes vivant chez leurs parents</p><div class="cw-yes"><h4>Ce qu’elle permet de dire</h4><ul><li>Combien de jeunes adultes n’ont pas (encore) leur propre logement.</li><li>Comparer les pays et suivre l’évolution.</li></ul></div><div class="cw-no"><h4>Ce qu’elle ne permet pas de dire</h4><ul><li>Pourquoi : coût du logement, études plus longues, choix personnel ou culture familiale.</li><li>Les étudiants en kot, parfois comptés comme vivant chez leurs parents.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>L’âge du premier achat.</li><li>Les loyers payés par les moins de 30 ans.</li></ul></div></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Un pays de propriétaires, peu de logements à loyer réduit.</li></ul></span></summary>
 <section class="sec papier" id="f-statut" aria-labelledby="tSo">
   <div class="wrap">
     <span class="kick" data-r>Fiche 04 · fait</span>
@@ -1211,6 +1230,7 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« Les Belges sont propriétaires, donc le logement n’est pas un problème. » La moyenne masque les locataires du marché privé, dont un sur quatre consacre plus de 40 % de son revenu au logement (fiche 02), et les listes d’attente pour un logement social. Le faible poids du logement à loyer réduit en Belgique est un trait structurel, pas un indicateur de bien-être.</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">55 572</span><span aria-hidden="true">55 572</span></p><p class="da-fig-cap">ménages sur la liste d’attente d’un logement social à Bruxelles, au 1<sup>er</sup> janvier 2025.</p><p class="da-note da-n-src">✓ IBSA, d’après la SLRB</p></div></section>
 <section class="sec brun grain" id="histoire" aria-labelledby="tH">
   <div class="wrap">
@@ -1235,6 +1255,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Dans l’histoire politique belge</li><li>Et ailleurs en Europe ?</li></ul></span></summary>
 <section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span><h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l"><li><b>1994</b> L’« indice santé », qui exclut l’essence, le diesel, le tabac et l’alcool, remplace l’indice des prix à la consommation pour indexer les salaires et les loyers. <span class="dw-p">(p. 300)</span></li></ul><p class="dw-s">Source : <a href="https://library.oapen.org/handle/20.500.12657/105605" rel="noopener">Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
@@ -1253,6 +1274,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">9 777</span><span aria-hidden="true">9 777</span></p><p class="da-fig-cap">personnes sans chez-soi comptées à Bruxelles la nuit du 6 novembre 2024, +24,5 % en deux ans à méthode égale.</p><p class="da-note da-n-src">✓ Bruss’help, 2025</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" id="definitions" aria-labelledby="tC">
   <div class="wrap">
@@ -1267,6 +1289,7 @@ html{overflow-x:clip}
     <p class="hand-note note" data-r>→ un même logement peut être bon marché pour son propriétaire et ruineux pour un locataire</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Six pièges à éviter.</li><li>Pour comprendre, il faut aussi examiner…</li></ul></span></summary>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1289,6 +1312,7 @@ html{overflow-x:clip}
     <ul class="seegrid"><li data-r><a href="dossier-inegalites.html#f-ecarts"><span class="k">Dossier</span><h3>Inégalités et pauvreté</h3></a><p><b>Pourquoi ce lien</b>Sous le seuil de pauvreté, 59,5 % des personnes sont locataires, contre 25,4 % au-dessus ; le dossier Inégalités montre aussi à quel point le patrimoine est concentré.</p><p class="lim2"><b>Sa limite</b>Le taux de pauvreté est calculé avant coût du logement : il ne montre pas directement ce que le loyer retire au budget.</p></li><li data-r><a href="dossier-pensions.html#f-niveau"><span class="k">Dossier</span><h3>Pensions et vieillissement</h3></a><p><b>Pourquoi ce lien</b>Environ deux tiers des personnes vivant dans un ménage âgé sont propriétaires sans emprunt, et 1,6 % seulement des propriétaires sans emprunt sont en surcharge : être propriétaire change ce que vaut une pension.</p><p class="lim2"><b>Sa limite</b>Les retraités locataires, minoritaires, cumulent pension basse et loyer : la moyenne les masque.</p></li><li data-r><a href="dossier-climat.html#f-facture"><span class="k">Dossier</span><h3>Climat et énergie</h3></a><p><b>Pourquoi ce lien</b>Les coûts du logement comprennent l’énergie : la crise de 2022 a fait monter la part des ménages incapables de se chauffer.</p><p class="lim2"><b>Sa limite</b>La surcharge des coûts ne distingue pas le loyer de la facture d’énergie.</p></li></ul>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-logement.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
 <section class="sec papier" id="recherche" aria-labelledby="tR">
   <div class="wrap">
@@ -1299,6 +1323,7 @@ html{overflow-x:clip}
     <div id="rq" class="rq-light"></div>
   <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 5 rubriques de plus</b><ul><li>Quatre leviers, et aucun sans contrepartie.</li><li>Et les idées ?</li><li>Qui décide de la politique du logement ?</li><li>Et ailleurs, ça marche comment ?</li><li>Un documentaire, lu de près.</li></ul></span></summary>
 <section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
   <div class="wrap">
     <span class="kick" data-r>Du chiffre à la décision</span>
@@ -1348,6 +1373,7 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
+</details>
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1619,6 +1645,15 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),

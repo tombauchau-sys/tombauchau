@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Impôts et fiscalité en Belgique : qui paie quoi">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/fiscalite.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Impôts et fiscalité en Belgique : qui paie quoi · Au plus Juste", "url": "https://auplusjuste.be/dossier-fiscalite.html", "description": "Fiscalité en Belgique : niveau et composition des prélèvements, qui paie quoi, transferts entre Régions et recherche. Chiffres vérifiés.", "inLanguage": "fr", "dateModified": "2026-12-13", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Impôts et fiscalité en Belgique : qui paie quoi · Au plus Juste", "url": "https://auplusjuste.be/dossier-fiscalite.html", "description": "Fiscalité en Belgique : niveau et composition des prélèvements, qui paie quoi, transferts entre Régions et recherche. Chiffres vérifiés.", "inLanguage": "fr", "dateModified": "2026-12-14", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}]}</script>
 <title>Impôts et fiscalité en Belgique : qui paie quoi · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -945,6 +945,22 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-figl{font-size:clamp(84px,13vw,200px)!important;letter-spacing:-.04em}.da-n-src{position:static!important;transform:rotate(-2deg);margin-top:22px!important;display:inline-block}
 .da-open .da-claim .da-mk{white-space:nowrap}
 .da-open .da-mk{padding:0 .12em;margin-right:.08em}.da-open .da-vb{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* lecture en deux couches (14/12/2026) : une rubrique ouverte par chapitre, le reste repliable */
+.da-more{margin:0;border:0}
+.da-more>summary{list-style:none;cursor:pointer;background:var(--paper);color:var(--ink);padding:30px 0 40px}
+.da-more>summary::-webkit-details-marker{display:none}
+.da-more>summary .wrap{display:block}
+.da-more>summary b{display:inline-flex;align-items:center;gap:.55em;font:600 17px/1.2 var(--sans);border:1.5px solid var(--ink);border-radius:999px;padding:.6em 1.2em .6em .9em;background:var(--paper)}
+.da-more>summary b::before{content:'+';font:700 30px/0.6 var(--hand);color:var(--pencil);width:.6em;text-align:center}
+.da-more[open]>summary b::before{content:'−'}
+.da-more>summary:hover b{background:var(--ink);color:var(--paper)}
+.da-more>summary:hover b::before{color:var(--orange)}
+.da-more>summary:focus-visible{outline:none}
+.da-more>summary:focus-visible b{outline:3px solid var(--pencil);outline-offset:3px}
+.da-more>summary ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--soft);max-width:80ch}
+.da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
+.da-more[open]>summary ul{display:none}
+@media print{.da-more>summary{display:none}}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
 .cjs-btn,.navm{display:none}
@@ -1153,6 +1169,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">Le taux de prélèvements obligatoires</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Quelle part de la richesse produite passe par les administrations publiques sous forme d’impôts et de cotisations.</li><li>Comparer les pays avec une définition commune et suivre l’évolution.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>Ce que paie un ménage donné.</li><li>Si l’impôt est bien ou mal utilisé, ni ce que les ménages paient ailleurs à des assureurs privés.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>La composition des recettes (fiche 02) et leur répartition (fiche 03).</li></ul></div></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Le travail paie l’essentiel, la consommation moins qu’ailleurs.</li><li>Un impôt sur les salaires nettement progressif.</li></ul></span></summary>
 <section class="sec papier" id="f-structure" aria-labelledby="tN">
   <div class="wrap">
     <span class="kick" data-r>Fiche 02 · fait</span>
@@ -1181,6 +1198,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">Le taux moyen d’imposition des cas types</p><div class="cw-yes"><h4>Ce qu’il permet de dire</h4><ul><li>Comment la charge augmente avec le salaire, à situation familiale donnée.</li><li>Comparer les barèmes des pays sur une base commune.</li></ul></div><div class="cw-no"><h4>Ce qu’il ne permet pas de dire</h4><ul><li>La charge totale des ménages réels, revenus du capital et TVA compris.</li><li>Qui supporte finalement les cotisations patronales.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Le dossier Inégalités, sur la redistribution par les impôts et les allocations.</li></ul></div></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch2" aria-labelledby="dt2"><div class="da-plateau da-paper"><p class="da-chn">02</p><h2 class="da-h" id="dt2">Dans le détail</h2><p class="da-fig da-figl"><span class="sr">11,6 → 46,9 %</span><span aria-hidden="true">11,6 → 46,9 %</span></p><p class="da-fig-cap">du salaire brut payé en impôt et cotisations personnelles, de la moitié du salaire moyen à 167 % de celui-ci.</p><p class="da-note da-n-src">✓ Eurostat earn_nt_net, 2025, calcul Au plus Juste</p></div></section>
 <section class="band grain" id="f-regions" style="background:var(--mint);padding-block:96px" aria-labelledby="tA">
   <div class="wrap">
@@ -1197,6 +1215,7 @@ html{overflow-x:clip}
     <div class="canwhat" data-r><p class="cw-t">Les transferts interrégionaux</p><div class="cw-yes"><h4>Ce qu’ils permettent de dire</h4><ul><li>L’ampleur de la solidarité qui passe par l’État fédéral et la sécurité sociale.</li><li>Quelles Régions y contribuent et lesquelles en bénéficient, en moyenne par habitant.</li></ul></div><div class="cw-no"><h4>Ce qu’ils ne permettent pas de dire</h4><ul><li>Qu’une Région « paie pour » une autre au sens d’un virement : les transferts suivent les personnes, comme entre provinces ou entre quartiers.</li><li>Ce que serait la situation sans l’État fédéral, qui relève d’hypothèses.</li></ul></div><div class="cw-more"><h4>Pour aller plus loin</h4><ul><li>Les écarts d’emploi entre Régions, dossier Emploi.</li></ul></div></div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 1 rubrique de plus</b><ul><li>Patrimoine et environnement : des assiettes modestes.</li></ul></span></summary>
 <section class="sec papier" id="f-assiettes" aria-labelledby="tAs">
   <div class="wrap">
     <span class="kick" data-r>Fiche 05 · fait</span>
@@ -1219,6 +1238,7 @@ html{overflow-x:clip}
     <div class="trap" data-r><span class="note">piège !</span><p>« La Belgique ne taxe pas le patrimoine. » Elle taxe peu le patrimoine possédé chaque année, mais elle taxe sa transmission (successions, donations) à plus de deux fois la moyenne de l’Union et sa propriété immobilière davantage que l’Allemagne ou les Pays-Bas. La question de la recherche n’est pas « oui ou non », mais quelle base et à quel taux (question 2 de la partie Recherche).</p></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch3" aria-labelledby="dt3"><div class="da-plateau da-ink"><p class="da-chn">03</p><h2 class="da-h" id="dt3">Dans le temps et en Europe</h2><p class="da-fig"><span class="sr">3,1 %</span><span aria-hidden="true">3,1 %</span></p><p class="da-fig-cap">du PIB en impôts sur le patrimoine en 2023, contre 1,7 % pour le pays moyen de l’OCDE.</p><p class="da-note da-n-src">✓ OCDE, Revenue Statistics</p></div></section>
 <section class="sec brun grain" id="histoire" aria-labelledby="tH">
   <div class="wrap">
@@ -1243,6 +1263,7 @@ html{overflow-x:clip}
     </div>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Dans l’histoire politique belge</li><li>Et ailleurs en Europe ?</li></ul></span></summary>
 <section class="sec papier dw" id="reperes" aria-labelledby="tDw"><div class="wrap"><span class="kick">Repères</span><h2 class="sub" id="tDw">Dans l’histoire politique belge</h2><ul class="dw-l"><li><b>1831-1893</b> Sous le suffrage censitaire, seuls votent les hommes qui paient un montant minimal d’impôt direct (entre 20 et 100 florins selon la Constitution). En 1846, il y a moins de 47 000 électeurs. En 1848, le cens est uniformisé à 20 florins (42 francs). <span class="dw-p">(p. 32, 66, 80)</span></li><li><b>1989</b> Loi spéciale de financement de la troisième réforme de l’État : une partie des impôts perçus par l’État fédéral est reversée aux Régions, dont l’impôt des personnes physiques selon le lieu de résidence du contribuable. <span class="dw-p">(p. 272)</span></li><li><b>2001</b> Accord du Lambermont (23 janvier 2001), pendant la cinquième réforme de l’État : les Régions peuvent désormais ajouter ou retrancher des centimes à l’impôt des personnes physiques, dans une marge limitée à 3,25 % jusqu’en 2003. <span class="dw-p">(p. 321)</span></li><li><b>2011-2014</b> Sixième réforme de l’État et nouvelle loi spéciale de financement : les Régions reçoivent une autonomie fiscale plafonnée (10,736 milliards d’euros en 2012), sous la forme d’additionnels à l’impôt des personnes physiques perçus selon le lieu de résidence, l’impôt fédéral diminuant d’autant. Le mécanisme de solidarité envers les Régions dont l’impôt par habitant est plus faible est maintenu sous une forme modifiée, avec une transition de dix ans. <span class="dw-p">(p. 330)</span></li></ul><p class="dw-s">Source : <a href="https://library.oapen.org/handle/20.500.12657/105605" rel="noopener">Delwit, Politics in Belgium from 1830 until 2025 (Éditions de l’Université de Bruxelles, 2025, ouvrage relu par les pairs)</a>. Ces repères situent les chiffres dans leur histoire ; ils ne remplacent pas les sources officielles des fiches.</p></div></section>
 <section class="sec papier eu" id="europe" aria-labelledby="tEu">
   <div class="wrap">
@@ -1261,6 +1282,7 @@ html{overflow-x:clip}
     <div id="eu-cmp"></div>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch4" aria-labelledby="dt4"><div class="da-plateau da-lilac"><p class="da-chn">04</p><h2 class="da-h" id="dt4">Bien lire les chiffres</h2><p class="da-fig"><span class="sr">7,1 Md€</span><span aria-hidden="true">7,1 Md€</span></p><p class="da-fig-cap">de transferts implicites vers la Wallonie en 2019, via l’État fédéral et la sécurité sociale.</p><p class="da-note da-n-src">✓ Banque nationale de Belgique, 2021</p><p class="da-say">Comment ces chiffres sont calculés, et les pièges à éviter avant de les citer.</p></div></section>
 <section class="sec papier" id="definitions" aria-labelledby="tC">
   <div class="wrap">
@@ -1275,6 +1297,7 @@ html{overflow-x:clip}
     <p class="hand-note note" data-r>→ le même salaire peut être « taxé à 50 % » à la marge et à moins de 40 % en moyenne</p>
   </div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 2 rubriques de plus</b><ul><li>Six pièges à éviter.</li><li>Pour comprendre, il faut aussi examiner…</li></ul></span></summary>
 <section class="sec papier" aria-labelledby="tM">
   <div class="wrap">
     <span class="kick" data-r>Limites · ce que ces chiffres ne disent pas</span>
@@ -1297,6 +1320,7 @@ html{overflow-x:clip}
     <ul class="seegrid"><li data-r><a href="dossier-finances.html#f-depenses"><span class="k">Dossier</span><h3>Finances publiques</h3></a><p><b>Pourquoi ce lien</b>Les recettes ne se comprennent qu’avec les dépenses qu’elles financent, et le déficit qui sépare les deux.</p><p class="lim2"><b>Sa limite</b>Un niveau de dépenses élevé n’implique pas qu’elles soient mal utilisées, ni l’inverse.</p></li><li data-r><a href="dossier-inegalites.html"><span class="k">Dossier</span><h3>Inégalités et pauvreté</h3></a><p><b>Pourquoi ce lien</b>Les impôts et les allocations ensemble divisent par plus de deux le risque de pauvreté.</p><p class="lim2"><b>Sa limite</b>Ce calcul est mécanique : il ne dit pas comment les comportements changeraient sans ces transferts.</p></li><li data-r><a href="dossier-emploi.html#f-emploi"><span class="k">Dossier</span><h3>Emploi et inactivité</h3></a><p><b>Pourquoi ce lien</b>Le coût du travail peu qualifié est l’un des facteurs avancés pour expliquer le taux d’emploi belge.</p><p class="lim2"><b>Sa limite</b>D’autres facteurs pèsent aussi : santé, qualifications, garde des enfants, mobilité.</p></li><li data-r><a href="dossier-pensions.html"><span class="k">Dossier</span><h3>Pensions et vieillissement</h3></a><p><b>Pourquoi ce lien</b>Les cotisations sociales financent en majorité les pensions ; le vieillissement pèse donc sur le financement par le travail.</p><p class="lim2"><b>Sa limite</b>L’État complète par l’impôt : le lien entre cotisations et pensions n’est pas fermé.</p></li></ul>
   </div>
 </section>
+</details>
 <section class="da-ch" id="ch5" aria-labelledby="dt5"><div class="da-plateau da-paper"><p class="da-chn">05</p><h2 class="da-h" id="dt5">Les débats</h2><p class="da-say">Ce que la recherche établit, ce qui reste discuté, et qui décide. Chaque position est présentée avec ses sources.</p><div class="da-doors"><a href="idees-fiscalite.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a><a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div></div></section>
 <section class="sec papier" id="recherche" aria-labelledby="tR">
   <div class="wrap">
@@ -1307,6 +1331,7 @@ html{overflow-x:clip}
     <div id="rq" class="rq-light"></div>
   <details class="cj-sel" data-r><summary>Comment ces études ont été choisies</summary><p>Ce n’est pas une revue systématique : la sélection est raisonnée, pas exhaustive. Les études sont cherchées dans les revues de littérature et méta-analyses récentes, dans les bases d’articles et de documents de travail en sciences sociales (Google Scholar, RePEc, NBER, IZA) et dans les publications des institutions et centres de recherche belges (Banque nationale, Bureau fédéral du Plan, Conseil supérieur de l’emploi, universités).</p><p><b>Retenues</b> : les études publiées (revue à comité de lecture, document de travail d’une institution reconnue ou rapport public), dont la méthode est décrite, portant sur la Belgique ou sur un pays comparable ; les études belges sont privilégiées quand elles existent. <b>Écartées</b> : les textes d’opinion, les études sans méthode décrite et celles qui n’ont pas pu être lues à la source. Quand des études sérieuses aboutissent à des conclusions opposées, le badge « Débattu » l’indique et les deux côtés sont cités.</p><p>Une étude importante manque ? Signalez-la (voir la <a href="index.html#methode">méthode</a>, point 07).</p></details></div>
 </section>
+<details class="da-more"><summary><span class="wrap"><b>Approfondir : 5 rubriques de plus</b><ul><li>Quatre leviers, et aucun sans contrepartie.</li><li>Et les idées ?</li><li>Qui décide de l’impôt ?</li><li>Et ailleurs, ça marche comment ?</li><li>Un documentaire, lu de près.</li></ul></span></summary>
 <section class="sec brun grain decide" id="decision" aria-labelledby="tDc">
   <div class="wrap">
     <span class="kick" data-r>Du chiffre à la décision</span>
@@ -1366,6 +1391,7 @@ html{overflow-x:clip}
     <p class="srcl" data-r>Lecture critique fondée sur les sous-titres français du programme, consultés le 19 octobre 2026 : il ne s’agit pas d’un visionnage intégral (images, graphiques et génériques non contrôlés). « À garder en tête » et « Questions pour le débat » sont des analyses d’Au plus Juste, distinctes des arguments du film.</p>
   </div>
 </section>
+</details>
 <section class="band grain cite" style="background:var(--peach)" aria-labelledby="tK">
   <div class="wrap bandin">
     <div><h2 id="tK" data-r>Citer ce dossier</h2><p class="hint note" data-r>un chiffre juste, avec sa source →</p></div>
@@ -1650,6 +1676,15 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 })();
 
 }catch(err){if(window.console)console.warn('DA',err)}
+
+/* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
+try{(function(){
+function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+ var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+openFor(location.hash.slice(1));
+addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
+})()}catch(err){if(window.console)console.warn('DA more',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),
