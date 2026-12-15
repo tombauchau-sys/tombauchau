@@ -33,42 +33,74 @@
   }
 
   /* ---------- Recherche ---------- */
-  var IDX=(typeof CJS!=='undefined')?CJS:[];
-  function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[’']/g,' ')}
-  var N=IDX.map(function(e){return [norm(e[0]),norm(e[1])]});
-  var ov=null,inp,res,cnt,sel=-1,last=null;
+  /* Index chargé à la première ouverture (search-index.json) ; tout se passe dans le navigateur, rien n'est envoyé (15/12/2026) */
+  var IDX=(typeof CJS!=='undefined')?CJS:null,N=null,loading=false;
+  function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[’'\-]/g,' ')}
+  /* Mots vides ignorés dans les questions */
+  var STOP={};('le la les l un une des de du d et ou a au aux en dans sur pour par avec sans que qui quoi quel quelle quels quelles est sont ce cet cette ces se sa son ses leur leurs il elle ils elles on y ne pas plus moins combien comment pourquoi quand ou donc mais belgique belge').split(' ').forEach(function(w){STOP[w]=1});
+  /* Synonymes : chaque groupe de mots est cherché ensemble (liste relue par la rédaction) */
+  var SYN=[['retraite','retraites','pension','pensions','pensionne'],['chomage','chomeur','chomeurs','demandeur d emploi','sans emploi'],['sans papiers','irregulier','irreguliers','regularisation','regulariser'],['smic','salaire minimum','revenu minimum mensuel'],['ecole','ecoles','enseignement','education','eleve','eleves'],['loyer','loyers','location','locataire','locataires'],['impot','impots','taxe','taxes','fiscalite','prelevement','prelevements'],['dette','endettement'],['immigre','immigres','immigration','migrant','migrants','etranger','etrangers'],['refugie','refugies','asile'],['prison','prisons','detenu','detenus','incarceration','peine','peines'],['crime','crimes','criminalite','delinquance','delit','delits'],['pauvre','pauvres','pauvrete','precarite'],['inegalite','inegalites','gini'],['co2','carbone','emission','emissions','gaz a effet de serre'],['electricite','energie'],['hopital','hopitaux','soins','sante'],['tva','taxe sur la valeur ajoutee'],['cpas','revenu d integration'],['premier ministre','gouvernement'],['allocation','allocations','prestation','prestations'],['tabac','fumer','cigarette']];
+  var SYNMAP={};SYN.forEach(function(g){g.forEach(function(w){SYNMAP[w]=(SYNMAP[w]||[]).concat(g)})});
+  function stem(w){return w.length>4?w.replace(/(aux|eux|s|x)$/,''):w}
+  var PHR=Object.keys(SYNMAP).filter(function(w){return w.indexOf(' ')>0}).sort(function(a,b){return b.length-a.length});
+  function variants(w){w=w.replace(/_/g,' ');var v=[w.indexOf(' ')<0?stem(w):w];(SYNMAP[w]||SYNMAP[stem(w)]||[]).forEach(function(x){v.push(x.length>4&&x.indexOf(' ')<0?stem(x):x)});return v.filter(function(x,i,a){return a.indexOf(x)===i})}
+  function prep(){N=IDX.map(function(e){return [norm(e[0]),norm(e[1]+' '+(e[4]||''))]})}
+  function load(cb){if(N){cb();return}if(IDX){prep();cb();return}if(loading)return;loading=true;cnt.textContent='Chargement de l’index…';
+    fetch(typeof CJS_URL!=='undefined'?CJS_URL:'search-index.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){IDX=j;prep();loading=false;cb()})
+      .catch(function(){loading=false;cnt.textContent='La recherche n’a pas pu être chargée. Rechargez la page pour réessayer.'})}
+  var ov=null,inp,res,cnt,sel=-1,last=null,url0=null;
   function hl(t,qs){var n=norm(t),marks=[];qs.forEach(function(q){var i=n.indexOf(q);if(i>=0)marks.push([i,i+q.length])});
     marks.sort(function(a,b){return a[0]-b[0]});var out='',p=0;marks.forEach(function(m){if(m[0]<p)return;out+=esc(t.slice(p,m[0]))+'<mark>'+esc(t.slice(m[0],m[1]))+'</mark>';p=m[1]});return out+esc(t.slice(p))}
+  function setUrl(v){try{var u=new URL(location.href);if(v)u.searchParams.set('q',v);else u.searchParams.delete('q');history.replaceState(history.state,'',u)}catch(e){}}
   function run(){
-    var q=norm(inp.value).trim(),qs=q.split(/\s+/).filter(function(w){return w.length>1||/\d/.test(w)});
+    if(!N){load(run);return}
+    var raw=inp.value.trim(),q=norm(raw).trim();setUrl(raw);
+    PHR.forEach(function(ph){if((' '+q+' ').indexOf(' '+ph+' ')>=0)q=q.split(ph).join(ph.replace(/ /g,'_'))});
+    var ws=q.split(/\s+/).filter(function(w){return (w.length>1||/\d/.test(w))&&!STOP[w]});
+    if(!ws.length&&q)ws=q.split(/\s+/).filter(function(w){return w.length>1});
     res.innerHTML='';sel=-1;
-    if(!qs.length){cnt.textContent='Tapez un mot : dette, Gini, pension, asile, PISA, loyer…';return}
+    if(!ws.length){cnt.textContent='Tapez un mot ou une question : dette, retraite, loyers, sans-papiers, Gini…';return}
+    var V=ws.map(variants),marksQ=[].concat.apply([],V);
     var hits=[];
-    N.forEach(function(n,i){var s=0;for(var k=0;k<qs.length;k++){var w=qs[k],a=n[0].indexOf(w),b=n[1].indexOf(w);if(a<0&&b<0)return;s+=(a===0?6:a>0?(/\s/.test(n[0][a-1]||' ')?4:2):0)+(b>=0?1:0)}
-      s+=IDX[i][3]==='Dossier'?2:0;hits.push([s,i])});
-    hits.sort(function(a,b){return b[0]-a[0]||a[1]-b[1]});
-    hits.slice(0,40).forEach(function(h,j){var e=IDX[h[1]],li=D.createElement('li');
-      li.innerHTML='<a href="'+esc(e[2])+'" id="cjs-r'+j+'" role="option"><b><span class="k">'+esc(e[3])+'</span>'+hl(e[0],qs)+'</b>'+(e[1]?'<small>'+hl(e[1].length>170?e[1].slice(0,170)+'…':e[1],qs)+'</small>':'')+'</a>';
+    N.forEach(function(n,i){var s=0,m=0;
+      for(var k=0;k<V.length;k++){var best=0;
+        for(var j=0;j<V[k].length;j++){var w=V[k][j],a=n[0].indexOf(w),b=n[1].indexOf(w),sc=0;
+          if(a===0)sc=6;else if(a>0)sc=/\s/.test(n[0][a-1])?4:2;else if(b>=0)sc=1;
+          if(j>0)sc=sc*0.8;if(sc>best)best=sc}
+        if(best>0){m++;s+=best}}
+      if(!m)return;
+      var k3=IDX[i][3];s+=k3==='Dossier'?2:k3==='Source'?-1.5:0;
+      hits.push([m,s,i])});
+    var full=hits.filter(function(h){return h[0]===V.length}).length;
+    if(full)hits=hits.filter(function(h){return h[0]===V.length});
+    else if(V.length>2)hits=hits.filter(function(h){return h[0]>=Math.ceil(V.length/2)});
+    hits.sort(function(a,b){return b[0]-a[0]||b[1]-a[1]||a[2]-b[2]});
+    hits.slice(0,40).forEach(function(h,j){var e=IDX[h[2]],li=D.createElement('li');
+      li.innerHTML='<a href="'+esc(e[2])+'" id="cjs-r'+j+'" role="option"><b><span class="k">'+esc(e[3])+'</span>'+hl(e[0],marksQ)+'</b>'+(e[1]?'<small>'+hl(e[1].length>170?e[1].slice(0,170)+'…':e[1],marksQ)+'</small>':'')+'</a>';
       res.appendChild(li)});
-    cnt.textContent=hits.length?(hits.length>40?'40 premiers résultats sur '+hits.length:hits.length+(hits.length>1?' résultats':' résultat')):'Aucun résultat. Essayez un autre mot, ou consultez le lexique.';
+    var lab=hits.length?(hits.length>40?'40 premiers résultats sur '+hits.length:hits.length+(hits.length>1?' résultats':' résultat')):'Aucun résultat. Essayez un autre mot, ou consultez le lexique.';
+    if(hits.length&&!full)lab+=' (contenant une partie seulement de vos mots)';
+    cnt.textContent=lab;
   }
   function move(d){var a=res.querySelectorAll('a');if(!a.length)return;if(sel>=0)a[sel].removeAttribute('aria-selected');sel=(sel+d+a.length)%a.length;a[sel].setAttribute('aria-selected','true');a[sel].scrollIntoView({block:'nearest'});inp.setAttribute('aria-activedescendant',a[sel].id)}
   function build(){
     ov=D.createElement('div');ov.className='cjs';ov.hidden=true;ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Rechercher dans Au plus Juste');
-    ov.innerHTML='<div class="cjs-box"><div class="cjs-top"><label for="cjs-q">Rechercher dans le site</label><input id="cjs-q" type="search" autocomplete="off" placeholder="Rechercher un chiffre, un dossier, un terme…" role="combobox" aria-expanded="true" aria-controls="cjs-res" aria-autocomplete="list"><button type="button" class="cjs-x">Fermer</button></div><ul class="cjs-res" id="cjs-res" role="listbox" aria-label="Résultats"></ul><p class="cjs-n" aria-live="polite"></p></div>';
+    ov.innerHTML='<div class="cjs-box"><div class="cjs-top"><label for="cjs-q">Rechercher dans le site</label><input id="cjs-q" type="search" autocomplete="off" placeholder="Rechercher un chiffre, une mesure, un auteur…" role="combobox" aria-expanded="true" aria-controls="cjs-res" aria-autocomplete="list"><button type="button" class="cjs-x">Fermer</button></div><ul class="cjs-res" id="cjs-res" role="listbox" aria-label="Résultats"></ul><p class="cjs-n" aria-live="polite"></p></div>';
     D.body.appendChild(ov);inp=ov.querySelector('input');res=ov.querySelector('.cjs-res');cnt=ov.querySelector('.cjs-n');
     inp.addEventListener('input',run);
     inp.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();move(1)}else if(e.key==='ArrowUp'){e.preventDefault();move(-1)}else if(e.key==='Enter'){var a=res.querySelectorAll('a');if(a.length){e.preventDefault();(a[sel>=0?sel:0]).click()}}});
     ov.addEventListener('click',function(e){if(e.target===ov||e.target.closest('.cjs-x'))close();else if(e.target.closest('.cjs-res a'))close(true)});
     ov.addEventListener('keydown',function(e){if(e.key==='Escape')close();if(e.key==='Tab'){var f=[inp,ov.querySelector('.cjs-x')].concat([].slice.call(res.querySelectorAll('a')));var i=f.indexOf(D.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
   }
-  function open(){if(!ov)build();last=D.activeElement;ov.hidden=false;D.documentElement.style.overflow='hidden';inp.focus();inp.select();run()}
-  function close(nav){if(!ov||ov.hidden)return;ov.hidden=true;D.documentElement.style.overflow='';if(!nav&&last&&last.focus)last.focus()}
-  if(IDX.length&&nav){
+  function open(v){if(!ov)build();last=D.activeElement;ov.hidden=false;D.documentElement.style.overflow='hidden';if(typeof v==='string')inp.value=v;inp.focus();inp.select();run()}
+  function close(nav){if(!ov||ov.hidden)return;ov.hidden=true;D.documentElement.style.overflow='';if(!nav)setUrl('');if(!nav&&last&&last.focus)last.focus()}
+  if(nav){
     var sb=D.createElement('button');sb.type='button';sb.className='cjs-btn';sb.setAttribute('aria-label','Rechercher dans le site (raccourci : /)');sb.title='Rechercher (/)';
     sb.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>';
     sb.addEventListener('click',open);nav.appendChild(sb);
     D.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||''))&&!e.target.isContentEditable){e.preventDefault();open()}});
+    /* lien partageable : auplusjuste.be/?q=loyers ouvre la recherche */
+    try{var q0=new URLSearchParams(location.search).get('q');if(q0)open(q0)}catch(e){}
   }
 
   /* ---------- Sommaire collant des dossiers ---------- */

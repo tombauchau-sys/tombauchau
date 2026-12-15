@@ -1,6 +1,7 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('15 décembre 2026', [
+        'À propos : le site est désormais signé par son éditeur, Tom Bauchau, et la page explique le rôle de l’assistant d’intelligence artificielle utilisé pour la recherche, la rédaction et la programmation.',
         'Nouvelle rubrique <a href="mesures.html">Ce que donnent les mesures</a> : pour chaque grande mesure prise en Europe depuis 2000, ce que les études et évaluations officielles ont mesuré ensuite, conséquences positives et négatives, et solidité des preuves. Chaque fiche rassemble les évaluations publiées dans plusieurs pays européens, chaque affirmation renvoie à sa source.',
     ]),
     ('14 décembre 2026', [

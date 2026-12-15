@@ -548,10 +548,12 @@ def _txt(h):
 def search_index():
     """Index de la recherche globale, construit avec le site : dossiers (parties, fiches, chiffres clés), lexique, indicateurs, pages."""
     out = []
-    def add(t, c, u, k):
-        t, c = _txt(t), _txt(c)
-        if t and (t, u) not in {(e[0], e[2]) for e in out}:
-            out.append([t, c[:240], u, k])
+    seen = set()
+    def add(t, c, u, k, x=''):
+        t, c, x = _txt(t), _txt(c), _txt(x)
+        if t and (t, u) not in seen:
+            seen.add((t, u))
+            out.append([t, c[:240], u, k] + ([x[:1500]] if x else []))
     names = {'emploi': 'Emploi', 'finances': 'Finances publiques', 'pensions': 'Pensions', 'immigration': 'Immigration', 'justice': 'Justice', 'sante': 'Santé', 'education': 'Éducation', 'inegalites': 'Inégalités', 'climat': 'Climat', 'logement': 'Logement', 'fiscalite': 'Fiscalité'}
     if (SRC / 'dossiers' / 'fiscalite-body.html').exists():
         names['fiscalite'] = 'Fiscalité'
@@ -597,7 +599,25 @@ def search_index():
     add('Ce que donnent les mesures', 'Ce que les études ont mesuré après les grandes mesures prises en Europe : effets positifs et négatifs', '__MESURES__', 'Page')
     for mp in sorted((SRC / 'mesures' / 'fiches').glob('*.json')):
         mf = json.loads(mp.read_text(encoding='utf-8'))
-        add(mf['titre'], 'Ce que donnent les mesures · ' + mf['question'], 'mesure-' + mf['slug'] + '.html', 'Mesure')
+        mx = ' '.join([e[0] + ' ' + e[1] + ' ' + e[2] for e in mf.get('episodes', [])]
+                      + [c[0] for c in mf.get('consequences', [])]
+                      + list(mf.get('court', {}).values()) + [mf.get('mesure', '')])
+        add(mf['titre'], 'Ce que donnent les mesures · ' + mf['question'], 'mesure-' + mf['slug'] + '.html', 'Mesure', mx)
+    # gouvernements fédéraux depuis 1999 (ajout du 15/12/2026)
+    G = json.loads(read('gouvernements/gouvernements.json'))
+    for g in G['gouvernements']:
+        nom = 'Gouvernement ' + g['nom'] + (f' ({g["surnom"]})' if g.get('surnom') else '')
+        per = g['debut'][:4] + '-' + ((g.get('fin') or '')[:4] or 'en cours')
+        gx = ' '.join([m.get('titre', '') for m in g.get('mesures', [])] + [(g.get('accord') or {}).get('titre', '')])
+        add(nom, f'{per} · Premier ministre : {g["pm"]} ({g["pm_parti"]}) · ' + ', '.join(g.get('partis', [])), '__GOUV__#g-' + g['id'], 'Gouvernement', gx)
+    # penseurs des pages « Idées »
+    for n in names:
+        for _, a in authors_of(n):
+            add(a + ' · ' + THEME_TITLES[n], 'Idées et interprétations · ' + THEME_TITLES[n], '__IDEES_' + n.upper() + '__', 'Penseur')
+    # sources de la bibliographie
+    for r in json.loads(read('biblio/refs.json')):
+        if r.get('ti'):
+            add(r['ti'], (r.get('a') or '') + (' · ' + str(r['y']) if r.get('y') else ''), '__BIBLIO__', 'Source', ' '.join(r.get('src', [])))
     return out
 
 
@@ -606,8 +626,8 @@ def shared(html):
     """Ajoute à chaque page le menu mobile, la recherche globale et le sommaire des dossiers."""
     global _SHARED
     if _SHARED is None:
-        idx = json.dumps(search_index(), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-        _SHARED = (read('shared/site.css'), '<script>var CJS=' + idx + ';\n' + read('shared/site.js') + '</script>\n')
+        # l'index de recherche est un fichier à part (search-index.json), chargé seulement à l'ouverture de la recherche (15/12/2026)
+        _SHARED = (read('shared/site.css'), '<script>var CJS_URL="search-index.json";\n' + read('shared/site.js') + '</script>\n')
     css, js = _SHARED
     i = html.index('</style>')
     return html[:i] + css + html[i:] + js
@@ -1059,6 +1079,9 @@ def main():
     for n in DOSSIERS:
         # anciennes pages « Actualités » retirées le 28/10/2026 : simple renvoi vers la page du dossier
         (ROOT / f'actu-{n}.html').write_text(f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=theme-{n}.html"><link rel="canonical" href="{BASE}theme-{n}.html"><title>Page déplacée · Au plus Juste</title></head><body><p>Cette page n’existe plus. <a href="theme-{n}.html">Aller au dossier</a>.</p></body></html>\n', encoding='utf-8')
+    idx = json.dumps(search_index(), ensure_ascii=False, separators=(',', ':'))
+    (ROOT / 'search-index.json').write_text(links(idx, 'site'), encoding='utf-8')
+    print('construit search-index.json', len(idx) // 1024, 'Ko')
     write_seo_files(list(jobs))
     check_anciennes(list(jobs))
 

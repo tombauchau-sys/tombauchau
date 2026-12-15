@@ -3,7 +3,8 @@ message: "Pour citer Au plus Juste, utilisez la référence ci-dessous. Pour un 
 title: "Au plus Juste : chiffres vérifiés sur la Belgique et l'Europe"
 type: dataset
 authors:
-  - name: "Au plus Juste"
+  - family-names: "Bauchau"
+    given-names: "Tom"
 date-released: 2026-10-14
 url: "https://auplusjuste.be/"
 license: CC-BY-4.0
