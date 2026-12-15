@@ -1,0 +1,440 @@
+{
+ "slug": "tva-hausse",
+ "titre": "Augmenter la TVA",
+ "famille": "Impôts",
+ "question": "Qui paie vraiment une hausse de la TVA ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "14 décembre 2026",
+ "mesure": "Relever le taux de la taxe sur la valeur ajoutée, l’impôt payé sur la plupart des achats, pour augmenter les recettes publiques ou financer une baisse d’autres prélèvements.",
+ "episodes": [
+  [
+   "Allemagne",
+   "2007",
+   "Taux normal porté de 16 % à 19 % au 1er janvier 2007, annoncé dès novembre 2005. Une partie des recettes finance une baisse de la cotisation d’assurance chômage ; le reste sert à réduire le déficit (loi d’accompagnement du budget 2006).",
+   [
+    "t:0",
+    "iab06",
+    "carare"
+   ]
+  ],
+  [
+   "Espagne",
+   "2012",
+   "Taux normal porté de 18 % à 21 % au 1er septembre 2012, dans un plan de réduction du déficit. Le taux d’inflation atteint 3,4 % en septembre 2012, le plus haut depuis mai 2011.",
+   [
+    "t:1",
+    "t:2",
+    "bde"
+   ]
+  ],
+  [
+   "Union européenne",
+   "1996-2015",
+   "Ensemble des changements de taux de TVA dans les pays européens, étudiés pour mesurer la part de la hausse qui se retrouve dans les prix.",
+   [
+    "benzarti",
+    "benedek"
+   ]
+  ],
+  [
+   "Royaume-Uni et Allemagne",
+   "2008-2009 et 2020",
+   "Expériences de sens inverse : baisses temporaires du taux normal (de 17,5 % à 15 % pendant treize mois au Royaume-Uni ; de juillet à décembre 2020 en Allemagne), étudiées pour mesurer si les prix baissent autant qu’ils montent.",
+   [
+    "crossley",
+    "fuest"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "Allemagne : projet de loi d’accompagnement du budget 2006 (Bundestag, Drucksache 16/752)",
+   "https://dserver.bundestag.de/btd/16/007/1600752.pdf"
+  ],
+  [
+   "Espagne : INE, indice des prix à la consommation de septembre 2012",
+   "https://www.ine.es/daco/daco42/daco421/ipc0912.pdf"
+  ],
+  [
+   "Espagne : décret-loi royal 20/2012 du 13 juillet 2012",
+   "https://www.boe.es/eli/es/rdl/2012/07/13/20"
+  ]
+ ],
+ "court": {
+  "benzarti": "Benzarti et al., 2020",
+  "benedek": "Benedek et al., 2020",
+  "carare": "Carare et Danninger, FMI, 2008",
+  "dacunto": "D’Acunto et al., 2016",
+  "fuest": "Fuest et al., ifo, 2021",
+  "crossley": "Crossley et al., IFS, 2014",
+  "iab06": "IAB, 2006",
+  "bde": "Banque d’Espagne, 2012",
+  "warren": "OCDE, Warren, 2008",
+  "oecd20": "OCDE, Thomas, 2020",
+  "oecd14": "OCDE, 2014"
+ },
+ "contexte": [
+  [
+   "La TVA est payée par l’acheteur final mais versée à l’État par les entreprises. La question centrale est donc l’« incidence » : la hausse se retrouve-t-elle entièrement dans les prix, ou les entreprises en absorbent-elles une partie sur leurs marges ? La réponse dépend du type de taux modifié : sur l’ensemble de la zone euro de 1999 à 2013, une hausse du taux normal passe à peu près entièrement dans les prix, une hausse d’un taux réduit à environ 30 %, et un simple reclassement d’un produit presque pas.",
+   [
+    "benedek"
+   ]
+  ],
+  [
+   "Une hausse de TVA est souvent annoncée longtemps à l’avance. En Allemagne, l’annonce de novembre 2005 a fait monter les anticipations d’inflation des ménages et une partie des prix avant même l’entrée en vigueur en janvier 2007.",
+   [
+    "carare",
+    "dacunto"
+   ]
+  ],
+  [
+   "Ce que l’on fait des recettes change l’effet total. En Allemagne, environ un tiers des recettes devait financer une baisse de la cotisation chômage, le reste la réduction du déficit ; mais l’IAB a montré qu’au total, en tenant compte des baisses de subventions fédérales à d’autres caisses de sécurité sociale, la totalité des recettes nouvelles allait à la réduction du déficit.",
+   [
+    "iab06",
+    "t:0"
+   ]
+  ],
+  [
+   "En Allemagne en 2007 comme en Espagne en 2012, la hausse s’inscrivait dans un effort de réduction du déficit public.",
+   [
+    "iab06",
+    "bde"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "La TVA rapporte beaucoup avec une hausse de taux modeste, car elle porte sur une base très large, et elle peut financer une baisse des cotisations sur le travail.",
+   [
+    "iab06"
+   ]
+  ],
+  [
+   "Mesurée par rapport aux dépenses de consommation, plutôt qu’au revenu d’une seule année, la TVA pèse à peu près autant sur tous les ménages, voire un peu plus sur les plus aisés, dans la plupart des 27 pays de l’OCDE étudiés.",
+   [
+    "oecd20"
+   ]
+  ],
+  [
+   "Une hausse annoncée à l’avance pousse les ménages à avancer leurs achats, ce qui peut soutenir la consommation à court terme quand l’économie est faible.",
+   [
+    "dacunto"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Mesurée par rapport au revenu, la TVA pèse plus lourd sur les ménages modestes, qui épargnent peu et dépensent presque tout leur revenu : toutes les études recensées par l’OCDE le constatent.",
+   [
+    "warren"
+   ]
+  ],
+  [
+   "Même quand elle est à peu près proportionnelle aux dépenses, une hausse peut faire basculer certains ménages sous le seuil de pauvreté.",
+   [
+    "oecd20"
+   ]
+  ],
+  [
+   "Elle fait monter les prix, et les prix ne redescendent pas forcément quand la TVA baisse ensuite.",
+   [
+    "benzarti",
+    "fuest"
+   ]
+  ],
+  [
+   "Elle réduit la demande intérieure ; selon une simulation faite avant la hausse allemande de 2007, utiliser les recettes pour réduire le déficit coûterait des emplois.",
+   [
+    "iab06"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le taux modifié. Une hausse du taux normal se retrouve presque entièrement dans les prix ; une hausse des taux réduits beaucoup moins.",
+   [
+    "benedek"
+   ]
+  ],
+  [
+   "Le calendrier. Une partie de la hausse des prix et des achats a lieu avant l’entrée en vigueur : en Allemagne, l’inflation sous-jacente a augmenté de 0,36 point avant la hausse et de 0,40 point au moment de la hausse. En Espagne, les achats avancés avant septembre 2012 ont été suivis d’un repli.",
+   [
+    "carare",
+    "bde"
+   ]
+  ],
+  [
+   "La concurrence. Les baisses de TVA sont mieux répercutées dans les marchés où les produits concurrents sont nombreux ; les entreprises à faibles marges réagissent davantage de façon asymétrique.",
+   [
+    "fuest",
+    "benzarti"
+   ]
+  ],
+  [
+   "Hausse ou baisse. Une étude sur toute l’Union européenne trouve que les prix réagissent deux fois plus aux hausses qu’aux baisses ; une autre ne trouve pas de différence significative ; en Allemagne, en 2020, c’est la remontée du taux qui a été moins répercutée que la baisse. La question reste donc ouverte.",
+   [
+    "benzarti",
+    "benedek",
+    "fuest"
+   ]
+  ],
+  [
+   "L’usage des recettes. Selon la simulation de l’IAB, la même hausse de TVA réduirait l’emploi si elle sert à réduire le déficit, mais l’augmenterait si elle finançait une baisse des cotisations sociales. Ce sont des simulations faites avant la réforme, pas des mesures après coup.",
+   [
+    "iab06"
+   ]
+  ],
+  [
+   "Les taux réduits. Ils allègent la TVA des ménages pauvres, mais ciblent mal : les ménages riches en retirent au moins autant en montant total.",
+   [
+    "oecd14"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Recettes publiques",
+   "hausse",
+   "En Allemagne, les recettes nouvelles devaient financer pour un tiers une baisse de la cotisation chômage et pour le reste la réduction du déficit ; au total, une fois comptées les baisses de subventions à d’autres caisses, elles sont allées entièrement à la réduction du déficit.",
+   "moyenne",
+   [
+    "iab06"
+   ],
+   "positif"
+  ],
+  [
+   "Prix à la consommation",
+   "hausse",
+   "Une hausse du taux normal passe à peu près entièrement dans les prix dans la zone euro. En Allemagne en 2007, environ 73 % de la hausse est passée dans l’inflation sous-jacente, en partie avant l’entrée en vigueur. Les marges des entreprises peuvent aussi augmenter quand les prix montent plus qu’ils ne baissent.",
+   "forte",
+   [
+    "benedek",
+    "carare",
+    "benzarti"
+   ],
+   "négatif"
+  ],
+  [
+   "Pouvoir d’achat des ménages modestes",
+   "baisse",
+   "Rapportée au revenu, la TVA pèse davantage sur les ménages modestes ; même rapportée aux dépenses, une hausse peut faire passer certains ménages sous le seuil de pauvreté.",
+   "moyenne",
+   [
+    "warren",
+    "oecd20"
+   ],
+   "négatif"
+  ],
+  [
+   "Répartition de la charge entre ménages",
+   "effets divergents",
+   "Régressive si on la mesure par rapport au revenu d’une année ; à peu près proportionnelle, voire légèrement progressive, si on la mesure par rapport aux dépenses, ce que l’OCDE juge plus pertinent. La conclusion dépend donc de la mesure retenue.",
+   "moyenne",
+   [
+    "warren",
+    "oecd20"
+   ],
+   "incertain"
+  ],
+  [
+   "Consommation autour de la hausse",
+   "effet de calendrier",
+   "Achats avancés avant la hausse, puis repli : en Allemagne, la propension à acheter des biens durables a augmenté de 34 % après l’annonce par rapport aux ménages d’autres pays européens ; en Espagne, les achats ont été avancés avant septembre 2012.",
+   "moyenne",
+   [
+    "dacunto",
+    "bde"
+   ],
+   "incertain"
+  ],
+  [
+   "Retour des prix quand la TVA baisse",
+   "effets divergents",
+   "Union européenne : les prix réagissent deux fois plus aux hausses qu’aux baisses, et l’écart persiste plusieurs années. Zone euro : pas de différence significative. Allemagne 2020 : la baisse temporaire est passée à 70 % dans les prix des supermarchés, la remontée à environ la moitié. Royaume-Uni 2008 : la baisse a d’abord été répercutée, puis en partie reprise après quelques mois.",
+   "moyenne",
+   [
+    "benzarti",
+    "benedek",
+    "fuest",
+    "crossley"
+   ],
+   "incertain"
+  ],
+  [
+   "Emploi et croissance",
+   "non établi",
+   "Aucune évaluation après coup des hausses allemande et espagnole n’a été trouvée dans les sources retenues. Une simulation faite avant 2007 prévoyait environ 130 000 emplois de moins après un an et 190 000 après trois ans si les recettes servaient à réduire le déficit.",
+   "faible",
+   [
+    "iab06"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Une hausse de la TVA fait monter les prix : presque entièrement pour le taux normal, souvent en partie avant même son entrée en vigueur, et les ménages avancent leurs achats avant de les réduire. Elle rapporte des recettes importantes, dont l’effet sur l’emploi dépend de leur usage, mais cet effet n’a été que simulé, pas mesuré après coup. Rapportée au revenu, elle pèse plus sur les ménages modestes ; rapportée aux dépenses, elle est à peu près proportionnelle. Que les prix redescendent quand la TVA baisse ensuite reste discuté.",
+ "gagnants": [
+  [
+   "Les finances publiques, et ce que les recettes financent : en Allemagne, une baisse de la cotisation chômage pour les salariés et les employeurs, et surtout la réduction du déficit.",
+   [
+    "iab06"
+   ]
+  ],
+  [
+   "Certaines entreprises, quand elles augmentent leurs prix plus qu’elles ne les baissent lors des changements de TVA, ce qui relève leurs marges et leurs profits.",
+   [
+    "benzarti"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les consommateurs, par la hausse des prix.",
+   [
+    "benedek",
+    "carare"
+   ]
+  ],
+  [
+   "Surtout les ménages modestes qui épargnent peu, pour qui la TVA représente une part plus grande du revenu ; certains peuvent passer sous le seuil de pauvreté.",
+   [
+    "warren",
+    "oecd20"
+   ]
+  ],
+  [
+   "Selon la simulation de l’IAB, les personnes qui auraient perdu ou pas trouvé d’emploi si les recettes servaient seulement à réduire le déficit ; ce résultat n’a pas été vérifié après coup.",
+   [
+    "iab06"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Aucune évaluation après coup de l’effet des hausses de 2007 et 2012 sur l’emploi et la croissance n’a été trouvée dans les sources officielles ou académiques retenues.",
+   []
+  ],
+  [
+   "Aucun épisode belge récent de hausse du taux normal n’est évalué dans les sources retenues.",
+   []
+  ],
+  [
+   "La question de l’asymétrie (les prix montent-ils plus qu’ils ne baissent ?) reste ouverte, car les études européennes arrivent à des résultats opposés.",
+   [
+    "benzarti",
+    "benedek",
+    "fuest"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "benedek",
+   "Zone euro, 1999-2013",
+   "Benedek, de Mooij, Keen et Wingender (2020), « Varieties of VAT pass through », International Tax and Public Finance, 27(4)",
+   "Données mensuelles de prix et de taux de TVA par produit dans 17 pays",
+   "Taux normal : environ 100 % dans les prix ; taux réduits : environ 30 % ; reclassements : presque rien ; pas de différence significative entre hausses et baisses ; effets d’anticipation",
+   "forte",
+   "https://doi.org/10.1007/s10797-019-09566-5"
+  ],
+  [
+   "benzarti",
+   "Union européenne, 1996-2015",
+   "Benzarti, Carloni, Harju et Kosonen (2020), « What Goes Up May Not Come Down: Asymmetric Incidence of Value-Added Taxes », Journal of Political Economy, 128(12), 4438-4474",
+   "Changements de TVA comparables à des expériences, puis tous les changements dans l’Union",
+   "Les prix réagissent deux fois plus aux hausses qu’aux baisses ; marges et profits en hausse ; l’écart dure plusieurs années",
+   "forte",
+   "https://doi.org/10.1086/710558"
+  ],
+  [
+   "carare",
+   "Allemagne, 2007",
+   "Carare et Danninger (2008), « Inflation Smoothing and the Modest Effect of VAT in Germany », FMI, Working Paper 08/175",
+   "Analyse de l’inflation sous-jacente avant et après la hausse",
+   "+0,36 point d’inflation avant la hausse, +0,40 point au moment de la hausse ; environ 73 % répercutés",
+   "moyenne",
+   "https://doi.org/10.5089/9781451870336.001"
+  ],
+  [
+   "dacunto",
+   "Allemagne, 2007",
+   "D’Acunto, Hoang et Weber (2016), « The Effect of Unconventional Fiscal Policy on Consumption Expenditure », NBER Working Paper 22563",
+   "Enquête mensuelle auprès des ménages, comparaison avec des ménages comparables d’autres pays européens",
+   "Anticipations d’inflation en hausse ; propension à acheter des biens durables +34 % après l’annonce",
+   "moyenne",
+   "https://doi.org/10.3386/w22563"
+  ],
+  [
+   "bde",
+   "Espagne, 2012",
+   "Banque d’Espagne (2012), Boletín Económico, novembre 2012",
+   "Analyse conjoncturelle officielle",
+   "Achats avancés avant la hausse de septembre 2012, puis repli attendu",
+   "moyenne",
+   "https://repositorio.bde.es/bitstream/123456789/904/1/be1211.pdf"
+  ],
+  [
+   "fuest",
+   "Allemagne, 2020",
+   "Fuest, Neumeier et Stöhlker (2021), « The Pass-Through of Temporary VAT Rate Cuts: Evidence from German Supermarket Retail », CESifo Working Paper 9149",
+   "Prix quotidiens d’environ 130 000 produits, comparaison avec l’Autriche",
+   "Baisse : prix −1,3 %, environ 70 % répercutés ; remontée : effet environ moitié moindre ; meilleure répercussion quand la concurrence est forte",
+   "moyenne",
+   "https://www.cesifo.org/en/publications/2021/working-paper/pass-through-temporary-vat-rate-cuts-evidence-german-supermarket"
+  ],
+  [
+   "crossley",
+   "Royaume-Uni, 2008-2009",
+   "Crossley, Low et Sleeman (2014), « Using a temporary indirect tax cut as a fiscal stimulus: evidence from the UK », Institute for Fiscal Studies, Working Paper W14/16",
+   "Comparaison avec plusieurs scénarios sans baisse",
+   "Baisse d’abord répercutée puis en partie reprise ; ventes au détail +1 % environ, dépenses totales +0,4 % ; achats avancés puis repli",
+   "moyenne",
+   "https://www.ifs.org.uk/publications/7310"
+  ],
+  [
+   "iab06",
+   "Allemagne, 2007",
+   "Klinger et al. (2006), « Mehrwertsteuererhöhung: Wie wären die Steuergelder am besten angelegt? », IAB-Kurzbericht 29/2006",
+   "Simulation faite avant la réforme avec un modèle macroéconomique",
+   "Recettes nettes entièrement affectées à la réduction du déficit ; emploi simulé −130 000 après un an, −190 000 après trois ans ; +180 000 si les recettes baissaient les cotisations",
+   "faible",
+   "https://doku.iab.de/kurzber/2006/kb2906.pdf"
+  ],
+  [
+   "warren",
+   "Pays de l’OCDE",
+   "Warren (2008), A Review of Studies on the Distributional Impact of Consumption Taxes in OECD Countries, OCDE, Social, Employment and Migration Working Papers n° 64",
+   "Revue des études",
+   "Toutes les études concluent que les impôts sur la consommation sont nettement régressifs par rapport au revenu disponible",
+   "moyenne",
+   "https://doi.org/10.1787/241103736767"
+  ],
+  [
+   "oecd20",
+   "27 pays de l’OCDE",
+   "Thomas (2020), Reassessing the regressivity of the VAT, OCDE, OECD Taxation Working Papers, 10 août 2020",
+   "Microsimulations sur les dépenses des ménages de 27 pays",
+   "Rapportée aux dépenses, la TVA est à peu près proportionnelle ou légèrement progressive dans la plupart des pays ; elle peut tout de même pousser certains ménages dans la pauvreté",
+   "moyenne",
+   "https://doi.org/10.1787/b76ced82-en"
+  ],
+  [
+   "oecd14",
+   "20 pays de l’OCDE",
+   "OCDE et KIPF (2014), The Distributional Effects of Consumption Taxes in OECD Countries",
+   "Microsimulations",
+   "Les taux réduits destinés aux ménages pauvres ont un effet progressif mais ciblent mal : les ménages riches en retirent au moins autant en montant total",
+   "moyenne",
+   "https://doi.org/10.1787/9789264224520-en"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ],
+  [
+   "Dossier Inégalités",
+   "__INEGALITES__"
+  ]
+ ]
+}

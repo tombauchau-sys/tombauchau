@@ -1,0 +1,321 @@
+{
+ "slug": "loyers",
+ "titre": "Encadrer ou geler les loyers",
+ "famille": "Logement",
+ "question": "Encadrer les loyers les fait-il baisser, et à quel prix pour l’offre de logements ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Limiter par la loi le loyer qu’un propriétaire peut demander, soit en le gelant, soit en le plafonnant par rapport à un loyer de référence, pour rendre le logement plus abordable dans les villes où les loyers montent vite.",
+ "episodes": [
+  [
+   "Allemagne",
+   "depuis 2015",
+   "« Frein aux loyers » (Mietpreisbremse) : dans les communes désignées, le loyer d’un nouveau bail ne peut pas dépasser de plus de 10 % le loyer de comparaison local ; les logements neufs et rénovés en sont exemptés.",
+   [
+    "bef",
+    "kv"
+   ]
+  ],
+  [
+   "Berlin",
+   "février 2020 - avril 2021",
+   "Gel des loyers (Mietendeckel) avec des plafonds par mètre carré ; la Cour constitutionnelle fédérale l’a déclaré nul, par une décision du 25 mars 2021 publiée le 15 avril 2021, faute de compétence du Land.",
+   [
+    "hkwf",
+    "t:0"
+   ]
+  ],
+  [
+   "Paris",
+   "depuis juillet 2019",
+   "Encadrement des loyers de la Ville de Paris, en vigueur depuis juillet 2019.",
+   [
+    "apur"
+   ]
+  ],
+  [
+   "Catalogne",
+   "à partir de septembre 2020",
+   "Plafond de loyer dans certaines communes, seulement pour les logements au-dessus d’un prix de référence ; la mesure a ensuite été déclarée inconstitutionnelle.",
+   [
+    "mgm"
+   ]
+  ],
+  [
+   "Espagne",
+   "depuis 2023",
+   "Loi 12/2023 sur le droit au logement : les communautés autonomes peuvent déclarer des « zones tendues » où les loyers sont contenus ; la Catalogne l’applique depuis 2024.",
+   [
+    "t:1"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "Cour constitutionnelle fédérale allemande, communiqué n° 28/2021 du 15 avril 2021 (décision 2 BvF 1/20 du 25 mars 2021)",
+   "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2021/bvg21-028.html"
+  ],
+  [
+   "Boletín Oficial del Estado, décret-loi catalan 1/2025 du 28 janvier 2025 sur la contention des loyers",
+   "https://www.boe.es/boe/dias/2025/03/14/pdfs/BOE-A-2025-5051.pdf"
+  ]
+ ],
+ "court": {
+  "kho": "Kholodilin, 2024",
+  "hkwf": "Hahn et al., 2024",
+  "mgm": "Monràs et García-Montalvo, 2023",
+  "bef": "Breidenbach et al., 2022",
+  "apur": "Apur et CESAER, 2024",
+  "kv": "Kholodilin et Voigtländer, 2026"
+ },
+ "contexte": [
+  [
+   "Les économistes distinguent les gels ou plafonds stricts (« première génération », comme le gel berlinois) des encadrements plus souples qui limitent les hausses par rapport à une référence (« deuxième génération », comme en Allemagne depuis 2015, à Paris ou en Catalogne).",
+   [
+    "hkwf",
+    "mgm"
+   ]
+  ],
+  [
+   "Une revue de plus d’une centaine d’études empiriques conclut que l’encadrement freine bien la hausse des loyers des logements concernés, mais qu’il entraîne aussi de nombreux effets indésirables pour le reste de la société.",
+   [
+    "kho"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Rendre le logement plus abordable pour les locataires des logements encadrés.",
+   [
+    "kho"
+   ]
+  ],
+  [
+   "Freiner une hausse rapide des loyers dans les grandes villes, comme à Berlin avant 2020.",
+   [
+    "hkwf"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Les propriétaires retirent des logements du marché locatif ou les louent autrement, ce qui réduit l’offre.",
+   [
+    "kho",
+    "hkwf",
+    "mgm"
+   ]
+  ],
+  [
+   "Les loyers des logements non concernés peuvent augmenter, et la qualité des logements proposés peut baisser.",
+   [
+    "hkwf",
+    "bef"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le type d’encadrement. Le gel berlinois, le plus strict, a fait baisser les loyers annoncés d’environ 7 à 11 % ; le frein allemand de 2015, plus souple et avec de nombreuses exemptions, de 2,5 % à 5 % au plus.",
+   [
+    "hkwf",
+    "bef"
+   ]
+  ],
+  [
+   "La durée. En Allemagne, l’effet du frein de 2015 sur les loyers s’est effacé environ un an après son entrée en vigueur. À Paris, au contraire, l’effet a grandi avec le temps, d’environ −2,5 % au début à environ −5,9 % entre mi-2022 et mi-2023.",
+   [
+    "bef",
+    "apur"
+   ]
+  ],
+  [
+   "Le respect de la règle. À Berlin, seule la moitié environ des annonces de logements concernés respectait le loyer légal après l’entrée en vigueur ; en Catalogne, les auteurs relèvent aussi un non-respect important.",
+   [
+    "hkwf",
+    "mgm"
+   ]
+  ],
+  [
+   "Le segment de marché. En Catalogne, les loyers ont baissé en haut de la distribution mais augmenté en bas ; à Paris, l’effet est plus fort pour les petits logements.",
+   [
+    "mgm",
+    "apur"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Loyers des logements encadrés",
+   "baisse",
+   "Environ −7 à −11 % à Berlin, environ −5 % en Catalogne, environ −4,2 % en moyenne à Paris (2019-2023) ; une revue de la littérature conclut que l’encadrement freine bien ces loyers.",
+   "forte",
+   [
+    "kho",
+    "hkwf",
+    "mgm",
+    "apur"
+   ],
+   "positif"
+  ],
+  [
+   "Offre de logements à louer",
+   "baisse",
+   "À Berlin, le nombre d’annonces de location a été à peu près divisé par deux ; en Catalogne, l’offre locative a baissé d’environ 10 % et les nouveaux contrats d’environ 20 % juste après la mesure.",
+   "forte",
+   [
+    "kho",
+    "hkwf",
+    "mgm"
+   ],
+   "négatif"
+  ],
+  [
+   "Loyers hors encadrement",
+   "hausse",
+   "Autour de Berlin, les loyers de Potsdam ont augmenté d’environ 5 à 12 % sur les trois premiers trimestres de 2020 ; en Catalogne, les loyers ont augmenté en bas de la distribution.",
+   "moyenne",
+   [
+    "hkwf",
+    "mgm"
+   ],
+   "négatif"
+  ],
+  [
+   "Qualité des logements proposés (Allemagne)",
+   "baisse",
+   "La qualité des logements mis en location a baissé après le frein de 2015.",
+   "moyenne",
+   [
+    "bef"
+   ],
+   "négatif"
+  ],
+  [
+   "Ciblage (Allemagne)",
+   "raté",
+   "Le frein de 2015 a surtout profité aux zones habitées par des ménages aisés, et non aux ménages modestes visés.",
+   "moyenne",
+   [
+    "bef"
+   ],
+   "négatif"
+  ],
+  [
+   "Construction neuve (Allemagne)",
+   "baisse possible",
+   "Une étude de travail encore non publiée dans une revue trouve une baisse des logements achevés d’environ 4 à 13 %, et de 27 à 40 % pour les immeubles collectifs, malgré l’exemption des logements neufs.",
+   "faible",
+   [
+    "kv"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "L’encadrement des loyers fait baisser les loyers des logements concernés, de quelques pour cent à environ 10 % selon sa sévérité. Mais toutes les évaluations européennes retenues trouvent aussi des effets indésirables : moins de logements proposés à la location, des loyers plus élevés hors du champ de la mesure, et, en Allemagne, une baisse de la qualité des logements et un effet qui profite surtout aux quartiers aisés. L’effet sur la construction neuve reste à confirmer.",
+ "gagnants": [
+  [
+   "Les locataires qui obtiennent ou gardent un logement encadré, surtout dans le haut de gamme en Catalogne (gain estimé à environ 300 millions d’euros par an).",
+   [
+    "mgm"
+   ]
+  ],
+  [
+   "À Paris, les locataires de petits logements, où l’effet est le plus fort.",
+   [
+    "apur"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les nouveaux arrivants, les jeunes qui cherchent un premier logement et les locataires qui veulent déménager, qui trouvent moins d’offres.",
+   [
+    "hkwf"
+   ]
+  ],
+  [
+   "Les locataires du bas de gamme en Catalogne (perte estimée à environ 75 millions d’euros par an) et ceux des communes voisines non encadrées autour de Berlin.",
+   [
+    "mgm",
+    "hkwf"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les effets de l’application de la loi espagnole de 2023 en Catalogne depuis 2024 n’ont pas encore d’évaluation publiée dans une revue scientifique, à la date de vérification.",
+   [
+    "t:1"
+   ]
+  ],
+  [
+   "Les effets de long terme de l’encadrement parisien sur l’offre de logements ne sont pas mesurés dans l’évaluation retenue.",
+   [
+    "apur"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "kho",
+   "Monde, 1963-2023",
+   "Kholodilin (2024), « Rent control effects through the lens of empirical research: An almost complete review of the literature », Journal of Housing Economics, 63, 101983",
+   "Revue de 112 études empiriques",
+   "L’encadrement freine les loyers des logements concernés mais entraîne de nombreux effets indésirables",
+   "forte",
+   "https://doi.org/10.1016/j.jhe.2024.101983"
+  ],
+  [
+   "hkwf",
+   "Berlin, 2019-2020",
+   "Hahn, Kholodilin, Waltl et Fongoni (2024), « Forward to the Past: Short-Term Effects of the Rent Freeze in Berlin », Management Science, 70(3), 1901-1923",
+   "Différences de différences sur annonces de location",
+   "Loyers annoncés −7 à −11 % ; annonces divisées par deux ; hausse des loyers à Potsdam et autour",
+   "moyenne",
+   "https://www.diw.de/de/diw_01.c.873005.de/publikationen/externe_referierte_aufsaetze/2024_0003/forward_to_the_past__short-term_effects_of_the_rent_freeze_in_berlin.html"
+  ],
+  [
+   "mgm",
+   "Catalogne, 2020-2021",
+   "Monràs et García-Montalvo (2023), « The Effect of Second-Generation Rent Controls: New Evidence from Catalonia », document de travail de la Federal Reserve Bank of San Francisco 2023-28 (et CEPR DP 18485)",
+   "Comparaison de communes et de logements concernés ou non",
+   "Loyers environ −5 % ; hausse en bas, baisse en haut de la distribution ; offre −10 %",
+   "moyenne",
+   "https://www.frbsf.org/wp-content/uploads/wp2023-28.pdf"
+  ],
+  [
+   "bef",
+   "Allemagne, 2015",
+   "Breidenbach, Eilers et Fries (2022), « Temporal Dynamics of Rent Regulations — The Case of the German Rent Control », Regional Science and Urban Economics, 92, 103737",
+   "Triples différences sur annonces de location",
+   "Loyers jusqu’à −5 % (−9 % pour certains logements), effet disparu après environ un an ; profite surtout aux zones aisées ; qualité en baisse",
+   "moyenne",
+   "https://www.rwi-essen.de/en/forschung-beratung/kompetenzbereiche/labor-markets-education-population/publication/detail-1-1-1-2-1/temporal-dynamics-of-rent-regulations-the-case-4664"
+  ],
+  [
+   "apur",
+   "Paris, 2019-2023",
+   "Atelier parisien d’urbanisme (Apur) et équipe CESAER (INRAE, Institut Agro), étude d’impact de l’encadrement des loyers à Paris, avril 2024 (version académique : Morin, Regnaud, Breuillé et Le Gallo, Journal of Housing Economics, 70, 2025)",
+   "Inférence causale sur annonces et baux",
+   "Loyers environ −4,2 % en moyenne (environ 64 € par mois) ; effet croissant dans le temps et plus fort pour les petits logements",
+   "moyenne",
+   "https://www.apur.org/en/housing-dwelling/housing-stock-evolution/impact-rent-control-Paris-2023"
+  ],
+  [
+   "kv",
+   "Allemagne, 2010-2024",
+   "Kholodilin et Voigtländer (2026), « Is the rental brake also a housing construction brake? », DIW Discussion Paper 2182, septembre 2026",
+   "Différences de différences échelonnées sur près de 11 000 communes",
+   "Logements achevés −4 à −13 %, collectifs −27 à −40 % (document de travail non encore publié dans une revue)",
+   "faible",
+   "https://www.diw.de/documents/publikationen/73/diw_01.c.1020507.de/dp2182.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Logement",
+   "__LOGEMENT__"
+  ]
+ ]
+}

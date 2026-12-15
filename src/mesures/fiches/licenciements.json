@@ -1,0 +1,311 @@
+{
+ "slug": "licenciements",
+ "titre": "Assouplir les règles de licenciement",
+ "famille": "Travail et salaires",
+ "question": "Faciliter le licenciement fait-il embaucher davantage en contrat stable ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Réduire le coût ou l’incertitude d’un licenciement (indemnités plafonnées, fin de la réintégration obligatoire, procédures simplifiées), pour encourager les entreprises à embaucher en contrat à durée indéterminée plutôt qu’en contrat temporaire. La fiche inclut, pour comparaison, la réforme espagnole de 2021 qui a fait l’inverse en limitant les contrats temporaires.",
+ "episodes": [
+  [
+   "Espagne",
+   "2012",
+   "Réforme du marché du travail : fin de l’autorisation administrative des licenciements collectifs, priorité aux accords d’entreprise et possibilité plus large de déroger aux conventions collectives.",
+   [
+    "ocde"
+   ]
+  ],
+  [
+   "Italie",
+   "2015",
+   "Jobs Act : nouveau contrat à durée indéterminée « à protection croissante » pour les embauches à partir du 7 mars 2015 dans les entreprises de plus de 15 salariés, avec des indemnités qui augmentent avec l’ancienneté et la fin de la réintégration obligatoire en cas de licenciement injustifié ; combiné à une forte aide à l’embauche en CDI.",
+   [
+    "sv",
+    "bg"
+   ]
+  ],
+  [
+   "France",
+   "2017",
+   "Ordonnances travail : barème plafonnant les indemnités accordées par les prud’hommes en cas de licenciement sans cause réelle et sérieuse, et création des ruptures conventionnelles collectives.",
+   [
+    "fs21"
+   ]
+  ],
+  [
+   "Espagne",
+   "2021",
+   "Réforme inverse : la loi limite fortement les contrats temporaires et favorise les CDI, dont les contrats « fixes discontinus » pour les activités saisonnières.",
+   [
+    "bde23"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "ocde": "OCDE, 2013",
+  "sv": "Sestito et Viviano, 2018",
+  "bg": "Boeri et Garibaldi, 2019",
+  "fs21": "Comité d’évaluation des ordonnances, 2021",
+  "bde23": "Banque d’Espagne, 2024"
+ },
+ "contexte": [
+  [
+   "Plusieurs pays d’Europe du Sud ont un marché du travail « dual » : des salariés en CDI très protégés et beaucoup de contrats temporaires. En Espagne, les contrats temporaires représentaient 92,3 % des nouveaux contrats au pic de 2011. Les réformes cherchent à réduire cet écart, soit en assouplissant le CDI, soit en limitant les contrats temporaires.",
+   [
+    "ocde",
+    "sv",
+    "bde23"
+   ]
+  ],
+  [
+   "Les réformes étudiées sont des paquets : en Italie, la baisse du coût du licenciement a été combinée à une forte aide à l’embauche ; en Espagne en 2012, à une modération salariale négociée. Séparer l’effet propre des règles de licenciement demande des méthodes qui comparent des entreprises touchées et non touchées.",
+   [
+    "sv",
+    "ocde"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Des licenciements moins coûteux et plus prévisibles rendent les entreprises moins réticentes à embaucher en CDI, y compris des personnes qu’elles ne connaissent pas encore.",
+   [
+    "sv",
+    "bg"
+   ]
+  ],
+  [
+   "Réduire l’écart entre salariés protégés et précaires.",
+   [
+    "ocde",
+    "bg"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Faciliter le licenciement augmente aussi le nombre de licenciements.",
+   [
+    "bg"
+   ]
+  ],
+  [
+   "Les indemnités plafonnées réduisent la réparation accordée aux salariés licenciés sans motif valable.",
+   [
+    "fs21"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "L’aide à l’embauche. En Italie, l’essentiel de la hausse des embauches en CDI vient de l’aide financière à l’embauche ; la baisse du coût du licenciement explique environ 8 % des embauches en CDI dans la région de Vénétie.",
+   [
+    "sv"
+   ]
+  ],
+  [
+   "La taille des entreprises. En Italie, la hausse des licenciements est limitée et concentrée dans les grandes entreprises, tandis que les petites ont surtout réagi à l’aide à l’embauche.",
+   [
+    "bg"
+   ]
+  ],
+  [
+   "L’autre voie. En Espagne, la réforme de 2021, qui limite les contrats temporaires plutôt que d’assouplir le CDI, a fait baisser fortement la part des contrats temporaires, mais les nouveaux CDI, surtout « fixes discontinus », sont un peu moins stables qu’avant.",
+   [
+    "bde23"
+   ]
+  ],
+  [
+   "Le recul. En France, le comité d’évaluation juge prématuré de mesurer les effets des ordonnances de 2017 sur l’emploi, d’autant que la crise sanitaire brouille les comparaisons.",
+   [
+    "fs21"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Embauches en CDI (Italie, 2015)",
+   "hausse",
+   "Forte hausse des embauches en CDI et des transformations de contrats temporaires en CDI ; la baisse du coût du licenciement explique environ 8 % des embauches en CDI en Vénétie, le reste venant surtout de l’aide à l’embauche.",
+   "forte",
+   [
+    "sv",
+    "bg"
+   ],
+   "positif"
+  ],
+  [
+   "Embauches en CDI (Espagne, 2012)",
+   "hausse",
+   "Environ 25 000 CDI supplémentaires par mois, surtout dans les entreprises de moins de 100 salariés ; taux d’embauche en CDI +13 % selon l’évaluation préliminaire de l’OCDE.",
+   "faible",
+   [
+    "ocde"
+   ],
+   "positif"
+  ],
+  [
+   "Part des contrats temporaires (Espagne, après 2021)",
+   "baisse",
+   "La part des affiliés en contrat temporaire passe de 30,4 % en décembre 2021 à 14,9 % en décembre 2023 ; dans l’enquête sur la population active, de 25,4 % fin 2021 à 16,5 % fin 2023.",
+   "moyenne",
+   [
+    "bde23"
+   ],
+   "positif"
+  ],
+  [
+   "Licenciements (Italie)",
+   "hausse modérée",
+   "Hausse des licenciements beaucoup plus faible que celle des embauches, concentrée dans les grandes entreprises.",
+   "moyenne",
+   [
+    "bg"
+   ],
+   "négatif"
+  ],
+  [
+   "Indemnités des salariés licenciés sans motif (France)",
+   "baisse",
+   "Après le barème, 90 % des indemnités se situent entre le plancher et le plafond, contre 44 % avant ; le resserrement vers le bas touche surtout les salariés ayant 2 à 5 ans d’ancienneté.",
+   "moyenne",
+   [
+    "fs21"
+   ],
+   "négatif"
+  ],
+  [
+   "Stabilité des nouveaux CDI (Espagne, après 2021)",
+   "baisse",
+   "La part des CDI signés encore en cours un an après passe de 52,5 % à 48 % ; la rotation des CDI augmente, surtout pour les contrats fixes discontinus.",
+   "moyenne",
+   [
+    "bde23"
+   ],
+   "négatif"
+  ],
+  [
+   "Contentieux prud’homal (France)",
+   "pas d’effet propre",
+   "Le comité ne constate pas d’effet propre du barème sur le nombre d’affaires, en forte baisse depuis une dizaine d’années.",
+   "moyenne",
+   [
+    "fs21"
+   ],
+   "neutre"
+  ],
+  [
+   "Emploi total",
+   "non établi",
+   "Aucune des évaluations retenues ne mesure un effet net sur l’emploi total : les ordonnances françaises n’ont pas encore pu être évaluées sur ce point, et l’OCDE souligne le caractère préliminaire de son évaluation espagnole.",
+   "faible",
+   [
+    "fs21",
+    "ocde"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Assouplir les règles de licenciement augmente un peu les embauches en CDI, mais l’effet est souvent faible à côté de celui des aides à l’embauche qui l’accompagnent : en Italie, la baisse du coût du licenciement explique environ 8 % des embauches en CDI étudiées. Les licenciements augmentent aussi, modérément. En France, le barème a réduit les indemnités des salariés licenciés sans motif, sans effet mesurable sur l’emploi à ce jour. La voie inverse, limiter les contrats temporaires, a fortement réduit la précarité en Espagne, au prix de CDI un peu moins stables.",
+ "gagnants": [
+  [
+   "Les salariés temporaires dont le contrat est transformé en CDI, en Italie et en Espagne.",
+   [
+    "bg",
+    "bde23"
+   ]
+  ],
+  [
+   "Les employeurs, pour qui le coût d’un licenciement devient plus prévisible.",
+   [
+    "sv",
+    "fs21"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "En France, les salariés licenciés sans motif valable, surtout ceux ayant 2 à 5 ans d’ancienneté, qui reçoivent des indemnités plus faibles.",
+   [
+    "fs21"
+   ]
+  ],
+  [
+   "En Italie, les salariés des grandes entreprises, où les licenciements ont augmenté.",
+   [
+    "bg"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "L’effet des ordonnances françaises de 2017 sur l’embauche et l’emploi n’a pas encore pu être mesuré par le comité d’évaluation.",
+   [
+    "fs21"
+   ]
+  ],
+  [
+   "La Banque d’Espagne décrit l’évolution après la réforme de 2021 sans l’attribuer entièrement à la réforme : l’effet causal n’est pas isolé.",
+   [
+    "bde23"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "sv",
+   "Italie (Vénétie), 2015",
+   "Sestito et Viviano (2018), « Firing costs and firm hiring: evidence from an Italian reform », Economic Policy, 33(93), 101-130",
+   "Différences dans la conception de l’aide à l’embauche et de la règle de licenciement, données régionales",
+   "Environ 8 % des embauches en CDI dues à la baisse du coût du licenciement ; plus de transformations de contrats temporaires",
+   "moyenne",
+   "https://ideas.repec.org/a/oup/ecpoli/v33y2018i93p101-130..html"
+  ],
+  [
+   "bg",
+   "Italie, 2015",
+   "Boeri et Garibaldi (2019), « A tale of comprehensive labor market reforms: Evidence from the Italian Jobs Act », Labour Economics, 59, 33-48",
+   "Seuil de 15 salariés, toutes les entreprises privées de 10 à 20 salariés",
+   "Forte hausse des embauches et transformations en CDI ; hausse plus faible des licenciements, concentrée dans les grandes entreprises",
+   "moyenne",
+   "https://iris.unito.it/handle/2318/1728129"
+  ],
+  [
+   "ocde",
+   "Espagne, 2012",
+   "OCDE (2013), The 2012 Labour Market Reform in Spain: A Preliminary Assessment, commandé par le gouvernement espagnol",
+   "Discontinuités et tests placebo, données administratives",
+   "Environ 25 000 CDI de plus par mois ; embauches en CDI +13 % ; effet positif mais faible sur la dualité ; évaluation préliminaire",
+   "faible",
+   "https://www.oecd.org/en/publications/the-2012-labour-market-reform-in-spain_9e6fc78b-en.html"
+  ],
+  [
+   "fs21",
+   "France, 2017-2021",
+   "Comité d’évaluation des ordonnances travail, présidé par Marcel Grignard et Jean-François Pilliard (2021), Rapport 2021, France Stratégie, décembre 2021",
+   "Analyse d’arrêts de cours d’appel et de données administratives",
+   "90 % des indemnités dans le barème contre 44 % avant ; pas d’effet propre sur le contentieux ; effets sur l’emploi pas encore mesurables",
+   "moyenne",
+   "https://www.vie-publique.fr/files/rapport/pdf/283002.pdf"
+  ],
+  [
+   "bde23",
+   "Espagne, 2021-2023",
+   "Banque d’Espagne (2024), Informe Anual 2023, chapitre 3, encadré 3.1 sur la temporalité et la stabilité de l’emploi",
+   "Données de l’enquête sur la population active et de la sécurité sociale",
+   "Contrats temporaires de 30,4 % à 14,9 % des affiliés ; stabilité globale légèrement accrue, nouveaux CDI un peu moins stables",
+   "moyenne",
+   "https://repositorio.bde.es/bitstream/123456789/36472/1/InfAnual_2023_Cap3.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Emploi",
+   "__EMPLOI__"
+  ],
+  [
+   "Mesure : aides à l’embauche",
+   "mesure-aides-embauche.html"
+  ]
+ ]
+}

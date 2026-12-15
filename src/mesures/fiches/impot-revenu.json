@@ -1,0 +1,237 @@
+{
+ "slug": "impot-revenu",
+ "titre": "Baisser l’impôt sur le revenu",
+ "famille": "Impôts",
+ "question": "Baisser l’impôt sur le revenu, ou le relever pour les plus aisés, change-t-il les revenus déclarés et les recettes ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Abaisser les taux ou les tranches de l’impôt sur le revenu, pour soutenir le pouvoir d’achat ou encourager le travail. La fiche inclut, pour comparaison, des hausses du taux le plus élevé, qui renseignent sur la réaction des contribuables.",
+ "episodes": [
+  [
+   "Danemark",
+   "depuis 1980",
+   "Une série de réformes fiscales a fait varier fortement les taux marginaux selon les personnes et les types de revenus, étudiée sur les données de toute la population.",
+   [
+    "ks"
+   ]
+  ],
+  [
+   "Royaume-Uni",
+   "2010-2013",
+   "Création d’un taux de 50 % pour les revenus au-delà de 150 000 livres en avril 2010, ramené à 45 % en avril 2013.",
+   [
+    "obr",
+    "bp"
+   ]
+  ],
+  [
+   "France",
+   "2020",
+   "Baisse de l’impôt sur le revenu d’environ 5 milliards d’euros.",
+   [
+    "ins22"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "ks": "Kleven et Schultz, 2014",
+  "obr": "Office for Budget Responsibility, 2014",
+  "bp": "Browne et Phillips, IFS, 2017",
+  "ins22": "Insee, Drees et Cnaf, 2022"
+ },
+ "contexte": [
+  [
+   "L’effet d’une baisse d’impôt sur le travail et les revenus se mesure par l’« élasticité du revenu imposable » : de combien les revenus déclarés augmentent quand l’impôt sur un euro supplémentaire baisse. Cette réaction mélange le travail réellement fourni et des changements de déclaration ou de calendrier.",
+   [
+    "ks",
+    "bp"
+   ]
+  ],
+  [
+   "Les hausses et baisses annoncées à l’avance provoquent des déplacements de revenus d’une année à l’autre, qui compliquent fortement la mesure de l’effet à long terme.",
+   [
+    "obr",
+    "bp"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Augmenter le pouvoir d’achat des ménages imposables.",
+   [
+    "ins22"
+   ]
+  ],
+  [
+   "Encourager le travail et la déclaration des revenus en réduisant le taux marginal.",
+   [
+    "ks"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Les baisses d’impôt sur le revenu profitent peu aux ménages modestes, qui en paient peu ou pas.",
+   [
+    "ins22"
+   ]
+  ],
+  [
+   "Les salaires déclarés réagissent peu aux taux d’impôt, si bien que l’effet sur le travail reste limité.",
+   [
+    "ks"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Les salaires réagissent peu, le capital et les hauts revenus davantage. Au Danemark, l’élasticité des revenus du travail est faible (environ 0,05 pour les salariés, 0,10 pour les indépendants), celle des revenus du capital deux à trois fois plus élevée ; les réactions sont plus fortes pour les grandes réformes que pour les petites.",
+   [
+    "ks"
+   ]
+  ],
+  [
+   "Le moment des revenus. Au Royaume-Uni, l’annonce du taux de 50 % a conduit les contribuables concernés à avancer une très grande partie de leurs revenus avant son entrée en vigueur, ce qui rend son rendement difficile à mesurer.",
+   [
+    "obr",
+    "bp"
+   ]
+  ],
+  [
+   "Les estimations divergent. Pour le taux de 50 %, l’administration fiscale britannique a retenu une élasticité d’environ 0,35 ; une étude de l’IFS obtient 0,31 sur la première année et 0,83 sur la deuxième, et souvent plus de 1 en changeant légèrement la méthode.",
+   [
+    "bp"
+   ]
+  ],
+  [
+   "Qui profite d’une baisse. En France, la baisse de 2020 profite peu à la moitié la plus modeste, très peu imposable ; les gains augmentent jusqu’aux 7e et 8e déciles.",
+   [
+    "ins22"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Revenu disponible (France, 2020)",
+   "hausse",
+   "La baisse augmente le revenu disponible de 5,4 milliards d’euros pour 15,3 millions de ménages, soit environ 350 euros par an par ménage concerné.",
+   "moyenne",
+   [
+    "ins22"
+   ],
+   "positif"
+  ],
+  [
+   "Taux de pauvreté (France, 2020)",
+   "hausse de 0,2 point",
+   "En augmentant le revenu médian, donc le seuil de pauvreté, sans aider les plus modestes, la baisse augmente le taux de pauvreté mesuré de 0,2 point.",
+   "moyenne",
+   [
+    "ins22"
+   ],
+   "négatif"
+  ],
+  [
+   "Revenus du travail déclarés (Danemark)",
+   "réaction faible",
+   "Élasticité d’environ 0,05 pour les salariés et 0,10 pour les indépendants.",
+   "moyenne",
+   [
+    "ks"
+   ],
+   "neutre"
+  ],
+  [
+   "Rendement d’un taux supérieur à 50 % (Royaume-Uni)",
+   "effets divergents",
+   "L’administration fiscale a ramené le rendement attendu du taux de 50 % de 2,6 à 0,6 milliard de livres pour 2012-2013 ; les réestimations universitaires vont d’une réaction modérée à une réaction assez forte pour que le taux ne rapporte presque rien de plus.",
+   "moyenne",
+   [
+    "obr",
+    "bp"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Baisser l’impôt sur le revenu augmente le revenu disponible des ménages imposables, mais profite peu aux plus modestes : en France en 2020, la baisse de 5,4 milliards d’euros a même augmenté le taux de pauvreté mesuré de 0,2 point. Les salaires déclarés réagissent peu aux taux d’impôt, comme le montre le Danemark ; les hauts revenus et les revenus du capital réagissent davantage, en partie en changeant le moment ou la forme de leurs revenus. L’expérience britannique du taux de 50 % montre combien il est difficile de mesurer ce que rapporte ou coûte un changement du taux le plus élevé.",
+ "gagnants": [
+  [
+   "En France, les ménages de niveau de vie intermédiaire et aisé, surtout des 7e et 8e déciles, pour la baisse de 2020.",
+   [
+    "ins22"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les ménages les plus modestes, qui ne paient pas ou peu d’impôt sur le revenu et ne gagnent rien à sa baisse.",
+   [
+    "ins22"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "L’effet à long terme du taux britannique de 50 % reste incertain, à cause des revenus avancés et reportés autour de sa création et de sa suppression.",
+   [
+    "obr",
+    "bp"
+   ]
+  ],
+  [
+   "L’effet de la baisse française de 2020 sur l’emploi n’a pas été évalué dans les sources retenues ; seule sa répartition est mesurée.",
+   [
+    "ins22"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "ks",
+   "Danemark, depuis 1980",
+   "Kleven et Schultz (2014), « Estimating Taxable Income Responses Using Danish Tax Reforms », American Economic Journal: Economic Policy, 6(4), 271-301",
+   "Données administratives de toute la population et série de réformes",
+   "Élasticité des revenus du travail 0,05 (salariés) à 0,10 (indépendants) ; revenus du capital deux à trois fois plus réactifs",
+   "forte",
+   "https://researchonline.lse.ac.uk/id/eprint/66122"
+  ],
+  [
+   "obr",
+   "Royaume-Uni, 2010-2013",
+   "Office for Budget Responsibility (2014), Forecast Evaluation Report, encadré 3.2, octobre 2014",
+   "Analyse des données fiscales de l’administration britannique",
+   "Rendement estimé du taux de 50 % ramené de 2,6 à 0,6 milliard de livres ; forte avance des revenus ; grande incertitude",
+   "moyenne",
+   "https://obr.uk/box/effect-of-the-additional-rate-of-income-tax-on-receipts/"
+  ],
+  [
+   "bp",
+   "Royaume-Uni, 2010-2013",
+   "Browne et Phillips (2017), « Updating and critiquing HMRC’s analysis of the UK’s 50% top marginal rate of tax », Institute for Fiscal Studies, Working Paper 17/12",
+   "Réestimation de la méthode de l’administration fiscale avec une année de données en plus",
+   "Élasticité de 0,31 (première année) à 0,83 (deuxième année), souvent plus de 1 selon la méthode",
+   "moyenne",
+   "https://ifs.org.uk/publications/9677"
+  ],
+  [
+   "ins22",
+   "France, 2020-2021",
+   "Insee, Drees et Cnaf (2022), dossier « Les réformes socio-fiscales de 2020 et 2021 », France, portrait social, 30 novembre 2022",
+   "Microsimulation (modèle Ines)",
+   "Baisse de l’impôt : +5,4 milliards d’euros de revenu disponible ; gains surtout aux 7e et 8e déciles ; taux de pauvreté +0,2 point",
+   "moyenne",
+   "https://www.insee.fr/fr/statistiques/6535299"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ],
+  [
+   "Mesure : taux unique d’impôt",
+   "mesure-taux-unique.html"
+  ]
+ ]
+}

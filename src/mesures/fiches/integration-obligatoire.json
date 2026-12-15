@@ -1,0 +1,266 @@
+{
+ "slug": "integration-obligatoire",
+ "titre": "Rendre l’intégration obligatoire pour les nouveaux arrivants",
+ "famille": "Santé, société et immigration",
+ "question": "Les parcours d’intégration obligatoires (langue, cours civiques) aident-ils les nouveaux arrivants à travailler ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Imposer aux nouveaux arrivants un parcours d’intégration (cours de langue, formation civique, parfois un examen), avec des sanctions s’ils ne le suivent pas ou ne le réussissent pas.",
+ "episodes": [
+  [
+   "Danemark",
+   "depuis 1999",
+   "Réforme qui allonge et améliore la formation en danois pour les personnes reconnues réfugiées à partir du 1er janvier 1999.",
+   [
+    "fhp"
+   ]
+  ],
+  [
+   "France",
+   "2007-2016, puis depuis 2016",
+   "Contrat d’accueil et d’intégration, avec formation civique et formation linguistique selon le résultat d’un test, remplacé en juillet 2016 par le contrat d’intégration républicaine.",
+   [
+    "lrs"
+   ]
+  ],
+  [
+   "Pays-Bas",
+   "depuis 2013",
+   "Loi sur l’intégration de 2013 : le nouvel arrivant est lui-même responsable de son parcours et de son coût, avec la possibilité d’emprunter auprès de l’État, et doit réussir un examen dans un délai fixé.",
+   [
+    "ar17"
+   ]
+  ],
+  [
+   "Allemagne",
+   "depuis 2005",
+   "Cours d’intégration (jusqu’à 600 heures, programme commun, certificat) ; en 2015, des cours de démarrage plus courts ont été ajoutés pour les réfugiés.",
+   [
+    "mvh"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "fhp": "Foged, Hasager, Peri, Arendt et Bolvig, 2024",
+  "lrs": "Lochmann, Rapoport et Speciale, 2019",
+  "ar17": "Cour des comptes néerlandaise, 2017",
+  "mvh": "Marbach et al., 2024"
+ },
+ "contexte": [
+  [
+   "Les parcours d’intégration combinent plusieurs éléments : cours de langue, formation civique, examen et sanctions. Les évaluations disponibles mesurent surtout l’effet des cours de langue, pas celui de l’obligation en tant que telle.",
+   [
+    "lrs",
+    "fhp",
+    "ar17"
+   ]
+  ],
+  [
+   "Isoler l’effet d’un cours est difficile, car les immigrés les plus doués apprennent plus vite la langue et gagnent davantage ; les études retenues comparent des personnes juste au-dessus et juste en dessous d’un seuil (score au test, date d’arrivée).",
+   [
+    "lrs",
+    "fhp"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Améliorer la maîtrise de la langue et donc l’accès à l’emploi et l’autonomie des nouveaux arrivants.",
+   [
+    "fhp",
+    "lrs"
+   ]
+  ],
+  [
+   "Transmettre les règles et valeurs du pays d’accueil.",
+   [
+    "lrs"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Un parcours mal financé ou trop complexe peut faire échouer une grande partie des personnes concernées et les endetter.",
+   [
+    "ar17"
+   ]
+  ],
+  [
+   "Des cours trop courts peuvent n’avoir aucun effet sur l’emploi.",
+   [
+    "mvh"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le contenu et la durée. En Allemagne, les cours d’intégration longs ont augmenté l’emploi des réfugiés, mais pas les cours de démarrage plus courts introduits en 2015.",
+   [
+    "mvh"
+   ]
+  ],
+  [
+   "L’organisation. Aux Pays-Bas, la réforme de 2013, qui a laissé l’organisation et le coût du parcours au nouvel arrivant et réduit le budget de 333 millions d’euros par an, s’est accompagnée d’une forte baisse du taux de réussite.",
+   [
+    "ar17"
+   ]
+  ],
+  [
+   "Participation ou emploi. En France, les heures de français ont augmenté la participation au marché du travail, mais pas de façon robuste la probabilité d’avoir un emploi.",
+   [
+    "lrs"
+   ]
+  ],
+  [
+   "Le temps long. Au Danemark, l’effet sur les revenus n’est apparu qu’après la fin des cours, mais il est resté durable.",
+   [
+    "fhp"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Revenus des réfugiés (Danemark)",
+   "hausse durable",
+   "Effet positif, significatif et permanent sur les revenus, avec plus de formation et plus d’emplois exigeant de communiquer.",
+   "moyenne",
+   [
+    "fhp"
+   ],
+   "positif"
+  ],
+  [
+   "Enfants des réfugiés (Danemark)",
+   "amélioration",
+   "Chez les garçons dont les deux parents ont bénéficié de la réforme, plus de réussite au premier cycle du secondaire et moins de délinquance.",
+   "moyenne",
+   [
+    "fhp"
+   ],
+   "positif"
+  ],
+  [
+   "Participation au marché du travail (France)",
+   "hausse",
+   "100 heures de formation linguistique en plus augmentent la probabilité d’être actif d’environ 15 à 27 points, mesurée environ trois ans après le test.",
+   "moyenne",
+   [
+    "lrs"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi des réfugiés (Allemagne)",
+   "hausse",
+   "Environ +4,4 points de taux d’emploi un an après le début d’un cours d’intégration de six mois ; aucun effet pour les cours de démarrage plus courts.",
+   "faible",
+   [
+    "mvh"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi (France)",
+   "pas d’effet établi",
+   "Pas de hausse robuste de la probabilité d’avoir un emploi.",
+   "moyenne",
+   [
+    "lrs"
+   ],
+   "neutre"
+  ],
+  [
+   "Réussite du parcours (Pays-Bas, après 2013)",
+   "baisse",
+   "33 % des personnes concernées au premier semestre 2013 avaient réussi dans le délai (39 % avec les prolongations), contre 78 % en moyenne sous la loi précédente ; 60 % avaient emprunté auprès de l’État.",
+   "moyenne",
+   [
+    "ar17"
+   ],
+   "négatif"
+  ],
+  [
+   "Effet de l’obligation elle-même",
+   "non établi",
+   "Aucune des évaluations retenues n’isole l’effet du caractère obligatoire et des sanctions de celui du contenu des cours.",
+   "faible",
+   [
+    "lrs",
+    "fhp",
+    "ar17"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Les cours de langue intensifs inclus dans les parcours d’intégration améliorent l’insertion des nouveaux arrivants : revenus durablement plus élevés pour les réfugiés au Danemark, plus de participation au marché du travail en France, plus d’emploi en Allemagne pour les cours longs. Mais la manière d’organiser le parcours compte : aux Pays-Bas, la réforme de 2013, qui en a laissé la charge aux nouveaux arrivants, s’est accompagnée d’une forte baisse des taux de réussite. L’effet propre de l’obligation et des sanctions n’est pas mesuré.",
+ "gagnants": [
+  [
+   "Les réfugiés et immigrés qui suivent des cours longs et de qualité, ainsi que leurs enfants au Danemark.",
+   [
+    "fhp",
+    "mvh"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Aux Pays-Bas, les personnes qui échouent à l’examen dans le délai, en particulier les réfugiés, dont beaucoup se sont endettés pour suivre le parcours.",
+   [
+    "ar17"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "L’effet du contrat d’intégration républicaine français, en vigueur depuis 2016, n’est pas mesuré dans l’étude retenue, qui porte sur le contrat précédent.",
+   [
+    "lrs"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "fhp",
+   "Danemark, depuis 1999",
+   "Foged, Hasager, Peri, Arendt et Bolvig (2024), « Language Training and Refugees’ Integration », The Review of Economics and Statistics, 106(4), 1157-1166",
+   "Régression sur discontinuité (date de reconnaissance du statut)",
+   "Revenus durablement plus élevés ; meilleurs résultats scolaires et moins de délinquance chez certains enfants",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:tpr:restat:v:106:y:2024:i:4:p:1157-1166"
+  ],
+  [
+   "lrs",
+   "France, 2009-2013",
+   "Lochmann, Rapoport et Speciale (2019), « The effect of language training on immigrants’ economic integration: Empirical evidence from France », European Economic Review, 113, 265-296",
+   "Régression sur discontinuité (score au test linguistique), enquête ELIPA",
+   "Participation +15 à 27 points pour 100 heures ; pas d’effet robuste sur l’emploi",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:eee:eecrev:v:113:y:2019:i:c:p:265-296"
+  ],
+  [
+   "ar17",
+   "Pays-Bas, 2013-2016",
+   "Algemene Rekenkamer (Cour des comptes néerlandaise), Inburgering. Eerste resultaten van de Wet inburgering 2013, rapport du 23 janvier 2017",
+   "Suivi administratif de la première cohorte",
+   "Réussite 33 % (39 % avec prolongations) contre 78 % auparavant ; 60 % d’emprunteurs ; économie de 333 millions d’euros par an",
+   "moyenne",
+   "https://zoek.officielebekendmakingen.nl/blg-797079.pdf"
+  ],
+  [
+   "mvh",
+   "Allemagne, 2015-2017",
+   "Marbach, Vallizadeh, Harder, Hangartner et Hainmueller, document de travail de l’Immigration Policy Lab et de l’IAB sur les cours de langue pour réfugiés (note de recherche, 2024)",
+   "Régression sur discontinuité et différences de différences",
+   "Cours d’intégration : emploi +4,4 points après un an ; cours de démarrage : pas d’effet",
+   "faible",
+   "https://immigrationlab.org/content/uploads/2024/11/Germany-Ad-Hoc-Language-Program-Research-Brief-De.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Immigration",
+   "__IMMIGRATION__"
+  ]
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "slug": "transports-gratuits",
+ "titre": "Rendre les transports publics très bon marché ou gratuits",
+ "famille": "Énergie, climat et transports",
+ "question": "Des transports publics gratuits ou presque font-ils laisser la voiture au garage ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Supprimer ou réduire fortement le prix des transports publics, pour attirer de nouveaux voyageurs, réduire le trafic automobile et la pollution, et alléger le budget des ménages.",
+ "episodes": [
+  [
+   "Tallinn (Estonie)",
+   "depuis 2013",
+   "Gratuité des transports publics urbains pour les habitants de la ville.",
+   [
+    "csr"
+   ]
+  ],
+  [
+   "Allemagne",
+   "juin - août 2022",
+   "« Ticket à 9 euros » : un abonnement mensuel à 9 euros valable dans tous les transports locaux et régionaux du pays, pendant trois mois, pour un coût d’environ 2,5 milliards d’euros pour l’État fédéral.",
+   [
+    "lieb",
+    "andor"
+   ]
+  ],
+  [
+   "Allemagne",
+   "depuis 2023",
+   "« Deutschlandticket » : abonnement mensuel national permanent pour les transports locaux et régionaux ; son financement par l’État fédéral et les Länder est assuré jusqu’en 2030.",
+   [
+    "bmv"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "csr": "Cats, Susilo et Reimal, 2017",
+  "lieb": "Liebensteiner et al., 2026",
+  "andor": "Andor et al., 2023",
+  "gs": "Gohl et Schrauth, 2024",
+  "bmv": "Ministère fédéral des Transports, 2026"
+ },
+ "contexte": [
+  [
+   "La gratuité n’est pas gratuite : les recettes de billets perdues doivent être financées par l’impôt, alors que les transports urbains sont déjà subventionnés dans presque toutes les villes européennes.",
+   [
+    "csr"
+   ]
+  ],
+  [
+   "L’effet attendu dépend du point de départ : là où le service est déjà bon, les tarifs déjà bas et les transports publics déjà très utilisés, la gratuité attire relativement peu de nouveaux voyageurs.",
+   [
+    "csr"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Faire passer des automobilistes aux transports publics, et réduire ainsi les émissions et la pollution.",
+   [
+    "andor",
+    "gs"
+   ]
+  ],
+  [
+   "Améliorer la mobilité et la participation sociale des ménages modestes.",
+   [
+    "bmv",
+    "csr"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Les nouveaux voyageurs viennent souvent de la marche ou font des trajets en plus, plutôt que de laisser leur voiture.",
+   [
+    "csr",
+    "andor"
+   ]
+  ],
+  [
+   "Le coût par tonne de CO2 évitée est très élevé par rapport à d’autres politiques climatiques.",
+   [
+    "andor",
+    "lieb"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le motif des trajets. Avec le ticket à 9 euros, la hausse des trajets en train a été plus forte le week-end et les jours fériés qu’aux heures de pointe en semaine ; la baisse du trafic automobile a été la plus faible autour des gares de navetteurs.",
+   [
+    "lieb"
+   ]
+  ],
+  [
+   "La mesure retenue. Selon la source, la baisse du trafic automobile due au ticket à 9 euros va d’environ 1,4 % (comptages routiers) à environ 5 % (données de téléphonie mobile), et environ 7,3 % une fois corrigée de la baisse simultanée des taxes sur les carburants.",
+   [
+    "lieb"
+   ]
+  ],
+  [
+   "La distance parcourue. À Tallinn, la part des trajets en voiture a baissé, mais les kilomètres parcourus en voiture ont augmenté d’environ 31 %, car les distances quotidiennes se sont allongées.",
+   [
+    "csr"
+   ]
+  ],
+  [
+   "Le bilan d’ensemble. Une étude estime que chaque euro public net dépensé pour le ticket à 9 euros a produit environ 1,6 euro de valeur pour la société, en comptant l’ensemble des gains pour les voyageurs ; jugé comme seule politique climatique, il reste très coûteux.",
+   [
+    "lieb"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Usage des transports publics",
+   "hausse",
+   "Trajets en train environ +34 à 35 % pendant le ticket à 9 euros ; à Tallinn, part des transports publics passée de 55 % à 63 % des trajets ; environ 14,5 millions d’utilisateurs du Deutschlandticket.",
+   "forte",
+   [
+    "lieb",
+    "csr",
+    "bmv"
+   ],
+   "positif"
+  ],
+  [
+   "Pollution de l’air (Allemagne, 2022)",
+   "baisse",
+   "Indice de pollution de référence en baisse de plus de 8 % pendant le ticket à 9 euros, puis remontée après sa fin.",
+   "moyenne",
+   [
+    "gs"
+   ],
+   "positif"
+  ],
+  [
+   "Émissions de CO2 (Deutschlandticket)",
+   "baisse modeste",
+   "Environ 2,5 millions de tonnes par an, soit environ 3 % des émissions de la voiture particulière, selon l’évaluation commandée par le ministère.",
+   "moyenne",
+   [
+    "bmv"
+   ],
+   "positif"
+  ],
+  [
+   "Trafic automobile",
+   "faible baisse",
+   "Environ −1,4 % à −5 % pour le ticket à 9 euros ; chez les acheteurs, environ 16 km de voiture en moins par semaine (environ −10 %), pour 32 km de transports publics en plus.",
+   "forte",
+   [
+    "lieb",
+    "andor"
+   ],
+   "positif"
+  ],
+  [
+   "Mobilité des ménages modestes et inactifs",
+   "hausse",
+   "À Tallinn, l’usage a surtout augmenté chez les chômeurs, les jeunes et les personnes âgées, plutôt par de nouveaux trajets ; le Deutschlandticket améliore la mobilité des ménages à bas revenu selon l’évaluation ministérielle.",
+   "moyenne",
+   [
+    "csr",
+    "bmv"
+   ],
+   "positif"
+  ],
+  [
+   "Retards des trains (Allemagne, 2022)",
+   "hausse",
+   "Part des trains régionaux en retard en hausse d’environ 41 %, et d’environ 18 % pour les grandes lignes, non couvertes par le ticket.",
+   "moyenne",
+   [
+    "lieb"
+   ],
+   "négatif"
+  ],
+  [
+   "Coût par tonne de CO2 évitée",
+   "très élevé",
+   "Environ 2 800 € par tonne selon une étude, environ 6 140 € selon une autre, pour le ticket à 9 euros.",
+   "moyenne",
+   [
+    "andor",
+    "lieb"
+   ],
+   "négatif"
+  ],
+  [
+   "Marche à pied (Tallinn)",
+   "baisse",
+   "Les trajets à pied ont baissé d’environ 40 %, un report non souhaité selon les auteurs.",
+   "moyenne",
+   [
+    "csr"
+   ],
+   "négatif"
+  ]
+ ],
+ "bilan": "Rendre les transports publics très bon marché augmente nettement leur fréquentation et améliore la mobilité des ménages modestes. Mais une grande partie des nouveaux trajets sont des loisirs ou remplacent la marche : le trafic automobile ne baisse que de quelques pour cent, ce qui rend le coût par tonne de CO2 évitée très élevé. En Allemagne en 2022, l’afflux de voyageurs a aussi fortement augmenté les retards.",
+ "gagnants": [
+  [
+   "Les usagers des transports publics, anciens et nouveaux, en particulier les ménages modestes, les chômeurs, les jeunes et les personnes âgées.",
+   [
+    "csr",
+    "bmv"
+   ]
+  ],
+  [
+   "Les habitants des villes, par une baisse de la pollution de l’air pendant le ticket à 9 euros.",
+   [
+    "gs"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les finances publiques, qui doivent compenser les recettes perdues.",
+   [
+    "andor",
+    "bmv"
+   ]
+  ],
+  [
+   "Les voyageurs réguliers du train, qui ont subi plus de retards en 2022.",
+   [
+    "lieb"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les résultats définitifs de l’évaluation du Deutschlandticket ne sont pas encore publiés : le rapport lu est un rapport intermédiaire.",
+   [
+    "bmv"
+   ]
+  ],
+  [
+   "L’effet à long terme de la gratuité sur la possession d’une voiture et sur les choix de logement n’est pas mesuré dans les sources retenues.",
+   [
+    "csr",
+    "lieb"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "csr",
+   "Tallinn, 2012-2013",
+   "Cats, Susilo et Reimal (2017), « The prospects of fare-free public transport: evidence from Tallinn », Transportation, 44(5), 1083-1104",
+   "Enquêtes de déplacements avant et après",
+   "Part des transports publics 55 % → 63 % ; trajets en voiture −10 % mais kilomètres en voiture +31 % ; marche −40 %",
+   "moyenne",
+   "https://link.springer.com/article/10.1007/s11116-016-9695-5"
+  ],
+  [
+   "lieb",
+   "Allemagne, 2022",
+   "Liebensteiner, Losert, Necker, Neumeier, Paetzold et Wichert (2026), « Almost Fare Free: Impact of a Cheap Public Transport Ticket on Mobility Patterns and Train Delays », CESifo Working Paper 11229, accepté au Journal of Public Economics",
+   "Différences de différences sur données de téléphonie, de trafic et de retards",
+   "Trajets en train +34-35 % ; voiture −1,4 à −5 % ; retards régionaux +41 % ; 6 140 € par tonne de CO2",
+   "moyenne",
+   "https://www.ifo.de/DocDL/cesifo1_wp11229.pdf"
+  ],
+  [
+   "andor",
+   "Allemagne, 2022",
+   "Andor, Dehos, Gillingham, Hansteen et Tomberg (2023), « Public Transport Pricing: An Evaluation of the 9-Euro Ticket and an Alternative Policy Proposal », Ruhr Economic Papers n° 1045",
+   "Panel de ménages",
+   "Report de la voiture vers les transports publics seulement marginal ; environ 2 800 € par tonne de CO2",
+   "faible",
+   "https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Ruhr_Economic_Papers/REP_23_1045.pdf"
+  ],
+  [
+   "gs",
+   "Allemagne, 2022",
+   "Gohl et Schrauth (2024), « JUE Insight: Ticket to paradise? The effect of a public transport subsidy on air quality », Journal of Urban Economics, 142, 103643",
+   "Différences de différences sur données de pollution",
+   "Indice de pollution −8 % et plus, remontée après la fin du ticket",
+   "moyenne",
+   "https://doi.org/10.1016/j.jue.2024.103643"
+  ],
+  [
+   "bmv",
+   "Allemagne, 2024-2025",
+   "Ministère fédéral des Transports (BMV), troisième rapport intermédiaire de l’évaluation du Deutschlandticket (consortium dirigé par infas), communiqué du 14 avril 2026",
+   "Enquêtes mensuelles et sources secondaires",
+   "14,5 millions d’utilisateurs ; environ 2,5 millions de tonnes de CO2 évitées par an",
+   "moyenne",
+   "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/027-schnieder-evaluation-deutschlandticket.html"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Climat",
+   "__CLIMAT__"
+  ]
+ ]
+}

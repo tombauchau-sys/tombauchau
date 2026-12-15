@@ -1,5 +1,8 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('15 décembre 2026', [
+        'Nouvelle rubrique <a href="mesures.html">Ce que donnent les mesures</a> : pour chaque grande mesure prise en Europe depuis 2000, ce que les études et évaluations officielles ont mesuré ensuite, conséquences positives et négatives, et solidité des preuves. Chaque fiche rassemble les évaluations publiées dans plusieurs pays européens, chaque affirmation renvoie à sa source.',
+    ]),
     ('14 décembre 2026', [
         'Repères : liens vers les textes officiels des grandes lois citées (Justel, Wallex, Gallilex, Chambre, ONEM). Correction : la réforme du chômage est décrite d’après l’ONEM (loi-programme du 18 juillet 2025, en vigueur le 1er mars 2026, arrêt de la Cour constitutionnelle du 10 septembre 2026) ; calendrier de l’âge de la pension précisé (66 ans en 2025, 67 ans en 2030).',
         'Repères d’histoire politique croisés avec un second manuel universitaire (Deschouwer, Caluwaerts, Meier, Reuchamps, Sinardet et van Haute, The Politics of Belgium, Routledge, 2026) : 29 repères confirmés, 12 nouveaux, et les désaccords entre auteurs signalés. Contexte complété sur la page Gouvernements.',

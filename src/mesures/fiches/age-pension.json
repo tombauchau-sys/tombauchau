@@ -1,0 +1,404 @@
+{
+ "slug": "age-pension",
+ "titre": "Reculer l’âge de la pension",
+ "famille": "Pensions et austérité",
+ "question": "Reculer l’âge de la pension fait-il travailler plus longtemps, et à quel prix ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Relever l’âge à partir duquel on peut prendre sa pension (âge légal ou âge de départ anticipé), pour que les gens travaillent plus longtemps et que le système dépense moins.",
+ "episodes": [
+  [
+   "Autriche",
+   "2000-2006",
+   "Âge de départ anticipé relevé progressivement de 60 à 62 ans environ pour les hommes, et de 55 à 57 ans environ pour les femmes.",
+   [
+    "sz"
+   ]
+  ],
+  [
+   "Allemagne",
+   "1999",
+   "Suppression d’une pension anticipée réservée aux femmes pour les générations nées après 1951 : leur âge de départ le plus précoce passe d’un coup de 60 à 63 ans.",
+   [
+    "gw",
+    "bggh"
+   ]
+  ],
+  [
+   "France",
+   "2010",
+   "Âge légal porté de 60 à 62 ans, par étapes rapides de quatre puis cinq mois par génération, pour les générations 1951 à 1955.",
+   [
+    "insee",
+    "rr"
+   ]
+  ],
+  [
+   "Italie",
+   "2011",
+   "Réforme « Fornero », adoptée en pleine récession et en pleine crise de la dette : âge de départ relevé jusqu’à six ans pour certaines catégories de travailleurs, sans délai d’adaptation.",
+   [
+    "bgm",
+    "sa"
+   ]
+  ],
+  [
+   "France",
+   "2023 et 2026",
+   "Âge légal relevé de 62 à 64 ans à raison de trois mois par génération à partir du 1er septembre 2023. La loi de financement de la sécurité sociale pour 2026 suspend ce calendrier jusqu’en janvier 2028 : l’âge légal est gelé à 62 ans et 9 mois. Évaluation provisoire.",
+   [
+    "t:0",
+    "t:1"
+   ]
+  ],
+  [
+   "Belgique",
+   "2025 et 2030",
+   "Âge légal porté de 65 à 66 ans en 2025, puis 67 ans en 2030 (loi du 10 août 2015). Trop récent : aucune évaluation n’est encore publiée.",
+   [
+    "t:2"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "France : vie-publique, loi du 30 décembre 2025 de financement de la sécurité sociale pour 2026 (suspension de la réforme de 2023)",
+   "https://www.vie-publique.fr/loi/300445-loi-de-financement-de-la-securite-sociale-2026-retraites-lfss"
+  ],
+  [
+   "France : vie-publique, loi du 14 avril 2023 portant réforme des retraites",
+   "https://www.vie-publique.fr/node/287916"
+  ],
+  [
+   "Belgique : Chambre, dossier DOC 54 1180 (loi du 10 août 2015 relevant l’âge de la pension)",
+   "https://www.lachambre.be/FLWB/html/54/F/54K1180.html"
+  ]
+ ],
+ "court": {
+  "sz": "Staubli et Zweimüller, 2013",
+  "rr": "Rabaté et Rochut, 2020",
+  "insee": "Insee, 2017",
+  "gw": "Geyer et Welteke, 2021",
+  "bgm": "Boeri et al., 2022",
+  "sa": "Serrano-Alarcón et al., 2023",
+  "bggh": "Barschkett et al., 2021"
+ },
+ "contexte": [
+  [
+   "Reculer l’âge de la pension ne fait pas seulement travailler plus longtemps : les personnes qui n’ont plus d’emploi à l’approche de l’âge de la pension restent plus longtemps au chômage, en invalidité ou sans revenu d’activité. Les évaluations mesurent donc à la fois l’emploi et ces « vases communicants » vers les autres régimes de la sécurité sociale.",
+   [
+    "sz",
+    "rr",
+    "gw"
+   ]
+  ],
+  [
+   "La vitesse et le moment comptent. La réforme française de 2010 a relevé l’âge de deux ans en quelques générations ; la réforme italienne de 2011 l’a relevé jusqu’à six ans d’un coup, en pleine récession, après qu’une lettre de la Banque centrale européenne a demandé une réforme radicale des pensions dans la crise de la dette.",
+   [
+    "insee",
+    "bgm"
+   ]
+  ],
+  [
+   "Les réformes récentes ne sont pas encore évaluées. En France, la hausse de 62 à 64 ans engagée en 2023 est suspendue depuis la loi de financement de la sécurité sociale pour 2026 : l’âge légal reste à 62 ans et 9 mois jusqu’en janvier 2028. En Belgique, l’âge légal est passé à 66 ans en 2025.",
+   [
+    "t:0",
+    "t:1"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Dans une population qui vieillit, travailler plus longtemps augmente les cotisations et réduit le nombre d’années de pension à payer, ce qui allège le financement des pensions.",
+   [
+    "sz"
+   ]
+  ],
+  [
+   "Reculer l’âge fait effectivement travailler plus longtemps une partie des seniors et réduit les dépenses publiques nettes, même après avoir compté les dépenses de chômage et d’invalidité supplémentaires.",
+   [
+    "sz",
+    "rr",
+    "insee"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Tous ne peuvent pas travailler plus longtemps : ceux qui ont un emploi pénible, une santé fragile ou pas d’emploi restent plus longtemps au chômage ou en invalidité, ce qui reporte une partie de la dépense ailleurs.",
+   [
+    "sz",
+    "rr",
+    "sa"
+   ]
+  ],
+  [
+   "Travailler plus longtemps peut nuire à la santé, en particulier pour les personnes en emploi physique ou déjà en moins bonne santé.",
+   [
+    "sa",
+    "bggh"
+   ]
+  ],
+  [
+   "Les seniors retenus dans l’entreprise peuvent prendre la place d’autres travailleurs, notamment des jeunes.",
+   [
+    "bgm"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Qui peut continuer à travailler. En Autriche, la hausse de l’emploi est la plus forte chez les salariés bien payés et en bonne santé ; les salariés mal payés et en moins bonne santé ont continué à partir tôt par l’invalidité ou ont attendu au chômage. En Italie, ce sont les femmes ouvrières et mal payées qui ont le plus basculé vers le chômage et l’invalidité.",
+   [
+    "sz",
+    "sa"
+   ]
+  ],
+  [
+   "La situation de départ. En Allemagne, les femmes en emploi sont restées en emploi et celles au chômage ou inactives le sont restées plus longtemps : la réforme a surtout prolongé la situation de chacune, sans pousser activement vers d’autres aides ; les auteurs y voient une hausse des inégalités au sein des générations touchées.",
+   [
+    "gw"
+   ]
+  ],
+  [
+   "La conjoncture et la vitesse. En Italie, la réforme soudaine de 2011 a touché des entreprises qui réduisaient déjà leurs effectifs : chaque senior retenu s’accompagne d’environ 0,7 emploi de moins chez les travailleurs d’âge moyen et 0,2 chez les jeunes. Les auteurs recommandent des réformes plus progressives et des règles de départ plus souples.",
+   [
+    "bgm"
+   ]
+  ],
+  [
+   "Le coût réel pour les finances publiques. En France, environ un cinquième des économies sur les pensions de la réforme de 2010 est compensé par des dépenses plus élevées dans d’autres régimes ; en Autriche, l’économie nette reste importante une fois comptés le chômage, l’invalidité et les impôts supplémentaires.",
+   [
+    "rr",
+    "sz"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Emploi des seniors",
+   "hausse",
+   "Autriche : +9,75 points d’emploi chez les hommes concernés et +11 points chez les femmes. France 2010 : probabilité d’avoir un emploi à 60 ans +17 points pour les hommes et +16 pour les femmes. Italie 2011 : +10 à 12 points de femmes en emploi entre 60 et 63 ans. Allemagne : hausse de l’emploi des femmes de 60 ans et plus.",
+   "forte",
+   [
+    "sz",
+    "insee",
+    "sa",
+    "gw"
+   ],
+   "positif"
+  ],
+  [
+   "Dépenses publiques nettes",
+   "baisse",
+   "Autriche : un an de plus pour l’âge de départ anticipé réduit les dépenses publiques nettes d’environ 107 millions d’euros pour une génération d’hommes et 122 millions pour une génération de femmes, après prise en compte du chômage, de l’invalidité et des impôts supplémentaires. France 2010 : environ un cinquième de l’économie est compensé par d’autres régimes.",
+   "forte",
+   [
+    "sz",
+    "rr"
+   ],
+   "positif"
+  ],
+  [
+   "Chômage et inactivité des seniors",
+   "hausse",
+   "Autriche : chômage +12,5 points chez les hommes et +11,8 chez les femmes concernés. France 2010 : chômage +7 points pour les hommes et +6 pour les femmes à 60 ans. Allemagne et Italie : hausse du chômage et de l’inactivité des femmes concernées, d’une ampleur proche de la hausse de l’emploi en Italie.",
+   "forte",
+   [
+    "sz",
+    "insee",
+    "rr",
+    "gw",
+    "sa"
+   ],
+   "négatif"
+  ],
+  [
+   "Invalidité et arrêts maladie",
+   "hausse",
+   "France 2010 : forte hausse du passage par l’invalidité. Italie : invalidité +2 points chez les femmes de 60 à 63 ans, arrêts maladie des ouvrières en emploi +5 à 7 points. Autriche : effet négligeable sur l’invalidité.",
+   "moyenne",
+   [
+    "rr",
+    "sa",
+    "sz"
+   ],
+   "négatif"
+  ],
+  [
+   "Santé des femmes concernées",
+   "baisse",
+   "Italie : hospitalisations pour troubles mentaux +0,2 point (+69 %) et pour blessures +0,5 point (+88 %), surtout chez les femmes déjà en moins bonne santé ; pas d’effet mesuré chez les hommes. Allemagne : plus de diagnostics de troubles liés au stress, de troubles de l’humeur, d’obésité et d’arthrose, sans aucun effet positif sur la santé (étude non encore publiée en revue).",
+   "moyenne",
+   [
+    "sa",
+    "bggh"
+   ],
+   "négatif"
+  ],
+  [
+   "Inégalités entre seniors",
+   "hausse",
+   "Ceux qui sont en bonne santé et bien payés travaillent plus longtemps ; les autres passent plus de temps au chômage, en invalidité ou sans revenu. Les auteurs de l’étude allemande concluent à une hausse des inégalités au sein des générations touchées.",
+   "moyenne",
+   [
+    "sz",
+    "sa",
+    "gw"
+   ],
+   "négatif"
+  ],
+  [
+   "Emploi des autres âges",
+   "baisse",
+   "Italie 2011 : dans les entreprises où des seniors ont été retenus, environ 0,7 emploi de moins chez les travailleurs d’âge moyen et 0,2 chez les jeunes par senior retenu ; ces entreprises réduisaient déjà leurs effectifs avant la réforme. Une seule étude.",
+   "moyenne",
+   [
+    "bgm"
+   ],
+   "négatif"
+  ],
+  [
+   "Mortalité",
+   "non établi",
+   "Les sources retenues pour cette fiche ne mesurent pas l’effet sur la mortalité.",
+   "",
+   [],
+   "incertain"
+  ]
+ ],
+ "bilan": "Reculer l’âge de la pension fait travailler plus longtemps une partie importante des seniors, et réduit les dépenses publiques nettes, même en tenant compte des autres aides. Mais une partie presque aussi grande passe ces années supplémentaires au chômage, en invalidité ou sans emploi, surtout les moins bien payés et les moins en bonne santé : en France, environ un cinquième de l’économie sur les pensions est reporté vers d’autres régimes. Plusieurs études trouvent des effets négatifs sur la santé de certaines femmes, et en Italie, une réforme brutale en récession s’est accompagnée de moins d’emplois pour les travailleurs plus jeunes.",
+ "gagnants": [
+  [
+   "Les finances publiques et les cotisants futurs, grâce à des dépenses nettes plus faibles.",
+   [
+    "sz",
+    "rr"
+   ]
+  ],
+  [
+   "Les seniors en bonne santé et bien payés, qui gardent leur emploi et leur salaire plus longtemps.",
+   [
+    "sz"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les seniors sans emploi, en emploi pénible ou en moins bonne santé, qui passent plus d’années au chômage, en invalidité ou sans revenu d’activité avant la pension.",
+   [
+    "sz",
+    "rr",
+    "sa"
+   ]
+  ],
+  [
+   "Certaines femmes, dont la santé se dégrade quand elles doivent travailler plus longtemps, en Italie et en Allemagne.",
+   [
+    "sa",
+    "bggh"
+   ]
+  ],
+  [
+   "En Italie, les travailleurs d’âge moyen et, dans une moindre mesure, les jeunes des entreprises où des seniors ont été retenus.",
+   [
+    "bgm"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les relèvements récents ne sont pas évalués : le passage à 66 ans en Belgique en 2025, et la réforme française de 2023, suspendue à 62 ans et 9 mois jusqu’en janvier 2028.",
+   [
+    "t:0"
+   ]
+  ],
+  [
+   "Les effets sur la mortalité et la santé à long terme ne sont pas couverts par les sources retenues ; l’étude allemande sur la santé n’est pas encore publiée dans une revue relue par les pairs.",
+   [
+    "bggh"
+   ]
+  ],
+  [
+   "L’effet sur l’emploi des jeunes repose sur une seule étude, dans le contexte particulier d’une réforme soudaine en récession.",
+   [
+    "bgm"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "sz",
+   "Autriche, 2000-2006",
+   "Staubli et Zweimüller (2013), « Does raising the early retirement age increase employment of older workers? », Journal of Public Economics, 108, 17-32",
+   "Comparaison des générations touchées et non touchées, données administratives",
+   "Emploi +9,75 points (hommes) et +11 (femmes) ; chômage +12,5 et +11,8 ; invalidité négligeable ; économie nette de 107 et 122 millions d’euros par génération et par année de recul",
+   "forte",
+   "https://doi.org/10.1016/j.jpubeco.2013.09.003"
+  ],
+  [
+   "rr",
+   "France, 2010",
+   "Rabaté et Rochut (2020), « Employment and substitution effects of raising the statutory retirement age in France », Journal of Pension Economics and Finance, 19(3), 293-308",
+   "Différences de différences entre générations successives, données de l’Assurance retraite",
+   "Effet important sur l’emploi, mais forte hausse du chômage et de l’invalidité ; environ un cinquième de l’économie compensé par d’autres régimes",
+   "forte",
+   "https://doi.org/10.1017/S1474747218000392"
+  ],
+  [
+   "insee",
+   "France, 2010",
+   "Dubois et Koubi (2017), « Postponing the retirement age and employment rate for seniors: the case of the 2010 pension reform », Insee Analyses n° 30, 5 janvier 2017",
+   "Comparaison des premières générations touchées avec celles qui les précèdent",
+   "À 60 ans : activité +24 points (hommes) et +22 (femmes) ; emploi +17 et +16 ; chômage +7 et +6 ; temps partiel +3 et +7",
+   "moyenne",
+   "https://insee.fr/en/statistiques/2648638"
+  ],
+  [
+   "gw",
+   "Allemagne, 1999",
+   "Geyer et Welteke (2021), « Closing Routes to Retirement for Women: How Do They Respond? », Journal of Human Resources, 56(1), 311-341",
+   "Régression sur discontinuité entre générations de femmes",
+   "Hausse de l’emploi, du chômage et de l’inactivité des femmes de 60 ans et plus ; chacune reste plus longtemps dans sa situation",
+   "forte",
+   "https://econpapers.repec.org/RePEc:uwp:jhriss:v:56:y:2021:i:1:p:311-341"
+  ],
+  [
+   "bgm",
+   "Italie, 2011",
+   "Boeri, Garibaldi et Moen (2022), « In medio stat victus: Labor Demand Effects of an Increase in the Retirement Age », Journal of Population Economics",
+   "Données de l’INPS sur environ 80 000 entreprises, dont 27 000 avec des seniors retenus",
+   "Par senior retenu : environ −0,7 emploi d’âge moyen et −0,2 emploi de jeune ; entreprises touchées déjà en déclin",
+   "moyenne",
+   "https://doi.org/10.1007/s00148-021-00871-0"
+  ],
+  [
+   "sa",
+   "Italie, 2011",
+   "Serrano-Alarcón et al. (2023), « Health and labor market effects of an unanticipated rise in retirement age », Health Economics, 32(12), 2745-2767",
+   "Comparaison des générations 1951 et 1952, données hospitalières et enquête SHARE",
+   "Femmes : emploi +10 à 12 points, chômage ou inactivité en hausse comparable, invalidité +2 points ; hospitalisations pour troubles mentaux +69 % et pour blessures +88 % ; pas d’effet sur la santé des hommes",
+   "forte",
+   "https://doi.org/10.1002/hec.4749"
+  ],
+  [
+   "bggh",
+   "Allemagne, 1999",
+   "Barschkett, Geyer, Haan et Hammerschmid (2021), « The Effects of an Increase in the Retirement Age on Health – Evidence from Administrative Data », IZA Discussion Paper n° 14893",
+   "Régression sur discontinuité et différences de différences, diagnostics médicaux de l’assurance maladie",
+   "Femmes de 60 à 62 ans : troubles liés au stress, troubles de l’humeur, obésité et arthrose en hausse ; aucun effet positif sur la santé",
+   "moyenne",
+   "https://docs.iza.org/dp14893.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Pensions",
+   "__PENSIONS__"
+  ],
+  [
+   "Gouvernement Michel I",
+   "__GOUV__#g-michel-1"
+  ]
+ ]
+}

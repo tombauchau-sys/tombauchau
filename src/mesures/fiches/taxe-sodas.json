@@ -1,0 +1,287 @@
+{
+ "slug": "taxe-sodas",
+ "titre": "Taxer les boissons sucrées",
+ "famille": "Impôts",
+ "question": "Taxer les sodas fait-il baisser la consommation de sucre et l’obésité ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Taxer les boissons sucrées, ou plus largement certains produits jugés mauvais pour la santé, pour en augmenter le prix, réduire leur consommation, pousser les fabricants à réduire le sucre et financer la santé.",
+ "episodes": [
+  [
+   "Hongrie",
+   "2011",
+   "« Taxe sur les produits de santé publique » sur les aliments trop riches en sucre, en sel ou en caféine (sucreries, snacks salés, boissons sucrées, boissons énergisantes…), introduite en septembre 2011.",
+   [
+    "ber",
+    "who"
+   ]
+  ],
+  [
+   "France",
+   "2012",
+   "Taxe de 7,16 centimes d’euro par litre hors TVA (environ 7,55 centimes au détail) sur les boissons avec sucre ou édulcorant ajouté, en janvier 2012.",
+   [
+    "cap",
+    "bsv"
+   ]
+  ],
+  [
+   "Royaume-Uni",
+   "2018",
+   "Taxe à deux niveaux sur les fabricants : 24 pence par litre au-delà de 8 g de sucre pour 100 ml, 18 pence entre 5 et 8 g ; annoncée en mars 2016 et appliquée en avril 2018 pour pousser à réduire le sucre.",
+   [
+    "rog",
+    "pell"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "bsv": "Berardi et al., 2016",
+  "cap": "Capacci et al., 2019",
+  "rog": "Rogers et al., PLOS Medicine 2023",
+  "pell": "Rogers et al., BMJ Open 2023",
+  "ber": "Berezvai et al., 2024",
+  "who": "OMS Europe, 2015"
+ },
+ "contexte": [
+  [
+   "Les boissons sucrées sont la première source de sucre ajouté chez les enfants, et leur consommation est plus forte dans les quartiers défavorisés, où l’obésité est aussi plus fréquente.",
+   [
+    "rog"
+   ]
+  ],
+  [
+   "Les taxes diffèrent beaucoup : un montant fixe par litre faible en France, une taxe à paliers selon la teneur en sucre au Royaume-Uni, visant d’abord les fabricants, une taxe sur un large panier de produits en Hongrie. Ces choix changent la réaction des fabricants et des consommateurs.",
+   [
+    "cap",
+    "rog",
+    "ber"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Réduire la consommation de sucre et l’obésité, en particulier chez les enfants.",
+   [
+    "rog"
+   ]
+  ],
+  [
+   "Inciter les fabricants à réduire la teneur en sucre de leurs produits.",
+   [
+    "pell",
+    "who"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "La taxe pèse plus lourdement sur les ménages modestes, qui consacrent une plus grande part de leur budget aux produits taxés.",
+   [
+    "ber"
+   ]
+  ],
+  [
+   "Les consommateurs peuvent se reporter sur d’autres produits sucrés non taxés.",
+   [
+    "pell"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le niveau de la taxe. En France, la taxe a été entièrement répercutée sur le prix des sodas, mais elle était trop faible pour changer nettement les achats selon les auteurs : au plus environ un demi-litre de moins par personne et par an.",
+   [
+    "cap",
+    "bsv"
+   ]
+  ],
+  [
+   "La conception. Au Royaume-Uni, la taxe à paliers a poussé à réduire le sucre plutôt que les volumes : les achats de boissons du palier le plus taxé ont baissé, mais le volume total de boissons achetées n’a pas diminué.",
+   [
+    "pell"
+   ]
+  ],
+  [
+   "La durée. L’OMS Europe constatait en 2015, quatre ans après l’introduction, une baisse de la consommation des produits taxés en Hongrie. Une étude de plus long terme trouve que cette baisse s’est ensuite effacée : en 2018, la plupart des produits taxés étaient revenus au-dessus de leur niveau de 2010, alors que les revenus avaient augmenté d’environ 21 % et que le montant de la taxe n’avait pas suivi la hausse des prix.",
+   [
+    "who",
+    "ber"
+   ]
+  ],
+  [
+   "Une correction. L’étude britannique la plus citée sur les achats de sucre a été retirée puis corrigée : la baisse du sucre acheté dans les boissons passe de 30 g (−10 %) à environ 8 g (−3 %) par ménage et par semaine.",
+   [
+    "pell"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Obésité des enfants (Royaume-Uni)",
+   "baisse chez les filles",
+   "Chez les filles de 10-11 ans, la prévalence de l’obésité est inférieure de 1,6 point (−8 %) à la tendance attendue, et de 2,4 points dans les zones les plus défavorisées ; pas de changement chez les garçons de 10-11 ans ni chez les enfants de 4-5 ans.",
+   "moyenne",
+   [
+    "rog"
+   ],
+   "positif"
+  ],
+  [
+   "Sucre acheté dans les boissons (Royaume-Uni)",
+   "baisse modeste",
+   "Selon la version corrigée, environ 8 g de sucre (−3 %) de moins par ménage et par semaine un an après ; volume total de boissons inchangé ou en légère hausse.",
+   "moyenne",
+   [
+    "pell"
+   ],
+   "positif"
+  ],
+  [
+   "Prix (France, Hongrie)",
+   "hausse",
+   "Taxe entièrement répercutée sur le prix des sodas en France dans les six mois ; en Hongrie, répercussion immédiate et complète pour la plupart des produits.",
+   "moyenne",
+   [
+    "bsv",
+    "cap",
+    "ber"
+   ],
+   "neutre"
+  ],
+  [
+   "Achats de sodas (France)",
+   "pas de baisse nette",
+   "Au plus une très faible baisse, d’environ un demi-litre par personne et par an, avec des résultats peu robustes.",
+   "moyenne",
+   [
+    "cap"
+   ],
+   "neutre"
+  ],
+  [
+   "Consommation à long terme (Hongrie)",
+   "retour à la hausse",
+   "Après une baisse les premières années, la plupart des produits taxés sont revenus au-dessus de leur niveau de 2010 en 2018 ; seuls les biscuits sucrés et les boissons pauvres en fruits restent plus bas.",
+   "moyenne",
+   [
+    "ber"
+   ],
+   "négatif"
+  ],
+  [
+   "Charge sur les ménages modestes (Hongrie)",
+   "plus lourde",
+   "Les ménages à bas revenu consacrent une plus grande part de leur budget aux produits taxés : la taxe est régressive.",
+   "moyenne",
+   [
+    "ber"
+   ],
+   "négatif"
+  ]
+ ],
+ "bilan": "L’effet d’une taxe sur les boissons sucrées dépend de son niveau et de sa conception. En France, une taxe faible a été répercutée sur les prix sans changer nettement les achats. Au Royaume-Uni, une taxe à paliers visant les fabricants est associée à une baisse de 8 % de l’obésité chez les filles de 10-11 ans, mais pas chez les garçons ni les plus jeunes, et à une baisse modeste du sucre acheté. En Hongrie, l’effet sur la consommation s’est effacé en quelques années avec la hausse des revenus. Ces taxes pèsent proportionnellement plus sur les ménages modestes.",
+ "gagnants": [
+  [
+   "Au Royaume-Uni, les filles de 10-11 ans, surtout dans les zones les plus défavorisées, où la baisse de l’obésité est la plus forte.",
+   [
+    "rog"
+   ]
+  ],
+  [
+   "Les budgets publics de santé, qui reçoivent les recettes en Hongrie.",
+   [
+    "who"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les ménages modestes, pour qui la taxe représente une plus grande part du budget.",
+   [
+    "ber"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les études britanniques montrent une association dans le temps, pas une preuve causale : d’autres changements simultanés ne peuvent pas être exclus.",
+   [
+    "rog"
+   ]
+  ],
+  [
+   "L’effet de la taxe française sur la santé n’a pas été mesuré, et les données d’achat ne couvrent pas les boissons consommées hors du domicile.",
+   [
+    "cap"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "bsv",
+   "France, 2012",
+   "Berardi, Sevestre, Tépaut et Vigneron (2016), « The impact of a ‘soda tax’ on prices: evidence from French micro data », Applied Economics, 48(41), 3976-3994",
+   "Différences de différences sur plus de 500 000 relevés de prix",
+   "Taxe entièrement répercutée sur les sodas en six mois, partiellement sur les eaux aromatisées ; répercussion variable selon les marques et enseignes",
+   "moyenne",
+   "https://hal-amu.archives-ouvertes.fr/hal-01440299"
+  ],
+  [
+   "cap",
+   "France, 2012",
+   "Capacci, Allais, Bonnet et Mazzocchi (2019), « The impact of the French soda tax on prices and purchases. An ex post evaluation », PLoS ONE, 14(10), e0223196",
+   "Données d’achat des ménages",
+   "Prix des sodas +4,7 à 8,2 % ; achats au plus en très légère baisse, résultats peu robustes ; taxe jugée trop faible",
+   "moyenne",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788734"
+  ],
+  [
+   "rog",
+   "Angleterre, 2013-2019",
+   "Rogers et al. (2023), « Associations between trajectories of obesity prevalence in English primary school children and the UK soft drinks industry levy », PLOS Medicine, 20(1), e1004160",
+   "Séries temporelles interrompues sur plus d’un million d’enfants par an",
+   "Filles de 10-11 ans : obésité −1,6 point (−8 %) ; pas d’effet chez les garçons de 10-11 ans ni à 4-5 ans",
+   "moyenne",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879401"
+  ],
+  [
+   "pell",
+   "Grande-Bretagne, 2018-2019",
+   "Rogers, Pell, Mytton et al. (2023), « Changes in soft drinks purchased by British households associated with the UK soft drinks industry levy: a controlled interrupted time series analysis », BMJ Open, 13, e077059 — version corrigée de Pell et al. (2021, The BMJ, 372:n254), article retiré par la revue en décembre 2023",
+   "Séries temporelles interrompues contrôlées",
+   "Version corrigée : sucre acheté −8 g (−3 %) par ménage et par semaine ; volume de boissons inchangé ou en légère hausse",
+   "moyenne",
+   "https://doi.org/10.1136/bmjopen-2023-077059"
+  ],
+  [
+   "ber",
+   "Hongrie, 2010-2018",
+   "Berezvai, Vitrai, Tóth, Brys, Bakacs et Joó (2024), « Long-term impact of unhealthy food tax on consumption and the drivers behind: A longitudinal study in Hungary », Health Policy, 146, 105098",
+   "Données d’achat de long terme",
+   "Baisse initiale puis retour à la hausse de la plupart des produits taxés en 2018 ; taxe entièrement répercutée ; taxe régressive",
+   "moyenne",
+   "https://unipub.lib.uni-corvinus.hu/10020/1/1-s2.0-S0168851024001088-main.pdf"
+  ],
+  [
+   "who",
+   "Hongrie, 2011-2014",
+   "Bureau régional de l’OMS pour l’Europe (2015), Public health product tax in Hungary: an example of successful intersectoral action using a fiscal tool to promote healthier food choices and raise revenues for public health, note de bonne pratique",
+   "Note de synthèse d’une organisation internationale",
+   "Quatre ans après l’introduction, la consommation des produits taxés a baissé ; la taxe finance des services de santé publique",
+   "faible",
+   "https://iris.who.int/handle/10665/375098"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Santé",
+   "__SANTE__"
+  ],
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ]
+ ]
+}

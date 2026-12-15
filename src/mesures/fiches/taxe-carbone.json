@@ -1,0 +1,336 @@
+{
+ "slug": "taxe-carbone",
+ "titre": "Taxer le carbone",
+ "famille": "Énergie, climat et transports",
+ "question": "Une taxe carbone réduit-elle les émissions, et coûte-t-elle des emplois ou du pouvoir d’achat ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Taxer les énergies fossiles selon le CO2 qu’elles émettent, pour rendre les émissions plus chères et pousser ménages et entreprises à en émettre moins.",
+ "episodes": [
+  [
+   "Suède",
+   "depuis 1991",
+   "Taxe carbone sur les carburants du transport, accompagnée de l’application de la TVA aux carburants.",
+   [
+    "and",
+    "yu"
+   ]
+  ],
+  [
+   "Royaume-Uni",
+   "depuis 2013",
+   "« Carbon Price Support » : taxe carbone sur la production d’électricité, passée d’environ 5,9 € à 26 € par tonne de CO2 entre 2013 et 2017.",
+   [
+    "ler"
+   ]
+  ],
+  [
+   "France",
+   "depuis 2014",
+   "« Composante carbone » intégrée aux taxes sur l’énergie ; la trajectoire prévoyait 56 € par tonne en 2020 et 100 € en 2030, mais elle a été gelée à 44,6 € par tonne, son niveau de 2018, après le mouvement des gilets jaunes.",
+   [
+    "ccf24",
+    "dus"
+   ]
+  ],
+  [
+   "Europe",
+   "depuis les années 1990",
+   "Quinze pays européens appliquent une taxe carbone, surtout sur les émissions non couvertes par le marché européen du carbone.",
+   [
+    "ms"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "and": "Andersson, 2019",
+  "yu": "Yu, 2023",
+  "ler": "Leroutier, 2022",
+  "ms": "Metcalf et Stock, 2023",
+  "dus": "Dussaux (OCDE), 2020",
+  "doue": "Douenne, 2020",
+  "df": "Douenne et Fabre, 2022",
+  "ccf24": "Cour des comptes (France), 2024"
+ },
+ "contexte": [
+  [
+   "Les économistes considèrent souvent la taxe carbone comme le moyen le moins coûteux de réduire les émissions ; les gouvernements craignent surtout ses effets sur l’emploi, la croissance et le pouvoir d’achat.",
+   [
+    "ms",
+    "ler"
+   ]
+  ],
+  [
+   "En France, la composante carbone est la principale raison de la hausse des recettes de la fiscalité de l’énergie, passées de 43,7 milliards d’euros en 2012 à 59,8 milliards en 2021.",
+   [
+    "ccf24"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Réduire les émissions là où cela coûte le moins, en laissant chacun choisir comment s’adapter.",
+   [
+    "and",
+    "ler"
+   ]
+  ],
+  [
+   "Dégager des recettes qui peuvent être rendues aux ménages ou servir à baisser d’autres impôts.",
+   [
+    "ms",
+    "doue"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "La taxe pèse plus lourdement sur les ménages modestes et sur ceux qui dépendent de la voiture, notamment à la campagne.",
+   [
+    "doue",
+    "ccf24"
+   ]
+  ],
+  [
+   "Elle est difficile à faire accepter : la hausse prévue en France a été abandonnée après le mouvement des gilets jaunes.",
+   [
+    "df",
+    "ccf24"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le secteur. Les effets mesurés les plus forts concernent l’électricité britannique, où le charbon pouvait être remplacé par le gaz, et le transport en Suède. Pour l’ensemble des émissions, l’effet mesuré en Europe est plus modeste : environ −4 à −6 % cumulés pour une taxe de 40 dollars par tonne couvrant 30 % des émissions.",
+   [
+    "ler",
+    "and",
+    "ms"
+   ]
+  ],
+  [
+   "La sensibilité des comportements. En Suède, la demande d’essence réagit trois fois plus à la taxe carbone qu’à une hausse de prix équivalente : les simulations fondées sur les seules réactions aux prix sous-estimeraient donc l’effet de la taxe.",
+   [
+    "and"
+   ]
+  ],
+  [
+   "L’usage des recettes. Une taxe carbone française dont les recettes seraient reversées à parts égales à chaque adulte deviendrait progressive en moyenne, mais une partie importante des ménages modestes, notamment ruraux, resterait perdante.",
+   [
+    "doue"
+   ]
+  ],
+  [
+   "Les croyances. Après le mouvement des gilets jaunes, les Français surestimaient leurs pertes nettes liées à une taxe carbone avec redistribution, la pensaient à tort régressive et inefficace pour l’environnement ; l’information n’a que peu changé ces croyances.",
+   [
+    "df"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Émissions du transport (Suède)",
+   "baisse",
+   "Émissions du transport environ 11 % plus basses qu’un groupe de pays de comparaison, dont environ 6,3 % dus à la taxe carbone seule ; une réplication publiée trouve 7,7 %.",
+   "forte",
+   [
+    "and",
+    "yu"
+   ],
+   "positif"
+  ],
+  [
+   "Émissions de l’électricité (Royaume-Uni)",
+   "forte baisse",
+   "Émissions du secteur électrique environ 26 % plus basses par an entre 2013 et 2017, dont au moins 80 % attribuables à la taxe.",
+   "moyenne",
+   [
+    "ler"
+   ],
+   "positif"
+  ],
+  [
+   "Émissions totales (Europe)",
+   "baisse modeste",
+   "Environ −4 à −6 % cumulés pour une taxe de 40 dollars par tonne couvrant 30 % des émissions.",
+   "moyenne",
+   [
+    "ms"
+   ],
+   "positif"
+  ],
+  [
+   "Émissions de l’industrie (France)",
+   "baisse",
+   "Émissions de l’industrie manufacturière environ 5 % plus basses en 2018 grâce à la taxe, après cinq ans.",
+   "moyenne",
+   [
+    "dus"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi et croissance",
+   "pas d’effet négatif",
+   "Aucun effet négatif robuste sur la croissance du PIB et de l’emploi dans les pays européens ; dans l’industrie française, effet net sur l’emploi faible et légèrement positif (environ +0,8 %).",
+   "forte",
+   [
+    "ms",
+    "dus"
+   ],
+   "neutre"
+  ],
+  [
+   "Pouvoir d’achat des ménages modestes (France)",
+   "baisse plus forte",
+   "La taxe carbone française est régressive. Plus largement, la fiscalité de l’énergie représente environ 3,9 % du revenu des 20 % de ménages les plus modestes, contre 1,1 % pour les 20 % les plus aisés.",
+   "moyenne",
+   [
+    "doue",
+    "ccf24"
+   ],
+   "négatif"
+  ],
+  [
+   "Émissions totales (France)",
+   "non établi",
+   "La Cour des comptes ne voit pas de lien immédiatement visible entre la hausse des recettes depuis 2014 et les émissions, qui ont stagné, et rappelle que les réactions aux prix sont faibles ; l’effet propre de la taxe sur l’ensemble des émissions françaises n’est pas mesuré.",
+   "faible",
+   [
+    "ccf24"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Les taxes carbone européennes réduisent les émissions là où elles s’appliquent : environ −6 à −8 % pour le transport en Suède, environ −26 % par an pour l’électricité britannique, environ −5 % pour l’industrie française. Elles n’ont pas eu d’effet négatif robuste sur l’emploi ni sur la croissance. Leur principal coût est social et politique : elles pèsent plus sur les ménages modestes et ruraux, et la hausse prévue en France a été abandonnée en 2018.",
+ "gagnants": [
+  [
+   "Le climat, dans les secteurs où la taxe s’applique.",
+   [
+    "and",
+    "ler"
+   ]
+  ],
+  [
+   "Les ménages modestes, si les recettes leur sont reversées, mais pas tous.",
+   [
+    "doue"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les ménages modestes et ceux qui dépendent des énergies fossiles, notamment les ménages ruraux et périurbains, si les recettes ne sont pas reversées.",
+   [
+    "doue",
+    "ccf24"
+   ]
+  ],
+  [
+   "Les centrales et les entreprises les plus émettrices, dont une partie a fermé au Royaume-Uni.",
+   [
+    "ler"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "L’effet de la composante carbone française sur l’ensemble des émissions du pays n’a pas été isolé dans les sources retenues.",
+   [
+    "ccf24"
+   ]
+  ],
+  [
+   "L’effet d’une taxe beaucoup plus élevée que celles déjà appliquées n’est connu que par des simulations.",
+   [
+    "dus",
+    "ms"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "and",
+   "Suède, 1990-2005",
+   "Andersson (2019), « Carbon Taxes and CO2 Emissions: Sweden as a Case Study », American Economic Journal: Economic Policy, 11(4), 1-30",
+   "Contrôle synthétique (pays de l’OCDE comparables)",
+   "Émissions du transport −11 %, dont 6,3 % dus à la taxe ; demande d’essence trois fois plus sensible à la taxe qu’au prix",
+   "moyenne",
+   "https://www.aeaweb.org/doi/10.1257/pol.20170144"
+  ],
+  [
+   "yu",
+   "Suède",
+   "Yu (2023), « Carbon Taxes and CO2 Emissions: A Replication of Andersson », Economics (De Gruyter)",
+   "Réplication",
+   "Émissions du transport par habitant −7,7 % dues à la taxe carbone",
+   "moyenne",
+   "https://www.degruyterbrill.com/document/doi/10.1515/econ-2022-0109/pdf"
+  ],
+  [
+   "ler",
+   "Royaume-Uni, 2013-2017",
+   "Leroutier (2022), « Carbon pricing and power sector decarbonization: Evidence from the UK », Journal of Environmental Economics and Management, 111, 102580",
+   "Contrôle synthétique (pays européens)",
+   "Émissions de l’électricité −26 % par an, au moins 80 % dus à la taxe",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:hal:psewpa:halshs-03265636"
+  ],
+  [
+   "ms",
+   "Europe, 30 ans de données",
+   "Metcalf et Stock (2023), « The Macroeconomic Impact of Europe’s Carbon Taxes », American Economic Journal: Macroeconomics, 15(3), 265-286",
+   "Séries temporelles macroéconomiques",
+   "Pas d’effet négatif robuste sur PIB et emploi ; émissions −4 à −6 % cumulés",
+   "moyenne",
+   "https://www.nber.org/papers/w27488"
+  ],
+  [
+   "dus",
+   "France, 2001-2018",
+   "Dussaux (2020), « The joint effects of energy prices and carbon taxes on environmental and economic performance: Evidence from the French manufacturing sector », OECD Environment Working Paper n° 154",
+   "Données de 8 000 entreprises manufacturières",
+   "Émissions −5 % grâce à la taxe ; emploi net environ +0,8 %",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:oec:envaaa:154-en"
+  ],
+  [
+   "doue",
+   "France",
+   "Douenne (2020), « The Vertical and Horizontal Distributive Effects of Energy Taxes: A Case Study of a French Policy », The Energy Journal, 41(3), 231-254",
+   "Microsimulation",
+   "Taxe régressive ; progressive avec reversement forfaitaire, mais de nombreux ménages modestes restent perdants",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:sae:enejou:v:41:y:2020:i:3:p:231-254"
+  ],
+  [
+   "df",
+   "France, 2019",
+   "Douenne et Fabre (2022), « Yellow Vests, Pessimistic Beliefs, and Carbon Tax Aversion », American Economic Journal: Economic Policy, 14(1), 81-110",
+   "Enquête représentative de plus de 3 000 personnes",
+   "Rejet massif d’une taxe avec redistribution, fondé sur des croyances pessimistes",
+   "moyenne",
+   "https://dare.uva.nl/id/330a3953-3936-4919-b502-19537ef96c7c"
+  ],
+  [
+   "ccf24",
+   "France, 2012-2022",
+   "Cour des comptes (2024), La place de la fiscalité de l’énergie dans la politique énergétique et climatique française, observations définitives S2024-0646, 6 septembre 2024",
+   "Enquête",
+   "Composante carbone gelée à 44,6 € par tonne ; fiscalité de l’énergie régressive (3,9 % contre 1,1 % du revenu)",
+   "moyenne",
+   "https://www.ccomptes.fr/fr/publications/la-place-de-la-fiscalite-de-lenergie-dans-la-politique-energetique-et-climatique"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Climat",
+   "__CLIMAT__"
+  ],
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ]
+ ]
+}

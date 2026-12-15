@@ -1,0 +1,175 @@
+{
+ "maj": "14 décembre 2026",
+ "familles": [
+  "Travail et salaires",
+  "Revenus minimums et chômage",
+  "Impôts",
+  "Pensions et austérité",
+  "Logement",
+  "Énergie, climat et transports",
+  "Santé, société et immigration"
+ ],
+ "panier": [
+  [
+   "Travail et salaires",
+   "Instaurer ou augmenter fortement un salaire minimum",
+   "salaire-minimum"
+  ],
+  [
+   "Revenus minimums et chômage",
+   "Réduire la durée ou le montant des allocations de chômage",
+   "allocations-chomage"
+  ],
+  [
+   "Travail et salaires",
+   "Réduire le temps de travail (35 heures)",
+   "temps-de-travail"
+  ],
+  [
+   "Travail et salaires",
+   "Assouplir les règles de licenciement",
+   "licenciements"
+  ],
+  [
+   "Travail et salaires",
+   "Subventionner l’embauche des jeunes et des chômeurs de longue durée",
+   "aides-embauche"
+  ],
+  [
+   "Travail et salaires",
+   "Titres-services et emplois de proximité subventionnés",
+   "titres-services"
+  ],
+  [
+   "Travail et salaires",
+   "Mini-jobs et petits emplois à cotisations réduites",
+   "mini-jobs"
+  ],
+  [
+   "Travail et salaires",
+   "Compléter les bas salaires (bonus à l’emploi, prime d’activité)",
+   "complement-bas-salaires"
+  ],
+  [
+   "Revenus minimums et chômage",
+   "Créer ou relever un revenu minimum (RSA, revenu d’intégration, revenu minimum vital, revenu de citoyenneté, Bürgergeld)",
+   "revenu-minimum"
+  ],
+  [
+   "Revenus minimums et chômage",
+   "Tester un revenu de base",
+   "revenu-de-base"
+  ],
+  [
+   "Revenus minimums et chômage",
+   "Augmenter les allocations familiales",
+   "allocations-familiales"
+  ],
+  [
+   "Impôts",
+   "Augmenter la TVA",
+   "tva-hausse"
+  ],
+  [
+   "Impôts",
+   "Baisser la TVA d’un secteur (restauration)",
+   "tva-restauration"
+  ],
+  [
+   "Impôts",
+   "Baisser les cotisations patronales (CICE, tax shift)",
+   "cotisations-patronales"
+  ],
+  [
+   "Impôts",
+   "Taux unique d’impôt (flat tax, prélèvement forfaitaire unique)",
+   "taux-unique"
+  ],
+  [
+   "Impôts",
+   "Supprimer ou créer un impôt sur la fortune",
+   "impot-fortune"
+  ],
+  [
+   "Impôts",
+   "Baisser l’impôt sur le revenu",
+   "impot-revenu"
+  ],
+  [
+   "Impôts",
+   "Baisser l’impôt des sociétés",
+   "impot-societes"
+  ],
+  [
+   "Impôts",
+   "Amnistie fiscale et régularisation de capitaux",
+   "amnistie-fiscale"
+  ],
+  [
+   "Impôts",
+   "Taxer les boissons sucrées",
+   "taxe-sodas"
+  ],
+  [
+   "Impôts",
+   "Taxer les transactions financières",
+   "taxe-transactions"
+  ],
+  [
+   "Pensions et austérité",
+   "Reculer l’âge de la pension",
+   "age-pension"
+  ],
+  [
+   "Pensions et austérité",
+   "Réduire fortement le déficit en temps de crise (2010-2014)",
+   "austerite-2010"
+  ],
+  [
+   "Logement",
+   "Encadrer ou geler les loyers",
+   "loyers"
+  ],
+  [
+   "Énergie, climat et transports",
+   "Plafonner les prix de l’énergie (2022)",
+   "plafond-prix-energie"
+  ],
+  [
+   "Énergie, climat et transports",
+   "Taxer le carbone",
+   "taxe-carbone"
+  ],
+  [
+   "Énergie, climat et transports",
+   "Rendre les transports publics très bon marché ou gratuits",
+   "transports-gratuits"
+  ],
+  [
+   "Énergie, climat et transports",
+   "Zones à faibles émissions",
+   "zfe"
+  ],
+  [
+   "Santé, société et immigration",
+   "Interdire de fumer dans les lieux publics",
+   "interdiction-fumer"
+  ],
+  [
+   "Santé, société et immigration",
+   "Régulariser collectivement les sans-papiers",
+   "regularisations"
+  ],
+  [
+   "Santé, société et immigration",
+   "Rendre l’intégration obligatoire pour les nouveaux arrivants",
+   "integration-obligatoire"
+  ],
+  [
+   "Santé, société et immigration",
+   "Allonger les peines de prison",
+   "peines-prison"
+  ]
+ ],
+ "fiches": {}
+}

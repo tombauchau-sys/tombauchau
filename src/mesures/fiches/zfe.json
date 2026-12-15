@@ -1,0 +1,347 @@
+{
+ "slug": "zfe",
+ "titre": "Zones à faibles émissions",
+ "famille": "Énergie, climat et transports",
+ "question": "Interdire les véhicules les plus polluants en ville améliore-t-il l’air et la santé, et qui en paie le prix ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Interdire progressivement, dans une zone urbaine, la circulation des véhicules qui émettent le plus de polluants, pour améliorer la qualité de l’air.",
+ "episodes": [
+  [
+   "Allemagne",
+   "mise en place progressive",
+   "« Zones environnementales » (Umweltzonen) dans de nombreuses grandes villes, réservées aux véhicules qui émettent peu de particules.",
+   [
+    "wolff",
+    "mar"
+   ]
+  ],
+  [
+   "Anvers et Bruxelles",
+   "2017 et 2018",
+   "Zones de basses émissions ; à Bruxelles, elle couvre toute la Région et son calendrier prévoit la sortie des voitures diesel en 2030 et des voitures essence en 2035.",
+   [
+    "bru",
+    "be24"
+   ]
+  ],
+  [
+   "Madrid",
+   "depuis novembre 2018",
+   "« Madrid Central » : zone très restrictive qui interdit l’accès du centre à la plupart des véhicules.",
+   [
+    "gs23"
+   ]
+  ],
+  [
+   "France",
+   "depuis 2019",
+   "Zones à faibles émissions créées par la loi d’orientation des mobilités de décembre 2019, puis étendues en 2021 aux agglomérations de plus de 150 000 habitants qui dépassent les valeurs recommandées pour la qualité de l’air ; le Parlement a voté leur suppression dans la loi de simplification, mais le Conseil constitutionnel l’a annulée le 21 mai 2026 pour une raison de procédure (décision n° 2026-903 DC), et une nouvelle proposition de loi d’abrogation a été déposée en juin 2026.",
+   [
+    "t:0",
+    "t:1"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "Vie-publique.fr, « Que sont les zones à faibles émissions (ZFE) et sont-elles efficaces pour réduire la pollution de l’air ? »",
+   "https://www.vie-publique.fr/node/297933"
+  ],
+  [
+   "Assemblée nationale, proposition de loi n° 2970 visant à abroger les zones à faibles émissions-mobilités, 23 juin 2026",
+   "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B2970.pdf"
+  ]
+ ],
+ "court": {
+  "wolff": "Wolff, 2014",
+  "mar": "Margaryan, 2021",
+  "pw": "Pestel et Wozny, 2019",
+  "sar": "Sarmiento, Wägner et Zaklan, 2023",
+  "gs23": "Galdon-Sanchez et al., 2023",
+  "bru": "Bruyneel et al., 2025",
+  "be24": "Bruxelles Environnement, 2025"
+ },
+ "contexte": [
+  [
+   "Les zones à faibles émissions classent les véhicules selon leurs émissions (en France, par la vignette Crit’Air) et interdisent progressivement les plus polluants, parfois seulement à certains jours ou heures.",
+   [
+    "t:0"
+   ]
+  ],
+  [
+   "Les zones à faibles émissions agissent surtout en accélérant le remplacement des vieux véhicules par des véhicules moins polluants, ce qui a un coût pour leurs propriétaires.",
+   [
+    "wolff",
+    "be24"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Réduire la pollution liée au trafic et ses effets sur la santé, en particulier cardiovasculaires.",
+   [
+    "mar",
+    "pw"
+   ]
+  ],
+  [
+   "Réduire les inégalités d’exposition, car les quartiers pauvres sont souvent les plus pollués.",
+   [
+    "bru"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Les ménages qui ne peuvent pas remplacer leur véhicule voient leur mobilité limitée, et leur bien-être peut baisser.",
+   [
+    "sar",
+    "be24"
+   ]
+  ],
+  [
+   "Les commerces de la zone peuvent perdre des clients venus de l’extérieur.",
+   [
+    "gs23"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "La sévérité. La zone de Madrid, très restrictive, a réduit la pollution d’environ 19 % dès son entrée en vigueur ; les zones allemandes, d’environ 9 % pour les particules dans les centres où le trafic est dense.",
+   [
+    "gs23",
+    "wolff"
+   ]
+  ],
+  [
+   "Les effets autour de la zone. En Allemagne, une étude trouve des effets défavorables dans les zones voisines et une hausse de l’ozone ; à Madrid et en Belgique, au contraire, la pollution a aussi baissé autour des zones.",
+   [
+    "sar",
+    "gs23",
+    "bru"
+   ]
+  ],
+  [
+   "La santé mesurée. En Allemagne, deux études trouvent moins de patients cardiovasculaires ou hospitalisés ; en Belgique, sur quatre à cinq ans, les indicateurs de santé n’ont pas changé de façon significative, sauf la consommation de médicaments contre le diabète.",
+   [
+    "mar",
+    "pw",
+    "be24"
+   ]
+  ],
+  [
+   "Les coûts et bénéfices. Pour l’Allemagne, un calcul approximatif estime les bénéfices pour la santé à environ 2 milliards de dollars, pour un coût d’environ 1 milliard pour renouveler les véhicules.",
+   [
+    "wolff"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Pollution de l’air dans la zone",
+   "baisse",
+   "Environ −9 % de particules dans les centres allemands à trafic dense ; environ −19 % de pollution à Madrid ; à Bruxelles, baisse de NO2 d’environ 34 % attribuée à la zone par modélisation au carrefour Belliard-Arts-Loi ; baisse plus rapide qu’ailleurs à Anvers et Bruxelles. En Île-de-France, une étude d’Airparif attribue aux zones 14 points de la baisse de 35 % des émissions d’oxydes d’azote des voitures entre 2017 et 2023.",
+   "forte",
+   [
+    "wolff",
+    "gs23",
+    "be24",
+    "bru",
+    "sar",
+    "t:0"
+   ],
+   "positif"
+  ],
+  [
+   "Santé cardiovasculaire (Allemagne)",
+   "amélioration",
+   "Nombre de patients atteints de maladies cardiovasculaires en baisse de 2 à 3 %, surtout après 65 ans ; moins d’hospitalisations pour maladies cardiovasculaires et respiratoires chroniques.",
+   "forte",
+   [
+    "mar",
+    "pw"
+   ],
+   "positif"
+  ],
+  [
+   "Inégalités d’exposition (Belgique)",
+   "baisse",
+   "Les écarts d’exposition au NO2 et à la suie entre quartiers riches et pauvres ont diminué ; à Bruxelles, les quartiers les plus pauvres ont connu les plus fortes baisses.",
+   "moyenne",
+   [
+    "bru",
+    "be24"
+   ],
+   "positif"
+  ],
+  [
+   "Embouteillages (Madrid)",
+   "baisse",
+   "Congestion en baisse d’environ 16 % dans la zone.",
+   "moyenne",
+   [
+    "gs23"
+   ],
+   "positif"
+  ],
+  [
+   "Commerce dans la zone (Madrid)",
+   "baisse",
+   "Dépenses en magasin dans la zone des personnes habitant à l’extérieur en baisse d’environ 20 %.",
+   "moyenne",
+   [
+    "gs23"
+   ],
+   "négatif"
+  ],
+  [
+   "Satisfaction de vie (Allemagne)",
+   "baisse temporaire",
+   "Baisse transitoire mais durable de la satisfaction de vie des habitants, malgré les bénéfices pour la santé, surtout la première année.",
+   "moyenne",
+   [
+    "sar"
+   ],
+   "négatif"
+  ],
+  [
+   "Coût pour les propriétaires de véhicules (Allemagne)",
+   "coût",
+   "Environ 1 milliard de dollars pour renouveler les véhicules selon un calcul approximatif.",
+   "faible",
+   [
+    "wolff"
+   ],
+   "négatif"
+  ],
+  [
+   "Pollution autour de la zone et ozone",
+   "divergent",
+   "Effets défavorables autour des zones et hausse de l’ozone en Allemagne ; baisse de la pollution autour des zones à Madrid et en Belgique.",
+   "moyenne",
+   [
+    "sar",
+    "gs23",
+    "bru"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Les zones à faibles émissions réduisent nettement la pollution liée au trafic, de près de 10 % à près de 20 % selon leur sévérité, et les études allemandes montrent un bénéfice pour la santé cardiovasculaire. En Belgique, elles ont aussi réduit les inégalités d’exposition entre quartiers. Leur coût porte sur les propriétaires de vieux véhicules, sur certains commerces des centres et, temporairement, sur la satisfaction de vie des habitants ; leurs effets autour des zones diffèrent selon les villes.",
+ "gagnants": [
+  [
+   "Les habitants exposés au trafic, en particulier les personnes âgées et les quartiers pauvres des centres.",
+   [
+    "mar",
+    "bru",
+    "be24"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les propriétaires de véhicules anciens, qui doivent les remplacer ou ne plus entrer dans la zone.",
+   [
+    "wolff",
+    "sar"
+   ]
+  ],
+  [
+   "Les commerces de la zone qui dépendent de clients venus en voiture de l’extérieur.",
+   [
+    "gs23"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les effets des zones françaises sur la santé ne sont pas mesurés dans les sources retenues ; seules des estimations de leur effet sur les émissions sont disponibles.",
+   [
+    "t:0"
+   ]
+  ],
+  [
+   "Les effets sur la santé en Belgique pourraient n’apparaître qu’après plus de quatre à cinq ans de recul.",
+   [
+    "be24"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "wolff",
+   "Allemagne",
+   "Wolff (2014), « Keep Your Clunker in the Suburb: Low-emission Zones and Adoption of Green Vehicles », The Economic Journal, 124, F481-F512",
+   "Données administratives de pollution et de véhicules",
+   "Particules environ −9 % dans les centres à trafic dense ; bénéfices santé environ 2 milliards de dollars, coût environ 1 milliard",
+   "moyenne",
+   "https://doi.org/10.1111/ecoj.12091"
+  ],
+  [
+   "mar",
+   "Allemagne",
+   "Margaryan (2021), « Low emission zones and population health », Journal of Health Economics, 76, 102402",
+   "Mise en place échelonnée, données de soins ambulatoires et hospitaliers",
+   "Patients cardiovasculaires −2 à −3 %, surtout après 65 ans",
+   "moyenne",
+   "https://pubmed.ncbi.nlm.nih.gov/33383264/"
+  ],
+  [
+   "pw",
+   "Allemagne",
+   "Pestel et Wozny (2019), « Low Emission Zones for Better Health: Evidence from German Hospitals », IZA Discussion Paper 12545 (version révisée publiée sous le titre « Health effects of Low Emission Zones »)",
+   "Données d’hospitalisation géolocalisées",
+   "Baisse de la pollution et des maladies cardiovasculaires et respiratoires chroniques",
+   "moyenne",
+   "https://www.iza.org/publications/dp/12545/low-emission-zones-for-better-health-evidence-from-german-hospitals"
+  ],
+  [
+   "sar",
+   "Allemagne",
+   "Sarmiento, Wägner et Zaklan (2023), « The air quality and well-being effects of low emission zones », Journal of Public Economics, 227, 105014",
+   "Différences de différences échelonnées, Panel socio-économique allemand",
+   "Baisse des polluants du trafic, hausse de l’ozone, effets défavorables autour ; baisse transitoire de la satisfaction de vie",
+   "moyenne",
+   "https://doi.org/10.1016/j.jpubeco.2023.105014"
+  ],
+  [
+   "gs23",
+   "Madrid, 2018-2019",
+   "Galdon-Sanchez, Gil, Holub et Uriz-Uharte (2023), « Social Benefits and Private Costs of Driving Restriction Policies: The Impact of Madrid Central on Congestion, Pollution, and Consumer Spending », Journal of the European Economic Association, 21(3), 1227-1267",
+   "Différences de différences, données de cartes bancaires",
+   "Pollution −19 %, congestion −16 % ; dépenses en magasin des non-résidents −20 %",
+   "moyenne",
+   "https://doi.org/10.1093/jeea/jvac064"
+  ],
+  [
+   "bru",
+   "Anvers et Bruxelles, 2016-2022",
+   "Bruyneel et al. (2025), « Positive impact of the introduction of low-emission zones in Antwerp and Brussels on air quality, socio-economic disparities and health: a quasi-experimental study », Environment International, 199, 109515 (étude menée par les Mutualités libres avec la KU Leuven, le VITO, CELINE, l’UHasselt et l’ONG HEAL)",
+   "Comparaison avec 17 villes belges, 420 007 personnes",
+   "Baisse plus rapide de tous les polluants ; écarts d’exposition entre quartiers en baisse",
+   "moyenne",
+   "https://documentserver.uhasselt.be/handle/1942/46068"
+  ],
+  [
+   "be24",
+   "Bruxelles, 2018-2024",
+   "Bruxelles Environnement, Évaluation de la zone de basses émissions, rapport 2024 (publié en 2025)",
+   "Caméras de lecture de plaques, modélisation des émissions et mesures",
+   "Respect 99,3 % ; NO2 −46 % mesuré à Arts-Loi, −34 % attribué à la zone ; santé inchangée sauf antidiabétiques",
+   "moyenne",
+   "https://environnement.brussels/media/19714/download"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Climat",
+   "__CLIMAT__"
+  ],
+  [
+   "Dossier Santé",
+   "__SANTE__"
+  ]
+ ]
+}

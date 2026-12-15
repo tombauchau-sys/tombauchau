@@ -1,0 +1,427 @@
+{
+ "slug": "austerite-2010",
+ "titre": "Réduire fortement le déficit en temps de crise (2010-2014)",
+ "famille": "Pensions et austérité",
+ "question": "Les politiques d’austérité de 2010-2014 ont-elles réduit la dette, et à quel prix ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Réduire rapidement le déficit public par des baisses de dépenses et des hausses d’impôts, pendant ou juste après une récession, pour stabiliser la dette et rassurer les prêteurs.",
+ "episodes": [
+  [
+   "Zone euro",
+   "2011-2013",
+   "Plans de réduction du déficit adoptés en même temps dans les pays du sud et de la périphérie (Grèce, Portugal, Espagne, Italie, Irlande) et dans les pays du cœur (Allemagne, France), simulés par la Commission européenne.",
+   [
+    "itv"
+   ]
+  ],
+  [
+   "Belgique",
+   "2011-2014",
+   "Gouvernement Di Rupo : objectif de ramener le déficit à 2,15 % du PIB en 2014. Le solde structurel s’améliore de 0,9 point de PIB entre 2011 et 2014, presque entièrement en 2011-2013 et surtout par des hausses de recettes (environ 3 points de PIB de 2010 à 2014), pendant que les dépenses primaires continuent d’augmenter ; l’effort s’arrête en 2014, avant les élections.",
+   [
+    "bnb15",
+    "piron"
+   ]
+  ],
+  [
+   "29 économies avancées",
+   "2010-2014",
+   "Achats publics inférieurs à ce que les prévisions laissaient attendre, mesurés pays par pays pour comparer l’austérité et la croissance.",
+   [
+    "hpt"
+   ]
+  ],
+  [
+   "Économies avancées",
+   "2010-2011",
+   "Plans de réduction du déficit comparés aux prévisions de croissance du Fonds monétaire international.",
+   [
+    "bl"
+   ]
+  ],
+  [
+   "Pays de l’OCDE",
+   "depuis la fin des années 1970",
+   "Ensemble des plans pluriannuels de réduction du déficit, classés selon qu’ils reposent surtout sur des baisses de dépenses ou des hausses d’impôts.",
+   [
+    "afg",
+    "bfll"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "bl": "Blanchard et Leigh, 2013",
+  "hpt": "House et al., 2020",
+  "itv": "Commission européenne, in ’t Veld, 2013",
+  "afg": "Alesina et al., 2015",
+  "fs": "Fatás et Summers, 2018",
+  "bfll": "Ball et al., FMI, 2013",
+  "rms": "Reeves et al., 2015",
+  "bnb15": "Banque nationale de Belgique, 2015",
+  "cce16": "Conseil central de l’économie, 2016",
+  "piron": "Piron, 2013"
+ },
+ "contexte": [
+  [
+   "Après la crise financière de 2008, les déficits et les dettes publiques ont fortement augmenté. À partir de 2010, la plupart des pays européens ont réduit leur déficit, souvent tous en même temps, aussi bien dans le sud et la périphérie de la zone euro que dans les pays du cœur.",
+   [
+    "itv",
+    "hpt"
+   ]
+  ],
+  [
+   "L’enjeu central est le « multiplicateur » : de combien la production baisse quand l’État réduit son déficit d’un euro. Le FMI a constaté après coup que, dans les économies avancées, les pays qui prévoyaient les plus grosses réductions de déficit ont eu une croissance nettement plus faible que prévu, surtout au début de la crise : les prévisionnistes avaient sous-estimé les multiplicateurs.",
+   [
+    "bl"
+   ]
+  ],
+  [
+   "L’effet dépend du moment. Quand les taux d’intérêt de la banque centrale sont déjà au plus bas, elle ne peut plus compenser la baisse de la demande publique ; et quand plusieurs pays réduisent leur déficit en même temps, chacun réduit aussi les exportations des autres.",
+   [
+    "itv",
+    "hpt"
+   ]
+  ],
+  [
+   "En Belgique, l’assainissement de 2011-2014 a été bien plus modeste que les précédents : le solde structurel s’est amélioré de 0,9 point de PIB, contre 5,4 points en 1982-1987 (avec une baisse des dépenses primaires de plus de 7 points de PIB) et une baisse du déficit structurel de 9 points en 1993-1998. Selon la Banque nationale, l’effort était plus difficile qu’avant : croissance potentielle d’environ 1 %, moitié moins qu’aux périodes précédentes ; pression fiscale proche de 45 % du PIB, qui laisse peu de place à de nouvelles hausses d’impôts ; investissement public d’environ 2 % du PIB, difficile à réduire encore ; et dépenses liées au vieillissement en hausse.",
+   [
+    "bnb15"
+   ]
+  ],
+  [
+   "Le cadre a aussi changé. Depuis 2011-2013, les règles européennes (« six-pack », « two-pack » et traité budgétaire européen) exigent des budgets structurels en équilibre ou en excédent. En Belgique, la coordination budgétaire entre l’État fédéral et les entités fédérées reste largement informelle, et une section du Conseil supérieur des Finances conseille sur les besoins de financement de chaque niveau de pouvoir.",
+   [
+    "piron"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Sans réduction du déficit, la dette continue d’augmenter et les prêteurs peuvent exiger des taux plus élevés, voire cesser de prêter, ce qui serait plus coûteux encore.",
+   [
+    "afg"
+   ]
+  ],
+  [
+   "Une réduction du déficit fondée surtout sur des baisses de dépenses durables coûte peu en croissance, parfois presque rien, parce qu’elle soutient la confiance des entreprises et l’investissement privé.",
+   [
+    "afg"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "En pleine récession, réduire les dépenses et augmenter les impôts aggrave la baisse de l’activité et du chômage, d’autant plus que la banque centrale ne peut plus baisser ses taux.",
+   [
+    "bl",
+    "hpt"
+   ]
+  ],
+  [
+   "La baisse de l’activité réduit les recettes fiscales, si bien que la dette rapportée au PIB peut augmenter au lieu de baisser.",
+   [
+    "hpt",
+    "fs"
+   ]
+  ],
+  [
+   "Les baisses de dépenses sociales et de santé touchent d’abord les ménages modestes et les malades.",
+   [
+    "bfll",
+    "rms"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "La composition. Selon une série d’études sur les plans de réduction du déficit dans l’OCDE, les plans fondés sur des baisses de dépenses coûtent beaucoup moins en croissance que ceux fondés sur des hausses d’impôts, surtout s’ils sont durables. Mais les simulations de la Commission européenne pour 2011-2013 trouvent l’inverse dans le contexte de la crise : en Espagne, un multiplicateur de 1,1 pour les baisses de dépenses contre 0,5 pour les hausses d’impôts. Les deux résultats portent sur des contextes et des méthodes différents.",
+   [
+    "afg",
+    "itv"
+   ]
+  ],
+  [
+   "Le contexte. L’effet négatif mesuré par le FMI est le plus fort au début de la crise, en 2010-2011, et s’atténue ensuite, en partie parce que les prévisionnistes ont corrigé leurs hypothèses, en partie parce que les multiplicateurs étaient plus faibles.",
+   [
+    "bl"
+   ]
+  ],
+  [
+   "L’effort simultané. Selon la Commission européenne, l’effort fait en même temps par tous les pays de la zone euro ajoute environ 1,5 à 2,5 points de PIB de pertes à chaque pays, selon son ouverture aux échanges.",
+   [
+    "itv"
+   ]
+  ],
+  [
+   "La mesure des inégalités. Une étude du FMI sur 17 pays de l’OCDE trouve que la réduction du déficit augmente durablement les inégalités ; mais ses deux versions publiées divergent sur le type de plan le plus inégalitaire (baisses de dépenses selon la version du FMI, hausses d’impôts selon la version publiée par les Nations unies).",
+   [
+    "bfll"
+   ]
+  ],
+  [
+   "Ce que l’on coupe. Dans les simulations du Bureau du Plan reprises par le Conseil central de l’économie, réduire l’investissement public est la mesure qui pèse le plus sur le PIB à court terme (environ −0,82 % pour un effort de 1 % du PIB) ; l’effet sur l’emploi d’une hausse de TVA est faible au début mais environ cinq fois plus fort à moyen terme ; les effets des baisses de dépenses s’atténuent avec le temps, ceux des hausses de recettes se renforcent.",
+   [
+    "cce16"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Production (PIB) à court terme",
+   "baisse",
+   "Commission européenne : pertes cumulées de PIB après trois ans de réduction du déficit en 2011-2013 de 8,1 % en Grèce, 6,9 % au Portugal, 5,4 % en Espagne, 4,9 % en Italie, 4,5 % en Irlande, 4,8 % en France et 3,9 % en Allemagne. Les écarts d’austérité expliquent 75 % des écarts de croissance entre économies avancées en 2010-2014 selon une étude ; supprimer l’austérité aurait nettement réduit les pertes en Europe.",
+   "forte",
+   [
+    "itv",
+    "hpt",
+    "bl"
+   ],
+   "négatif"
+  ],
+  [
+   "Dette publique rapportée au PIB",
+   "effets divergents",
+   "Dans certains pays, l’austérité a été si récessive que la dette rapportée au PIB a augmenté, à cause de la baisse du PIB et des recettes ; une autre étude juge très probable que les efforts de réduction de la dette ont abouti à une dette plus élevée par leur effet durable sur la production. D’autres travaux estiment que des plans fondés sur des baisses de dépenses durables coûtent peu en croissance.",
+   "moyenne",
+   [
+    "hpt",
+    "fs",
+    "afg"
+   ],
+   "incertain"
+  ],
+  [
+   "Production à long terme",
+   "baisse",
+   "Les pays qui ont le plus réduit leur déficit pendant la crise ont aussi vu leur production potentielle durablement réduite, ce qui suggère des effets permanents (hystérèse).",
+   "moyenne",
+   [
+    "fs"
+   ],
+   "négatif"
+  ],
+  [
+   "Inégalités et chômage de longue durée",
+   "hausse",
+   "Sur 17 pays de l’OCDE de 1978 à 2009, les réductions de déficit ont augmenté les inégalités, réduit la part des salaires dans le revenu et augmenté le chômage de longue durée ; elles ont fait baisser les revenus salariaux sans effet significatif sur les revenus des profits et des loyers.",
+   "moyenne",
+   [
+    "bfll"
+   ],
+   "négatif"
+  ],
+  [
+   "Emploi en Belgique (simulations)",
+   "baisse simulée",
+   "Simulations du Bureau du Plan faites avant les mesures : suivre la trajectoire du programme de stabilité 2014 aurait réduit le PIB de 1,6 % et l’emploi de 47 000 postes en 2017. Les mesures du gouvernement Michel réduiraient le PIB de 0,4 % mais augmenteraient l’emploi de 10 000 postes en 2017, surtout grâce au saut d’index. Aucune mesure après coup n’a été trouvée.",
+   "faible",
+   [
+    "cce16"
+   ],
+   "incertain"
+  ],
+  [
+   "Solde structurel belge",
+   "amélioration modeste",
+   "+0,9 point de PIB de 2011 à 2014, surtout par des hausses de recettes (environ +3 points de PIB de 2010 à 2014) ; les dépenses primaires ont continué d’augmenter.",
+   "moyenne",
+   [
+    "bnb15"
+   ],
+   "positif"
+  ],
+  [
+   "Accès aux soins",
+   "baisse",
+   "Dans l’Union européenne, la part de personnes qui renoncent à des soins nécessaires a augmenté pendant l’austérité de 2011-2012 (+1,23 point au-delà de la tendance), surtout dans les groupes défavorisés. Étude de tendance, qui ne sépare pas complètement l’effet de l’austérité de celui de la crise.",
+   "faible",
+   [
+    "rms"
+   ],
+   "négatif"
+  ],
+  [
+   "Balance commerciale",
+   "amélioration",
+   "Les chocs d’austérité s’accompagnent d’une baisse de l’inflation et d’une hausse des exportations nettes.",
+   "moyenne",
+   [
+    "hpt"
+   ],
+   "positif"
+  ],
+  [
+   "Taux d’intérêt et accès au marché",
+   "non établi",
+   "L’argument selon lequel l’austérité a évité une hausse des taux ou une perte d’accès aux marchés n’est pas mesuré directement par les sources retenues.",
+   "",
+   [],
+   "incertain"
+  ]
+ ],
+ "bilan": "Les réductions rapides de déficit de 2010-2014 en Europe ont nettement réduit la production à court terme, davantage que prévu : le FMI a constaté que les multiplicateurs étaient bien plus élevés que supposés, et la Commission européenne chiffre les pertes cumulées entre environ 4 % et 8 % du PIB selon les pays, aggravées par le fait que tous les pays réduisaient leur déficit en même temps. Plusieurs études concluent que, dans certains pays, la dette rapportée au PIB a augmenté à cause de la récession provoquée. La composition fait débat : des travaux sur plusieurs décennies trouvent que les baisses de dépenses coûtent moins que les hausses d’impôts, mais les simulations de la Commission pour la crise trouvent l’inverse. Les inégalités et le renoncement aux soins ont augmenté. En Belgique, l’assainissement de 2011-2014 a été modeste par rapport aux années 1980 et 1990, surtout fondé sur les recettes, et ses effets sur l’emploi n’ont été que simulés.",
+ "gagnants": [
+  [
+   "La balance commerciale des pays qui ont réduit leur déficit, avec moins d’importations et plus d’exportations nettes.",
+   [
+    "hpt"
+   ]
+  ],
+  [
+   "Selon les travaux sur les plans fondés sur des baisses de dépenses, la confiance des entreprises et l’investissement privé, qui réagissent mieux à ces plans qu’aux hausses d’impôts.",
+   [
+    "afg"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les salariés : la part des salaires dans le revenu baisse et le chômage de longue durée augmente, alors que les revenus du capital ne baissent pas significativement.",
+   [
+    "bfll"
+   ]
+  ],
+  [
+   "Les ménages défavorisés, chez qui le renoncement aux soins a le plus augmenté.",
+   [
+    "rms"
+   ]
+  ],
+  [
+   "Les pays de la périphérie de la zone euro, où les pertes de production ont été les plus fortes, notamment la Grèce et le Portugal.",
+   [
+    "itv"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Ce qui se serait passé sans austérité, notamment sur les taux d’intérêt et l’accès aux marchés, ne peut être qu’estimé par des modèles.",
+   [
+    "hpt",
+    "itv"
+   ]
+  ],
+  [
+   "Les effets de l’assainissement belge de 2011-2014 sur la croissance et l’emploi n’ont pas été mesurés après coup : la Banque nationale n’en donne pas d’estimation chiffrée, et les seuls chiffres disponibles sont des simulations du Bureau du Plan faites avant les mesures.",
+   [
+    "bnb15",
+    "cce16"
+   ]
+  ],
+  [
+   "L’effet propre de l’austérité sur la santé et la mortalité, séparé de celui de la crise, reste difficile à mesurer.",
+   [
+    "rms"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "bl",
+   "Économies avancées, 2010-2011",
+   "Blanchard et Leigh (2013), « Growth Forecast Errors and Fiscal Multipliers », American Economic Review, 103(3), 117-120 (et FMI, Working Paper 13/1)",
+   "Comparaison des prévisions de croissance du FMI avec la croissance réalisée selon l’ampleur des plans",
+   "Plus le plan de réduction du déficit était important, plus la croissance a été inférieure aux prévisions, surtout au début de la crise : multiplicateurs sous-estimés",
+   "forte",
+   "https://doi.org/10.5089/9781475576443.001"
+  ],
+  [
+   "hpt",
+   "29 économies avancées, 2010-2014",
+   "House, Proebsting et Tesar (2020), « Austerity in the aftermath of the Great Recession », Journal of Monetary Economics, 115, 37-63",
+   "Comparaison entre pays et modèle macroéconomique à 29 pays",
+   "Les écarts d’austérité expliquent 75 % des écarts de PIB ; multiplicateur proche de 2 ; dette rapportée au PIB en hausse dans certains pays",
+   "forte",
+   "https://econpapers.repec.org/RePEc:eee:moneco:v:115:y:2020:i:c:p:37-63"
+  ],
+  [
+   "itv",
+   "Zone euro, 2011-2013",
+   "in ’t Veld (2013), « Fiscal consolidations and spillovers in the Euro area periphery and core », Commission européenne, European Economy Economic Papers n° 506",
+   "Simulations avec le modèle QUEST de la Commission",
+   "Pertes cumulées de PIB de 3,9 % (Allemagne) à 8,1 % (Grèce) ; effets de contagion de 1,5 à 2,5 points ; multiplicateurs de 0,5 à 1, plus élevés pour les baisses de dépenses",
+   "moyenne",
+   "https://ec.europa.eu/economy_finance/publications/economic_paper/2013/pdf/ecp506_en.pdf"
+  ],
+  [
+   "afg",
+   "Pays de l’OCDE",
+   "Alesina, Favero et Giavazzi (2015), « The output effect of fiscal consolidation plans », Journal of International Economics, 96, S19-S42",
+   "Plans pluriannuels de réduction du déficit identifiés à partir des documents budgétaires",
+   "Plans fondés sur des baisses de dépenses beaucoup moins coûteux que ceux fondés sur des hausses d’impôts, surtout s’ils sont durables ; différence due à la confiance des entreprises et à l’investissement privé",
+   "forte",
+   "https://doi.org/10.1016/j.jinteco.2014.11.003"
+  ],
+  [
+   "fs",
+   "Économies avancées",
+   "Fatás et Summers (2018), « The permanent effects of fiscal consolidations », Journal of International Economics, 112, 238-250",
+   "Prolongement à long terme de la méthode de Blanchard et Leigh",
+   "Effets durables sur la production ; les tentatives de réduire la dette ont très probablement abouti à une dette rapportée au PIB plus élevée",
+   "moyenne",
+   "https://doi.org/10.1016/j.jinteco.2017.11.007"
+  ],
+  [
+   "bfll",
+   "17 pays de l’OCDE, 1978-2009",
+   "Ball, Furceri, Leigh et Loungani (2013), « The Distributional Effects of Fiscal Consolidation », FMI, Working Paper 13/151",
+   "Épisodes de réduction du déficit identifiés à partir des documents budgétaires",
+   "Inégalités en hausse durable, part des salaires en baisse, chômage de longue durée en hausse ; pas d’effet significatif sur les revenus du capital",
+   "moyenne",
+   "https://doi.org/10.5089/9781475551945.001"
+  ],
+  [
+   "rms",
+   "27 pays de l’Union européenne, 2005-2012",
+   "Reeves, McKee et Stuckler (2015), « The attack on universal health coverage in Europe: recession, austerity and unmet needs », European Journal of Public Health",
+   "Analyse de tendance sur les données Eurostat de renoncement aux soins",
+   "Renoncement aux soins +1,23 point au-delà de la tendance en 2011-2012, surtout chez les plus défavorisés",
+   "faible",
+   "https://doi.org/10.1093/eurpub/ckv040"
+  ],
+  [
+   "bnb15",
+   "Belgique, 2011-2014",
+   "Bisciari, Eugène, Melyn, Schoonackers, Stinglhamber, Van Meensel et Van Parys (2015), « Analyse de la politique d’assainissement des finances publiques belges », Banque nationale de Belgique, Revue économique, juin 2015, p. 73-94",
+   "Analyse après coup des soldes budgétaires et comparaison avec les assainissements de 1982-1987 et 1993-1998",
+   "Solde structurel +0,9 point de PIB en 2011-2014 (1,8 prévu en 2011-2017), surtout par les recettes ; effort bien plus modeste qu’en 1982-1987 (+5,4 points) et 1993-1998 (−9 points de déficit) ; aucune estimation chiffrée des effets sur la croissance ou l’emploi",
+   "moyenne",
+   "https://nbb.be/doc/ts/publications/EconomicReview/2015/ecorevi2015_h4.pdf"
+  ],
+  [
+   "cce16",
+   "Belgique, 2014-2020",
+   "Conseil central de l’économie (2016), « Consolidation budgétaire : un arbitrage entre des considérations à court et à long terme », note documentaire CCE 2016-0515, 3 février 2016",
+   "Synthèse officielle, dont des simulations du Bureau fédéral du Plan faites avant les mesures",
+   "Trajectoire du programme de stabilité 2014 : PIB −1,6 % et 47 000 emplois de moins en 2017 ; mesures du gouvernement Michel : PIB −0,4 % mais +10 000 emplois en 2017, surtout grâce au saut d’index ; une baisse de l’investissement public pèse le plus à court terme",
+   "faible",
+   "https://ccecrb.fgov.be/dpics/fichiers/fr/doc16-515.pdf"
+  ],
+  [
+   "piron",
+   "Belgique",
+   "Piron (2013), « Le cadre institutionnel de l’assainissement des finances publiques en Belgique », Bulletin de documentation du SPF Finances, 73e année, n° 3",
+   "Analyse institutionnelle (science politique)",
+   "L’objectif du gouvernement Di Rupo (2,15 % du PIB en 2014) correspond à un effort proche de celui du gouvernement Dehaene I (de 6,9 % à 4,5 % du PIB de 1992 à 1995) ; coordination budgétaire belge largement informelle",
+   "moyenne",
+   "https://orbi.uliege.be/bitstream/2268/163872/1/BdocB_2013_Q3f_Piron.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Finances publiques",
+   "__FINANCES__"
+  ],
+  [
+   "Dossier Santé",
+   "__SANTE__"
+  ],
+  [
+   "Gouvernement Di Rupo",
+   "__GOUV__#g-di-rupo"
+  ]
+ ]
+}

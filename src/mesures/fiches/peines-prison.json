@@ -1,0 +1,268 @@
+{
+ "slug": "peines-prison",
+ "titre": "Allonger les peines de prison",
+ "famille": "Santé, société et immigration",
+ "question": "Des peines de prison plus longues font-elles baisser la délinquance ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Augmenter la durée des peines de prison, par exemple en fixant des peines minimales pour les récidivistes, pour dissuader de commettre des délits et tenir plus longtemps les délinquants à l’écart.",
+ "episodes": [
+  [
+   "Italie",
+   "juillet-août 2006",
+   "Grâce collective : libération d’environ un tiers des détenus pour désengorger les prisons ; en cas de nouveau délit, le reste de la peine suspendue s’ajoute à la nouvelle peine.",
+   [
+    "dgv",
+    "br"
+   ]
+  ],
+  [
+   "Italie",
+   "1962-1990",
+   "Huit grâces collectives qui ont fait varier brutalement la population carcérale.",
+   [
+    "bm"
+   ]
+  ],
+  [
+   "France",
+   "2007-2014",
+   "« Peines planchers » : peines minimales en cas de récidive (loi du 10 août 2007), supprimées à compter du 1er octobre 2014 par la loi du 15 août 2014.",
+   [
+    "inf",
+    "t:0"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "Assemblée nationale, réponse du ministère de la Justice à la question écrite n° 830 (14e législature), publiée le 10 mars 2015",
+   "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE830.pdf"
+  ]
+ ],
+ "court": {
+  "dgv": "Drago, Galbiati et Vertova, 2009",
+  "br": "Buonanno et Raphael, 2013",
+  "bm": "Barbarino et Mastrobuoni, 2014",
+  "bdlm": "Bhuller, Dahl, Løken et Mogstad, 2020",
+  "inf": "Ministère de la Justice (Infostat Justice n° 118), 2012"
+ },
+ "contexte": [
+  [
+   "La prison peut réduire la délinquance de deux façons : en dissuadant de commettre des délits par la menace d’une peine plus lourde, et en neutralisant les délinquants pendant qu’ils sont enfermés. Les grâces collectives italiennes permettent de mesurer chacun de ces effets séparément.",
+   [
+    "dgv",
+    "br",
+    "bm"
+   ]
+  ],
+  [
+   "Ce que fait la prison compte aussi : en Norvège, où la prison est tournée vers la réinsertion, l’incarcération réduit la récidive, surtout chez les personnes sans emploi avant leur peine.",
+   [
+    "bdlm"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Dissuader les délinquants, en particulier les récidivistes, par une menace de sanction plus lourde.",
+   [
+    "dgv",
+    "inf"
+   ]
+  ],
+  [
+   "Protéger la population en tenant les délinquants à l’écart plus longtemps.",
+   [
+    "br",
+    "bm"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Selon le ministère de la Justice en 2015, la certitude d’être sanctionné dissuade davantage que la sévérité de la peine, et le taux de condamnations en récidive a augmenté depuis l’entrée en vigueur des peines planchers.",
+   [
+    "t:0"
+   ]
+  ],
+  [
+   "L’effet de la prison sur la délinquance diminue quand la population carcérale est déjà élevée.",
+   [
+    "br"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "La dissuasion s’affaiblit. En Italie, la réaction à un mois de peine attendue en plus diminue avec la durée de la peine déjà purgée.",
+   [
+    "dgv"
+   ]
+  ],
+  [
+   "Les rendements décroissants. L’effet de neutralisation est important, mais il diminue à mesure que le taux d’incarcération augmente.",
+   [
+    "br"
+   ]
+  ],
+  [
+   "Le niveau de départ. Pour l’Italie de 1962-1990, une analyse coûts-bénéfices conclut que la population carcérale était inférieure à son niveau optimal ; ce résultat dépend du pays et de la période.",
+   [
+    "bm"
+   ]
+  ],
+  [
+   "L’application réelle. En France, les juges n’ont prononcé une peine au moins égale au minimum que dans 38,6 % des condamnations éligibles en 2010.",
+   [
+    "inf"
+   ]
+  ],
+  [
+   "L’emploi. En Norvège, l’incarcération a durablement réduit l’emploi des personnes qui travaillaient avant leur peine.",
+   [
+    "bdlm"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Délinquance pendant l’enfermement (neutralisation)",
+   "baisse",
+   "Les libérations massives des grâces collectives italiennes ont fait augmenter la délinquance ; l’effet est important mais diminue quand le taux d’incarcération augmente.",
+   "forte",
+   [
+    "br",
+    "bm"
+   ],
+   "positif"
+  ],
+  [
+   "Récidive (dissuasion, Italie)",
+   "baisse",
+   "Un mois de peine attendue en plus pour un nouveau délit réduit la probabilité de récidive de 0,16 point ; élasticité de la récidive à la peine attendue d’environ −0,74 sur sept mois.",
+   "moyenne",
+   [
+    "dgv"
+   ],
+   "positif"
+  ],
+  [
+   "Durée des peines de prison ferme (France)",
+   "hausse",
+   "Pour les récidivistes concernés, la durée moyenne de prison ferme prononcée est passée de 8,2 à 11 mois (+34 %) avec les peines planchers.",
+   "moyenne",
+   [
+    "inf"
+   ],
+   "neutre"
+  ],
+  [
+   "Temps passé en prison (France)",
+   "hausse",
+   "Environ 4 % d’années de prison ferme en plus, soit environ 12 000 années sur trois ans selon une projection du ministère.",
+   "faible",
+   [
+    "inf"
+   ],
+   "négatif"
+  ],
+  [
+   "Récidive (peines planchers, France)",
+   "non mesurée",
+   "L’effet sur la récidive n’a pas été mesuré par une évaluation ; le taux de condamnations en récidive est passé de 10 % en 2007 à 12,1 % en 2011, mais cette hausse peut venir des changements de lois et de pratiques d’enregistrement.",
+   "faible",
+   [
+    "inf",
+    "t:0"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "La prison réduit la délinquance, surtout en tenant les délinquants à l’écart, et une peine attendue plus lourde dissuade un peu de récidiver, selon les études sur les grâces collectives italiennes. Mais ces effets diminuent quand les peines et la population carcérale sont déjà élevées. En France, les peines planchers de 2007 ont allongé les peines prononcées sans que leur effet sur la récidive soit évalué ; le ministère de la Justice a relevé en 2015 que le taux de condamnations en récidive avait augmenté depuis, tout en précisant que cette hausse pouvait venir de changements de lois et de pratiques.",
+ "gagnants": [
+  [
+   "Les victimes potentielles, pendant le temps où les délinquants sont enfermés.",
+   [
+    "br",
+    "bm"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les finances publiques, qui doivent financer plus d’années de prison.",
+   [
+    "inf"
+   ]
+  ],
+  [
+   "Les condamnés qui travaillaient avant leur peine, dont l’emploi est durablement réduit (Norvège).",
+   [
+    "bdlm"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "L’effet propre des peines planchers françaises sur la récidive n’a jamais été mesuré par une évaluation à la date de vérification.",
+   [
+    "inf",
+    "t:0"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "dgv",
+   "Italie, 2006",
+   "Drago, Galbiati et Vertova (2009), « The Deterrent Effects of Prison: Evidence from a Natural Experiment », Journal of Political Economy, 117(2), 257-280",
+   "Expérience naturelle (grâce collective de 2006)",
+   "Un mois de peine attendue en plus : récidive −0,16 point ; élasticité −0,74",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:ucp:jpolec:v:117:y:2009:i:2:p:257-280"
+  ],
+  [
+   "br",
+   "Italie, 2006",
+   "Buonanno et Raphael (2013), « Incarceration and Incapacitation: Evidence from the 2006 Italian Collective Pardon », American Economic Review, 103(6), 2437-2465",
+   "Rupture des séries de délinquance à la libération",
+   "Effet de neutralisation important, décroissant avec le taux d’incarcération",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:aea:aecrev:v:103:y:2013:i:6:p:2437-65"
+  ],
+  [
+   "bm",
+   "Italie, 1962-1990",
+   "Barbarino et Mastrobuoni (2014), « The Incapacitation Effect of Incarceration: Evidence from Several Italian Collective Pardons », American Economic Journal: Economic Policy, 6(1), 1-37",
+   "Huit grâces collectives",
+   "Élasticité de la délinquance à la neutralisation de −17 à −30 % ; population carcérale jugée sous l’optimum",
+   "moyenne",
+   "https://www.aeaweb.org/articles?id=10.1257/pol.6.1.1"
+  ],
+  [
+   "bdlm",
+   "Norvège",
+   "Bhuller, Dahl, Løken et Mogstad (2020), « Incarceration, Recidivism, and Employment », Journal of Political Economy, 128(4), 1269-1324",
+   "Attribution aléatoire des affaires à des juges plus ou moins sévères",
+   "Récidive à cinq ans −29 points ; emploi en hausse pour les inactifs, en baisse durable pour ceux qui travaillaient",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:ucp:jpolec:doi:10.1086/705330"
+  ],
+  [
+   "inf",
+   "France, 2008-2010",
+   "Leturcq (2012), « Peines planchers : application et impact de la loi du 10 août 2007 », Infostat Justice n° 118, ministère de la Justice",
+   "Casier judiciaire national, comparaison avec 2004-2006",
+   "Application 38,6 % ; prison ferme moyenne 8,2 → 11 mois ; effet sur la récidive non mesuré",
+   "moyenne",
+   "https://www.justice.gouv.fr/sites/default/files/migrations/portail/art_pix/stat_infostat_118_20121017.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Justice",
+   "__JUSTICE__"
+  ]
+ ]
+}

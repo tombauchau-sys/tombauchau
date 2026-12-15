@@ -1,0 +1,458 @@
+{
+ "slug": "salaire-minimum",
+ "titre": "Instaurer ou augmenter fortement un salaire minimum",
+ "famille": "Travail et salaires",
+ "question": "Un salaire minimum plus élevé détruit-il des emplois ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "14 décembre 2026",
+ "mesure": "Fixer par la loi ou par un accord entre syndicats et employeurs un salaire en dessous duquel aucun employeur ne peut payer, ou relever fortement ce plancher.",
+ "episodes": [
+  [
+   "Belgique",
+   "2022, 2024 et 2026",
+   "Hausses décidées par les syndicats et les employeurs, dans l’accord-cadre du Groupe des dix du 25 juin 2021, et non par la loi. Première étape au 1er avril 2022 : +76,28 euros bruts, montant porté à 1 806,16 euros par mois, et suppression des conditions d’âge et d’ancienneté. Deux autres hausses prévues en 2024 et 2026.",
+   [
+    "t:0",
+    "t:1"
+   ]
+  ],
+  [
+   "Allemagne",
+   "2015 et 2022",
+   "Premier salaire minimum national en 2015 (8,50 euros de l’heure), qui touche 15 % des salariés ; hausse exceptionnelle à 12 euros en octobre 2022, décidée par la loi et non par la commission du salaire minimum.",
+   [
+    "dustmann",
+    "iab",
+    "t:3"
+   ]
+  ],
+  [
+   "Pays-Bas",
+   "2017 et 2019",
+   "Hausse en deux étapes du salaire minimum des jeunes de 20 à 22 ans ; le pays applique un minimum réduit selon l’âge.",
+   [
+    "cpb"
+   ]
+  ],
+  [
+   "Royaume-Uni",
+   "depuis 2016",
+   "« National Living Wage » relevé chaque année sur avis de la Low Pay Commission.",
+   [
+    "dube"
+   ]
+  ],
+  [
+   "Espagne",
+   "2019",
+   "Hausse de 22 % du salaire minimum interprofessionnel, porté à 900 euros par mois sur 14 mensualités (décret royal 1462/2018).",
+   [
+    "bde",
+    "t:4"
+   ]
+  ],
+  [
+   "France",
+   "années 1990",
+   "Le SMIC existe depuis 1970 ; l’étude retenue porte sur les variations du coût du travail au niveau du SMIC entre 1990 et 1998.",
+   [
+    "kramarz"
+   ]
+  ],
+  [
+   "Italie",
+   "—",
+   "Pas de salaire minimum légal : les minimums sont fixés par les conventions de branche, et un minimum légal fait débat.",
+   [
+    "t:6"
+   ]
+  ]
+ ],
+ "contexte": [
+  [
+   "Il y a deux façons de fixer un salaire minimum en Europe. Par la loi ou par décret : c’est le cas en Allemagne, en Espagne, en France, aux Pays-Bas et au Royaume-Uni. Par un accord entre syndicats et employeurs : c’est le cas en Belgique, où le revenu minimum est fixé au Conseil national du Travail et rendu obligatoire ensuite. L’Italie n’a pas de minimum national : chaque branche fixe le sien dans sa convention collective.",
+   [
+    "t:0",
+    "t:3",
+    "t:6"
+   ]
+  ],
+  [
+   "Ce qui compte n’est pas le montant en euros mais la « morsure » du minimum : son niveau par rapport au salaire médian du pays, et donc la part des salariés qu’il touche. En 2015, le premier minimum allemand touchait 15 % des salariés. La hausse prévue en 2026 touche 11,6 % des emplois dans l’Est du pays contre 9,9 % dans l’Ouest. Au Royaume-Uni, la revue commandée par le Trésor jugeait possible de viser entre 60 % et deux tiers du salaire horaire médian.",
+   [
+    "dustmann",
+    "iab",
+    "dube"
+   ]
+  ],
+  [
+   "La vitesse compte aussi. L’Espagne a relevé son minimum de 22 % en une seule fois en 2019 ; l’Allemagne a fait passer le sien à 12 euros en octobre 2022 par une loi, sans attendre l’avis de la commission paritaire qui fixe d’habitude les hausses.",
+   [
+    "bde",
+    "iab"
+   ]
+  ],
+  [
+   "Depuis 2022, une directive européenne demande aux États membres de veiller à des salaires minimums « adéquats ». Elle ne fixe ni montant ni obligation d’avoir un salaire minimum légal, ce qui laisse en place le modèle belge et le modèle italien.",
+   [
+    "t:5"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Il relève le salaire des moins payés sans dépense publique directe, et réduit les écarts de salaire au bas de l’échelle.",
+   [
+    "dube",
+    "iab"
+   ]
+  ],
+  [
+   "Quand les employeurs ont un pouvoir de fixer les salaires (peu de concurrents pour embaucher dans une région ou un secteur), un minimum peut augmenter les salaires sans détruire d’emplois. La recherche allemande considère que l’ampleur de ce pouvoir reste une question ouverte.",
+   [
+    "iab",
+    "dube"
+   ]
+  ],
+  [
+   "Il pousse les salariés vers des entreprises plus productives qui paient mieux, ce qui peut relever la productivité moyenne.",
+   [
+    "dustmann"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Si le travail coûte plus cher que ce qu’il rapporte à l’employeur, les moins qualifiés, les jeunes et les travailleurs âgés risquent de perdre leur emploi ou de ne pas être embauchés. Avant 2015, des prévisions annonçaient jusqu’à 900 000 emplois perdus en Allemagne.",
+   [
+    "dustmann",
+    "bde",
+    "kramarz"
+   ]
+  ],
+  [
+   "Les entreprises peuvent répercuter le surcoût sur leurs prix, ce que paient aussi les ménages modestes.",
+   [
+    "iab"
+   ]
+  ],
+  [
+   "Les très petites entreprises, souvent moins productives, sont les plus exposées.",
+   [
+    "iab"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Salaires des moins payés",
+   "hausse",
+   "Effet le mieux établi : hausse des salaires au bas de l’échelle en Allemagne, aux Pays-Bas (environ +4 % pour les 20-22 ans en six mois) et au Royaume-Uni.",
+   "forte",
+   [
+    "dustmann",
+    "cpb",
+    "dube"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi total, hausse modérée ou introduction",
+   "pas d’effet mesurable",
+   "Pas de baisse de l’emploi après l’introduction allemande de 2015, les hausses néerlandaises pour les 20-22 ans et les hausses britanniques, contrairement aux prévisions.",
+   "forte",
+   [
+    "dustmann",
+    "iab",
+    "cpb",
+    "dube"
+   ],
+   "neutre"
+  ],
+  [
+   "Inégalités de salaires",
+   "baisse",
+   "En Allemagne, le salaire minimum a contribué au recul des inégalités de salaires observé depuis son introduction.",
+   "moyenne",
+   [
+    "iab"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi des salariés concernés, hausse forte ou minimum élevé",
+   "baisse",
+   "Espagne 2019 : emploi net des salariés directement concernés en recul de 6 à 11 points en fin d’année (fourchette haute selon les auteurs), probabilité de perdre son emploi +2 à +3 points. France 1990-1998 : +1 % de coût du travail au minimum, environ +1,5 % de probabilité de passer au non-emploi.",
+   "moyenne",
+   [
+    "bde",
+    "kramarz"
+   ],
+   "négatif"
+  ],
+  [
+   "Emploi après la hausse allemande de 2022",
+   "effets divergents",
+   "Une étude estime environ 150 000 emplois soumis à cotisations perdus ; une autre de faibles pertes, surtout des mini-jobs ; une troisième une baisse des heures mais pas du nombre de salariés.",
+   "faible",
+   [
+    "iab"
+   ],
+   "incertain"
+  ],
+  [
+   "Petits emplois (mini-jobs allemands)",
+   "baisse",
+   "Quand des pertes d’emploi sont trouvées en Allemagne, elles concernent surtout les mini-jobs.",
+   "moyenne",
+   [
+    "iab"
+   ],
+   "négatif"
+  ],
+  [
+   "Heures travaillées",
+   "effets divergents",
+   "Baisse des heures après la hausse allemande de 2022 selon une étude ; léger effet positif sur les heures des jeunes aux Pays-Bas.",
+   "faible",
+   [
+    "iab",
+    "cpb"
+   ],
+   "incertain"
+  ],
+  [
+   "Productivité et entreprises",
+   "hausse",
+   "En Allemagne, des salariés passent d’entreprises peu productives et mal payées vers des entreprises plus productives : ce mouvement explique jusqu’à 17 % de la hausse des salaires.",
+   "moyenne",
+   [
+    "dustmann"
+   ],
+   "positif"
+  ],
+  [
+   "Travailleurs âgés",
+   "baisse",
+   "En Espagne en 2019, l’effet défavorable sur l’emploi est plus marqué chez les travailleurs âgés.",
+   "moyenne",
+   [
+    "bde"
+   ],
+   "négatif"
+  ],
+  [
+   "Prix",
+   "hausse",
+   "En Allemagne, les entreprises ont répercuté une grande partie du surcoût de 2015 sur leurs prix.",
+   "moyenne",
+   [
+    "iab"
+   ],
+   "négatif"
+  ],
+  [
+   "Pauvreté des ménages, finances publiques",
+   "non établi",
+   "Les sources retenues ne mesurent pas ces effets de façon causale ; ils ne sont donc pas évalués ici.",
+   "",
+   [],
+   "incertain"
+  ]
+ ],
+ "bilan": "Sur sept pays européens, un point fait consensus : le salaire minimum relève les salaires des moins payés, et en Allemagne il a réduit les écarts de salaire. Pour une introduction ou une hausse modérée (Allemagne 2015, Pays-Bas, Royaume-Uni), l’emploi total ne baisse pas de façon mesurable, contrairement aux prévisions. Le coût n’est pas nul pour autant : une partie passe dans les prix, et quand la hausse est forte et rapide ou le minimum déjà élevé (Espagne 2019, France des années 1990), une partie des salariés concernés perd son emploi. Pour l’Allemagne de 2022, les études divergent encore.",
+ "gagnants": [
+  [
+   "Les salariés au bas de l’échelle qui gardent leur emploi : leur salaire augmente dans tous les pays étudiés.",
+   [
+    "dustmann",
+    "cpb",
+    "dube"
+   ]
+  ],
+  [
+   "Les salariés qui passent vers des entreprises plus productives et mieux payées, en Allemagne.",
+   [
+    "dustmann"
+   ]
+  ],
+  [
+   "L’ensemble des salariés modestes, du point de vue des écarts de salaire : le salaire minimum a contribué à la baisse des inégalités de salaires en Allemagne.",
+   [
+    "iab"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Une partie des salariés directement concernés quand la hausse est forte ou le minimum élevé ; en Espagne en 2019, surtout les travailleurs âgés.",
+   [
+    "bde",
+    "kramarz"
+   ]
+  ],
+  [
+   "En Allemagne, les mini-jobs (petits emplois à cotisations réduites) et les très petites entreprises les moins productives.",
+   [
+    "iab",
+    "dustmann"
+   ]
+  ],
+  [
+   "Les consommateurs, quand le surcoût se retrouve dans les prix.",
+   [
+    "iab"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Aucune évaluation causale des hausses belges de 2022, 2024 et 2026 n’a été trouvée dans les publications officielles ou académiques. Leur effet ne peut pas être déduit des autres pays : niveau du minimum, accompagnement et conjoncture diffèrent.",
+   []
+  ],
+  [
+   "L’effet sur la pauvreté des ménages n’est pas mesuré par les sources retenues : un salaire plus élevé ne dit pas, à lui seul, comment évolue le revenu de tout le ménage.",
+   []
+  ],
+  [
+   "Selon l’IAB, on ignore encore quelle marge reste aux entreprises pour augmenter leurs prix, et combien de gains de productivité restent possibles dans les secteurs à bas salaire.",
+   [
+    "iab"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "dustmann",
+   "Allemagne, 2015",
+   "Dustmann, Lindner, Schönberg, Umkehrer et vom Berge (2022), « Reallocation Effects of the Minimum Wage », Quarterly Journal of Economics, 137(1), 267-328",
+   "Données administratives complètes ; compare salariés et régions plus ou moins touchés",
+   "Salaires en hausse, pas de baisse de l’emploi, réallocation vers des entreprises plus productives",
+   "forte",
+   "https://doi.org/10.1093/qje/qjab028"
+  ],
+  [
+   "iab",
+   "Allemagne, 2015 et 2022",
+   "Gürtzgen, Popp et Commentz (2025), IAB-Kurzbericht 15/2025, Institut für Arbeitsmarkt- und Berufsforschung (Agence fédérale pour l’emploi)",
+   "Synthèse officielle des études publiées",
+   "2015 : pas de pertes d’emploi importantes, pertes surtout dans les mini-jobs ; 2022 : résultats peu nombreux et divergents",
+   "moyenne",
+   "https://doku.iab.de/kurzber/2025/kb2025-15.pdf"
+  ],
+  [
+   "cpb",
+   "Pays-Bas, 2017 et 2019",
+   "Centraal Planbureau, Discussion Paper 422, « The Young Bunch: Youth Minimum Wages and Labor Market Outcomes »",
+   "Données administratives sur toute la population des jeunes",
+   "Salaire moyen des 20-22 ans +4 % en six mois, pas d’effet négatif sur le nombre d’emplois, léger effet positif sur les heures",
+   "moyenne",
+   "https://www.cpb.nl/sites/default/files/omnidownload/CPB-Discussion-Paper-422-Nederlandstalige-samenvatting.pdf"
+  ],
+  [
+   "dube",
+   "Royaume-Uni et international",
+   "Dube (2019), Impacts of minimum wages: review of the international evidence, rapport indépendant pour le Trésor britannique",
+   "Revue des études internationales et analyses nouvelles",
+   "Effet très limité sur l’emploi des hausses étudiées, hausse des revenus des moins payés",
+   "forte",
+   "https://www.gov.uk/government/publications/impacts-of-minimum-wages-review-of-the-international-evidence"
+  ],
+  [
+   "bde",
+   "Espagne, 2019",
+   "Barceló, Izquierdo, Lacuesta, Puente, Regil et Villanueva (2021), Banque d’Espagne, Documentos Ocasionales n° 2113",
+   "Différences de différences sur données individuelles",
+   "Emploi net des salariés concernés −6 à −11 points (fourchette haute) ; probabilité de perdre son emploi +2 à +3 points ; effet plus fort chez les âgés",
+   "moyenne",
+   "https://repositorio.bde.es/bitstream/123456789/16842/1/do2113.pdf"
+  ],
+  [
+   "kramarz",
+   "France, 1990-1998",
+   "Kramarz et Philippon (2001), « The impact of differential payroll tax subsidies on minimum wage employment », Journal of Public Economics, 82(1), 115-146",
+   "Différences de différences : salariés touchés par une hausse du coût du travail au minimum, comparés à ceux juste au-dessus",
+   "+1 % de coût du travail au minimum : environ +1,5 % de probabilité de passer de l’emploi au non-emploi",
+   "forte",
+   "https://econpapers.repec.org/RePEc:eee:pubeco:v:82:y:2001:i:1:p:115-146"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Emploi",
+   "__EMPLOI__"
+  ],
+  [
+   "Dossier Inégalités",
+   "__INEGALITES__"
+  ]
+ ],
+ "textes": [
+  [
+   "Belgique : CCT n° 43/16 du 9 mars 2022 (Conseil national du Travail), première hausse",
+   "https://public-search.werk.belgie.be/website-download-service/joint-work-convention/300/300-2022-003401.pdf"
+  ],
+  [
+   "Belgique : CCT n° 43/17 du 26 mars 2024, qui rappelle la CCT n° 43/15 du 15 juillet 2021",
+   "https://public-search.werk.belgie.be/website-download-service/joint-work-convention/300/300-2024-004245.pdf"
+  ],
+  [
+   "Belgique : SPF Emploi, revenu minimum mensuel moyen garanti",
+   "https://emploi.belgique.be/fr/themes/remuneration/salaire"
+  ],
+  [
+   "Allemagne : loi sur le salaire minimum (MiLoG)",
+   "https://www.gesetze-im-internet.de/milog/"
+  ],
+  [
+   "Espagne : décret royal 1462/2018 du 21 décembre 2018",
+   "https://www.boe.es/eli/es/rd/2018/12/21/1462"
+  ],
+  [
+   "Union européenne : directive (UE) 2022/2041 relative à des salaires minimaux adéquats",
+   "https://eur-lex.europa.eu/eli/dir/2022/2041/oj"
+  ],
+  [
+   "Union européenne : Eurostat, statistiques sur les salaires minimums (cinq pays sans salaire minimum national, dont l’Italie)",
+   "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Minimum_wage_statistics"
+  ]
+ ],
+ "court": {
+  "dustmann": "Dustmann et al., 2022",
+  "iab": "IAB, 2025",
+  "cpb": "CPB, DP 422",
+  "dube": "Dube, 2019",
+  "bde": "Banque d’Espagne, 2021",
+  "kramarz": "Kramarz et Philippon, 2001"
+ },
+ "nuances": [
+  [
+   "Le niveau et l’ampleur de la hausse. Les études qui ne trouvent pas de pertes d’emploi portent sur une introduction ou des hausses graduelles (Allemagne 2015, Pays-Bas, Royaume-Uni). Celles qui en trouvent portent sur une hausse forte d’un coup (Espagne 2019, +22 %) ou sur un minimum déjà élevé (France des années 1990).",
+   [
+    "dustmann",
+    "cpb",
+    "dube",
+    "bde",
+    "kramarz"
+   ]
+  ],
+  [
+   "La façon de s’ajuster. Une entreprise peut réduire les embauches, mais aussi les heures, augmenter ses prix ou se réorganiser. En Allemagne, une grande partie du surcoût de 2015 a été répercutée sur les prix, et la hausse de 2022 a surtout réduit les heures selon une étude.",
+   [
+    "iab"
+   ]
+  ],
+  [
+   "La conjoncture. L’IAB n’exclut pas que les hausses prévues en 2026 et 2027 coûtent des emplois si l’économie reste faible, et rappelle que les résultats passés ne se transposent pas automatiquement aux hausses futures.",
+   [
+    "iab"
+   ]
+  ],
+  [
+   "Le public visé. Les Pays-Bas appliquent un minimum plus bas aux jeunes ; leur hausse pour les 20-22 ans n’a pas réduit l’emploi, et environ les trois quarts de la hausse des salaires sont venus d’effets d’entraînement sur les salaires proches du minimum.",
+   [
+    "cpb"
+   ]
+  ]
+ ]
+}

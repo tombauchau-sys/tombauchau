@@ -1,0 +1,291 @@
+{
+ "slug": "aides-embauche",
+ "titre": "Subventionner l’embauche des jeunes et des chômeurs de longue durée",
+ "famille": "Travail et salaires",
+ "question": "Payer les employeurs pour embaucher crée-t-il de vrais emplois ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Réduire temporairement le coût d’une embauche pour l’employeur, par une prime ou une exonération de cotisations, pour certaines catégories de travailleurs (jeunes peu diplômés, chômeurs) ou certaines entreprises (PME).",
+ "episodes": [
+  [
+   "France",
+   "2009",
+   "Pendant la crise, aide temporaire et inattendue aux employeurs qui embauchaient des salariés payés près du salaire minimum, sous forme d’exonération de cotisations jusqu’à fin 2009.",
+   [
+    "ccl"
+   ]
+  ],
+  [
+   "Belgique",
+   "2010",
+   "Plan Win-Win : réduction temporaire du coût salarial pour l’embauche de jeunes chômeurs de moins de 26 ans peu diplômés, environ 1 000 à 1 100 euros par mois.",
+   [
+    "acd"
+   ]
+  ],
+  [
+   "Italie",
+   "2015",
+   "Forte exonération de cotisations pour les nouvelles embauches en CDI en 2015, en même temps que le Jobs Act.",
+   [
+    "sv"
+   ]
+  ],
+  [
+   "France",
+   "2016",
+   "Prime à l’embauche dans les PME de moins de 250 salariés : 500 euros par trimestre pendant deux ans au maximum pour une embauche en CDI ou en CDD d’au moins six mois, jusqu’à 1,3 SMIC.",
+   [
+    "insee"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "ccl": "Cahuc, Carcillo et Le Barbanchon, 2019",
+  "acd": "Albanese, Cockx et Dejemeppe, 2024",
+  "sv": "Sestito et Viviano, 2018",
+  "bg": "Boeri et Garibaldi, 2019",
+  "insee": "Insee, 2016-2018"
+ },
+ "contexte": [
+  [
+   "Une aide à l’embauche baisse le coût d’un nouveau salarié. Elle crée un emploi seulement si l’embauche n’aurait pas eu lieu sans elle ; sinon, l’entreprise touche une aide pour une embauche qu’elle aurait faite de toute façon (effet d’aubaine), ou remplace un salarié par un autre (effet de substitution).",
+   [
+    "ccl",
+    "insee"
+   ]
+  ],
+  [
+   "L’efficacité dépend beaucoup de la conjoncture : une aide peut être efficace pendant une récession, quand les entreprises hésitent à embaucher, et inutile quand le marché du travail est tendu.",
+   [
+    "ccl",
+    "acd"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Créer rapidement des emplois pendant une crise à un coût public faible.",
+   [
+    "ccl"
+   ]
+  ],
+  [
+   "Aider les jeunes peu diplômés et les chômeurs à entrer en emploi et à acquérir de l’expérience.",
+   [
+    "acd"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Une partie des embauches aidées auraient eu lieu de toute façon.",
+   [
+    "insee"
+   ]
+  ],
+  [
+   "L’aide peut seulement déplacer l’emploi d’un type de contrat ou d’un secteur à un autre.",
+   [
+    "acd",
+    "insee"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "La conception. L’aide française de 2009 a été efficace parce qu’elle était inattendue, temporaire et ciblée sur des emplois dont le salaire ne pouvait pas baisser ; selon les auteurs, une aide permanente, dans un contexte de salaires flexibles, aurait coûté beaucoup plus cher par emploi créé.",
+   [
+    "ccl"
+   ]
+  ],
+  [
+   "Le diplôme. En Belgique, l’aide a eu un effet durable pour les jeunes ayant un diplôme du secondaire (environ 8,4 mois d’emploi privé en plus sur sept ans), mais un effet qui disparaît pour ceux qui ont quitté l’école sans diplôme.",
+   [
+    "acd"
+   ]
+  ],
+  [
+   "Le marché du travail local. En Belgique, l’aide n’a eu aucun effet positif près du Luxembourg, où le marché du travail est tendu ; son effet augmente avec la distance à cette zone.",
+   [
+    "acd"
+   ]
+  ],
+  [
+   "La combinaison. En Italie, l’aide à l’embauche, plus que la baisse du coût du licenciement, explique l’essentiel de la hausse des CDI en 2015, surtout dans les petites entreprises.",
+   [
+    "sv",
+    "bg"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Emploi pendant la crise (France, 2009)",
+   "hausse",
+   "Effet positif significatif sur l’emploi, sans effet sur les salaires ; coût brut par emploi créé d’environ un quart du salaire annuel moyen, et coût net presque nul une fois déduites les économies d’allocations, selon les auteurs.",
+   "moyenne",
+   [
+    "ccl"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi des jeunes diplômés du secondaire (Belgique)",
+   "hausse durable",
+   "Environ 8,4 mois d’emploi privé en plus sur sept ans (+28 %) et environ 14 600 euros de revenus bruts du travail en plus.",
+   "moyenne",
+   [
+    "acd"
+   ],
+   "positif"
+  ],
+  [
+   "Embauches en CDI (Italie, 2015)",
+   "forte hausse",
+   "L’exonération de cotisations explique l’essentiel de la hausse des embauches en CDI, surtout dans les petites entreprises.",
+   "moyenne",
+   [
+    "sv",
+    "bg"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi public et indépendant (Belgique)",
+   "baisse",
+   "Les gains d’emploi privé des jeunes aidés se font entièrement au détriment de l’emploi public et de l’activité indépendante, même si leurs revenus augmentent au total.",
+   "moyenne",
+   [
+    "acd"
+   ],
+   "négatif"
+  ],
+  [
+   "Emploi des jeunes sans diplôme (Belgique)",
+   "pas d’effet durable",
+   "Ils trouvent un emploi plus vite, mais ne travaillent pas davantage ni ne gagnent plus à long terme ; effet proche de zéro après sept ans.",
+   "moyenne",
+   [
+    "acd"
+   ],
+   "neutre"
+  ],
+  [
+   "Emploi dans les PME (France, 2016)",
+   "pas de hausse mesurée",
+   "La prime a remplacé des CDD courts par des CDD longs ou des CDI, sans hausse de l’emploi selon les travaux de l’Insee.",
+   "faible",
+   [
+    "insee"
+   ],
+   "neutre"
+  ]
+ ],
+ "bilan": "Les aides à l’embauche fonctionnent quand elles sont inattendues, temporaires, ciblées et versées pendant une période de chômage élevé : en France en 2009, l’aide a créé des emplois pour un coût net presque nul. Hors de ces conditions, l’effet est faible : en France en 2016, la prime aux PME a surtout transformé des contrats courts en contrats plus longs sans créer d’emplois, et en Belgique, l’aide aux jeunes n’a aidé durablement que les diplômés du secondaire, a déplacé des emplois du secteur public vers le privé et n’a pas eu d’effet dans les zones où le marché du travail est tendu.",
+ "gagnants": [
+  [
+   "Les jeunes diplômés du secondaire en Belgique, qui travaillent et gagnent davantage sur sept ans.",
+   [
+    "acd"
+   ]
+  ],
+  [
+   "Les salariés dont le contrat devient plus long ou se transforme en CDI, en France et en Italie.",
+   [
+    "insee",
+    "bg"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les finances publiques, quand l’aide ne crée pas d’emploi supplémentaire, comme la prime aux PME de 2016.",
+   [
+    "insee"
+   ]
+  ],
+  [
+   "Les jeunes sans diplôme, pour qui l’aide seule ne suffit pas ; les auteurs recommandent d’y ajouter de la formation.",
+   [
+    "acd"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Le rapport coûts-bénéfices de l’aide belge aux jeunes n’a pas pu être établi : les estimations sont trop imprécises.",
+   [
+    "acd"
+   ]
+  ],
+  [
+   "L’effet net de la prime française de 2016 sur l’emploi des plus petites entreprises, loin du seuil de 250 salariés, reste incertain.",
+   [
+    "insee"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "ccl",
+   "France, 2009",
+   "Cahuc, Carcillo et Le Barbanchon (2019), « The Effectiveness of Hiring Credits », Review of Economic Studies, 86(2), 593-626",
+   "Données administratives, variation quasi expérimentale du coût du travail, modèle structurel",
+   "Effet positif significatif sur l’emploi, pas d’effet sur les salaires ; coût net par emploi presque nul",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:oup:restud:v:86:y:2019:i:2:p:593-626."
+  ],
+  [
+   "acd",
+   "Belgique, 2010-2017",
+   "Albanese, Cockx et Dejemeppe (2024), « Long-Term Effects of Hiring Subsidies for Low-Educated Unemployed Youths », Journal of Public Economics, 235, 105137",
+   "Comparaison avec les 26 ans et plus non éligibles, suivi sur sept ans",
+   "+10 points de passage vers l’emploi privé à un an ; effet durable pour les diplômés du secondaire, nul à long terme sans diplôme ; aucun effet en marché tendu",
+   "moyenne",
+   "https://research.dial.uclouvain.be/bitstreams/835adeb4-b157-477d-b434-0ff52ccde272/download"
+  ],
+  [
+   "sv",
+   "Italie, 2015",
+   "Sestito et Viviano (2018), « Firing costs and firm hiring: evidence from an Italian reform », Economic Policy, 33(93), 101-130",
+   "Données régionales de Vénétie",
+   "Effet positif et important de l’aide à l’embauche sur les embauches en CDI",
+   "moyenne",
+   "https://ideas.repec.org/a/oup/ecpoli/v33y2018i93p101-130..html"
+  ],
+  [
+   "bg",
+   "Italie, 2015",
+   "Boeri et Garibaldi (2019), « A tale of comprehensive labor market reforms: Evidence from the Italian Jobs Act », Labour Economics, 59, 33-48",
+   "Entreprises de 10 à 20 salariés",
+   "Les petites entreprises réagissent davantage à l’aide en créant des CDI",
+   "moyenne",
+   "https://iris.unito.it/handle/2318/1728129"
+  ],
+  [
+   "insee",
+   "France, 2016",
+   "Beaumont, Luciani et Slimani Houti (2016), Insee Analyses n° 29 ; Beaumont et Luciani (2018), document de travail Insee G2018-09",
+   "Comparaison autour du seuil de 250 salariés, déclarations d’embauche",
+   "CDD courts remplacés par des CDD longs et des CDI ; pas de hausse de l’emploi",
+   "faible",
+   "https://www.insee.fr/fr/statistiques/2538529"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Emploi",
+   "__EMPLOI__"
+  ],
+  [
+   "Mesure : baisser les cotisations patronales",
+   "mesure-cotisations-patronales.html"
+  ],
+  [
+   "Mesure : assouplir les règles de licenciement",
+   "mesure-licenciements.html"
+  ]
+ ]
+}

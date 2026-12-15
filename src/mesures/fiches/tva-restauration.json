@@ -1,0 +1,266 @@
+{
+ "slug": "tva-restauration",
+ "titre": "Baisser la TVA d’un secteur (restauration)",
+ "famille": "Impôts",
+ "question": "Baisser la TVA dans les restaurants fait-il baisser les prix et créer des emplois ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Appliquer un taux réduit de TVA à un secteur précis, souvent la restauration, en espérant que la baisse se retrouve dans les prix, l’emploi, les salaires et l’investissement du secteur.",
+ "episodes": [
+  [
+   "France",
+   "2009",
+   "La TVA sur la restauration sur place passe de 19,6 % à 5,5 % en juillet 2009 (hors alcool), avec un « contrat d’avenir » non contraignant fixant des objectifs de prix, d’emploi, de salaires et d’investissement. Le taux remonte ensuite à 7 % en 2012 puis à 10 % en 2014.",
+   [
+    "bc",
+    "ins15",
+    "hs"
+   ]
+  ],
+  [
+   "Finlande et Suède",
+   "deux réformes",
+   "Deux fortes baisses de la TVA sur la restauration, étudiées à partir de relevés de prix collectés dans les restaurants.",
+   [
+    "hks"
+   ]
+  ],
+  [
+   "Belgique",
+   "2021",
+   "Baisse temporaire de la TVA sur la restauration, boissons comprises, de 21 % à 6 % du 8 mai au 30 septembre 2021, après la crise sanitaire.",
+   [
+    "hs"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "bc": "Benzarti et Carloni, 2019",
+  "ins15": "Quantin, Robin et Accardo, Insee, 2015",
+  "hks": "Harju, Kosonen et Nordström Skans, 2018",
+  "hs": "Hindriks et Serse, 2021"
+ },
+ "contexte": [
+  [
+   "Une baisse de TVA peut profiter à quatre groupes : les clients par des prix plus bas, les salariés par plus d’emplois ou de meilleurs salaires, les fournisseurs, et les propriétaires par de meilleures marges. Qui en profite réellement dépend de la concurrence et de la façon dont les entreprises fixent leurs prix.",
+   [
+    "bc",
+    "hks"
+   ]
+  ],
+  [
+   "En France, la mesure a coûté environ 3 milliards d’euros par an à l’État selon les éléments repris par l’Insee. Avant la réforme, le Conseil des prélèvements obligatoires jugeait l’objectif de 40 000 emplois optimiste et prévoyait environ 6 000 emplois durables.",
+   [
+    "ins15"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Faire baisser les prix pour relancer la demande et l’activité du secteur.",
+   [
+    "ins15"
+   ]
+  ],
+  [
+   "Créer des emplois, et améliorer les salaires et l’investissement des restaurants.",
+   [
+    "bc",
+    "ins15"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Le coût budgétaire est élevé pour un effet incertain sur les prix et l’emploi.",
+   [
+    "ins15"
+   ]
+  ],
+  [
+   "La baisse peut surtout augmenter les marges des propriétaires plutôt que profiter aux clients.",
+   [
+    "bc"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le type de restaurant. En Finlande et en Suède, presque tous les restaurants indépendants n’ont pas changé leurs prix, tandis qu’une part importante des chaînes a répercuté toute la baisse ; à plus long terme, les prix se sont rapprochés, surtout parce que les chaînes les ont remontés.",
+   [
+    "hks"
+   ]
+  ],
+  [
+   "La symétrie. Les hausses de TVA se retrouvent davantage dans les prix que les baisses : lors des hausses françaises de 2012 et 2014, les clients en ont supporté environ la moitié. Une baisse temporaire suivie d’un retour au taux normal peut donc laisser des prix plus élevés qu’avant.",
+   [
+    "hs"
+   ]
+  ],
+  [
+   "Les engagements du secteur. En France, le contrat d’avenir signé avec les représentants du secteur n’était pas contraignant et ne concernait qu’environ la moitié des restaurants.",
+   [
+    "bc"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Marges des propriétaires (France)",
+   "hausse",
+   "Les propriétaires des restaurants ont capté environ 41 % de la baisse de TVA selon la version de travail de l’étude, plus de la moitié selon la version publiée.",
+   "moyenne",
+   [
+    "bc"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi (France)",
+   "hausse limitée",
+   "Environ 6 600 emplois de plus fin 2010 et 10 500 fin 2011 dans la restauration traditionnelle (environ 2 400 en équivalent temps plein en 2010) ; effet non significatif dans la restauration rapide selon l’estimation la plus prudente.",
+   "moyenne",
+   [
+    "ins15",
+    "bc"
+   ],
+   "positif"
+  ],
+  [
+   "Salaires (France)",
+   "hausse",
+   "Les salariés ont reçu environ un quart du gain ; les salaires horaires de la restauration traditionnelle augmentent d’environ 3,6 % en 2010 et 7 % en 2011, à la suite des accords de branche.",
+   "moyenne",
+   [
+    "bc",
+    "ins15"
+   ],
+   "positif"
+  ],
+  [
+   "Prix pour les clients (France)",
+   "baisse faible",
+   "Seuls environ 20 % de la baisse se sont retrouvés dans les prix, qui ont baissé d’environ 2,1 % à court terme dans l’ensemble de la restauration ; les clients sont ceux qui en ont le moins profité.",
+   "moyenne",
+   [
+    "ins15",
+    "bc"
+   ],
+   "neutre"
+  ],
+  [
+   "Prix pour les clients (Finlande, Suède)",
+   "effets divergents",
+   "Prix inchangés dans presque tous les restaurants indépendants, baisse complète dans une part importante des chaînes, puis convergence à la hausse.",
+   "moyenne",
+   [
+    "hks"
+   ],
+   "incertain"
+  ],
+  [
+   "Recettes publiques (France)",
+   "baisse",
+   "Environ 3 milliards d’euros par an de TVA en moins.",
+   "moyenne",
+   [
+    "ins15"
+   ],
+   "négatif"
+  ]
+ ],
+ "bilan": "Baisser la TVA dans les restaurants profite surtout à leurs propriétaires. En France, en 2009, environ 20 % seulement de la baisse s’est retrouvée dans les prix, les salariés ont reçu environ un quart du gain, et l’emploi a progressé d’environ 10 000 postes en deux ans dans la restauration traditionnelle, pour un coût d’environ 3 milliards d’euros par an. En Finlande et en Suède, les restaurants indépendants n’ont presque pas baissé leurs prix. Les hausses de TVA se répercutant davantage que les baisses, une baisse temporaire peut même laisser des prix plus élevés.",
+ "gagnants": [
+  [
+   "Les propriétaires de restaurants, premiers bénéficiaires de la baisse.",
+   [
+    "bc"
+   ]
+  ],
+  [
+   "Les salariés de la restauration traditionnelle, par des emplois et des salaires en hausse.",
+   [
+    "ins15",
+    "bc"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les finances publiques, pour un coût d’environ 3 milliards d’euros par an en France.",
+   [
+    "ins15"
+   ]
+  ],
+  [
+   "Les clients, qui n’ont vu qu’une petite partie de la baisse dans les prix, et qui peuvent payer plus cher après un retour au taux normal.",
+   [
+    "ins15",
+    "hs"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les effets des baisses belges de TVA sur la restauration n’ont pas été mesurés dans les sources retenues ; la note de 2021 ne fait qu’extrapoler les résultats français et finlandais.",
+   [
+    "hs"
+   ]
+  ],
+  [
+   "L’Insee indique ne pas pouvoir identifier exactement la part répercutée sur les prix sans hypothèses supplémentaires sur les coûts.",
+   [
+    "ins15"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "bc",
+   "France, 2009",
+   "Benzarti et Carloni (2019), « Who Really Benefits from Consumption Tax Cuts? Evidence from a Large VAT Reform in France », American Economic Journal: Economic Policy, 11(1), 38-63",
+   "Différences de différences sur données d’entreprises",
+   "Propriétaires : 41 % du gain (version de travail), plus de 55 % (version publiée) ; salariés environ 25 % ; clients le moins ; effets sur l’emploi limités",
+   "moyenne",
+   "https://www.aeaweb.org/doi/10.1257/pol.20170504"
+  ],
+  [
+   "ins15",
+   "France, 2009-2011",
+   "Quantin, Robin et Accardo (2015), « Évaluation de l’impact de la baisse du taux de TVA de juillet 2009 », Insee, document de travail E2015/02",
+   "Différences de différences selon l’intensité du traitement, environ 36 000 unités légales",
+   "Emploi +6 600 (2010) et +10 500 (2011) dans la restauration traditionnelle ; salaires horaires en hausse ; 20 % de répercussion sur les prix selon une étude antérieure de l’Insee ; coût d’environ 3 milliards d’euros par an",
+   "moyenne",
+   "https://www.insee.fr/fr/statistiques/fichier/1381051/E1502.pdf"
+  ],
+  [
+   "hks",
+   "Finlande et Suède",
+   "Harju, Kosonen et Nordström Skans (2018), « Firm types, price-setting strategies, and consumption-tax incidence », Journal of Public Economics, 165, 48-72",
+   "Relevés de prix dans les restaurants",
+   "Répercussion nulle chez les indépendants, totale dans une part des chaînes, puis convergence par remontée des prix des chaînes",
+   "moyenne",
+   "https://researchportal.tuni.fi/en/publications/firm-types-price-setting-strategies-and-consumption-tax-incidence/"
+  ],
+  [
+   "hs",
+   "Belgique, 2021",
+   "Hindriks et Serse (2021), « Baisse de la TVA dans l’Horeca et les métiers de contact : des effets surprenants », Regards économiques, Focus 27, UCLouvain",
+   "Synthèse de la littérature et extrapolation",
+   "Hausses de TVA répercutées environ deux fois plus que les baisses ; risque de hausse durable des prix après une baisse temporaire",
+   "faible",
+   "https://ojs.uclouvain.be/index.php/regardseco/article/download/61983/58203"
+  ]
+ ],
+ "liens": [
+  [
+   "Mesure : augmenter la TVA",
+   "mesure-tva-hausse.html"
+  ],
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ]
+ ]
+}

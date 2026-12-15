@@ -1,0 +1,357 @@
+{
+ "slug": "impot-societes",
+ "titre": "Baisser l’impôt des sociétés",
+ "famille": "Impôts",
+ "question": "Baisser l’impôt des sociétés fait-il investir les entreprises et monter les salaires ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "14 décembre 2026",
+ "mesure": "Réduire le taux de l’impôt payé par les sociétés sur leurs bénéfices, ou accorder des avantages fiscaux ciblés sur l’investissement, pour attirer et faire investir les entreprises.",
+ "episodes": [
+  [
+   "Allemagne",
+   "2008",
+   "Réforme de la fiscalité des entreprises qui réduit l’impôt sur les bénéfices des sociétés d’environ 10 points.",
+   [
+    "dj"
+   ]
+  ],
+  [
+   "Allemagne",
+   "sur vingt ans",
+   "Environ 6 800 changements de taux de l’impôt local sur les entreprises, décidés par les communes, qui permettent de comparer communes voisines.",
+   [
+    "fps"
+   ]
+  ],
+  [
+   "Belgique",
+   "2018-2020",
+   "Taux normal de l’impôt des sociétés ramené d’environ 34 % à 25 % ; taux de 20 % sur la première tranche de 100 000 euros de bénéfice des PME. Pour que la réforme ne coûte rien au budget, l’assiette de l’impôt a été élargie.",
+   [
+    "oecd",
+    "cdc17",
+    "t:0"
+   ]
+  ],
+  [
+   "Royaume-Uni",
+   "2004",
+   "Avantage ciblé : amortissement accéléré des investissements la première année, étendu à des entreprises plus grandes par un changement de seuils.",
+   [
+    "mxd"
+   ]
+  ],
+  [
+   "France",
+   "à partir de 2018",
+   "Baisse progressive du taux de l’impôt sur les sociétés, en même temps que la réforme de la fiscalité du capital.",
+   [
+    "fs23"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "Belgique : Chambre, proposition de loi portant réforme de l’impôt des sociétés (DOC 54 2864/001)",
+   "https://www.dekamer.be/FLWB/Pdf/54/2864/54K2864001.pdf"
+  ],
+  [
+   "Belgique : OCDE, Études économiques de l’OCDE : Belgique 2020, réformes récentes",
+   "https://www.oecd.org/fr/publications/etudes-economiques-de-l-ocde-belgique-2020_454a0763-fr/full-report/component-3"
+  ]
+ ],
+ "court": {
+  "fps": "Fuest et al., 2018",
+  "dj": "Dobbins et Jacob, 2016",
+  "mxd": "Maffini et al., 2019",
+  "twz": "Tørsløv et al., 2023",
+  "fs23": "France Stratégie, 2023",
+  "oecd": "OCDE, 2020",
+  "cdc17": "Cour des comptes, 2017"
+ },
+ "contexte": [
+  [
+   "L’impôt des sociétés est versé par les entreprises, mais son poids final retombe sur des personnes : les propriétaires des entreprises, les salariés si les salaires s’ajustent, ou les clients si les prix montent. En Allemagne, les salariés supportent environ la moitié du poids d’une hausse de l’impôt local sur les entreprises.",
+   [
+    "fps"
+   ]
+  ],
+  [
+   "Le taux affiché n’est pas tout. Les multinationales peuvent déplacer une partie de leurs bénéfices vers des pays à faible impôt : environ 36 % de leurs bénéfices réalisés hors de leur pays d’origine étaient déplacés vers des paradis fiscaux en 2015, et les bénéfices déclarés dans les pays européens à impôt élevé seraient environ 20 % plus élevés sans ce déplacement.",
+   [
+    "twz"
+   ]
+  ],
+  [
+   "Baisser le taux en élargissant l’assiette, comme la Belgique en 2018, ne revient pas au même que baisser le taux seul : l’effet net pour chaque entreprise dépend des déductions qu’elle perd.",
+   [
+    "oecd"
+   ]
+  ],
+  [
+   "En Belgique, la Cour des comptes a examiné les estimations avant la réforme : le SPF Finances prévoyait un léger excédent (208,1 millions d’euros en 2018, 308 millions en 2019, 108,4 millions en 2020), mais la Cour relevait que les calculs reposaient sur des données de l’exercice d’imposition 2015 extrapolées, que certaines mesures n’avaient pas de base statistique, et que la neutralité n’était atteinte qu’une fois la réforme en régime de croisière.",
+   [
+    "cdc17"
+   ]
+  ],
+  [
+   "Une baisse générale du taux profite aussi aux bénéfices déjà réalisés ; un avantage ciblé sur l’investissement, comme l’amortissement accéléré, ne profite qu’aux entreprises qui investissent.",
+   [
+    "mxd"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Un impôt plus bas augmente ce qu’il reste aux entreprises pour investir, surtout celles qui se financent par leurs propres bénéfices.",
+   [
+    "dj"
+   ]
+  ],
+  [
+   "Comme les salariés supportent une partie de l’impôt, le baisser peut faire monter les salaires.",
+   [
+    "fps"
+   ]
+  ],
+  [
+   "Un taux plus bas rend le pays plus attractif et réduit l’intérêt de déplacer les bénéfices vers l’étranger.",
+   [
+    "twz"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "L’État perd des recettes, sauf si l’assiette est élargie ou si l’activité augmente assez.",
+   [
+    "oecd"
+   ]
+  ],
+  [
+   "Une partie de la baisse profite à des bénéfices déjà réalisés et aux propriétaires des entreprises, plutôt qu’à l’investissement.",
+   [
+    "dj",
+    "mxd"
+   ]
+  ],
+  [
+   "Les multinationales, qui paient déjà peu grâce au déplacement de leurs bénéfices, réagissent moins aux baisses de taux.",
+   [
+    "dj",
+    "twz"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le type d’entreprise. En Allemagne en 2008, les entreprises détenues par des propriétaires allemands ont investi un euro de plus pour chaque euro d’impôt économisé, alors que les filiales de groupes étrangers, qui peuvent déplacer leurs bénéfices, ont moins réagi. L’effet est plus fort pour les entreprises qui se financent surtout par leurs propres fonds.",
+   [
+    "dj"
+   ]
+  ],
+  [
+   "La forme de l’avantage. Au Royaume-Uni, l’amortissement accéléré a relevé le taux d’investissement des entreprises concernées de 2,1 à 2,5 points, soit environ 11 % de plus en moyenne, et l’effet vient surtout de la baisse du coût du capital.",
+   [
+    "mxd"
+   ]
+  ],
+  [
+   "Qui supporte l’impôt. En Allemagne, les salariés peu qualifiés, jeunes et les femmes supportent une plus grande part du poids de l’impôt ; l’effet sur les salaires dépend aussi de la négociation collective et des possibilités de déplacer les bénéfices.",
+   [
+    "fps"
+   ]
+  ],
+  [
+   "Les autres réformes simultanées. En France, la baisse de l’impôt sur les sociétés est intervenue en même temps que la réforme de la fiscalité du capital ; le comité d’évaluation lie la hausse des créations d’entreprises plutôt à ces deux mesures qu’à la fin de l’ISF.",
+   [
+    "fs23"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Investissement des entreprises nationales",
+   "hausse",
+   "Allemagne 2008 : pour les entreprises à propriétaires allemands, chaque euro d’impôt en moins est allé à l’investissement, avec une hausse des ventes. Royaume-Uni 2004 : taux d’investissement +2,1 à 2,5 points grâce à l’amortissement accéléré.",
+   "moyenne",
+   [
+    "dj",
+    "mxd"
+   ],
+   "positif"
+  ],
+  [
+   "Salaires",
+   "hausse",
+   "Allemagne : les salariés supportent environ la moitié du poids de l’impôt local sur les entreprises ; une baisse se traduit donc en partie par des salaires plus élevés, et une hausse par des salaires plus bas.",
+   "forte",
+   [
+    "fps"
+   ],
+   "positif"
+  ],
+  [
+   "Création d’entreprises en France",
+   "hausse",
+   "Les créations ont progressé plus vite dans les secteurs les plus exposés à la baisse de l’impôt sur les sociétés et au taux unique sur les revenus du capital ; l’effet net sur l’emploi n’est pas calculé.",
+   "moyenne",
+   [
+    "fs23"
+   ],
+   "positif"
+  ],
+  [
+   "Investissement des filiales de multinationales",
+   "effet faible",
+   "Allemagne 2008 : les filiales de groupes étrangers ont moins augmenté leurs investissements que les entreprises nationales après la baisse.",
+   "moyenne",
+   [
+    "dj"
+   ],
+   "neutre"
+  ],
+  [
+   "Recettes publiques",
+   "non établi",
+   "Belgique 2018 : réforme conçue pour être neutre pour le budget grâce à l’élargissement de l’assiette. Avant son entrée en vigueur, la Cour des comptes jugeait cette neutralité non assurée : calculs fondés sur des données anciennes, certaines mesures sans base statistique, effets de comportement non chiffrés. Aucune évaluation après coup n’a été trouvée.",
+   "",
+   [
+    "cdc17"
+   ],
+   "incertain"
+  ],
+  [
+   "Répartition entre propriétaires et salariés",
+   "effets divergents",
+   "Les salariés supportent environ la moitié du poids de l’impôt en Allemagne, les autres la moitié restante ; la part varie selon la négociation collective et l’entreprise.",
+   "moyenne",
+   [
+    "fps"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Baisser l’impôt des sociétés peut faire investir les entreprises, surtout celles qui ne peuvent pas déplacer leurs bénéfices à l’étranger et qui se financent par leurs propres fonds ; les avantages ciblés sur l’investissement ont des effets plus clairs que les baisses générales de taux. Une partie de la baisse profite aux salariés, puisqu’ils supportent environ la moitié de l’impôt en Allemagne, et l’autre aux propriétaires. Les recettes perdues et les effets de la réforme belge de 2018 n’ont pas été évalués après coup dans les sources retenues.",
+ "gagnants": [
+  [
+   "Les entreprises nationales qui investissent, et leurs propriétaires.",
+   [
+    "dj"
+   ]
+  ],
+  [
+   "Les salariés, dont une partie du salaire dépend de l’impôt payé par leur entreprise.",
+   [
+    "fps"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les finances publiques, si la baisse n’est pas compensée par l’élargissement de l’assiette ou par plus d’activité ; en Belgique, la Cour des comptes jugeait cette compensation incertaine avant la réforme, et aucune évaluation après coup n’existe dans les sources lues.",
+   [
+    "cdc17"
+   ]
+  ],
+  [
+   "Les entreprises qui perdent des déductions lors d’un élargissement de l’assiette plus qu’elles ne gagnent à la baisse du taux.",
+   [
+    "oecd"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Aucune évaluation après coup de la réforme belge de l’impôt des sociétés de 2018-2020 n’a été trouvée ; les seuls documents officiels lus sont antérieurs à son entrée en vigueur, dont l’examen de la Cour des comptes.",
+   [
+    "cdc17"
+   ]
+  ],
+  [
+   "L’effet propre de la baisse française de l’impôt sur les sociétés, séparé de la réforme de la fiscalité du capital, n’est pas isolé par le comité d’évaluation.",
+   [
+    "fs23"
+   ]
+  ],
+  [
+   "L’effet des baisses de taux sur le déplacement des bénéfices des multinationales en Europe n’est pas mesuré par les sources retenues pour cette fiche.",
+   []
+  ]
+ ],
+ "etudes": [
+  [
+   "fps",
+   "Allemagne, sur vingt ans",
+   "Fuest, Peichl et Siegloch (2018), « Do Higher Corporate Taxes Reduce Wages? Micro Evidence from Germany », American Economic Review, 108(2), 393-418",
+   "Environ 6 800 changements de taux locaux, données employeurs-salariés",
+   "Les salariés supportent environ la moitié du poids de l’impôt ; davantage les peu qualifiés, les jeunes et les femmes",
+   "forte",
+   "https://doi.org/10.1257/aer.20130570"
+  ],
+  [
+   "dj",
+   "Allemagne, 2008",
+   "Dobbins et Jacob (2016), « Do corporate tax cuts increase investments? », Accounting and Business Research, 46(7), 731-759",
+   "Différences de différences entre entreprises nationales et filiales de groupes étrangers",
+   "Investissement des entreprises nationales en hausse d’un euro par euro d’impôt économisé ; effet plus fort si financement interne ; filiales étrangères moins réactives",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:taf:acctbr:v:46:y:2016:i:7:p:731-759"
+  ],
+  [
+   "mxd",
+   "Royaume-Uni, 2004",
+   "Maffini, Xing et Devereux (2019), « The Impact of Investment Incentives: Evidence from UK Corporation Tax Returns », American Economic Journal: Economic Policy, 11(3), 361-389",
+   "Changement des seuils d’un avantage fiscal, déclarations fiscales des entreprises",
+   "Taux d’investissement +2,1 à 2,5 points (environ +11 %) ; effet dû surtout à la baisse du coût du capital",
+   "forte",
+   "https://doi.org/10.1257/pol.20170254"
+  ],
+  [
+   "twz",
+   "Monde et Union européenne, 2015",
+   "Tørsløv, Wier et Zucman (2023), « The Missing Profits of Nations », Review of Economic Studies, 90(3), 1499-1534",
+   "Statistiques des filiales étrangères et de la balance des paiements",
+   "36 % des bénéfices réalisés à l’étranger par les multinationales déplacés vers des paradis fiscaux ; environ +20 % de bénéfices pour les pays européens à impôt élevé sans ce déplacement",
+   "forte",
+   "https://doi.org/10.1093/restud/rdac049"
+  ],
+  [
+   "fs23",
+   "France, 2018",
+   "France Stratégie, Comité d’évaluation des réformes de la fiscalité du capital (2023), Rapport final",
+   "Évaluations après coup sur données fiscales",
+   "Créations d’entreprises plus rapides dans les secteurs exposés, liées au taux unique sur le capital et à la baisse de l’impôt sur les sociétés",
+   "moyenne",
+   "https://www.vie-publique.fr/rapport/292639-comite-d-evaluation-des-reformes-de-la-fiscalite-du-capital"
+  ],
+  [
+   "oecd",
+   "Belgique, 2018-2020",
+   "OCDE (2020), Études économiques de l’OCDE : Belgique 2020",
+   "Description officielle de la réforme",
+   "Taux ramené de environ 34 % à 25 % de 2018 à 2020, 20 % pour les PME, assiette élargie pour la neutralité budgétaire",
+   "moyenne",
+   "https://www.oecd.org/fr/publications/etudes-economiques-de-l-ocde-belgique-2020_454a0763-fr/full-report/component-3"
+  ],
+  [
+   "cdc17",
+   "Belgique, 2018-2020",
+   "Cour des comptes (2017), Commentaires et observations sur les projets de budget de l’État pour l’année budgétaire 2018, Chambre, DOC 54 2689/003, 17 novembre 2017, point 4.2",
+   "Examen officiel des estimations du gouvernement, avant la réforme",
+   "Neutralité budgétaire non assurée : excédent estimé de 208,1 millions d’euros en 2018, 308 en 2019 et 108,4 en 2020, mais calculs fondés sur des données de 2015 extrapolées, mesures sans base statistique et effets de comportement non chiffrés",
+   "moyenne",
+   "https://www.dekamer.be/FLWB/Pdf/54/2689/54K2689003.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ],
+  [
+   "Dossier Finances publiques",
+   "__FINANCES__"
+  ]
+ ]
+}

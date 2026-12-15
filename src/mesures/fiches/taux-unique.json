@@ -1,0 +1,280 @@
+{
+ "slug": "taux-unique",
+ "titre": "Taux unique d’impôt (flat tax, prélèvement forfaitaire unique)",
+ "famille": "Impôts",
+ "question": "Un taux d’impôt unique fait-il travailler et investir davantage ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Remplacer un barème progressif par un taux unique, soit pour tout l’impôt sur le revenu (flat tax), soit pour les seuls revenus du capital (comme le prélèvement forfaitaire unique de 30 % en France), afin de simplifier l’impôt et d’encourager le travail, l’épargne et l’investissement.",
+ "episodes": [
+  [
+   "Slovaquie",
+   "2004-2012",
+   "Taux unique de 19 % pour l’impôt sur le revenu, l’impôt sur les sociétés et la TVA, avec suppression de nombreuses exonérations et régimes spéciaux.",
+   [
+    "ocde05"
+   ]
+  ],
+  [
+   "Slovaquie",
+   "2013",
+   "Abandon partiel du taux unique : une deuxième tranche à 25 % pour les plus hauts revenus (environ 2 % des contribuables), en même temps que d’autres changements des cotisations.",
+   [
+    "sss"
+   ]
+  ],
+  [
+   "Norvège",
+   "2006",
+   "Introduction d’un impôt sur les dividendes des actionnaires personnes physiques, annoncée dès 2004, qui porte le taux marginal maximal sur ces dividendes de 0 à 28 %.",
+   [
+    "af"
+   ]
+  ],
+  [
+   "France",
+   "2013 et 2018",
+   "En 2013, les revenus du capital sont soumis au barème progressif de l’impôt sur le revenu ; en 2018, le prélèvement forfaitaire unique (PFU) les taxe à un taux unique, en même temps que le remplacement de l’ISF par l’IFI.",
+   [
+    "fs23"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "ocde05": "OCDE, 2005",
+  "sss": "Senaj, Siebertová, Švarda et al., 2016",
+  "af": "Alstadsæter et Fjærli, 2009",
+  "fs23": "Comité d’évaluation des réformes de la fiscalité du capital, 2023"
+ },
+ "contexte": [
+  [
+   "Le taux unique promet un impôt plus simple et une incitation plus forte à travailler et à investir pour les revenus élevés. Ses critiques y voient une baisse de la progressivité qui profite surtout aux plus aisés.",
+   [
+    "ocde05",
+    "fs23"
+   ]
+  ],
+  [
+   "Les revenus du capital, en particulier les dividendes des entreprises contrôlées par leurs dirigeants, réagissent beaucoup plus vite et plus fortement à l’impôt que les salaires : leurs propriétaires peuvent choisir quand se verser des dividendes.",
+   [
+    "af",
+    "fs23"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Simplifier l’impôt et rendre le système plus efficace en supprimant exonérations et régimes spéciaux.",
+   [
+    "ocde05"
+   ]
+  ],
+  [
+   "Encourager l’investissement et l’offre de travail en baissant les taux marginaux.",
+   [
+    "ocde05"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Concentrer les gains sur les ménages les plus aisés, qui perçoivent l’essentiel des revenus du capital.",
+   [
+    "fs23"
+   ]
+  ],
+  [
+   "Les hausses de dividendes peuvent refléter un simple changement du moment de leur versement plutôt qu’une activité économique supplémentaire.",
+   [
+    "af",
+    "fs23"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Les dividendes réagissent au calendrier. En Norvège, l’annonce de l’impôt sur les dividendes a provoqué une vague de versements avant 2006, puis une forte baisse ensuite. En France, les dividendes ont chuté après la soumission au barème en 2013, puis sont remontés avec le PFU en 2018.",
+   [
+    "af",
+    "fs23"
+   ]
+  ],
+  [
+   "L’investissement. En France, le comité d’évaluation n’a trouvé aucun effet du PFU sur l’investissement ni sur les salaires des entreprises les plus concernées ; l’absence d’effet avait déjà été observée en 2013.",
+   [
+    "fs23"
+   ]
+  ],
+  [
+   "Le travail. En Slovaquie, revenir partiellement sur le taux unique en 2013 n’a réduit la participation au marché du travail que d’environ 0,05 point, selon une microsimulation des effets immédiats.",
+   [
+    "sss"
+   ]
+  ],
+  [
+   "Le coût budgétaire. En France, le comité juge probable que le PFU se soit financé lui-même les premières années, car la hausse des dividendes imposés a compensé la baisse du taux ; ce constat porte sur une période courte.",
+   [
+    "fs23"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Dividendes versés aux ménages (France)",
+   "forte hausse",
+   "Environ 23 milliards d’euros par an déclarés en 2018-2020 contre 14 milliards en 2013-2017 ; le comité attribue la majorité de la hausse au PFU, avec des estimations causales imprécises.",
+   "moyenne",
+   [
+    "fs23"
+   ],
+   "positif"
+  ],
+  [
+   "Recettes publiques à court terme (France)",
+   "probablement neutres",
+   "Le comité juge probable que la réforme se soit autofinancée les premières années.",
+   "faible",
+   [
+    "fs23"
+   ],
+   "positif"
+  ],
+  [
+   "Concentration des revenus du capital (France)",
+   "hausse",
+   "En 2021, 1 % des foyers perçoit 96 % des dividendes déclarés et 0,1 % en perçoit 62 % ; ces parts sont supérieures de 5 à 10 points à leur niveau d’avant 2017.",
+   "moyenne",
+   [
+    "fs23"
+   ],
+   "négatif"
+  ],
+  [
+   "Inégalités (Slovaquie)",
+   "effets selon le sens de la réforme",
+   "Le retour partiel à la progressivité en 2013, adopté avec d’autres changements, a légèrement augmenté le coefficient de Gini selon la simulation ; une réforme plus progressive à cinq tranches l’aurait réduit.",
+   "faible",
+   [
+    "sss"
+   ],
+   "incertain"
+  ],
+  [
+   "Investissement et salaires (France)",
+   "pas d’effet",
+   "Aucun effet détecté du PFU sur l’investissement ni sur les salaires dans les entreprises les plus exposées.",
+   "moyenne",
+   [
+    "fs23"
+   ],
+   "neutre"
+  ],
+  [
+   "Participation au travail (Slovaquie)",
+   "effet très faible",
+   "L’abandon partiel du taux unique en 2013 réduit la participation d’environ 0,05 point en moyenne selon la simulation.",
+   "faible",
+   [
+    "sss"
+   ],
+   "neutre"
+  ],
+  [
+   "Créations d’entreprises (France)",
+   "hausse modeste",
+   "Les créations ont progressé plus vite dans les secteurs les plus exposés aux réformes de 2018, sans qu’on puisse isoler le PFU de la baisse de l’impôt sur les sociétés ; effet jugé modeste.",
+   "faible",
+   [
+    "fs23"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Un taux unique sur les revenus du capital fait fortement réagir les dividendes : en France, ils sont passés d’environ 14 à 23 milliards d’euros par an après le PFU, et en Norvège, l’annonce d’un impôt sur les dividendes a d’abord provoqué une vague de versements. Mais ces mouvements reflètent surtout le moment choisi pour se verser des revenus : aucun effet n’a été trouvé sur l’investissement ou les salaires, et les gains se concentrent sur une très petite partie des ménages. Pour l’impôt sur le revenu, l’expérience slovaque montre des effets très faibles sur la participation au travail.",
+ "gagnants": [
+  [
+   "Les ménages qui perçoivent de gros dividendes : en France, 0,01 % des foyers en reçoivent 33 %.",
+   [
+    "fs23"
+   ]
+  ],
+  [
+   "Les finances publiques à court terme, si la hausse des dividendes imposés compense la baisse du taux.",
+   [
+    "fs23"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "La progressivité de l’impôt sur les revenus du capital, perçus à 96 % par 1 % des foyers, désormais taxés à un taux unique.",
+   [
+    "fs23"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "L’effet de la flat tax slovaque de 2004 sur l’emploi et l’investissement n’a pas été isolé : elle faisait partie d’un vaste paquet de réformes et les études disponibles sont des appréciations ou des simulations.",
+   [
+    "ocde05",
+    "sss"
+   ]
+  ],
+  [
+   "L’effet net des réformes françaises de 2018 sur l’emploi n’a pas été calculé par le comité d’évaluation.",
+   [
+    "fs23"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "fs23",
+   "France, 2013-2021",
+   "Comité d’évaluation des réformes de la fiscalité du capital, présidé par Cédric Audenis (2023), Rapport final, France Stratégie, octobre 2023",
+   "Évaluations ex post commandées à des équipes universitaires et administratives",
+   "Dividendes 23 contre 14 milliards d’euros par an ; forte concentration ; pas d’effet sur l’investissement ni les salaires ; autofinancement probable à court terme",
+   "moyenne",
+   "https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-2023-rapport-isf-quatrieme_rapport_complet_17octobre_avis.pdf"
+  ],
+  [
+   "af",
+   "Norvège, 2004-2006",
+   "Alstadsæter et Fjærli (2009), « Neutral taxation of shareholder income? Corporate responses to an announced dividend tax », International Tax and Public Finance, 16(4), 571-604",
+   "Large panel de sociétés non cotées",
+   "Vague de dividendes avant 2006, forte baisse ensuite ; endettement des entreprises en hausse puis en baisse",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:kap:itaxpf:v:16:y:2009:i:4:p:571-604"
+  ],
+  [
+   "ocde05",
+   "Slovaquie, 2004",
+   "Brook et Leibfritz (2005), « Slovakia’s Introduction of a Flat Tax as Part of Wider Economic Reforms », OCDE, Economics Department Working Paper 448",
+   "Analyse de la réforme",
+   "Système plus simple et plus efficace ; hausse attendue de l’investissement et de l’offre de travail, limitée par une imposition du travail qui reste élevée",
+   "faible",
+   "https://www.oecd.org/en/publications/slovakia-s-introduction-of-a-flat-tax-as-part-of-wider-economic-reforms_075008851315.html"
+  ],
+  [
+   "sss",
+   "Slovaquie, 2013",
+   "Senaj, Siebertová, Švarda et al. (2016), « Labour force participation elasticities and the move away from a flat tax: the case of Slovakia », IZA Journal of European Labor Studies, 5, 19",
+   "Modèle probit et microsimulation des effets immédiats",
+   "Participation −0,05 point avec la réforme de 2013 ; femmes et peu qualifiés plus réactifs",
+   "faible",
+   "https://izajoels.springeropen.com/articles/10.1186/s40174-016-0069-y"
+  ]
+ ],
+ "liens": [
+  [
+   "Mesure : impôt sur la fortune",
+   "mesure-impot-fortune.html"
+  ],
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ]
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "slug": "plafond-prix-energie",
+ "titre": "Plafonner les prix de l’énergie (2022)",
+ "famille": "Énergie, climat et transports",
+ "question": "Plafonner les prix de l’énergie pendant la crise de 2022 a-t-il protégé les ménages, et à quel coût ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Pendant la flambée des prix de l’énergie de 2021-2023, limiter directement la hausse des prix payés par les consommateurs (bouclier tarifaire, plafond du prix du gaz servant à produire l’électricité, baisse de taxes), plutôt que de verser des aides ciblées sur les revenus.",
+ "episodes": [
+  [
+   "France",
+   "octobre 2021 - 2024",
+   "« Bouclier tarifaire » sur les prix réglementés de l’électricité et du gaz, complété par une remise sur les carburants et une baisse de taxe sur l’électricité.",
+   [
+    "ccfr",
+    "insee"
+   ]
+  ],
+  [
+   "Espagne et Portugal",
+   "15 juin 2022 - fin 2023",
+   "« Exception ibérique » : plafonnement du prix du gaz utilisé par les centrales électriques, financé surtout par les consommateurs, autorisé par la Commission européenne en mai 2022.",
+   [
+    "eprg",
+    "hp"
+   ]
+  ],
+  [
+   "Union européenne",
+   "2022-2023",
+   "Les gouvernements de l’Union ont annoncé des aides énergie d’en moyenne 2,4 % du PIB pour 2022 et 2023, surtout sous forme de baisses de prix non ciblées.",
+   [
+    "imf"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "insee": "Insee, 2022",
+  "bdf": "Banque de France, 2024",
+  "ccfr": "Cour des comptes (France), 2024",
+  "hp": "Hidalgo-Pérez et al., 2024",
+  "eprg": "EPRG (Université de Cambridge), 2025",
+  "imf": "FMI, 2022"
+ },
+ "contexte": [
+  [
+   "La baisse des livraisons de gaz russe a fait flamber les prix de l’énergie en Europe ; selon le FMI, le coût de la vie du ménage européen moyen a augmenté d’un peu moins de 6 % en 2022 par rapport au début de 2021, directement et via les autres prix.",
+   [
+    "imf"
+   ]
+  ],
+  [
+   "Les gouvernements avaient deux options : bloquer les prix pour tous ou verser des aides ciblées aux ménages les plus touchés. La plupart ont choisi surtout des baisses de prix non ciblées, alors que le FMI recommandait de laisser jouer les prix et d’aider les ménages vulnérables.",
+   [
+    "imf",
+    "ccfr"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Contenir immédiatement l’inflation et protéger le pouvoir d’achat de tous les ménages, sans avoir à identifier qui aider.",
+   [
+    "insee",
+    "bdf"
+   ]
+  ],
+  [
+   "Soutenir l’activité économique pendant le choc.",
+   [
+    "bdf"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Le coût budgétaire est très élevé, car l’aide va aussi aux ménages aisés et aux gros consommateurs.",
+   [
+    "ccfr",
+    "imf"
+   ]
+  ],
+  [
+   "Bloquer les prix réduit l’incitation à économiser l’énergie fossile, au détriment du climat et de la sécurité d’approvisionnement.",
+   [
+    "ccfr",
+    "imf"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le report de l’inflation. Selon la Banque de France, le bouclier a surtout lissé la hausse des prix : l’inflation est plus basse en 2022, puis plus haute en 2023, 2024 et 2025 quand il est retiré, pour un effet cumulé limité sur 2022-2025.",
+   [
+    "bdf"
+   ]
+  ],
+  [
+   "Le choix de la référence. En Espagne, l’ampleur de la baisse du prix réglementé de l’électricité estimée varie fortement selon le prix du gaz pris comme référence : environ −20 à −27 % ou environ −7 à −18 %.",
+   [
+    "hp"
+   ]
+  ],
+  [
+   "Les effets hors des frontières. L’exception ibérique a rendu l’électricité espagnole moins chère que la française : les exportations vers la France ont fortement augmenté, et une partie de la subvention a donc profité à des consommateurs étrangers.",
+   [
+    "hp",
+    "eprg"
+   ]
+  ],
+  [
+   "Le ciblage. En France, environ 90 % des montants étaient des baisses de prix non ciblées selon le revenu ; seulement environ 10 % étaient des aides directes aux plus vulnérables.",
+   [
+    "ccfr"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Inflation (France, 2022)",
+   "baisse",
+   "Sans bouclier, l’inflation entre mi-2021 et mi-2022 aurait été de 3,1 points plus élevée selon l’Insee ; la Banque de France estime l’effet à −2,6 points en 2022.",
+   "moyenne",
+   [
+    "insee",
+    "bdf"
+   ],
+   "positif"
+  ],
+  [
+   "Prix de l’électricité réglementé (Espagne, 2022)",
+   "baisse",
+   "Prix réglementé environ 20 à 27 % plus bas qu’en l’absence de plafond (ou 7 à 18 % selon la référence de prix du gaz), de juin à décembre 2022.",
+   "moyenne",
+   [
+    "hp"
+   ],
+   "positif"
+  ],
+  [
+   "Activité (France)",
+   "légère hausse",
+   "PIB soutenu d’environ 0,3 point sur 2022-2023 selon les simulations de la Banque de France.",
+   "faible",
+   [
+    "bdf"
+   ],
+   "positif"
+  ],
+  [
+   "Coût budgétaire (France)",
+   "très élevé",
+   "Environ 72 milliards d’euros bruts pour les mesures adoptées depuis l’automne 2021, environ 36 milliards nets ; environ 2,2 % du PIB sur 2022-2023 pour les mesures destinées aux ménages selon la Banque de France.",
+   "moyenne",
+   [
+    "ccfr",
+    "bdf"
+   ],
+   "négatif"
+  ],
+  [
+   "Inflation après la fin du bouclier (France)",
+   "hausse",
+   "Inflation relevée d’environ 0,4 point en 2023, 1 point en 2024 et 0,8 point en 2025 à mesure que le bouclier est retiré ; effet cumulé d’environ −0,4 point seulement sur 2022-2025.",
+   "faible",
+   [
+    "bdf"
+   ],
+   "négatif"
+  ],
+  [
+   "Consommation d’énergie fossile et émissions",
+   "hausse",
+   "En France, plus de 17 milliards d’euros d’aides au gaz et aux carburants ont réduit l’incitation à consommer moins, et la remise sur les carburants a augmenté les émissions du transport ; en Espagne, la production des centrales au gaz a augmenté d’environ 14 à 21 % au début.",
+   "moyenne",
+   [
+    "ccfr",
+    "hp"
+   ],
+   "négatif"
+  ],
+  [
+   "Exportations d’électricité subventionnées (Espagne)",
+   "hausse",
+   "Les exportations d’électricité vers la France ont augmenté de plus de 80 %, avec une partie de la subvention payée par les consommateurs ibériques.",
+   "moyenne",
+   [
+    "hp",
+    "eprg"
+   ],
+   "négatif"
+  ]
+ ],
+ "bilan": "Les plafonds de prix de 2022 ont nettement réduit l’inflation et la facture des ménages sur le moment : en France, environ 3 points d’inflation en moins en 2022, et en Espagne un prix réglementé de l’électricité nettement plus bas. Mais ils ont coûté très cher, car ils n’étaient presque pas ciblés (environ 72 milliards d’euros bruts en France), ont surtout reporté une partie de l’inflation aux années suivantes, et ont soutenu la consommation d’énergie fossile.",
+ "gagnants": [
+  [
+   "Tous les ménages consommateurs d’énergie, quel que soit leur revenu et sans limite de volume en France.",
+   [
+    "ccfr"
+   ]
+  ],
+  [
+   "Les consommateurs français d’électricité importée d’Espagne, qui ont profité en partie de la subvention ibérique.",
+   [
+    "eprg",
+    "hp"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les finances publiques, donc les contribuables futurs.",
+   [
+    "ccfr",
+    "bdf"
+   ]
+  ],
+  [
+   "Les consommateurs ibériques, qui ont financé une partie de la subvention dont ont profité les exportations.",
+   [
+    "eprg"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "La répartition des gains du bouclier français par niveau de revenu n’a pas pu être lue dans la partie consultée du rapport de la Cour des comptes.",
+   [
+    "ccfr"
+   ]
+  ],
+  [
+   "Les évaluations de l’exception ibérique divergent sur la baisse réelle des prix pour l’ensemble des consommateurs, car elles dépendent du scénario de comparaison retenu.",
+   [
+    "hp",
+    "eprg"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "insee",
+   "France, 2021-2022",
+   "Bourgeois et Lafrogne-Joussier (2022), « La flambée des prix de l’énergie : un effet sur l’inflation réduit de moitié par le bouclier tarifaire », Insee Analyses n° 75, septembre 2022",
+   "Calcul des effets directs et indirects des prix de l’énergie",
+   "Énergie : 3,1 points des 5,3 % d’inflation ; sans bouclier, inflation 3,1 points plus élevée",
+   "moyenne",
+   "https://www.insee.fr/fr/statistiques/6524161"
+  ],
+  [
+   "bdf",
+   "France, 2022-2025",
+   "Lemoine, Petronevich et Zhutova (2024), « Bouclier tarifaire sur les prix de l’énergie en France : quel bilan ? », Bulletin de la Banque de France n° 253/4",
+   "Simulations avec le modèle FR-BDF",
+   "Inflation −2,6 points en 2022 puis rattrapage ; PIB +0,3 point ; coût 2,2 % du PIB sur 2022-2023",
+   "moyenne",
+   "https://www.banque-france.fr/fr/publications-et-statistiques/publications/bouclier-tarifaire-sur-les-prix-de-lenergie-en-france-quel-bilan"
+  ],
+  [
+   "ccfr",
+   "France, 2021-2024",
+   "Cour des comptes (2024), Les mesures exceptionnelles de lutte contre la hausse des prix de l’énergie, rapport du 15 mars 2024",
+   "Enquête sur les dispositifs et leur coût",
+   "72 milliards bruts, 36 milliards nets ; 90 % non ciblé ; soutien aux énergies fossiles",
+   "moyenne",
+   "https://www.vie-publique.fr/files/rapport/pdf/293446.pdf"
+  ],
+  [
+   "hp",
+   "Espagne, 2022",
+   "Hidalgo-Pérez, Collado, Galindo et Mateo (2024), « The Iberian exception: Estimating the impact of a cap on gas prices for electricity generation on consumer prices and market dynamics », Energy Policy, 188, 114092",
+   "Séries temporelles structurelles bayésiennes",
+   "Prix réglementé −20 à −27 % (ou −7 à −18 %) ; centrales au gaz +14 à 21 % au début ; exportations vers la France +80 %",
+   "moyenne",
+   "https://doi.org/10.1016/j.enpol.2024.114092"
+  ],
+  [
+   "eprg",
+   "Espagne et Portugal, 2022-2023",
+   "Energy Policy Research Group, Université de Cambridge (2025), « The Iberian Exception: what was the cost of distorting electricity markets during the 2021-23 European energy crisis? », EPRG Working Paper 2513",
+   "Modèle du marché électrique",
+   "Baisse des offres des centrales au gaz ; hausse des exportations subventionnées et de la consommation de gaz (document de travail)",
+   "faible",
+   "https://www.jbs.cam.ac.uk/wp-content/uploads/2025/06/eprg-wp2513.pdf"
+  ],
+  [
+   "imf",
+   "Europe, 2022",
+   "Arregui et al. (2022), « Targeted, Implementable, and Practical Energy Relief Measures for Households in Europe », IMF Working Paper 22/262",
+   "Analyse comparative et distributive",
+   "Coût de la vie +6 % environ ; aides moyennes 2,4 % du PIB dans l’UE ; recommande des aides ciblées",
+   "faible",
+   "https://www.imf.org/en/Publications/WP/Issues/2022/12/17/Targeted-Implementable-and-Practical-Energy-Relief-Measures-for-Households-in-Europe-526980"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Climat",
+   "__CLIMAT__"
+  ],
+  [
+   "Dossier Finances publiques",
+   "__FINANCES__"
+  ]
+ ]
+}

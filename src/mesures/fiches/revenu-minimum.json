@@ -1,0 +1,519 @@
+{
+ "slug": "revenu-minimum",
+ "titre": "Créer ou relever un revenu minimum",
+ "famille": "Revenus minimums et chômage",
+ "question": "Un revenu minimum réduit-il la pauvreté sans décourager le travail ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Garantir aux ménages sans ressources suffisantes un revenu de dernier recours, versé sous condition de ressources et souvent assorti d’obligations de recherche d’emploi ou d’insertion.",
+ "episodes": [
+  [
+   "France",
+   "RMI (1988), RSA (2009)",
+   "Le revenu minimum d’insertion (RMI), réservé aux plus de 25 ans pour les personnes sans enfant, est remplacé en 2009 par le revenu de solidarité active (RSA), créé par la loi du 1er décembre 2008 : un volet « socle » pour les personnes sans revenu et un volet « activité » qui complète les bas salaires. Environ 1,5 à 1,7 million de foyers avaient droit au RSA fin 2021.",
+   [
+    "cne",
+    "bd",
+    "drees26"
+   ]
+  ],
+  [
+   "Belgique",
+   "minimex (1974), revenu d’intégration (2002)",
+   "Le minimex de 1974 est remplacé en 2002 par le droit à l’intégration sociale, versé par les CPAS : en échange du revenu, le bénéficiaire apte au travail signe un projet d’intégration et doit chercher un emploi, sous peine de suspension d’un mois (trois en cas de récidive). Les CPAS embauchent eux-mêmes une partie des bénéficiaires sous contrat « article 60 ».",
+   [
+    "michel",
+    "take"
+   ]
+  ],
+  [
+   "Espagne",
+   "depuis 2020",
+   "Ingreso mínimo vital (IMV), revenu minimum national créé en 2020, complété depuis par une aide pour les enfants (CAPI) ; il coexiste avec les revenus minimums des régions. Le revenu garanti a augmenté de 42,8 % entre 2020 et 2025.",
+   [
+    "airef26",
+    "airefsr"
+   ]
+  ],
+  [
+   "Italie",
+   "2019-2023",
+   "Reddito di cittadinanza : environ 2,4 millions de ménages et 5,3 millions de personnes l’ont reçu au moins un mois d’avril 2019 à décembre 2023, pour plus de 34 milliards d’euros.",
+   [
+    "rdc"
+   ]
+  ],
+  [
+   "Allemagne",
+   "2023-2026",
+   "Le « Bürgergeld » remplace en janvier 2023 l’allocation de base pour les demandeurs d’emploi, connue sous le nom de « Hartz IV ». Il est à son tour remplacé à partir du 1er juillet 2026 par une nouvelle « Grundsicherung » : l’allocation devient le « Grundsicherungsgeld », la priorité au placement rapide dans un emploi est rétablie et les conséquences d’un refus de coopérer sont durcies.",
+   [
+    "iab26",
+    "t:0"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "Bundesregierung : la nouvelle Grundsicherung remplace le Bürgergeld (loi entrée en vigueur par étapes à partir du 1er juillet 2026)",
+   "https://www.bundesregierung.de/breg-de/aktuelles/neue-grundsicherung-2399562"
+  ]
+ ],
+ "court": {
+  "bd": "Bargain et Doorley, 2011",
+  "drees26": "Drees, 2026",
+  "take": "Goedemé et al., projet TAKE, 2022",
+  "airef25": "AIReF, 4e opinion, 2025",
+  "airefsr": "AIReF, 2025",
+  "airef26": "AIReF, 5e opinion, 2026",
+  "rdc": "Comité scientifique RdC, 2024",
+  "iab26": "IAB, 2026",
+  "cne": "Comité national d’évaluation du RSA, 2011",
+  "michel": "Michel, 2009",
+  "wolf": "Wolf, IAB, 2024",
+  "bernhard": "Bernhard et al., IAB, 2022"
+ },
+ "contexte": [
+  [
+   "Un revenu minimum est le dernier filet de la protection sociale : il intervient quand les autres revenus (travail, chômage, pension) manquent. Son effet dépend de trois choses mesurées séparément : son montant, la part des personnes qui y ont droit et le reçoivent vraiment, et ses effets sur le travail.",
+   [
+    "airef26",
+    "drees26"
+   ]
+  ],
+  [
+   "En Belgique comme en France, le revenu minimum a changé de logique au début des années 2000 : d’un revenu accordé d’abord aux pauvres, on est passé à un revenu lié à des démarches d’insertion professionnelle. La loi belge de 2002 fait de l’emploi la finalité déclarée du revenu d’intégration ; le RSA français ajoute la possibilité de cumuler durablement l’aide et un salaire.",
+   [
+    "michel",
+    "cne"
+   ]
+  ],
+  [
+   "Le non-recours est massif partout où il est mesuré. En France, il atteignait 35 % pour le RSA socle et 68 % pour le RSA activité fin 2010, et 33 % à 37 % pour le RSA fin 2021. En Belgique, près de la moitié des personnes éligibles au revenu d’intégration ne le recevaient pas en 2019. En Espagne, 52 % des ménages éligibles n’avaient pas demandé l’IMV en 2025.",
+   [
+    "cne",
+    "drees26",
+    "take",
+    "airef26"
+   ]
+  ],
+  [
+   "L’Espagne et l’Italie ont créé un revenu minimum national récemment, ce qui permet de les évaluer de près. Selon l’AIReF, l’Espagne a l’un des revenus garantis les plus élevés de l’Union, mais ses aides de dernier recours couvrent moins de pauvres et réduisent moins la pauvreté que la moyenne européenne, et la conditionnalité liée au travail y est plus légère qu’ailleurs.",
+   [
+    "airef26"
+   ]
+  ],
+  [
+   "En Allemagne, la réforme de 2023 est intervenue en pleine faiblesse économique, ce qui rend difficile de séparer son effet de celui de la conjoncture.",
+   [
+    "iab26"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Il réduit la pauvreté, surtout la pauvreté la plus profonde et celle des enfants, en complétant le revenu des ménages les plus pauvres.",
+   [
+    "airefsr",
+    "rdc"
+   ]
+  ],
+  [
+   "Il garantit un minimum à ceux qui ne peuvent pas travailler ou ne trouvent pas d’emploi, et peut s’accompagner d’un accompagnement vers l’emploi.",
+   [
+    "rdc",
+    "airef26"
+   ]
+  ],
+  [
+   "Le RSA activité devait rendre la reprise d’un emploi, même à temps partiel, toujours plus rémunératrice que l’inactivité, en permettant de cumuler l’aide et un salaire.",
+   [
+    "cne"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Une allocation qui baisse quand le revenu du travail augmente peut décourager de reprendre un emploi, surtout pour les emplois peu payés.",
+   [
+    "bd",
+    "airef25"
+   ]
+  ],
+  [
+   "Mal ciblée, elle peut aller à des ménages qui ne sont pas pauvres, et coûter cher sans atteindre une partie des plus pauvres.",
+   [
+    "rdc"
+   ]
+  ],
+  [
+   "Sans obligations ni sanctions, les bénéficiaires peuvent rester longtemps dans le dispositif.",
+   [
+    "airef26"
+   ]
+  ],
+  [
+   "On craignait que le complément de revenu pousse des salariés vers le temps partiel, ou que des employeurs imposent plus de temps partiel ou augmentent moins les salaires.",
+   [
+    "cne"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le non-recours. Une grande partie des personnes éligibles ne demande pas l’aide, surtout par manque d’information et à cause des démarches administratives ; en Belgique, l’automatisation de l’accès à une autre aide (l’intervention majorée) a nettement réduit le non-recours. Une aide généreuse mais peu demandée réduit moins la pauvreté que prévu : en Espagne, l’IMV réduit l’écart de pauvreté de 30 %, contre 58 % s’il atteignait tous les ménages éligibles.",
+   [
+    "take",
+    "airefsr"
+   ]
+  ],
+  [
+   "Qui est concerné. En France, le RMI réduisait de 7 à 10 % la participation au marché du travail des jeunes hommes seuls peu diplômés à 25 ans, l’âge où ils y avaient droit. Le comité d’évaluation du RSA observe cette baisse entre 2004 et 2007, mais plus à partir de 2008, sans pouvoir l’attribuer au RSA. En Espagne, l’effet négatif de l’IMV sur le travail dépasse 20 % chez les parents seuls et les moins de 30 ans.",
+   [
+    "bd",
+    "cne",
+    "airef25"
+   ]
+  ],
+  [
+   "La façon de cumuler aide et salaire. En Espagne, l’AIReF observe que l’effet désincitatif de l’IMV sur l’emploi persiste après l’entrée en vigueur, en janvier 2023, de l’incitation à l’emploi qui permet de cumuler une partie de l’aide avec un salaire : sur ses 12 premiers mois, cette incitation n’a eu d’effet significatif ni sur la participation au travail ni sur le nombre de jours travaillés. En 2024, elle ne touchait que 30 % des ménages bénéficiaires. L’AIReF cite des données fiscales arrivant avec retard et une durée non garantie. L’Espagne l’a réformée en mars 2026.",
+   [
+    "airef25",
+    "airef26"
+   ]
+  ],
+  [
+   "L’emploi proposé. En Belgique, une étude de terrain dans un CPAS wallon montre que l’emploi des bénéficiaires passe surtout par des contrats « article 60 », où le CPAS est l’employeur : ces contrats ouvrent le plus souvent le droit au chômage plutôt qu’un emploi durable, et seuls les bénéficiaires les plus qualifiés trouvent un emploi en entreprise. Pour les parents seuls, le gain financier du travail est faible une fois la garde d’enfants payée.",
+   [
+    "michel"
+   ]
+  ],
+  [
+   "Les obligations et sanctions. En Allemagne, la seule possibilité d’être sanctionné augmente les reprises d’emploi : là où les conseillers sanctionnent plus souvent, les allocataires retrouvent plus vite un emploi, même sans être sanctionnés eux-mêmes. Le gain plafonne quand les sanctions deviennent très fréquentes, et les emplois trouvés sont alors moins qualifiés et moins payés. Ces données datent de 2012-2015, avant l’arrêt de la Cour constitutionnelle de 2019 et la réforme de 2023. En revanche, signer un accord d’insertion avec un rappel écrit des sanctions n’a pas d’effet mesurable sur le retour à l’emploi.",
+   [
+    "wolf",
+    "bernhard"
+   ]
+  ],
+  [
+   "La durée. En Espagne, 46 % des ménages reçoivent encore l’IMV après 60 mois ; en Italie, les bénéficiaires du reddito di cittadinanza l’ont reçu en moyenne 26,4 mois sur la période.",
+   [
+    "airef26",
+    "rdc"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Pauvreté",
+   "baisse",
+   "Espagne 2024 : l’IMV réduit de 9,5 % le taux de pauvreté mesuré au seuil de 40 % du revenu médian ; il réduit l’écart de pauvreté de 30,3 % et la pauvreté des enfants de 17,1 % avec l’aide pour les enfants, pour environ 3,1 milliards d’euros par an. Italie : environ 450 000 familles seraient sorties de la pauvreté pendant les années de pandémie et 300 000 en 2022, selon le comité d’évaluation.",
+   "moyenne",
+   [
+    "airefsr",
+    "rdc"
+   ],
+   "positif"
+  ],
+  [
+   "Pauvreté en France (RSA activité)",
+   "baisse limitée",
+   "En 2010, le RSA activité a réduit le nombre de pauvres de 2 % (150 000 personnes) et le taux de pauvreté de 0,2 point ; il réduit surtout l’écart entre le revenu des bénéficiaires et le seuil de pauvreté. Sans non-recours, 400 000 personnes auraient franchi le seuil.",
+   "moyenne",
+   [
+    "cne"
+   ],
+   "positif"
+  ],
+  [
+   "Retour à l’emploi en France (RSA)",
+   "faible ou non établi",
+   "Pendant l’expérimentation de 2007-2008, le retour à l’emploi était 9 % plus élevé dans les territoires testés (0,28 point sur un taux mensuel de 3 %), mais le résultat est trop imprécis pour exclure un effet nul. Après la généralisation, l’effet est positif mais faible pour certaines familles seulement.",
+   "faible",
+   [
+    "cne"
+   ],
+   "incertain"
+  ],
+  [
+   "Temps partiel et salaires (France)",
+   "pas d’effet perceptible",
+   "Le comité d’évaluation n’observe ni réduction d’activité des bénéficiaires vers le temps partiel, ni effet des employeurs sur le temps partiel ou les salaires, au stade de montée en charge du RSA.",
+   "moyenne",
+   [
+    "cne"
+   ],
+   "neutre"
+  ],
+  [
+   "Stabilité de l’emploi des bénéficiaires qui travaillent",
+   "hausse",
+   "Espagne : chez les bénéficiaires qui gardent un lien avec l’emploi, la probabilité d’avoir un contrat à durée indéterminée augmente de 3 %.",
+   "moyenne",
+   [
+    "airef25"
+   ],
+   "positif"
+  ],
+  [
+   "Travail des bénéficiaires",
+   "baisse",
+   "Espagne : en comparant les ménages à bas revenus qui reçoivent l’IMV et ceux qui ne le reçoivent pas, l’AIReF mesure une baisse de 3 points de la probabilité de travailler (−12 %) et de 0,6 jour travaillé par mois (−11 %), de plus de 20 % chez les parents seuls et les moins de 30 ans ; le résultat est statistiquement significatif. France : le RMI réduisait de 7 à 10 % la participation des jeunes hommes seuls peu diplômés à 25 ans.",
+   "moyenne",
+   [
+    "airef25",
+    "bd"
+   ],
+   "négatif"
+  ],
+  [
+   "Non-recours",
+   "élevé",
+   "France : 35 % pour le RSA socle et 68 % pour le RSA activité fin 2010, soit environ 5,3 milliards d’euros par an non versés ; 33 % à 37 % pour le RSA fin 2021. Belgique : près de la moitié des éligibles sans revenu d’intégration en 2019. Espagne : 52 % des ménages éligibles sans IMV en 2025.",
+   "forte",
+   [
+    "cne",
+    "drees26",
+    "take",
+    "airef26"
+   ],
+   "négatif"
+  ],
+  [
+   "Ciblage",
+   "imparfait",
+   "Italie : le reddito di cittadinanza n’atteint que 38 % des familles en pauvreté absolue en 2021 et 32,3 % en 2022, et 46,6 % des bénéficiaires de 2022 ne sont pas pauvres selon les critères de l’Istat. Espagne : environ 20 % des ménages pauvres reçoivent l’IMV.",
+   "moyenne",
+   [
+    "rdc",
+    "airefsr"
+   ],
+   "négatif"
+  ],
+  [
+   "Reprise d’emploi sous la menace de sanctions (Allemagne)",
+   "hausse, qui plafonne",
+   "Une probabilité de sanction passant de 1 % à 10 % augmente le taux mensuel de reprise d’emploi d’environ 0,5 point ; au-delà de 10 à 20 %, le gain est faible et se fait au détriment de la qualité des emplois. Un rappel écrit des sanctions dans l’accord d’insertion n’a, lui, pas d’effet. Données 2012-2015.",
+   "moyenne",
+   [
+    "wolf",
+    "bernhard"
+   ],
+   "positif"
+  ],
+  [
+   "Retour à l’emploi après la réforme allemande de 2023",
+   "effets divergents",
+   "Les passages vers l’emploi des bénéficiaires étaient environ 20 % plus bas en 2023-2024 qu’en 2019, et la baisse avait commencé avant la réforme. L’IAB l’attribue surtout à la faiblesse de l’économie ; une analyse de l’institut (Weber, 2026) attribue à la réforme une baisse d’environ 6 % du retour à l’emploi des chômeurs, mais le rapport juge impossible de conclure à un effet causal dans un sens ou dans l’autre.",
+   "faible",
+   [
+    "iab26"
+   ],
+   "incertain"
+  ],
+  [
+   "Emploi durable des bénéficiaires belges",
+   "peu concluant",
+   "En Wallonie, le CPAS est l’employeur dans plus de 80 % des mises à l’emploi ; le contrat « article 60 » mène le plus souvent au chômage et rarement à un emploi durable, mais procure revenu, fiche de paie et sentiment d’utilité. Constat d’une étude de terrain, sans mesure statistique d’impact.",
+   "faible",
+   [
+    "michel"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Un revenu minimum réduit la pauvreté, surtout la plus profonde et celle des enfants, mais bien moins qu’il ne le pourrait : dans tous les pays mesurés, entre un tiers et plus de la moitié des personnes éligibles ne le demandent pas, et il atteint parfois des ménages qui ne sont pas pauvres. Il réduit aussi le travail d’une partie des bénéficiaires : de 7 à 10 % chez les jeunes hommes peu diplômés en France, de 12 % en moyenne en Espagne, davantage chez les parents seuls et les jeunes. En Espagne, l’incitation à cumuler aide et salaire n’a pas corrigé cet effet. En Allemagne, la possibilité d’être sanctionné augmente les reprises d’emploi, mais le gain plafonne quand les sanctions deviennent très fréquentes.",
+ "gagnants": [
+  [
+   "Les ménages les plus pauvres qui reçoivent l’aide, en particulier les familles avec enfants.",
+   [
+    "airefsr",
+    "rdc"
+   ]
+  ],
+  [
+   "En Espagne, les bénéficiaires qui gardent un emploi, plus souvent en contrat à durée indéterminée.",
+   [
+    "airef25"
+   ]
+  ],
+  [
+   "En Belgique, les bénéficiaires embauchés sous contrat « article 60 », qui gagnent davantage, obtiennent une fiche de paie utile pour se loger et ouvrent leurs droits au chômage.",
+   [
+    "michel"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les ménages éligibles qui ne demandent pas l’aide, faute d’information ou à cause des démarches, et qui restent pauvres.",
+   [
+    "drees26",
+    "take",
+    "airef26"
+   ]
+  ],
+  [
+   "Les pauvres exclus par les critères d’accès, alors qu’une partie de l’aide va à des ménages non pauvres, en Italie.",
+   [
+    "rdc"
+   ]
+  ],
+  [
+   "Les bénéficiaires dont l’éloignement de l’emploi s’allonge, surtout les jeunes et les parents seuls selon les études espagnole et française ; en Belgique, les parents seuls pour qui la reprise d’un emploi rapporte peu une fois la garde d’enfants payée.",
+   [
+    "airef25",
+    "bd",
+    "michel"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les effets du revenu d’intégration belge sur l’emploi et la pauvreté n’ont pas été mesurés statistiquement dans les sources retenues : seuls son non-recours et une étude de terrain qualitative existent, cette dernière notant l’absence d’étude longitudinale.",
+   [
+    "take",
+    "michel"
+   ]
+  ],
+  [
+   "L’effet du reddito di cittadinanza sur l’emploi des bénéficiaires n’est pas chiffré par le comité d’évaluation italien, faute de données suffisantes sur les politiques actives.",
+   [
+    "rdc"
+   ]
+  ],
+  [
+   "L’effet propre de la réforme allemande de 2023 reste incertain, car elle coïncide avec une période de faiblesse économique. Le rapport final de l’évaluation du Bürgergeld est annoncé par l’IAB pour décembre 2026 ; la nouvelle Grundsicherung de juillet 2026 n’a pas encore été évaluée.",
+   [
+    "iab26",
+    "t:0"
+   ]
+  ],
+  [
+   "L’effet propre du RSA sur le retour à l’emploi n’a pas pu être estimé rigoureusement après sa généralisation, faute de groupe de comparaison et à cause de la crise de 2008-2009.",
+   [
+    "cne"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "airefsr",
+   "Espagne, 2022-2024",
+   "AIReF (2025), « Ingreso mínimo vital », étude de la revue des dépenses (Spending Review), décembre 2025",
+   "Microsimulation sur données fiscales et de sécurité sociale",
+   "Taux de grande pauvreté −9,5 % (potentiel −16,2 %) ; écart de pauvreté −30,3 % (potentiel −58,2 %) ; pauvreté des enfants −17,1 % ; environ 20 % des ménages pauvres atteints ; coût 3,1 milliards d’euros",
+   "moyenne",
+   "https://www.airef.es/wp-content/uploads/2026/01/SR2226F2_IMV_estudio.pdf"
+  ],
+  [
+   "airef25",
+   "Espagne",
+   "AIReF (2025), 4e Opinion sur l’Ingreso mínimo vital, présentation du 9 juillet 2025",
+   "Évaluation économétrique de la participation au travail des bénéficiaires",
+   "Probabilité de travailler −12 %, jours travaillés −11 %, plus de 20 % chez les parents seuls et les moins de 30 ans ; incitation à l’emploi sans effet sur 12 mois ; CDI +3 % chez ceux qui gardent un emploi",
+   "moyenne",
+   "https://www.airef.es/wp-content/uploads/2025/07/IMV/Presentacion-Cristina-Herrero.pdf"
+  ],
+  [
+   "airef26",
+   "Espagne, 2025",
+   "AIReF (2026), 5e Opinion sur l’Ingreso mínimo vital, résumé exécutif, juillet 2026",
+   "Fusion du simulateur AIReF et des dossiers de la sécurité sociale",
+   "Couverture 44,2 % des ménages potentiels ; non-recours 52 % ; 46 % encore bénéficiaires après 60 mois ; aide généreuse mais moins efficace contre la pauvreté que la moyenne européenne",
+   "moyenne",
+   "https://www.airef.es/wp-content/uploads/2026/07/IMV/IMV_Opinion5_Resumen_Ejecutivo.pdf"
+  ],
+  [
+   "cne",
+   "France, 2007-2011",
+   "Comité national d’évaluation du RSA, présidé par François Bourguignon (2011), Rapport final, décembre 2011",
+   "Expérimentation territoriale, enquête auprès de 15 000 foyers, microsimulation, données Cnaf et CCMSA",
+   "Non-recours 35 % (socle) et 68 % (activité) ; pauvreté −150 000 personnes, −0,2 point ; retour à l’emploi +9 % pendant l’expérimentation, mais imprécis ; pas d’effet sur le temps partiel",
+   "moyenne",
+   "https://www.vie-publique.fr/sites/default/files/rapport/pdf/114000721.pdf"
+  ],
+  [
+   "michel",
+   "Belgique, Wallonie",
+   "Michel (2009), « Quand s’activer devient la contrepartie du revenu d’assistance. Étude du Revenu d’intégration sociale (RIS) belge », Lien social et Politiques, 61, 37-48",
+   "Analyse des débats parlementaires, observation participante de trois mois dans un CPAS et une dizaine d’entretiens",
+   "Le CPAS est l’employeur dans plus de 80 % des mises à l’emploi ; les contrats « article 60 » mènent surtout au chômage ; bilan jugé mitigé, faute d’étude longitudinale",
+   "faible",
+   "https://doi.org/10.7202/038467ar"
+  ],
+  [
+   "bd",
+   "France",
+   "Bargain et Doorley (2011), « Caught in the trap? Welfare’s disincentive and the labor supply of single men », Journal of Public Economics, 95(9-10), 1096-1110",
+   "Régression sur discontinuité à 25 ans, âge d’accès au RMI, données du recensement",
+   "Participation des jeunes hommes seuls peu diplômés −7 à 10 % à 25 ans",
+   "forte",
+   "https://econpapers.repec.org/RePEc:eee:pubeco:v:95:y:2011:i:9:p:1096-1110"
+  ],
+  [
+   "drees26",
+   "France, 2021",
+   "Gayet (2026), « Non-recours au RSA : plus d’un tiers des foyers éligibles ne le percevaient pas fin 2021 », Drees, Études et Résultats n° 1370, 6 mai 2026",
+   "Appariement de données administratives mensuelles de revenus",
+   "Non-recours de 33 % à 37 % ; 58 000 ménages sortiraient de la pauvreté s’ils recevaient le RSA",
+   "moyenne",
+   "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/260506-non-recours-au-rsa-fin-2021"
+  ],
+  [
+   "take",
+   "Belgique, 2019",
+   "Goedemé, Janssens et al. (2022), TAKE – Reducing poverty through improving take-up of social policies, rapport final, Politique scientifique fédérale (Belspo), avec l’Université d’Anvers, l’Université de Liège et le Bureau fédéral du Plan",
+   "Enquête dédiée et données administratives",
+   "Près de la moitié des éligibles sans revenu d’intégration ; obstacles surtout d’information et administratifs ; l’automatisation réduit nettement le non-recours",
+   "moyenne",
+   "https://www.belspo.be/belspo/brain-be/projects/FinalReports/TAKE_summ_fr.pdf"
+  ],
+  [
+   "rdc",
+   "Italie, 2019-2023",
+   "Comitato Scientifico per la valutazione del Reddito di cittadinanza (2024), Seconda Relazione, ministère du Travail, 13 juin 2024",
+   "Évaluation officielle sur données administratives et enquêtes de l’Istat",
+   "2,4 millions de ménages, plus de 34 milliards d’euros ; 32 à 38 % des familles en pauvreté absolue atteintes ; 46,6 % des bénéficiaires non pauvres en 2022 ; rapport entre dépense et résultats jugé insatisfaisant",
+   "moyenne",
+   "https://lavoro.gov.it/notizie/pagine/pubblicata-relazione-valutazione-reddito-di-cittadinanza"
+  ],
+  [
+   "iab26",
+   "Allemagne, 2015-2025",
+   "Fitzenberger, Hohmeyer et Prümer (2026), « Rückläufige Übergänge in Beschäftigung vor und nach der Bürgergeldreform », IAB-Kurzbericht 11/2026, 16 juillet 2026",
+   "Séries administratives des taux d’insertion dans l’emploi",
+   "Insertion dans l’emploi environ 20 % plus basse en 2023-2024 qu’en 2019, surtout liée à la conjoncture ; pas de conclusion causale possible sur la réforme",
+   "moyenne",
+   "https://doku.iab.de/kurzber/2026/kb2026-11.pdf"
+  ],
+  [
+   "wolf",
+   "Allemagne, 2012-2015",
+   "Wolf (2024), « Ex-ante-Effekte von Sanktionen in der Grundsicherung: Bereits die Möglichkeit einer Sanktionierung zeigt Wirkung », IAB-Kurzbericht 15/2024, 6 août 2024",
+   "Données administratives sur 767 582 allocataires ; comparaison des pratiques de sanction de 1 820 équipes de conseillers",
+   "Passer d’une probabilité de sanction de 1 % à 10 % augmente le taux mensuel de reprise d’emploi d’environ 0,5 point (de 2 % à 2,5 % environ) ; au-delà de 10 à 20 %, le gain s’aplatit et la qualité des emplois et les revenus baissent",
+   "moyenne",
+   "https://doku.iab.de/kurzber/2024/kb2024-15.pdf"
+  ],
+  [
+   "bernhard",
+   "Allemagne",
+   "Bernhard, Stephan, Uhlendorff et van den Berg (2022), « Verträge zwischen Arbeitslosen und ihrem Jobcenter: Die Wirkung von Eingliederungsvereinbarungen im Rechtskreis SGB II », IAB-Forschungsbericht 16/2022",
+   "Expérience de terrain avec tirage au sort",
+   "Signer un accord d’insertion, avec ou sans rappel écrit des sanctions possibles, n’a pas d’effet causal sur le retour ultérieur à l’emploi",
+   "forte",
+   "https://doku.iab.de/forschungsbericht/2022/fb1622.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Inégalités",
+   "__INEGALITES__"
+  ],
+  [
+   "Dossier Emploi",
+   "__EMPLOI__"
+  ]
+ ]
+}

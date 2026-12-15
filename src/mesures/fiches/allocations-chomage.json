@@ -1,0 +1,533 @@
+{
+ "slug": "allocations-chomage",
+ "titre": "Réduire la durée ou le montant des allocations de chômage",
+ "famille": "Revenus minimums et chômage",
+ "question": "Réduire les allocations de chômage fait-il retrouver un emploi plus vite ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "14 décembre 2026",
+ "mesure": "Raccourcir la période pendant laquelle un chômeur touche une allocation, en baisser le montant au fil du temps (dégressivité), ou durcir les conditions pour y avoir droit.",
+ "episodes": [
+  [
+   "Allemagne",
+   "2005",
+   "Réforme « Hartz IV » : pour les chômeurs de longue durée, l’ancienne allocation calculée sur le salaire perdu est remplacée par une allocation forfaitaire versée sous condition de ressources ; la durée d’indemnisation des chômeurs âgés est aussi raccourcie.",
+   [
+    "krebs",
+    "launov"
+   ]
+  ],
+  [
+   "Pays-Bas",
+   "2006",
+   "La durée maximale de l’assurance chômage, qui pouvait aller jusqu’à cinq ans à 70 % du dernier salaire brut, est fortement raccourcie.",
+   [
+    "degroot"
+   ]
+  ],
+  [
+   "Danemark",
+   "2010",
+   "La durée maximale des allocations est divisée par deux, de quatre à deux ans.",
+   [
+    "hermansen",
+    "vive"
+   ]
+  ],
+  [
+   "Belgique",
+   "2012",
+   "Dégressivité renforcée au 1er novembre 2012, présentée par l’ONEM comme la plus grande réforme du système depuis les années 1980 : l’allocation est relevée au début du chômage puis baisse par paliers. Certains groupes, comme les bénéficiaires d’allocations minimales, en sont exemptés.",
+   [
+    "onem",
+    "salvatori"
+   ]
+  ],
+  [
+   "France",
+   "2019-2021",
+   "Réforme par décret (26 juillet 2019) : il faut avoir travaillé six mois au lieu de quatre pour ouvrir un droit, nouveau calcul du montant, baisse de 30 % à partir du 7e mois pour les plus hauts salaires, et cotisation patronale modulée selon le recours aux contrats courts (bonus-malus). Le Conseil d’État a annulé le 25 novembre 2020 le premier mode de calcul du montant, jugé contraire à l’égalité ; un nouveau décret du 30 mars 2021 l’a remplacé.",
+   [
+    "dares",
+    "t:1",
+    "t:2"
+   ]
+  ],
+  [
+   "Belgique",
+   "2026",
+   "Allocations de chômage limitées à 24 mois au maximum (12 mois de base, plus jusqu’à 12 mois selon la carrière) et allocations d’insertion à un an, pour les demandes admises à partir du 1er mars 2026 ; les droits en cours prennent fin par étapes entre janvier 2026 et juillet 2027. Exceptions, notamment pour les plus de 55 ans ayant 30 ans de carrière (35 ans d’ici 2030). Loi-programme adoptée le 18 juillet 2025. Trop récent : aucune évaluation n’est encore publiée.",
+   [
+    "t:0"
+   ]
+  ],
+  [
+   "Autriche et Allemagne",
+   "1989 et règles par âge",
+   "Expériences de sens inverse : des allongements de la durée d’indemnisation, étudiés pour mesurer ce qui se passe quand on donne plus longtemps.",
+   [
+    "lalive",
+    "schmieder12",
+    "nekoei"
+   ]
+  ]
+ ],
+ "contexte": [
+  [
+   "Une allocation de chômage remplit deux rôles qui tirent en sens opposés : protéger le revenu de celui qui perd son emploi, et ne pas trop décourager la reprise d’un travail. Deux leviers sont possibles : la durée pendant laquelle on touche l’allocation et son montant. En Autriche, allonger la durée a eu un effet bien plus fort sur la durée du chômage que relever le montant.",
+   [
+    "lalive"
+   ]
+  ],
+  [
+   "Ce qui se passe à la fin des droits change tout. En Allemagne, depuis 2005, les chômeurs de longue durée passent à une allocation forfaitaire versée sous condition de ressources. Aux Pays-Bas, on observe un pic de retours à l’emploi juste avant la fin des droits, même chez ceux dont le revenu ne baisse pas vraiment en passant à l’aide sociale.",
+   [
+    "krebs",
+    "degroot"
+   ]
+  ],
+  [
+   "Les réformes arrivent rarement seules. En Allemagne, Hartz IV a suivi les réformes Hartz I à III (placement, agences pour l’emploi, emplois aidés), qui auraient réduit à elles seules le chômage de 1,5 point selon un modèle. En France, la réforme de 2019-2021 combinait quatre volets, mis en œuvre à des dates différentes et en partie annulés puis réécrits après la décision du Conseil d’État de novembre 2020.",
+   [
+    "krebs",
+    "dares",
+    "t:1"
+   ]
+  ],
+  [
+   "La conjoncture pèse. En Allemagne, sur vingt ans, l’effet d’un mois d’indemnisation en plus sur la durée du chômage baisse peu en récession, mais beaucoup plus de chômeurs arrivent en fin de droits : la protection apportée par l’allocation vaut donc davantage en période de crise.",
+   [
+    "schmieder12"
+   ]
+  ],
+  [
+   "En Belgique, la réforme de 2012 a été évaluée par l’ONEM et par l’OCDE ; celle de 2025-2027 limite pour la première fois les allocations à deux ans, avec un calendrier de fin des droits en cours qui s’étale jusqu’en juillet 2027.",
+   [
+    "onem",
+    "salvatori",
+    "t:0"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Les chômeurs réagissent aux règles : la fin des droits ou la baisse de l’allocation accélère la recherche et la reprise d’un emploi.",
+   [
+    "lalive",
+    "degroot",
+    "dares"
+   ]
+  ],
+  [
+   "L’assurance chômage coûte moins cher, ce qui peut financer d’autres dépenses ou alléger les cotisations.",
+   [
+    "dares",
+    "onem"
+   ]
+  ],
+  [
+   "Un chômage plus court limite la perte de compétences et de salaire qui s’accumule quand on reste longtemps sans emploi.",
+   [
+    "schmieder16"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Le revenu des chômeurs baisse, alors qu’ils subissent déjà une perte d’emploi ; en Belgique, l’allocation moyenne reste sous le seuil de pauvreté.",
+   [
+    "krebs",
+    "launov",
+    "onem"
+   ]
+  ],
+  [
+   "Pressés par le temps, les chômeurs peuvent accepter un emploi moins bon, plus court ou moins bien payé ; à l’inverse, une indemnisation plus longue peut permettre de trouver une meilleure entreprise.",
+   [
+    "nekoei",
+    "dares"
+   ]
+  ],
+  [
+   "Si les emplois manquent, faire chercher plus vite ne crée pas d’emplois : l’effet sur le chômage total peut être faible.",
+   [
+    "launov",
+    "vive"
+   ]
+  ],
+  [
+   "Une partie des chômeurs sort de toute indemnisation, sans emploi.",
+   [
+    "dares",
+    "vive"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Retour à l’emploi des chômeurs touchés",
+   "plus rapide",
+   "Constat le plus constant. Pays-Bas 2006 : le taux de retour à l’emploi augmente. Danemark 2010 : durée de chômage réduite de 3 à 5 semaines selon une évaluation, emplois trouvés plus tôt à l’approche de la fin des droits selon une autre. France : +3 points de probabilité de retrouver un emploi en deux mois (condition des six mois), environ un mois et demi de non-emploi en moins (dégressivité des hauts salaires). En sens inverse, allonger la durée d’indemnisation allonge le chômage en Autriche et en Allemagne.",
+   "forte",
+   [
+    "degroot",
+    "hermansen",
+    "vive",
+    "dares",
+    "lalive",
+    "schmieder12"
+   ],
+   "positif"
+  ],
+  [
+   "Dépenses de l’assurance chômage",
+   "baisse",
+   "France 2019-2021 : économies estimées avant la réforme à environ 1 milliard d’euros par an (calcul du montant), 800 millions (condition des six mois) et environ 460 millions (dégressivité). En Autriche, une part importante du coût d’un allongement vient du fait que les chômeurs restent plus longtemps au chômage. Belgique : environ 148 millions d’euros de 2012 à 2020 pour la dégressivité.",
+   "moyenne",
+   [
+    "dares",
+    "onem",
+    "lalive"
+   ],
+   "positif"
+  ],
+  [
+   "Revenus cumulés après la perte d’emploi",
+   "hausse",
+   "Pays-Bas 2006 : les revenus du travail cumulés augmentent davantage que ce que les chômeurs perdent en allocations (une seule étude).",
+   "moyenne",
+   [
+    "degroot"
+   ],
+   "positif"
+  ],
+  [
+   "Revenu des chômeurs pendant le chômage",
+   "baisse",
+   "France : allocation journalière moyenne en baisse d’environ 18 % pour les personnes touchées par le nouveau calcul. Allemagne : la réforme Hartz IV fait perdre les chômeurs, tandis que les salariés y gagnent ; une étude estime qu’elle réduit le bien-être de 76 % des travailleurs, une fois prise en compte la protection perdue.",
+   "moyenne",
+   [
+    "dares",
+    "krebs",
+    "launov"
+   ],
+   "négatif"
+  ],
+  [
+   "Accès à l’indemnisation",
+   "baisse",
+   "France : environ 190 000 personnes perdent le droit à une allocation et 285 000 l’obtiennent plus tard (estimations avant la réforme). Danemark : une partie des chômeurs dont les droits expirent quittent le système pour une formation ou pour aucune aide.",
+   "moyenne",
+   [
+    "dares",
+    "vive"
+   ],
+   "négatif"
+  ],
+  [
+   "Durée des emplois retrouvés",
+   "surtout des contrats courts",
+   "France : avec le nouveau calcul, les reprises d’emploi supplémentaires sont presque toutes des contrats de moins de six mois ; pas d’effet sur les CDI. Pour les plus de 25 ans, l’effet de la condition des six mois passe seulement par des emplois courts.",
+   "moyenne",
+   [
+    "dares"
+   ],
+   "négatif"
+  ],
+  [
+   "Chômage total à moyen terme",
+   "effets divergents",
+   "Allemagne : Hartz IV aurait réduit le chômage de 1,4 point selon un modèle, de 0,1 point seulement selon un autre ; l’écart vient surtout de l’ampleur supposée de la baisse des allocations. Danemark : +9 600 à 16 800 emplois selon une évaluation, mais une autre trouve, deux ans après, moins de personnes en emploi dans le groupe aux droits plus courts. France : pas d’effet durable deux à trois ans plus tard pour la condition des six mois.",
+   "moyenne",
+   [
+    "krebs",
+    "launov",
+    "hermansen",
+    "vive",
+    "dares"
+   ],
+   "incertain"
+  ],
+  [
+   "Qualité et salaire de l’emploi retrouvé",
+   "effets divergents",
+   "Autriche : neuf semaines d’indemnisation en plus augmentent le salaire de reprise de 0,5 %, grâce à de meilleures entreprises. Allemagne : un allongement réduit au contraire le salaire de reprise, parce que le chômage dure plus longtemps. Pays-Bas : résultats mitigés. France : la dégressivité des hauts salaires ne change pas le salaire retrouvé.",
+   "moyenne",
+   [
+    "nekoei",
+    "schmieder16",
+    "degroot",
+    "dares"
+   ],
+   "incertain"
+  ],
+  [
+   "Sorties vers l’emploi en Belgique (2012)",
+   "pas d’effet mesurable",
+   "La dégressivité renforcée de 2012 n’a pas augmenté les passages de l’allocation vers l’emploi ou l’inactivité, selon l’OCDE comme selon l’ONEM ; ces passages suivent surtout la conjoncture. Elle a permis environ 148 millions d’euros d’économies de 2012 à 2020.",
+   "moyenne",
+   [
+    "salvatori",
+    "onem"
+   ],
+   "neutre"
+  ],
+  [
+   "Santé, pauvreté, criminalité",
+   "non établi",
+   "Les sources retenues ne mesurent pas ces effets ; ils ne sont donc pas évalués ici.",
+   "",
+   [],
+   "incertain"
+  ]
+ ],
+ "bilan": "Dans la plupart des évaluations, réduire la durée ou le montant des allocations fait reprendre un emploi plus vite aux chômeurs touchés, surtout à l’approche de la fin des droits, et allège les dépenses de l’assurance chômage. Mais l’effet dépend fortement de qui est touché et de la façon de faire : la dégressivité belge de 2012 n’a eu aucun effet mesurable sur l’emploi, et en France les emplois supplémentaires des plus précaires sont surtout des contrats courts. Le revenu des chômeurs baisse, une partie perd l’accès à l’indemnisation, et l’effet sur le chômage total reste discuté : de presque nul à plus d’un point selon les études.",
+ "gagnants": [
+  [
+   "Les finances de l’assurance chômage : en France, environ 1,8 milliard d’euros d’économies par an estimées avant la réforme pour le nouveau calcul et la condition des six mois, plus environ 460 millions pour la dégressivité ; en Belgique, environ 148 millions d’euros de 2012 à 2020.",
+   [
+    "dares",
+    "onem"
+   ]
+  ],
+  [
+   "Les salariés en emploi, selon un modèle de la réforme Hartz IV, grâce à un chômage plus bas.",
+   [
+    "krebs"
+   ]
+  ],
+  [
+   "Les chômeurs qui retrouvent vite un emploi stable : en France, les cadres touchés par la dégressivité ont surtout repris des CDI, sans perte de salaire ; aux Pays-Bas, les revenus cumulés augmentent.",
+   [
+    "dares",
+    "degroot"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les chômeurs dont les droits sont réduits et qui ne retrouvent pas d’emploi ; pour Hartz IV, la réforme réduit le bien-être de 76 % des travailleurs selon une étude, une fois comptée la protection perdue.",
+   [
+    "krebs",
+    "launov"
+   ]
+  ],
+  [
+   "En France, les jeunes peu qualifiés aux contrats courts : allocation en baisse d’environ 18 %, accès plus difficile, et reprises d’emploi surtout en contrats de moins de six mois.",
+   [
+    "dares"
+   ]
+  ],
+  [
+   "Ceux qui sortent de l’indemnisation sans emploi, vers une formation ou vers aucune aide, au Danemark.",
+   [
+    "vive"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "La réforme belge de 2025-2027 n’a pas encore été évaluée. Son effet ne peut pas être déduit des autres pays : ce qui prend le relais (revenu d’intégration des CPAS), l’accompagnement des chômeurs et la conjoncture diffèrent.",
+   [
+    "t:0"
+   ]
+  ],
+  [
+   "Les effets sur la santé, le logement et la pauvreté des personnes arrivées en fin de droits ne sont pas mesurés par les sources retenues.",
+   []
+  ],
+  [
+   "Les effets à long terme sur les carrières : la plupart des évaluations suivent les personnes pendant deux ou trois ans au plus.",
+   [
+    "dares",
+    "vive"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "degroot",
+   "Pays-Bas, 2006",
+   "de Groot et van der Klaauw (2019), « The effects of reducing the entitlement period to unemployment insurance benefits », Labour Economics, 57, 195-208",
+   "Différences de différences et régression sur discontinuité, données administratives sur toute la population",
+   "Retour à l’emploi plus rapide, qualité de l’emploi mitigée, revenus cumulés en hausse plus forte que la baisse des allocations",
+   "moyenne",
+   "https://doi.org/10.1016/j.labeco.2019.02.003"
+  ],
+  [
+   "dares",
+   "France, 2019-2021",
+   "Comité d’évaluation de la réforme de l’assurance chômage 2019-2021, présidé par Rafael Lalive, rapport final, Dares, avril 2025",
+   "Synthèse d’évaluations quasi expérimentales pour chaque volet de la réforme",
+   "Retour à l’emploi plus rapide, surtout vers des contrats courts ; allocation en baisse ; 190 000 personnes privées de droit ; bonus-malus : moins de fins de contrat",
+   "forte",
+   "https://www.vie-publique.fr/files/rapport/pdf/298088.pdf"
+  ],
+  [
+   "salvatori",
+   "Belgique, 2012",
+   "Salvatori (2022), « The effect of declining unemployment benefits on transitions to employment: Evidence from Belgium », OCDE, Social, Employment and Migration Working Papers n° 272",
+   "Comparaison avant et après, et entre groupes plus ou moins touchés",
+   "Aucune hausse des passages vers l’emploi ou l’inactivité",
+   "moyenne",
+   "https://doi.org/10.1787/cba7af24-en"
+  ],
+  [
+   "onem",
+   "Belgique, 2012",
+   "Office national de l’emploi (2022), Dix ans de dégressivité renforcée des allocations de chômage, évaluation 2010-2020",
+   "Évolution des passages vers l’emploi avant et après la réforme, et économies réalisées",
+   "Pas d’indice d’une hausse des passages vers l’emploi ; économies d’environ 148 millions d’euros de 2012 à 2020 ; allocation moyenne sous le seuil de pauvreté",
+   "moyenne",
+   "https://www.onem.be/espace-presse/dix-ans-de-degressivite-renforcee-des-allocations-de-chomage"
+  ],
+  [
+   "hermansen",
+   "Danemark, 2010",
+   "Hermansen (2014), évaluation provisoire de la réforme des allocations, document de travail 2014:3, secrétariat des Conseils économiques danois",
+   "Modèle de durée comparant les périodes de chômage avant et après la réforme",
+   "Chômage plus court de 3 à 5 semaines ; +9 600 à 16 800 emplois, avec une incertitude importante",
+   "moyenne",
+   "https://www.zbw.eu/econis-archiv/bitstream/11159/820/1/Arbejdspapir_2014_3.pdf"
+  ],
+  [
+   "vive",
+   "Danemark, 2010",
+   "Jonassen (2014), Consequences of halving the unemployment benefits period, VIVE (centre public danois de recherche sociale), pour le Conseil national de l’emploi",
+   "Suivi des premiers chômeurs soumis à la règle des deux ans",
+   "460 à 685 personnes trouvent un emploi plus tôt (environ 1 %) ; deux ans après, moins de personnes en emploi que dans le groupe aux droits plus longs",
+   "moyenne",
+   "https://www.vive.dk/en/publications/consequences-of-halving-the-unemployment-benefits-period-0xg3e1zk/"
+  ],
+  [
+   "krebs",
+   "Allemagne, 2005",
+   "Krebs et Scheffel (2013), « Macroeconomic Evaluation of Labor Market Reform in Germany », IMF Economic Review, 61(4), 664-701",
+   "Modèle macroéconomique calibré sur l’Allemagne d’avant la réforme",
+   "Hartz IV : chômage −1,4 point à long terme ; les salariés y gagnent, les chômeurs y perdent",
+   "moyenne",
+   "https://doi.org/10.1057/imfer.2013.19"
+  ],
+  [
+   "launov",
+   "Allemagne, 2005",
+   "Launov et Wälde (2013), « Estimating Incentive and Welfare Effects of Nonstationary Unemployment Benefits », International Economic Review, 54(4), 1159-1198",
+   "Modèle structurel estimé sur données individuelles allemandes",
+   "Hartz IV n’explique que 0,1 point de la baisse du chômage ; bien-être réduit pour 76 % des travailleurs",
+   "moyenne",
+   "https://doi.org/10.1111/iere.12032"
+  ],
+  [
+   "lalive",
+   "Autriche, 1989",
+   "Lalive, van Ours et Zweimüller (2006), « How Changes in Financial Incentives Affect the Duration of Unemployment », Review of Economic Studies, 73(4), 1009-1038",
+   "Réforme touchant différemment quatre groupes de chômeurs",
+   "Allonger la durée ou relever le montant allonge le chômage ; allonger la durée a l’effet le plus fort",
+   "forte",
+   "https://doi.org/10.1111/j.1467-937X.2006.00406.x"
+  ],
+  [
+   "schmieder12",
+   "Allemagne, sur vingt ans",
+   "Schmieder, von Wachter et Bender (2012), « The Effects of Extended Unemployment Insurance over the Business Cycle », Quarterly Journal of Economics, 127(2), 701-752",
+   "Régression sur discontinuité aux seuils d’âge, sur vingt ans",
+   "Un mois d’indemnisation en plus allonge le non-emploi ; l’effet ne baisse que peu en récession",
+   "forte",
+   "https://doi.org/10.1093/qje/qjs010"
+  ],
+  [
+   "schmieder16",
+   "Allemagne",
+   "Schmieder, von Wachter et Bender (2016), « The Effect of Unemployment Benefits and Nonemployment Durations on Wages », American Economic Review, 106(3), 739-777",
+   "Régression sur discontinuité aux seuils d’âge",
+   "Un allongement réduit le salaire de reprise, surtout parce que le chômage dure plus longtemps",
+   "forte",
+   "https://doi.org/10.1257/aer.20141566"
+  ],
+  [
+   "nekoei",
+   "Autriche",
+   "Nekoei et Weber (2017), « Does Extending Unemployment Benefits Improve Job Quality? », American Economic Review, 107(2), 527-561",
+   "Régression sur discontinuité selon l’âge",
+   "Neuf semaines d’indemnisation en plus : salaire de reprise +0,5 %, entreprises de meilleure qualité",
+   "forte",
+   "https://doi.org/10.1257/aer.20150528"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Emploi",
+   "__EMPLOI__"
+  ],
+  [
+   "Fiche : le chômage",
+   "__FICHE__"
+  ],
+  [
+   "Gouvernement De Wever",
+   "__GOUV__#g-de-wever"
+  ]
+ ],
+ "textes": [
+  [
+   "Belgique : ONEM, réforme de la réglementation du chômage (2025-2027)",
+   "https://www.onem.be/reforme-de-la-reglementation-du-chomage"
+  ],
+  [
+   "France : Conseil d’État, 25 novembre 2020, n° 434920",
+   "https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2020-11-25/434920"
+  ],
+  [
+   "France : Unédic, analyse du décret n° 2021-346 du 30 mars 2021",
+   "https://www.unedic.org/sites/default/files/2021-04/Analyse%20reglementaire%20decret%2030%20mars%202021%20Assurance%20chomage_0.pdf"
+  ],
+  [
+   "Danemark : ministère de l’Emploi, analyse des effets de la réforme des allocations",
+   "https://bm.dk/media/6044/analyse_effekter_dagpengereform.pdf"
+  ]
+ ],
+ "court": {
+  "degroot": "de Groot et van der Klaauw, 2019",
+  "dares": "Dares, 2025",
+  "salvatori": "OCDE, Salvatori, 2022",
+  "onem": "ONEM, 2022",
+  "hermansen": "Conseils économiques danois, 2014",
+  "vive": "VIVE, 2014",
+  "krebs": "Krebs et Scheffel, 2013",
+  "launov": "Launov et Wälde, 2013",
+  "lalive": "Lalive et al., 2006",
+  "schmieder12": "Schmieder et al., 2012",
+  "schmieder16": "Schmieder et al., 2016",
+  "nekoei": "Nekoei et Weber, 2017"
+ },
+ "nuances": [
+  [
+   "Qui est touché. En France, le nouveau calcul du montant a surtout frappé des jeunes peu qualifiés qui alternent contrats courts et chômage ; la dégressivité, au contraire, ne vise qu’environ 3 % des allocataires, surtout des hommes plus âgés, diplômés, anciens cadres. Les effets sont très différents : contrats courts pour les premiers, surtout des CDI pour les seconds.",
+   [
+    "dares"
+   ]
+  ],
+  [
+   "Durée ou montant. Raccourcir la durée a plus d’effet que baisser le montant ; et une baisse progressive (dégressivité) peut n’avoir aucun effet mesurable, comme en Belgique en 2012, où l’allocation de départ avait aussi été relevée.",
+   [
+    "lalive",
+    "onem",
+    "salvatori"
+   ]
+  ],
+  [
+   "Les hypothèses des modèles. Pour Hartz IV, les estimations vont de 0,1 à 1,4 point de chômage en moins selon le modèle, notamment selon l’ampleur supposée de la baisse des allocations des chômeurs de longue durée, difficile à mesurer.",
+   [
+    "krebs",
+    "launov"
+   ]
+  ],
+  [
+   "Le délai d’observation. Au Danemark, une évaluation à court terme trouve un effet positif, une autre, deux ans après, n’en trouve pas sur l’emploi. En France, l’effet de la condition des six mois disparaît deux à trois ans plus tard.",
+   [
+    "hermansen",
+    "vive",
+    "dares"
+   ]
+  ]
+ ]
+}

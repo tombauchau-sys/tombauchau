@@ -34,6 +34,7 @@ PAGES = {
     '__NOUVEAUTES__': ('nouveautes.html', 'https://claude.ai/artifact/MKkMEQ9idW3eqNF3dmgM98'),
     '__BIBLIO__': ('bibliographie.html', 'https://claude.ai/artifact/QTMzZD1FWW3XYzuJknJnrQ'),
     '__GOUV__': ('gouvernements.html', 'gouvernements.html'),
+    '__MESURES__': ('mesures.html', 'mesures.html'),
 }
 FONTS = '''<link rel="stylesheet" href="fonts/fonts.css">
 '''
@@ -94,7 +95,7 @@ def nav_html(active='', home=False):
     groups = [
         ('donnees', 'Données', h + '#atlas', 'Explorer les chiffres des 27 pays', [('Carte des 27 pays', h + '#atlas', 'Un pays ou deux pays comparés'), ('Classements', h + '#classements', '46 indicateurs, critères expliqués'), ('Comparer les pays', '__COMPARER__', 'Plusieurs pays, plusieurs indicateurs')], False),
         ('dossiers', 'Dossiers', h + '#dossiers', 'Chaque dossier : données et penseurs', [(t, '__THEME_' + n.upper() + '__', '') for n, t in T] + [('Index des auteurs', h + '#idees', '')], True),
-        ('gouv', 'Gouvernements', '__GOUV__', 'Qui a gouverné depuis 1999, et pour quoi faire', [('Chronologie depuis 1999', '__GOUV__', 'Composition, accord, grandes mesures'), ('Gouvernement en fonction', '__GOUV__#g-de-wever', 'De Wever, depuis le 3 février 2025'), ('Gouvernement précédent', '__GOUV__#g-de-croo', 'De Croo, 2020-2025')], False),
+        ('gouv', 'Gouvernements', '__GOUV__', 'Qui a gouverné depuis 1999, et pour quoi faire', [('Chronologie depuis 1999', '__GOUV__', 'Composition, accord, grandes mesures'), ('Gouvernement en fonction', '__GOUV__#g-de-wever', 'De Wever, depuis le 3 février 2025'), ('Gouvernement précédent', '__GOUV__#g-de-croo', 'De Croo, 2020-2025'), ('Ce que donnent les mesures', '__MESURES__', 'Effets mesurés des politiques prises en Europe')], False),
         ('methode', 'Méthode', h + '#methode', 'Sources, vérification, vocabulaire', [('D’où viennent ces chiffres', h + '#methode', ''), ('Bibliographie (APA 7 et Chicago)', '__BIBLIO__', ''), ('Lexique', '__LEXIQUE__', ''), ('Registre de vérification', '__REGISTRE__', ''), ('Nouveautés et corrections', '__NOUVEAUTES__', ''), ('À propos', h + '#apropos', '')], False),
     ]
     def grp(g):
@@ -113,7 +114,7 @@ def page_section(fname):
         return 'dossiers'
     if fname in ('comparer.html', 'fiche-chomage.html'):
         return 'donnees'
-    if fname == 'gouvernements.html':
+    if fname == 'gouvernements.html' or fname.startswith('mesure'):
         return 'gouv'
     if fname in ('lexique.html', 'bibliographie.html', 'registre-verification.html', 'nouveautes.html'):
         return 'methode'
@@ -593,6 +594,10 @@ def search_index():
     add('Registre de vérification', 'Les affirmations contrôlées à leur source primaire, une par ligne', '__REGISTRE__', 'Page')
     add('Nouveautés et corrections', 'Journal des ajouts et corrections', '__NOUVEAUTES__', 'Page')
     add('Comparer les pays', 'Comparer les 27 pays de l’Union sur une trentaine d’indicateurs', '__COMPARER__', 'Page')
+    add('Ce que donnent les mesures', 'Ce que les études ont mesuré après les grandes mesures prises en Europe : effets positifs et négatifs', '__MESURES__', 'Page')
+    for mp in sorted((SRC / 'mesures' / 'fiches').glob('*.json')):
+        mf = json.loads(mp.read_text(encoding='utf-8'))
+        add(mf['titre'], 'Ce que donnent les mesures · ' + mf['question'], 'mesure-' + mf['slug'] + '.html', 'Mesure')
     return out
 
 
@@ -938,6 +943,19 @@ def build_gouv():
     return head + NAV_SIMPLE + body + '<script>' + js + '</script>\n', title, desc
 
 
+def _mesures():
+    sys.path.insert(0, str(SRC / 'mesures'))
+    import build_mesures as BM
+    pages, mcss, js = BM.build(read, NAV_SIMPLE, A11Y_INIT)
+    fiche = read('fiche/fiche-chomage.html')
+    css = fiche[fiche.index('<style>') + 7:fiche.index('</style>')] + read('dossiers/dossier.css') + mcss
+    out = {}
+    for f, (body, title, desc) in pages.items():
+        head = f'<title>{title}</title>\n' + FONTS + '<style>' + css + '</style>\n'
+        out[f] = (lambda h=head + NAV_SIMPLE + body + '<script>' + js + '</script>\n', t=title, d=desc: (h, t, d))
+    return out
+
+
 def build_nouveautes():
     """Page « Nouveautés et corrections » : journal du site, journaux des dossiers (repris automatiquement) et calendrier des prochaines mises à jour."""
     import html as H
@@ -1019,6 +1037,7 @@ def build_nouveautes():
 def main():
     artifact = '--artifact' in sys.argv
     jobs = {'index.html': build_home, 'fiche-chomage.html': build_fiche, 'registre-verification.html': build_registre, 'comparer.html': build_comparer, 'lexique.html': build_lexique, 'nouveautes.html': build_nouveautes, 'bibliographie.html': build_biblio, 'gouvernements.html': build_gouv}
+    jobs.update(_mesures())
     for n in DOSSIERS:
         jobs[f'dossier-{n}.html'] = (lambda n=n: build_dossier(n))
         jobs[f'idees-{n}.html'] = (lambda n=n: build_idees(n))
@@ -1029,7 +1048,7 @@ def main():
         html = re.sub(r'<nav class="top".*?</nav>', lambda m: nav_html(page_section(fname), fname == 'index.html'), html, count=1, flags=re.S)
         html = shared(html)
         site = links(html, 'site')
-        left = set(re.findall(r'__(?:HOME|FICHE|EMPLOI|FINANCES|PENSIONS|IMMIGRATION|JUSTICE|SANTE|EDUCATION|INEGALITES|CLIMAT|LOGEMENT|FISCALITE|REGISTRE|COMPARER|LEXIQUE|NOUVEAUTES|BIBLIO|GOUV|IDEES_[A-Z]+|THEME_[A-Z]+|ACTUP_[A-Z]+|MAP|DATA|WORLD)__', site))
+        left = set(re.findall(r'__(?:HOME|FICHE|EMPLOI|FINANCES|PENSIONS|IMMIGRATION|JUSTICE|SANTE|EDUCATION|INEGALITES|CLIMAT|LOGEMENT|FISCALITE|REGISTRE|COMPARER|LEXIQUE|NOUVEAUTES|BIBLIO|GOUV|MESURES|IDEES_[A-Z]+|THEME_[A-Z]+|ACTUP_[A-Z]+|MAP|DATA|WORLD)__', site))
         if left:
             sys.exit(f'{fname} : marqueurs non remplacés {left}')
         (ROOT / fname).write_text(wrap(site, title, desc, fname), encoding='utf-8')

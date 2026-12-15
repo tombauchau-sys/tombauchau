@@ -1,0 +1,299 @@
+{
+ "slug": "mini-jobs",
+ "titre": "Mini-jobs et petits emplois à cotisations réduites",
+ "famille": "Travail et salaires",
+ "question": "Les mini-jobs servent-ils de tremplin vers un emploi ordinaire ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Exonérer d’impôt et de cotisations salariales les petits emplois en dessous d’un plafond de salaire mensuel, pour faire entrer sur le marché du travail des chômeurs et des personnes inactives, et légaliser des petits travaux.",
+ "episodes": [
+  [
+   "Allemagne",
+   "2003",
+   "Réforme « Hartz II » du 1er avril 2003 : le plafond des mini-jobs est relevé et la limite de 15 heures par semaine supprimée ; le salarié ne paie ni impôt ni cotisations sous le plafond.",
+   [
+    "sw",
+    "cw"
+   ]
+  ],
+  [
+   "Allemagne",
+   "2015",
+   "Introduction du salaire minimum légal de 8,50 euros de l’heure le 1er janvier 2015, qui touche fortement les mini-jobs.",
+   [
+    "vbw"
+   ]
+  ],
+  [
+   "Allemagne",
+   "2022",
+   "Le plafond passe de 450 à 520 euros par mois en octobre 2022 ; le plafond des « midi-jobs » à cotisations réduites passe à 2 000 euros.",
+   [
+    "bw"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "sw": "Steiner et Wrohlich, DIW, 2005",
+  "cw": "Caliendo et Wrohlich, 2010",
+  "taz": "Tazhitdinova, 2020",
+  "bmfsfj": "Ministère fédéral de la Famille, 2012",
+  "vbw": "vom Berge et Weber, IAB, 2017",
+  "bw": "Bruckmeier et Wiemers, IAB, 2023"
+ },
+ "contexte": [
+  [
+   "Le mini-job allemand est un petit emploi sans impôt ni cotisation pour le salarié en dessous d’un plafond mensuel. La réforme de 2003 voulait améliorer l’incitation à travailler pour les bas revenus, réduire le chômage structurel et servir de pont vers des emplois ordinaires.",
+   [
+    "sw",
+    "bmfsfj"
+   ]
+  ],
+  [
+   "Le dispositif interagit avec d’autres règles allemandes : 87 % des femmes mariées n’ayant qu’un mini-job sont assurées par l’assurance maladie de leur conjoint. L’étude du ministère de la Famille y voit, avec les exonérations d’impôt et de cotisations, une raison pour laquelle beaucoup restent sous le plafond.",
+   [
+    "bmfsfj"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Faire entrer sur le marché du travail des chômeurs et des personnes inactives par de petits emplois, qui serviraient ensuite de tremplin.",
+   [
+    "sw",
+    "bmfsfj"
+   ]
+  ],
+  [
+   "Déclarer des petits travaux auparavant effectués au noir.",
+   [
+    "bmfsfj"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Le plafond crée un piège : dépasser le seuil fait payer impôts et cotisations, ce qui pousse à rester en dessous.",
+   [
+    "taz",
+    "bmfsfj"
+   ]
+  ],
+  [
+   "Les employeurs peuvent remplacer des emplois ordinaires par des mini-jobs moins coûteux en avantages sociaux.",
+   [
+    "taz",
+    "bw"
+   ]
+  ],
+  [
+   "Rester longtemps en mini-job laisse peu de protection propre : l’étude du ministère de la Famille souligne la dépendance financière et le risque élevé de pauvreté à la vieillesse.",
+   [
+    "bmfsfj"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le public. Les mini-jobs exclusifs sont surtout occupés par des femmes mariées : 84 % de celles qui n’ont qu’un mini-job sont mariées, et elles y ont passé en moyenne 79 mois.",
+   [
+    "bmfsfj"
+   ]
+  ],
+  [
+   "Le rôle des employeurs. Les réactions au plafond dépendent beaucoup de l’offre d’emplois : les entreprises ont intérêt aux mini-jobs parce que ces salariés reçoivent moins d’avantages annexes.",
+   [
+    "taz"
+   ]
+  ],
+  [
+   "Le salaire minimum. En 2015, l’introduction du salaire minimum a fait disparaître environ 125 000 mini-jobs en un mois ; le nombre de conversions en emplois ordinaires a doublé, mais une partie s’est faite au détriment d’autres emplois.",
+   [
+    "vbw"
+   ]
+  ],
+  [
+   "Le relèvement du plafond. Selon une simulation de l’IAB, le passage à 520 euros en 2022 augmente un peu le nombre de personnes en emploi mais réduit le volume total d’heures, et renforce les mini-jobs plutôt que de les réduire.",
+   [
+    "bw"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Passage vers un emploi ordinaire",
+   "faible",
+   "Environ 60 % des femmes ayant eu seulement un mini-job ne sont pas passées à un emploi ordinaire assurant leur subsistance ; 76 % des femmes actuellement en mini-job exclusif n’ont jamais eu d’emploi assuré depuis leur premier mini-job.",
+   "faible",
+   [
+    "bmfsfj"
+   ],
+   "négatif"
+  ],
+  [
+   "Heures totales travaillées",
+   "baisse",
+   "La réforme de 2003 a réduit le volume total d’heures d’environ 2 000 équivalents temps plein, les personnes déjà en emploi réduisant leurs heures ; le relèvement de 2022 le réduirait d’environ 40 000 équivalents temps plein.",
+   "faible",
+   [
+    "sw",
+    "bw"
+   ],
+   "négatif"
+  ],
+  [
+   "Recettes publiques",
+   "baisse",
+   "Environ 1 milliard d’euros par an de pertes d’impôt et de cotisations pour la réforme de 2003 ; environ 0,4 milliard pour le budget et 1,7 milliard pour la sécurité sociale par an pour celle de 2022-2023 (simulations).",
+   "faible",
+   [
+    "sw",
+    "bw"
+   ],
+   "négatif"
+  ],
+  [
+   "Chômage",
+   "pas d’effet",
+   "La réforme de 2003 n’a pas réduit le chômage selon la simulation du DIW.",
+   "faible",
+   [
+    "sw"
+   ],
+   "neutre"
+  ],
+  [
+   "Nombre de personnes en mini-job",
+   "effets divergents",
+   "La réforme de 2003 aurait ajouté environ 53 000 personnes en mini-job selon une simulation ; une évaluation à partir d’une expérience naturelle ne trouve pas d’effet significatif à court terme.",
+   "moyenne",
+   [
+    "sw",
+    "cw"
+   ],
+   "incertain"
+  ],
+  [
+   "Conversion en emplois ordinaires après le salaire minimum",
+   "effets divergents",
+   "En janvier 2015, environ 110 000 mini-jobs ont été convertis en emplois assurés, deux fois plus que l’année précédente ; mais pour 100 conversions, environ 58 emplois ordinaires ont disparu en plus.",
+   "moyenne",
+   [
+    "vbw"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Les mini-jobs allemands n’ont pas joué le rôle de tremplin attendu : la réforme de 2003 n’a guère réduit le chômage, a fait baisser le volume total d’heures et coûte environ 1 milliard d’euros par an en recettes. Ils concernent surtout des femmes mariées qui y restent longtemps, et une majorité ne passe jamais à un emploi ordinaire. Le salaire minimum de 2015 a fait convertir une partie des mini-jobs en emplois assurés, parfois au détriment d’autres emplois.",
+ "gagnants": [
+  [
+   "Les personnes qui veulent un petit revenu d’appoint sans impôt ni cotisation, souvent des conjoints de salariés ou des personnes ayant déjà un emploi principal.",
+   [
+    "bmfsfj",
+    "sw"
+   ]
+  ],
+  [
+   "Les employeurs, pour qui ces salariés coûtent moins en avantages annexes.",
+   [
+    "taz"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les femmes qui restent longtemps en mini-job, avec peu de droits propres à la retraite et un risque élevé de pauvreté à la vieillesse selon l’étude du ministère.",
+   [
+    "bmfsfj"
+   ]
+  ],
+  [
+   "Les caisses de sécurité sociale et le budget public, privés de recettes.",
+   [
+    "sw",
+    "bw"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Dans quelle mesure les mini-jobs remplacent des emplois ordinaires reste ouvert : la simulation de 2023 ne peut pas mesurer les réactions des employeurs.",
+   [
+    "bw"
+   ]
+  ],
+  [
+   "Les effets réels du relèvement du plafond à 520 euros en 2022 n’ont pas encore été évalués après coup dans les sources retenues ; seules des simulations existent.",
+   [
+    "bw"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "sw",
+   "Allemagne, 2003",
+   "Steiner et Wrohlich (2005), « Minijob-Reform: keine durchschlagende Wirkung », DIW Wochenbericht 8/2005, 141-146",
+   "Microsimulation sur le panel SOEP",
+   "Environ 53 000 personnes de plus en mini-job ; pas de baisse du chômage ; heures totales en baisse ; environ 1 milliard d’euros par an de pertes de recettes",
+   "faible",
+   "https://www.diw.de/documents/publikationen/73/diw_01.c.42990.de/diw_wr_2005-8.pdf"
+  ],
+  [
+   "cw",
+   "Allemagne, 2003",
+   "Caliendo et Wrohlich (2010), « Evaluating the German Mini-Job Reform Using a True Natural Experiment », Applied Economics, 42(19), 2475-2489",
+   "Expérience naturelle (mois d’entretien du SOEP) et différences de différences",
+   "Pas d’effet significatif à court terme sur les mini-jobs",
+   "moyenne",
+   "https://www.iza.org/publications/dp/2041/evaluating-the-german-mini-job-reform-using-a-true-natural-experiment"
+  ],
+  [
+   "taz",
+   "Allemagne",
+   "Tazhitdinova (2020), « Do only tax incentives matter? Labor supply and demand responses to an unusually large and salient tax break », Journal of Public Economics, 184, 104162",
+   "Données administratives autour du plafond",
+   "Réactions modestes des salariés malgré la taille de l’incitation ; forte influence de l’offre d’emplois ; avantages annexes plus faibles pour les mini-jobs",
+   "moyenne",
+   "https://pfl.ucsb.edu/research/do-only-tax-incentives-matter-labor-supply-and-demand-responses-unusually-large-and"
+  ],
+  [
+   "bmfsfj",
+   "Allemagne, 2011",
+   "Ministère fédéral de la Famille (BMFSFJ, 2012), Frauen im Minijob – Motive und (Fehl-)Anreize für die Aufnahme geringfügiger Beschäftigung im Lebenslauf",
+   "Enquêtes représentatives auprès de femmes de 18 à 64 ans",
+   "Environ 60 % des anciennes titulaires d’un mini-job exclusif n’ont pas trouvé d’emploi ordinaire ; durée moyenne de 79 mois ; 84 % mariées",
+   "faible",
+   "https://www.bmbfsfj.bund.de/resource/blob/93862/4ba520100f0bde228598d1271c32cfd4/frauen-im-minijob-data.pdf"
+  ],
+  [
+   "vbw",
+   "Allemagne, 2015",
+   "vom Berge et Weber (2017), « Beschäftigungsanpassung nach Mindestlohneinführung: Minijobs wurden teilweise umgewandelt, aber auch zulasten anderer Stellen », IAB-Kurzbericht 11/2017",
+   "Données administratives des établissements",
+   "Environ 125 000 mini-jobs de moins ; 110 000 conversions en janvier 2015 contre 53 000 un an plus tôt ; environ 58 sorties d’emplois ordinaires en plus pour 100 conversions",
+   "moyenne",
+   "https://doku.iab.de/kurzber/2017/kb1117.pdf"
+  ],
+  [
+   "bw",
+   "Allemagne, 2022-2023",
+   "Bruckmeier et Wiemers (2023), « Arbeitsangebots- und Verteilungswirkungen der Mini- und Midijob-Reformen 2022/2023 – eine Simulationsstudie », IAB-Forschungsbericht 11/2023",
+   "Microsimulation IAB-MSM",
+   "Environ 55 000 personnes de plus en emploi mais environ 40 000 équivalents temps plein en moins ; coût de 0,4 milliard d’euros pour le budget et 1,7 milliard pour la sécurité sociale par an",
+   "faible",
+   "https://iab.de/publication/?id=1390545"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Emploi",
+   "__EMPLOI__"
+  ],
+  [
+   "Mesure : salaire minimum",
+   "mesure-salaire-minimum.html"
+  ]
+ ]
+}

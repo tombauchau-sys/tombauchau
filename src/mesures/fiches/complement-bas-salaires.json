@@ -1,0 +1,325 @@
+{
+ "slug": "complement-bas-salaires",
+ "titre": "Compléter les bas salaires",
+ "famille": "Travail et salaires",
+ "question": "Compléter les bas salaires pousse-t-il à travailler davantage ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Verser un complément de revenu, ou réduire les cotisations, aux travailleurs qui gagnent peu, pour que travailler rapporte nettement plus que ne pas travailler et pour soutenir le revenu des travailleurs modestes.",
+ "episodes": [
+  [
+   "Royaume-Uni",
+   "1999-2003",
+   "Le Working Families’ Tax Credit (WFTC) remplace en octobre 1999 le Family Credit : un crédit d’impôt plus généreux pour les familles à bas revenus avec enfants dont au moins un parent travaille.",
+   [
+    "bdss"
+   ]
+  ],
+  [
+   "Belgique",
+   "depuis 2000",
+   "Le bonus à l’emploi réduit les cotisations sociales personnelles des travailleurs à bas salaire, pour augmenter l’écart entre le salaire net le plus bas et les allocations de chômage ; ses réductions maximales ont été relevées en 2023.",
+   [
+    "bfp24"
+   ]
+  ],
+  [
+   "France",
+   "RSA activité (2009-2015)",
+   "Volet du RSA qui complétait les revenus des travailleurs modestes ; il est remplacé avec la prime pour l’emploi par la prime d’activité au 1er janvier 2016.",
+   [
+    "cne",
+    "cdc26"
+   ]
+  ],
+  [
+   "France",
+   "prime d’activité, depuis 2016",
+   "Prime versée chaque mois aux travailleurs modestes : 2,6 millions de bénéficiaires à sa création, 4,81 millions en décembre 2024. Sa forte revalorisation de 2019 a ajouté plus de 1,2 million de bénéficiaires ; elle coûtait environ 10,6 milliards d’euros en 2024.",
+   [
+    "cdc26"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "bdss": "Brewer et al., 2006",
+  "bfp24": "Bureau fédéral du Plan, 2024",
+  "cne": "Comité national d’évaluation du RSA, 2011",
+  "cdc26": "Cour des comptes, 2026"
+ },
+ "contexte": [
+  [
+   "Ces dispositifs répondent au « piège à l’emploi » : quand une personne qui reprend un travail perd une grande partie de ses allocations, elle gagne peu à travailler. Le complément, versé seulement à ceux qui travaillent, augmente ce gain. Il sert aussi à soutenir le revenu des travailleurs pauvres.",
+   [
+    "bfp24",
+    "cdc26"
+   ]
+  ],
+  [
+   "Les formes diffèrent selon les pays : crédit d’impôt familial au Royaume-Uni, réduction des cotisations personnelles en Belgique, prestation mensuelle calculée sur les revenus du ménage en France. Ces différences pèsent sur qui en profite et sur l’effet attendu.",
+   [
+    "bdss",
+    "bfp24",
+    "cdc26"
+   ]
+  ],
+  [
+   "En France, la prime d’activité a remplacé en 2016 deux dispositifs jugés peu efficaces : le RSA activité, très peu demandé, et la prime pour l’emploi. Sa revalorisation de 2019 visait surtout les travailleurs gagnant plus d’un demi-SMIC et a été présentée comme une mesure de pouvoir d’achat.",
+   [
+    "cdc26",
+    "cne"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Rendre le travail plus rémunérateur que les allocations, pour inciter des personnes sans emploi à en reprendre un.",
+   [
+    "bdss",
+    "bfp24"
+   ]
+  ],
+  [
+   "Soutenir le revenu des travailleurs modestes et réduire la pauvreté des ménages qui travaillent.",
+   [
+    "cdc26"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Une partie de l’aide peut être captée par les employeurs, qui augmentent moins les salaires puisque l’État complète le revenu.",
+   [
+    "bfp24"
+   ]
+  ],
+  [
+   "Un complément calculé sur les revenus du ménage peut décourager le second membre d’un couple de travailler, et pousser certains salariés vers le temps partiel.",
+   [
+    "bdss",
+    "cne"
+   ]
+  ],
+  [
+   "Le coût est élevé et croît avec le nombre de bénéficiaires : en France, il est passé de 5,6 milliards d’euros en 2018 à 9,6 milliards en 2019.",
+   [
+    "cdc26"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Qui est ciblé. Au Royaume-Uni, le crédit d’impôt a surtout fait travailler davantage les mères seules ; il a très légèrement réduit le travail des mères en couple, parce que le revenu du conjoint réduisait l’aide.",
+   [
+    "bdss"
+   ]
+  ],
+  [
+   "La lisibilité. En France, près de 80 % des bénéficiaires interrogés par la Cour des comptes disent ne pas tenir compte de la prime d’activité dans leurs choix de travail, et beaucoup ne peuvent pas en prévoir le montant. Une incitation mal connue a peu d’effet sur les comportements.",
+   [
+    "cdc26"
+   ]
+  ],
+  [
+   "La facilité de la demande. Le RSA activité, demandé par un tiers seulement des personnes qui y avaient droit, a été remplacé par une prime d’activité demandée en ligne, dont le non-recours est estimé à environ 30 % en 2017.",
+   [
+    "cne",
+    "cdc26"
+   ]
+  ],
+  [
+   "Les salaires. En Belgique, le bonus à l’emploi a freiné la progression des salaires bruts des travailleurs concernés, surtout ceux à temps partiel ou aux contrats courts et irréguliers : une partie de l’avantage ne leur revient donc pas.",
+   [
+    "bfp24"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Pauvreté des travailleurs (France)",
+   "baisse",
+   "La prime d’activité réduit le taux de pauvreté de 1,3 point ; un salarié au SMIC à temps plein n’est plus en situation de pauvreté monétaire, y compris parent seul.",
+   "moyenne",
+   [
+    "cdc26"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi des mères seules (Royaume-Uni)",
+   "hausse",
+   "Le WFTC a augmenté d’environ 5 points de pourcentage le taux d’activité des mères seules en 2002 par rapport au dispositif précédent ; d’autres réformes simultanées ont réduit l’effet global.",
+   "moyenne",
+   [
+    "bdss"
+   ],
+   "positif"
+  ],
+  [
+   "Maintien dans l’emploi (Belgique)",
+   "hausse",
+   "Les travailleurs concernés par le bonus à l’emploi restent plus souvent en emploi un an plus tard ; l’effet est jugé non négligeable, mais l’étude ne porte que sur la période de lancement, vers 2000.",
+   "moyenne",
+   [
+    "bfp24"
+   ],
+   "positif"
+  ],
+  [
+   "Salaires bruts (Belgique)",
+   "baisse de la progression",
+   "Les salaires bruts des travailleurs concernés progressent moins vite que ceux de travailleurs comparables ; l’effet est limité mais plus marqué pour le temps partiel.",
+   "moyenne",
+   [
+    "bfp24"
+   ],
+   "négatif"
+  ],
+  [
+   "Non-recours",
+   "élevé puis réduit",
+   "68 % pour le RSA activité fin 2010 ; environ 30 % pour la prime d’activité en 2017. Aucune estimation plus récente n’existe.",
+   "moyenne",
+   [
+    "cne",
+    "cdc26"
+   ],
+   "négatif"
+  ],
+  [
+   "Volume d’emploi en France",
+   "pas d’effet observé",
+   "Une étude de l’Institut des politiques publiques commandée par la Cour des comptes ne trouve aucun effet de la revalorisation de 2019 sur le volume d’emploi, dans aucun sous-groupe.",
+   "moyenne",
+   [
+    "cdc26"
+   ],
+   "neutre"
+  ],
+  [
+   "Temps partiel (France)",
+   "pas d’effet perceptible",
+   "Le RSA activité n’a pas poussé les bénéficiaires vers le temps partiel, et les employeurs ne l’ont pas utilisé pour imposer du temps partiel, au stade de sa montée en charge.",
+   "moyenne",
+   [
+    "cne"
+   ],
+   "neutre"
+  ],
+  [
+   "Heures travaillées (Belgique)",
+   "très faible",
+   "Le bonus à l’emploi n’a presque pas augmenté le volume de travail ; les travailleurs à temps partiel n’ont pas augmenté leurs heures.",
+   "moyenne",
+   [
+    "bfp24"
+   ],
+   "neutre"
+  ]
+ ],
+ "bilan": "Compléter les bas salaires soutient nettement le revenu des travailleurs modestes : en France, la prime d’activité réduit le taux de pauvreté de 1,3 point. L’effet sur l’emploi dépend du public visé et de la lisibilité de l’aide. Au Royaume-Uni, un crédit d’impôt ciblé a fait travailler davantage les mères seules ; en Belgique, le bonus à l’emploi aide surtout à rester en emploi ; en France, la revalorisation de 2019 n’a eu aucun effet mesurable sur l’emploi. Une partie de l’avantage peut aussi revenir aux employeurs par des hausses de salaire plus lentes.",
+ "gagnants": [
+  [
+   "Les travailleurs à bas revenu qui reçoivent l’aide : en France, la prime représente 1,5 à 3,2 % du revenu disponible des ménages des quatre premiers déciles, qui sont environ 30 % à la recevoir.",
+   [
+    "cdc26"
+   ]
+  ],
+  [
+   "Les mères seules au Royaume-Uni, plus nombreuses à travailler.",
+   [
+    "bdss"
+   ]
+  ],
+  [
+   "En Belgique, les employeurs, qui récupèrent une partie de l’avantage par des hausses de salaire plus lentes.",
+   [
+    "bfp24"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les travailleurs qui ne demandent pas l’aide, nombreux pour le RSA activité.",
+   [
+    "cne",
+    "cdc26"
+   ]
+  ],
+  [
+   "En France, les familles de trois enfants ou plus et les parents seuls avec un deuxième enfant, que la Cour juge trop peu aidés, et certains bénéficiaires de l’allocation aux adultes handicapés, qui ne gagnent rien à travailler davantage à certains niveaux de salaire.",
+   [
+    "cdc26"
+   ]
+  ],
+  [
+   "Les finances publiques : la prime d’activité coûtait environ 10,6 milliards d’euros en France en 2024.",
+   [
+    "cdc26"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "L’effet du bonus à l’emploi belge sur le passage du chômage à l’emploi n’a pas pu être mesuré, et sa hausse de 2023 est trop récente pour être évaluée.",
+   [
+    "bfp24"
+   ]
+  ],
+  [
+   "Le non-recours à la prime d’activité n’a pas été mesuré depuis 2017 ; la Drees en annonçait une nouvelle estimation pour 2026.",
+   [
+    "cdc26"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "bdss",
+   "Royaume-Uni, 1999-2003",
+   "Brewer, Duncan, Shephard et Suárez (2006), « Did working families’ tax credit work? The impact of in-work support on labour supply in Great Britain », Labour Economics, 13(6), 699-720",
+   "Modèle structurel d’offre de travail et de recours, données d’enquête",
+   "Taux d’activité des mères seules +5,1 points en 2002 ; mères en couple −0,57 point ; pères en couple +0,75 point ; d’autres réformes simultanées réduisent l’effet d’ensemble",
+   "forte",
+   "https://econpapers.repec.org/RePEc:eee:labeco:v:13:y:2006:i:6:p:699-720"
+  ],
+  [
+   "bfp24",
+   "Belgique, vers 2000",
+   "Dewatripont et López-Novella (2024), évaluation ex post du bonus à l’emploi, Working Paper 11-24, Bureau fédéral du Plan (résumé des auteurs lu ; le PDF du Bureau était inaccessible)",
+   "Appariement et différences de différences, travailleurs éligibles et non éligibles",
+   "Effet positif non négligeable sur le maintien en emploi ; effet très limité sur le volume de travail ; progression des salaires bruts freinée",
+   "moyenne",
+   "https://blog.forumforthefuture.be/fr/article/evaluation-de-la-mesure-bonus-a-lemploi-quel-impact-sur-les-salaires-et-lemploi-/23646"
+  ],
+  [
+   "cne",
+   "France, 2009-2011",
+   "Comité national d’évaluation du RSA, présidé par François Bourguignon (2011), Rapport final, décembre 2011",
+   "Enquête auprès de 15 000 foyers, microsimulation, données Cnaf et CCMSA",
+   "Non-recours de 68 % au RSA activité ; pas d’effet perceptible sur le temps partiel",
+   "moyenne",
+   "https://www.vie-publique.fr/sites/default/files/rapport/pdf/114000721.pdf"
+  ],
+  [
+   "cdc26",
+   "France, 2016-2024",
+   "Cour des comptes (2026), « La prime d’activité : un soutien efficace au revenu des travailleurs, une trop faible incitation à l’activité », communication à la commission des finances du Sénat, avril 2026",
+   "Évaluation de politique publique : données Cnaf, étude de l’Institut des politiques publiques, enquête auprès de 6 519 bénéficiaires",
+   "Taux de pauvreté −1,3 point ; 4,81 millions de bénéficiaires, 10,6 milliards d’euros en 2024 ; non-recours d’environ 30 % (2017) ; pas d’effet de la revalorisation de 2019 sur l’emploi",
+   "moyenne",
+   "https://www.senat.fr/rap/r25-728/r25-728-annexe.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Emploi",
+   "__EMPLOI__"
+  ],
+  [
+   "Mesure : créer ou relever un revenu minimum",
+   "mesure-revenu-minimum.html"
+  ]
+ ]
+}

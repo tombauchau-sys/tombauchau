@@ -1,0 +1,410 @@
+{
+ "slug": "cotisations-patronales",
+ "titre": "Baisser les cotisations patronales",
+ "famille": "Impôts",
+ "question": "Baisser le coût du travail crée-t-il des emplois, et à quel prix ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "14 décembre 2026",
+ "mesure": "Réduire les cotisations sociales payées par les employeurs sur les salaires, directement ou par un crédit d’impôt, pour faire baisser le coût du travail et encourager l’embauche.",
+ "episodes": [
+  [
+   "France",
+   "2013-2018",
+   "Crédit d’impôt pour la compétitivité et l’emploi (CICE) : crédit d’impôt sur les salaires jusqu’à 2,5 fois le SMIC, de 4 % en 2013, 6 % de 2014 à 2016, 7 % en 2017 et 6 % en 2018 ; il coûte environ 18 milliards d’euros en 2016. Il est remplacé le 1er janvier 2019 par une baisse durable des cotisations patronales.",
+   [
+    "fs20"
+   ]
+  ],
+  [
+   "Belgique",
+   "2016-2020",
+   "« Tax shift » du gouvernement Michel : baisse des cotisations patronales et des impôts sur le travail, mise en œuvre par étapes et financée en partie par des hausses de TVA et d’accises.",
+   [
+    "kul",
+    "csf20"
+   ]
+  ],
+  [
+   "Belgique",
+   "depuis 2016",
+   "Mesure « zéro coti » : un nouvel employeur ne paie plus de cotisations patronales de base sur son premier salarié, sans limite de durée.",
+   [
+    "cockx",
+    "bfp21",
+    "t:0",
+    "t:1"
+   ]
+  ],
+  [
+   "Suède",
+   "2007-2009",
+   "Cotisations patronales divisées par deux pour les jeunes salariés : de 31 % à environ 15,5 %, pour les moins de 26 ans, afin de lutter contre le chômage des jeunes.",
+   [
+    "saez"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "Belgique : SPF Emploi, réduction groupe-cible « premiers engagements »",
+   "https://emploi.belgique.be/fr/themes/emploi-et-marche-du-travail/mesures-demploi/reduction-premiers-engagements"
+  ],
+  [
+   "Belgique : ONSS, instructions sur la réduction « premiers engagements »",
+   "https://www.socialsecurity.be/employer/instructions/dmfa/fr/2025-4/instructions/deductions/structuralreduction_targetgroupreductions/firstengagments.html"
+  ]
+ ],
+ "court": {
+  "fs20": "France Stratégie, 2020",
+  "saez": "Saez et al., 2019",
+  "cockx": "Cockx et al., 2025",
+  "kul": "Capéau et al., KU Leuven, 2018",
+  "bfp21": "Bureau fédéral du Plan, 2021",
+  "csf20": "Conseil supérieur des Finances, 2020"
+ },
+ "contexte": [
+  [
+   "Les cotisations patronales financent la sécurité sociale ; les baisser fait baisser le coût du travail, mais il faut compenser la perte de recettes, par d’autres impôts ou par des économies. L’effet total dépend donc aussi de ce financement : en France, la même baisse est estimée à environ 400 000 emplois si on ne compte pas son financement, et à environ 160 000 si on le compte.",
+   [
+    "fs20"
+   ]
+  ],
+  [
+   "Le ciblage est la grande différence entre les épisodes. Le CICE touchait tous les salaires jusqu’à 2,5 fois le SMIC, donc une très large part des salariés ; la baisse suédoise ne visait que les moins de 26 ans ; la mesure belge « zéro coti » ne vise que le premier salarié d’un nouvel employeur.",
+   [
+    "fs20",
+    "saez",
+    "cockx"
+   ]
+  ],
+  [
+   "Les mesures se superposent souvent : en France, le CICE a été mis en œuvre en même temps que le Pacte de responsabilité et une prime à l’embauche, ce qui rend son effet propre difficile à isoler.",
+   [
+    "fs20"
+   ]
+  ],
+  [
+   "Le tax shift belge combinait des baisses de cotisations patronales et d’impôts sur les salaires, financées en partie par des hausses d’impôts indirects. Ses effets sur l’emploi n’ont été estimés que par des modèles, avant ou pendant la réforme ; aucune évaluation après coup de l’ensemble de la réforme n’a été trouvée dans les documents officiels ou académiques lus. Les chiffres d’emplois attribués au tax shift qui circulent dans la presse ne sont pas repris ici tant que les documents d’origine n’ont pas pu être lus.",
+   [
+    "kul"
+   ]
+  ],
+  [
+   "Le point de départ belge est particulier : en 2015, le taux implicite de taxation du travail dépassait de 8,8 points la moyenne de la zone euro et de 6,4 points celle des pays voisins. Selon le Conseil supérieur des Finances, les mesures prises depuis 2016 ont nettement allégé les prélèvements sur le travail, d’environ 2,3 points du coût du travail d’ici 2020, mais ils restent extrêmement élevés : la Belgique reste parmi les pays de l’OCDE où l’écart entre coût du travail et salaire net est le plus grand.",
+   [
+    "csf20"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Un travail moins cher pour l’employeur doit encourager l’embauche, surtout des salariés dont le coût est élevé par rapport à ce qu’ils rapportent.",
+   [
+    "saez",
+    "fs20"
+   ]
+  ],
+  [
+   "Les entreprises gagnent en marge et en compétitivité, ce qui peut les aider à investir et à exporter.",
+   [
+    "fs20"
+   ]
+  ],
+  [
+   "Quand l’argent manque aux entreprises pour se développer, la baisse leur donne de la trésorerie pour grandir.",
+   [
+    "saez"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "L’effet sur l’emploi peut être faible par rapport au coût, surtout si la baisse n’est pas ciblée : beaucoup d’entreprises reçoivent l’aide pour des emplois qu’elles auraient créés de toute façon.",
+   [
+    "fs20",
+    "cockx"
+   ]
+  ],
+  [
+   "Les entreprises peuvent garder l’argent en marges ou l’utiliser pour augmenter les salaires de leurs salariés en place, plutôt que pour embaucher.",
+   [
+    "fs20",
+    "saez"
+   ]
+  ],
+  [
+   "La sécurité sociale perd des recettes ; si la baisse n’est pas financée, le déficit augmente ; si elle est financée par des impôts sur la consommation, les ménages qui ne travaillent pas peuvent y perdre.",
+   [
+    "kul"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le ciblage. La baisse suédoise ciblée sur les jeunes a relevé leur taux d’emploi de 2 à 3 points ; le CICE, peu ciblé, a eu un effet sur l’emploi jugé faible au regard de son coût, concentré dans un quart des entreprises bénéficiaires. En Belgique, les simulations du Bureau du Plan et de la Banque nationale rappelées par le Conseil supérieur des Finances trouvent aussi que les baisses ciblées créent plus d’emplois que les baisses générales, et que l’effet d’une baisse financée par la TVA dépend de l’indexation des salaires.",
+   [
+    "saez",
+    "fs20",
+    "csf20"
+   ]
+  ],
+  [
+   "Le type d’entreprise. En France, l’effet sur l’emploi n’est significatif que pour les entreprises indépendantes (environ 60 000 à 78 000 emplois), pas pour celles qui appartiennent à des groupes, et il apparaît surtout dans les services. En Suède, l’effet est plus fort dans les entreprises qui manquent de crédit.",
+   [
+    "fs20",
+    "saez"
+   ]
+  ],
+  [
+   "Ce qui est subventionné. En Belgique, la réduction pour les premiers salariés améliore un peu la survie des jeunes entreprises, mais son renforcement de 2016 (exonération sans limite de durée pour le premier salarié) n’ajoute pas de gain visible selon le Bureau du Plan, et attire surtout des entreprises peu productives qui ne grandissent pas au-delà d’un salarié selon une étude universitaire.",
+   [
+    "bfp21",
+    "cockx"
+   ]
+  ],
+  [
+   "La méthode de mesure. Pour le CICE, l’évaluation qui compare les entreprises trouve environ 100 000 emplois ; l’évaluation macroéconomique en trouve environ 160 000 en tenant compte du financement. Les résultats sont jugés fragiles statistiquement par France Stratégie elle-même.",
+   [
+    "fs20"
+   ]
+  ],
+  [
+   "Le financement. Dans le tax shift belge, les ménages les plus modestes perdraient environ 45 euros par mois avant tout changement de comportement, à cause des hausses d’impôts indirects, mais y gagneraient une fois comptée la reprise d’un emploi par certains ; les pensionnés et les chômeurs restent perdants. Ce sont des estimations faites avant coup.",
+   [
+    "kul"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Emploi",
+   "hausse modeste",
+   "France : environ 100 000 emplois créés ou sauvegardés (comparaison entre entreprises), environ 160 000 selon l’évaluation macroéconomique financement compris, pour un coût d’environ 18 milliards d’euros par an. Suède : taux d’emploi des jeunes +2 à 3 points, surtout parce que moins de jeunes perdent leur emploi.",
+   "moyenne",
+   [
+    "fs20",
+    "saez"
+   ],
+   "positif"
+  ],
+  [
+   "Salaires",
+   "hausse",
+   "France : une partie du CICE est allée aux salaires, surtout dans les services (+0,59 % à +1,23 % de salaire moyen par point de CICE). Suède : les entreprises qui ont le plus bénéficié de la baisse ont augmenté les salaires de tous leurs salariés, jeunes et plus âgés ; le salaire net des jeunes visés n’a pas augmenté plus que celui des autres.",
+   "moyenne",
+   [
+    "fs20",
+    "saez"
+   ],
+   "positif"
+  ],
+  [
+   "Activité des entreprises",
+   "hausse",
+   "Suède : les entreprises employant beaucoup de jeunes se développent juste après la réforme (emploi, capital, chiffre d’affaires, profits). France : pas d’effet global sur les marges, mais des gains de rentabilité pour une partie des groupes.",
+   "moyenne",
+   [
+    "saez",
+    "fs20"
+   ],
+   "positif"
+  ],
+  [
+   "Survie des jeunes entreprises en Belgique",
+   "hausse modeste",
+   "Pour les entreprises démarrées en 2012 qui ont utilisé la réduction « premiers engagements », la probabilité d’être encore actives sept ans plus tard passe de 54,2 % à 56,9 %. Le renforcement de 2016 n’apporte pas de gain supplémentaire visible. L’étude mesure la survie, pas le nombre d’emplois créés.",
+   "moyenne",
+   [
+    "bfp21"
+   ],
+   "positif"
+  ],
+  [
+   "Prélèvements sur le travail en Belgique",
+   "baisse",
+   "Tax shift : prélèvements sur le travail réduits d’environ 2,3 points du coût du travail d’ici 2020 ; le taux marginal baisse de plus de 10 points autour d’un tiers du salaire moyen, et le gain à reprendre un emploi augmente pour les revenus bas et moyens. Les taux marginaux augmentent en revanche plus haut dans l’échelle des salaires.",
+   "moyenne",
+   [
+    "csf20"
+   ],
+   "positif"
+  ],
+  [
+   "Coût pour les finances publiques",
+   "élevé",
+   "France : environ 18 milliards d’euros en 2016, pour un effet sur l’emploi que France Stratégie juge faible au regard du coût. Belgique : la mesure « zéro coti » coûte 488 millions d’euros en 2023, soit environ 100 000 euros bruts par an pour chaque employeur d’un seul salarié selon une estimation académique ; le tax shift, largement non financé, ne récupère qu’environ 9 à 15 % de son coût par ses effets sur l’activité selon un modèle.",
+   "moyenne",
+   [
+    "fs20",
+    "cockx",
+    "kul"
+   ],
+   "négatif"
+  ],
+  [
+   "Productivité",
+   "baisse",
+   "Belgique : l’exonération du premier salarié attire surtout des entreprises peu productives et déplace du travail des grandes entreprises productives vers de petites, moins productives ; un modèle estime même un chômage légèrement plus élevé à long terme (+0,20 %).",
+   "faible",
+   [
+    "cockx"
+   ],
+   "négatif"
+  ],
+  [
+   "Investissement et exportations",
+   "pas d’effet mesurable",
+   "France : aucun effet clair du CICE sur l’investissement, ni sur les exportations à court terme.",
+   "moyenne",
+   [
+    "fs20"
+   ],
+   "neutre"
+  ],
+  [
+   "Revenus selon les ménages",
+   "effets divergents",
+   "Belgique, estimation avant coup du tax shift : les ménages actifs y gagnent ; les pensionnés et les chômeurs, qui ne profitent pas des baisses d’impôts sur le travail mais paient les hausses d’impôts indirects, y perdent ; le résultat pour les ménages les plus modestes dépend de leur reprise d’emploi.",
+   "faible",
+   [
+    "kul"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Baisser les cotisations patronales crée des emplois, mais moins qu’annoncé et à un coût élevé quand la baisse est large et peu ciblée : en France, environ 100 000 à 160 000 emplois pour 18 milliards d’euros par an. Une part importante va aux salaires des salariés en place et aux entreprises, et l’effet sur l’investissement n’est pas établi. Les baisses ciblées font mieux : en Suède, cibler les jeunes a relevé leur taux d’emploi de 2 à 3 points. En Belgique, la réduction pour les premiers salariés améliore un peu la survie des jeunes entreprises, mais son renforcement de 2016 n’ajoute pas de gain visible et attire surtout des entreprises peu productives.",
+ "gagnants": [
+  [
+   "Les salariés des entreprises bénéficiaires, dont les salaires augmentent, en France comme en Suède.",
+   [
+    "fs20",
+    "saez"
+   ]
+  ],
+  [
+   "Les jeunes en Suède, dont l’emploi augmente ; en France, les salariés des entreprises indépendantes et des services, où se concentrent les emplois créés.",
+   [
+    "saez",
+    "fs20"
+   ]
+  ],
+  [
+   "Les entreprises bénéficiaires, qui se développent ou augmentent leur rentabilité ; en Belgique, les nouveaux employeurs d’un seul salarié.",
+   [
+    "saez",
+    "fs20",
+    "cockx"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les finances publiques et ceux qui financent la baisse : 18 milliards d’euros par an en France ; en Belgique, un tax shift largement non financé selon les estimations.",
+   [
+    "fs20",
+    "kul"
+   ]
+  ],
+  [
+   "En Belgique, selon une estimation avant coup, les pensionnés et les chômeurs, qui paient les hausses d’impôts indirects sans profiter des baisses d’impôts sur le travail.",
+   [
+    "kul"
+   ]
+  ],
+  [
+   "Les entreprises plus productives qui perdent des salariés au profit de petites entreprises subventionnées, selon une étude belge.",
+   [
+    "cockx"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Aucune évaluation après coup de l’effet du tax shift belge sur l’emploi n’a été trouvée dans les documents officiels ou académiques lus : le Conseil supérieur des Finances analyse ses effets sur les prélèvements, sans estimation d’emplois, et les chiffres disponibles viennent de modèles.",
+   [
+    "csf20",
+    "kul"
+   ]
+  ],
+  [
+   "L’effet de la transformation du CICE en baisse de cotisations en 2019 n’est pas couvert par les sources lues pour cette fiche.",
+   []
+  ],
+  [
+   "Les effets à long terme sur la productivité et la compétitivité restent mal connus ; France Stratégie souligne la fragilité statistique de ses propres résultats.",
+   [
+    "fs20"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "fs20",
+   "France, 2013-2017",
+   "France Stratégie (2020), Évaluation du crédit d’impôt pour la compétitivité et l’emploi, synthèse des travaux d’approfondissement (TEPP et OFCE), septembre 2020",
+   "Comparaison d’entreprises plus ou moins exposées, et évaluation macroéconomique par secteur",
+   "Environ 100 000 emplois (160 000 en macroéconomie, financement compris) pour environ 18 milliards d’euros en 2016 ; une partie aux salaires ; pas d’effet clair sur l’investissement ni les exportations ; résultats fragiles",
+   "moyenne",
+   "https://www.vie-publique.fr/sites/default/files/rapport/pdf/276212.pdf"
+  ],
+  [
+   "saez",
+   "Suède, depuis 2007",
+   "Saez, Schoefer et Seim (2019), « Payroll Taxes, Firm Behavior, and Rent Sharing: Evidence from a Young Workers’ Tax Cut in Sweden », American Economic Review, 109(5), 1717-1763",
+   "Données administratives, comparaison entre jeunes visés et salariés un peu plus âgés",
+   "Emploi des jeunes +2 à 3 points ; salaire net des jeunes inchangé par rapport aux autres ; entreprises bénéficiaires en expansion ; salaires de tous leurs salariés en hausse",
+   "forte",
+   "https://doi.org/10.1257/aer.20171937"
+  ],
+  [
+   "cockx",
+   "Belgique, depuis 2016",
+   "Cockx, Deng, Desiere, Toniolo et Van der Linden (2025), « La mesure “zéro coti” déçoit », Regards économiques, Focus n° 34, UCLouvain et Université de Gand",
+   "Données administratives (BCE, BCSS, ONSS, BNB) et deux modèles de simulation",
+   "Nouveaux employeurs +31 % juste après la réforme ; entreprises d’un salarié +7 % en 2019, pas les plus grandes ; entreprises attirées peu productives ; coût de 488 millions d’euros en 2023",
+   "moyenne",
+   "https://ojs.uclouvain.be/index.php/regardseco/article/download/87863/78223/187373"
+  ],
+  [
+   "kul",
+   "Belgique, 2016-2020",
+   "Capéau, Decoster, Maes et Vanheukelom (2018), « Piecemeal modelling of the effects of joint direct and indirect tax reforms », KU Leuven, Discussion Paper DPS18.10",
+   "Microsimulation avant coup (EUROMOD) avec un modèle de choix d’emploi",
+   "Scénario proche du tax shift : environ +65 000 emplois en équivalents temps plein ; réforme largement non financée ; pensionnés et chômeurs perdants",
+   "faible",
+   "https://lirias.kuleuven.be/retrieve/516361"
+  ],
+  [
+   "bfp21",
+   "Belgique, cohortes 2012 et 2016",
+   "López-Novella (2021), Analyse des effets de la mesure « premiers engagements » sur la survie des jeunes entreprises qui emploient des salariés, Bureau fédéral du Plan, Working Paper 02-21, 5 mars 2021",
+   "Données administratives de l’ONSS sur les jeunes entreprises employeuses",
+   "Cohorte 2012 : probabilité de survie à sept ans de 54,2 % à 56,9 % grâce à la mesure ; effet plus fort au-delà d’un salarié ; cohorte 2016 : effet toujours positif, mais pas de gain supplémentaire visible du renforcement de 2016",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:fpb:wpaper:202102"
+  ],
+  [
+   "csf20",
+   "Belgique, 2015-2020",
+   "Conseil supérieur des Finances, section Fiscalité et parafiscalité (2020), Avis « Réduction des prélèvements sur le travail et les possibilités de financement », 6 mai 2020",
+   "Analyse officielle de la fiscalité du travail et des réformes depuis 2016",
+   "Prélèvements sur le travail en baisse de 2,3 points du coût du travail d’ici 2020, mais toujours extrêmement élevés ; taux marginal réduit de plus de 10 points vers un tiers du salaire moyen, hausse plus haut dans l’échelle ; aucune estimation d’emplois propre au tax shift",
+   "moyenne",
+   "https://conseilsuperieurdesfinances.be/fr/publication/avis-reduction-des-prelevements-sur-le-travail-et-les-possibilites-de-financement"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Emploi",
+   "__EMPLOI__"
+  ],
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ],
+  [
+   "Gouvernement Michel I",
+   "__GOUV__#g-michel-1"
+  ]
+ ]
+}

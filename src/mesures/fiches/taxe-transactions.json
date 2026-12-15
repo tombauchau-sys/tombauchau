@@ -1,0 +1,260 @@
+{
+ "slug": "taxe-transactions",
+ "titre": "Taxer les transactions financières",
+ "famille": "Impôts",
+ "question": "Une taxe sur les transactions financières stabilise-t-elle les marchés et rapporte-t-elle beaucoup ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Taxer l’achat d’actions ou d’autres titres financiers à un faible taux, pour freiner la spéculation de court terme, réduire la volatilité et faire contribuer le secteur financier.",
+ "episodes": [
+  [
+   "Suède",
+   "1984-1991",
+   "Taxe sur les transactions boursières, dont le taux a été porté à 2 % en 1986, puis supprimée en 1991.",
+   [
+    "uml"
+   ]
+  ],
+  [
+   "France",
+   "depuis 2012",
+   "Taxe de 0,2 % sur l’achat d’actions des sociétés françaises de plus d’un milliard d’euros de capitalisation, introduite en août 2012 ; elle ne s’applique pas aux opérations ouvertes et fermées dans la même journée. Son taux a ensuite été relevé à 0,3 %.",
+   [
+    "ch",
+    "an"
+   ]
+  ],
+  [
+   "Italie",
+   "2013",
+   "Taxe sur les transactions d’actions des sociétés de plus de 500 millions d’euros de capitalisation, introduite en mars 2013.",
+   [
+    "cgt"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "uml": "Umlauf, 1993",
+  "ch": "Colliard et Hoffmann, 2017",
+  "cgt": "Cappelletti, Guazzarotti et Tommasino, 2017",
+  "an": "Gouvernement français, réponse parlementaire, 2025"
+ },
+ "contexte": [
+  [
+   "Deux théories s’opposent : selon la première, la taxe décourage surtout les opérations spéculatives et rend les marchés plus stables ; selon la seconde, elle réduit les échanges et donc la facilité à acheter et vendre (la liquidité), ce qui peut rendre les prix plus instables.",
+   [
+    "ch"
+   ]
+  ],
+  [
+   "Les taxes nationales ne portent que sur une partie des titres, avec des seuils de taille et des exemptions : les échanges peuvent se déplacer vers des titres ou des places non taxés.",
+   [
+    "ch",
+    "cgt",
+    "uml"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Réduire la spéculation de court terme et la volatilité des marchés.",
+   [
+    "ch"
+   ]
+  ],
+  [
+   "Faire contribuer le secteur financier aux recettes publiques.",
+   [
+    "an"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "La taxe réduit la liquidité des marchés, ce qui renchérit les échanges pour tous les investisseurs.",
+   [
+    "ch",
+    "cgt"
+   ]
+  ],
+  [
+   "Les échanges peuvent partir vers d’autres places financières.",
+   [
+    "uml"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "Le périmètre. En France, la taxe exempte les opérations intrajournalières, qui sont le fait des traders à haute fréquence ; ceux-ci ont pourtant été touchés par la baisse de liquidité.",
+   [
+    "ch"
+   ]
+  ],
+  [
+   "La place financière. En Suède, de grandes parts des échanges sont parties vers Londres quand le taux a été relevé à 2 % en 1986 ; les taxes française et italienne, plus faibles et portant sur les titres de sociétés nationales quel que soit le lieu de l’échange, n’ont pas provoqué un tel exode dans les études retenues.",
+   [
+    "uml",
+    "ch",
+    "cgt"
+   ]
+  ],
+  [
+   "La volatilité. Aucune des études retenues ne trouve de baisse de la volatilité ; certaines trouvent même une hausse.",
+   [
+    "uml",
+    "cgt",
+    "ch"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Recettes (France)",
+   "rendement limité",
+   "Environ 1,6 milliard d’euros en 2023 et 1,5 milliard en 2024 ; les recettes ont été inférieures aux attentes dans les premières années selon les auteurs d’une évaluation académique.",
+   "moyenne",
+   [
+    "an",
+    "ch"
+   ],
+   "positif"
+  ],
+  [
+   "Volume d’échanges (France)",
+   "baisse",
+   "Environ 10 % de baisse du volume moyen échangé après l’introduction de la taxe.",
+   "moyenne",
+   [
+    "ch"
+   ],
+   "négatif"
+  ],
+  [
+   "Liquidité et qualité de marché",
+   "baisse",
+   "Baisse modérée de la qualité de marché en France ; écart entre prix d’achat et de vente plus large en Italie.",
+   "moyenne",
+   [
+    "ch",
+    "cgt"
+   ],
+   "négatif"
+  ],
+  [
+   "Déplacement des échanges (Suède)",
+   "fuite vers Londres",
+   "Une grande partie des échanges est partie vers Londres quand le taux a été relevé à 2 % en 1986 ; les prix des actions et les volumes ont baissé.",
+   "moyenne",
+   [
+    "uml"
+   ],
+   "négatif"
+  ],
+  [
+   "Volatilité",
+   "pas de baisse",
+   "Pas de baisse de la volatilité en Suède ; plutôt une hausse en Italie, sans conclusion définitive.",
+   "moyenne",
+   [
+    "uml",
+    "cgt"
+   ],
+   "neutre"
+  ],
+  [
+   "Volume d’échanges (Italie)",
+   "pas d’effet net",
+   "Volumes et rendements peu affectés sur le marché réglementé.",
+   "moyenne",
+   [
+    "cgt"
+   ],
+   "neutre"
+  ]
+ ],
+ "bilan": "Les taxes européennes sur les transactions financières n’ont pas rendu les marchés plus stables : aucune étude retenue ne trouve de baisse de la volatilité, et la liquidité a diminué en France et en Italie. Elles rapportent des recettes réelles mais limitées, environ 1,5 milliard d’euros par an en France. Une taxe élevée peut faire fuir les échanges, comme en Suède dans les années 1980.",
+ "gagnants": [
+  [
+   "Les finances publiques, pour environ 1,5 milliard d’euros par an en France.",
+   [
+    "an"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les investisseurs qui échangent souvent, et ceux qui supportent des écarts de prix plus larges.",
+   [
+    "ch",
+    "cgt"
+   ]
+  ],
+  [
+   "En Suède, la place boursière de Stockholm, au profit de Londres.",
+   [
+    "uml"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les effets d’une taxe européenne commune, plus large et portant aussi sur les produits dérivés, n’ont pas pu être observés : elle n’a pas été adoptée.",
+   [
+    "ch"
+   ]
+  ],
+  [
+   "Qui supporte finalement la taxe (épargnants, intermédiaires ou entreprises cotées) n’est pas établi dans les sources retenues.",
+   [
+    "ch",
+    "cgt"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "ch",
+   "France, 2012",
+   "Colliard et Hoffmann (2017), « Financial Transaction Taxes, Market Composition, and Liquidity », Journal of Finance, 72(6), 2685-2716",
+   "Comparaison des titres taxés et non taxés",
+   "Volume −10 % environ ; baisse modérée de la qualité de marché ; pas d’amélioration par la composition des échanges ; recettes inférieures aux attentes",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:bla:jfinan:v:72:y:2017:i:6:p:2685-2716"
+  ],
+  [
+   "cgt",
+   "Italie, 2013",
+   "Cappelletti, Guazzarotti et Tommasino (2017), « The stock market effects of a securities transaction tax: quasi-experimental evidence from Italy », Journal of Financial Stability, 31, 81-92",
+   "Comparaison autour du seuil de 500 millions d’euros",
+   "Liquidité en baisse, volumes et rendements peu affectés, indices non concluants d’une hausse de la volatilité",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:eee:finsta:v:31:y:2017:i:c:p:81-92"
+  ],
+  [
+   "uml",
+   "Suède, 1984-1991",
+   "Umlauf (1993), « Transaction taxes and the behavior of the Swedish stock market », Journal of Financial Economics, 33(2), 227-240",
+   "Analyse des cours et des volumes",
+   "Volatilité pas en baisse ; prix et volumes en baisse ; fuite des échanges vers Londres",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:eee:jfinec:v:33:y:1993:i:2:p:227-240"
+  ],
+  [
+   "an",
+   "France, 2023-2024",
+   "Réponse du gouvernement à la question écrite n° 1697, Assemblée nationale, 17e législature",
+   "Réponse ministérielle officielle",
+   "TTF : 1,6 milliard d’euros en 2023 et 1,5 milliard en 2024",
+   "moyenne",
+   "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1697.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Fiscalité",
+   "__FISCALITE__"
+  ]
+ ]
+}

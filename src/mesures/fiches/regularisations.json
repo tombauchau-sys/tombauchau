@@ -1,0 +1,276 @@
+{
+ "slug": "regularisations",
+ "titre": "Régulariser collectivement les sans-papiers",
+ "famille": "Santé, société et immigration",
+ "question": "Régulariser les sans-papiers augmente-t-il les recettes publiques, l’emploi déclaré et l’immigration irrégulière ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Accorder un titre de séjour, souvent lié à un emploi, à un grand nombre d’étrangers en séjour irrégulier, lors d’un programme limité dans le temps.",
+ "episodes": [
+  [
+   "Union européenne",
+   "1996-2008",
+   "43 programmes de régularisation dans 17 États membres ; environ 5 millions de demandes et environ 3,5 millions de personnes régularisées selon les chiffres officiels, dont 84 % des demandes connues en Italie, en Espagne et en Grèce.",
+   [
+    "regine"
+   ]
+  ],
+  [
+   "Espagne",
+   "2005",
+   "Régularisation d’environ 600 000 immigrés non européens par le gouvernement Zapatero.",
+   [
+    "mve"
+   ]
+  ],
+  [
+   "Italie",
+   "années 2000",
+   "Programme d’amnistie dont l’éligibilité dépendait de la date d’arrivée ; puis titres de séjour attribués par quotas, dans l’ordre d’arrivée des demandes en ligne (« click days »), notamment en décembre 2007.",
+   [
+    "dff",
+    "pin"
+   ]
+  ]
+ ],
+ "textes": [],
+ "court": {
+  "regine": "ICMPD pour la Commission européenne (REGINE), 2009",
+  "mve": "Elias, Monras et Vázquez-Grenno, 2022",
+  "pin": "Pinotti, 2017",
+  "dff": "Devillanova, Fasani et Frattini, 2018"
+ },
+ "contexte": [
+  [
+   "La régularisation est un outil fréquent en Europe, surtout dans les pays du Sud ; elle soulève trois questions : ses effets économiques et budgétaires, son éventuel effet d’appel sur l’immigration irrégulière, et son lien avec les politiques de retour.",
+   [
+    "regine"
+   ]
+  ],
+  [
+   "Les études les plus solides comparent des personnes juste éligibles et juste non éligibles (selon une date d’arrivée ou l’ordre des demandes), ce qui permet d’isoler l’effet du statut légal.",
+   [
+    "pin",
+    "dff"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Faire sortir des travailleurs de l’économie informelle, pour qu’ils paient cotisations et impôts.",
+   [
+    "mve",
+    "regine"
+   ]
+  ],
+  [
+   "Réduire la délinquance liée à l’absence d’accès à un emploi légal.",
+   [
+    "pin"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Une régularisation pourrait attirer de nouveaux migrants irréguliers dans l’espoir d’une prochaine régularisation.",
+   [
+    "regine",
+    "mve"
+   ]
+  ],
+  [
+   "Les travailleurs peu qualifiés déjà présents pourraient subir la concurrence des régularisés.",
+   [
+    "mve"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "L’effet d’appel. L’étude réalisée pour la Commission européenne trouve peu de preuves d’un effet d’appel, mais relève un effet négatif des régularisations sur les programmes de retour ; l’étude espagnole ne trouve pas d’effet d’appel.",
+   [
+    "regine",
+    "mve"
+   ]
+  ],
+  [
+   "Le type de crime. En Italie, la baisse de la délinquance après régularisation est plus forte pour les délits motivés par l’argent et pour ceux qui obtiennent de meilleures perspectives d’emploi.",
+   [
+    "pin"
+   ]
+  ],
+  [
+   "L’effet avant même le titre. En Italie, la seule perspective d’obtenir un statut légal augmente déjà la probabilité d’avoir un emploi.",
+   [
+    "dff"
+   ]
+  ],
+  [
+   "Qui gagne, qui perd sur le marché du travail. En Espagne, l’emploi déclaré des immigrés augmente sans changer celui des natifs, mais l’emploi informel des peu qualifiés, natifs comme immigrés, baisse ; les plus qualifiés y gagnent.",
+   [
+    "mve"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Délinquance des personnes régularisées (Italie)",
+   "baisse",
+   "Le taux de délinquance des immigrés régularisés baisse de 0,6 point en moyenne, pour un taux de départ de 1,1 %.",
+   "moyenne",
+   [
+    "pin"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi des personnes éligibles (Italie)",
+   "hausse",
+   "La perspective d’un statut légal augmente nettement la probabilité d’avoir un emploi.",
+   "moyenne",
+   [
+    "dff"
+   ],
+   "positif"
+  ],
+  [
+   "Recettes de cotisations (Espagne)",
+   "hausse",
+   "Environ 3 900 à 5 000 € de cotisations sociales en plus par immigré régularisé, et environ 440 € d’impôt sur le revenu par an, sans hausse nette visible des dépenses d’éducation ou de santé.",
+   "faible",
+   [
+    "mve"
+   ],
+   "positif"
+  ],
+  [
+   "Emploi déclaré (Espagne)",
+   "hausse",
+   "Environ 0,5 emploi déclaré en plus par immigré régularisé.",
+   "faible",
+   [
+    "mve"
+   ],
+   "positif"
+  ],
+  [
+   "Effet d’appel",
+   "non constaté",
+   "Peu de preuves d’un effet d’appel dans l’étude européenne, et aucun en Espagne.",
+   "moyenne",
+   [
+    "regine",
+    "mve"
+   ],
+   "neutre"
+  ],
+  [
+   "Emploi informel des peu qualifiés (Espagne)",
+   "baisse",
+   "Environ 0,5 emploi en moins au total par immigré régularisé, concentré chez les travailleurs peu qualifiés du secteur informel, natifs comme immigrés.",
+   "faible",
+   [
+    "mve"
+   ],
+   "négatif"
+  ],
+  [
+   "Programmes de retour",
+   "effet négatif",
+   "L’étude européenne relève un effet négatif des régularisations sur les programmes de retour, sans le chiffrer.",
+   "faible",
+   [
+    "regine"
+   ],
+   "négatif"
+  ]
+ ],
+ "bilan": "Les régularisations européennes évaluées ont des effets surtout positifs pour les finances publiques et la sécurité : en Espagne, des recettes de cotisations en plus, et en Italie, une baisse de la délinquance des personnes régularisées. Aucun effet d’appel n’a été démontré. Mais l’emploi informel des travailleurs peu qualifiés a baissé en Espagne, et les régularisations peuvent compliquer les politiques de retour. Plusieurs de ces résultats viennent d’une seule étude, parfois non encore publiée dans une revue.",
+ "gagnants": [
+  [
+   "Les personnes régularisées, qui accèdent à l’emploi légal.",
+   [
+    "dff",
+    "mve"
+   ]
+  ],
+  [
+   "Les finances publiques, par les cotisations et impôts en plus.",
+   [
+    "mve"
+   ]
+  ],
+  [
+   "Les travailleurs plus qualifiés, dont l’emploi et les salaires augmentent en Espagne.",
+   [
+    "mve"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Les travailleurs peu qualifiés de l’économie informelle, natifs comme immigrés, en Espagne.",
+   [
+    "mve"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les régularisations belges de 2000 et de 2009 ne sont pas évaluées dans les sources retenues.",
+   [
+    "regine"
+   ]
+  ],
+  [
+   "La part des personnes régularisées qui retombent ensuite dans l’irrégularité n’est pas mesurée précisément.",
+   [
+    "regine"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "regine",
+   "Union européenne, 1996-2008",
+   "Baldwin-Edwards et Kraler (dir.), REGINE – Regularisations in Europe, étude de l’ICMPD commandée par la Commission européenne (DG Justice, liberté et sécurité), 2009",
+   "Inventaire des programmes et statistiques officielles",
+   "Environ 3,5 millions de régularisations ; peu de preuves d’un effet d’appel ; effet négatif sur les programmes de retour",
+   "faible",
+   "https://www.icmpd.org/file/download/54242/file/REGINE%2520Regularisations%2520in%2520Europe%2520-%2520Research%2520Brief_FR.pdf"
+  ],
+  [
+   "mve",
+   "Espagne, 2005",
+   "Elias, Monras et Vázquez-Grenno (2022), « Understanding the Effects of Granting Work Permits to Undocumented Immigrants », document de travail (versions antérieures : IZA DP 10687, CReAM DP 08/17)",
+   "Comparaison entre immigrés non européens et européens",
+   "Cotisations +3 900 à 5 000 € par régularisé ; emploi déclaré +0,5 ; emploi informel des peu qualifiés en baisse ; pas d’effet d’appel",
+   "faible",
+   "https://www.frbsf.org/economic-research/wp-content/uploads/sites/4/Work_permits_immigrants_Monras.pdf"
+  ],
+  [
+   "pin",
+   "Italie, 2007",
+   "Pinotti (2017), « Clicking on Heaven’s Door: The Effect of Immigrant Legalization on Crime », American Economic Review, 107(1), 138-168",
+   "Régression sur discontinuité (ordre des demandes en ligne)",
+   "Taux de délinquance des régularisés −0,6 point sur 1,1 %",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:aea:aecrev:v:107:y:2017:i:1:p:138-68"
+  ],
+  [
+   "dff",
+   "Italie",
+   "Devillanova, Fasani et Frattini (2018), « Employment of Undocumented Immigrants and the Prospect of Legal Status: Evidence from an Amnesty Program », ILR Review, 71(4), 853-881",
+   "Discontinuité selon la date d’arrivée",
+   "Probabilité d’emploi plus élevée chez les éligibles",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:sae:ilrrev:v:71:y:2018:i:4:p:853-881"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Immigration",
+   "__IMMIGRATION__"
+  ]
+ ]
+}

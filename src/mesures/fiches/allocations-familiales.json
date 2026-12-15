@@ -1,0 +1,325 @@
+{
+ "slug": "allocations-familiales",
+ "titre": "Augmenter les allocations familiales",
+ "famille": "Revenus minimums et chômage",
+ "question": "Les allocations familiales font-elles reculer la pauvreté des enfants et naître plus d’enfants ?",
+ "statut": "Fiche vérifiée",
+ "verifie": "15 décembre 2026",
+ "mesure": "Verser aux familles une somme liée au nombre d’enfants, de façon universelle ou selon les revenus, pour compenser une partie du coût des enfants, réduire la pauvreté des familles et, parfois, soutenir la natalité.",
+ "episodes": [
+  [
+   "Allemagne",
+   "1996",
+   "Hausse du Kindergeld, l’allocation par enfant, dont le montant variait selon le revenu du ménage et le nombre d’enfants.",
+   [
+    "rw"
+   ]
+  ],
+  [
+   "Belgique",
+   "2019-2020",
+   "Après le transfert de la compétence aux entités fédérées, la Flandre, la Wallonie et la Communauté germanophone réforment les allocations familiales au 1er janvier 2019, Bruxelles et la deuxième phase wallonne au 1er janvier 2020 : un montant de base par enfant, complété par des suppléments selon les revenus.",
+   [
+    "bfp21"
+   ]
+  ],
+  [
+   "Espagne",
+   "2007-2010",
+   "Prime universelle versée à toutes les mères à chaque naissance à partir du 1er juillet 2007, sans condition de ressources ; supprimée en 2010.",
+   [
+    "gon",
+    "gt"
+   ]
+  ],
+  [
+   "Royaume-Uni",
+   "2017-2026",
+   "À partir d’avril 2017, l’aide sociale liée aux enfants n’est plus versée pour le troisième enfant et les suivants (« two-child limit »), soit environ 3 000 livres par an et par enfant en moins. La limite est supprimée du Universal Credit le 6 avril 2026.",
+   [
+    "rpp",
+    "dwp"
+   ]
+  ]
+ ],
+ "textes": [
+  [
+   "Gouvernement britannique : suppression de la limite à deux enfants, loi du 18 mars 2026",
+   "https://www.gov.uk/government/news/two-child-limit-scrapped-as-historic-bill-to-lift-450000-children-out-of-poverty-becomes-law"
+  ]
+ ],
+ "court": {
+  "rw": "Riphahn et Wiynck, 2017",
+  "gon": "González, 2013",
+  "gt": "González et Trommlerová, 2023",
+  "rpp": "Reader, Portes et Patrick, 2022",
+  "dwp": "Ministère britannique du Travail et des Pensions, 2025",
+  "bfp21": "Bureau fédéral du Plan, 2021"
+ },
+ "contexte": [
+  [
+   "Les allocations familiales poursuivent plusieurs buts à la fois : compenser le coût des enfants, réduire la pauvreté des familles, et parfois encourager les naissances. Une même mesure peut réussir sur un objectif et échouer sur un autre, si bien que chaque effet est mesuré séparément.",
+   [
+    "gon",
+    "rpp"
+   ]
+  ],
+  [
+   "Les épisodes les mieux évalués en Europe sont des hausses ou des baisses soudaines, qui permettent de comparer des familles juste avant et juste après le changement : la prime espagnole introduite puis supprimée, la hausse allemande de 1996, et la limite britannique à deux enfants, qui est une baisse ciblée.",
+   [
+    "gt",
+    "rw",
+    "rpp"
+   ]
+  ],
+  [
+   "En Belgique, les allocations familiales réduisent déjà fortement la pauvreté des familles avec enfants avant les réformes régionales : de 11,2 points à Bruxelles, de 8,0 points en Wallonie et de 5,5 points en Flandre, selon une simulation du Bureau fédéral du Plan sur les règles de 2019.",
+   [
+    "bfp21"
+   ]
+  ]
+ ],
+ "pour": [
+  [
+   "Réduire la pauvreté des enfants en augmentant directement le revenu des familles.",
+   [
+    "dwp"
+   ]
+  ],
+  [
+   "Baisser le coût d’un enfant pour soutenir la natalité, surtout là où elle est faible.",
+   [
+    "gon",
+    "rw"
+   ]
+  ]
+ ],
+ "contre": [
+  [
+   "Une aide à la naissance peut retarder le retour à l’emploi des mères.",
+   [
+    "gon"
+   ]
+  ],
+  [
+   "L’effet sur la natalité peut n’être qu’un avancement des naissances, pas une hausse du nombre total d’enfants.",
+   [
+    "gt"
+   ]
+  ]
+ ],
+ "nuances": [
+  [
+   "La natalité réagit, mais peu. En Espagne, la prime a augmenté les naissances d’environ 3 % ; sa suppression les a réduites d’environ 6 %, après un pic temporaire de 4 % juste avant la suppression. En Allemagne, la hausse de 1996 n’a pas eu d’effet significatif chez les couples modestes. Au Royaume-Uni, la limite à deux enfants n’a que faiblement réduit les troisièmes naissances.",
+   [
+    "gt",
+    "rw",
+    "rpp"
+   ]
+  ],
+  [
+   "Qui réagit. En Espagne, l’effet sur les naissances vient surtout des femmes à revenu modeste ; en Allemagne, les quelques effets observés concernent plutôt des couples plus aisés décidant d’un deuxième enfant.",
+   [
+    "gt",
+    "rw"
+   ]
+  ],
+  [
+   "L’usage de l’argent. Les familles espagnoles qui ont reçu la prime n’ont pas augmenté leurs dépenses ; les mères sont restées plus longtemps hors de l’emploi après la naissance, et leurs enfants ont passé moins de temps en crèche.",
+   [
+    "gon"
+   ]
+  ],
+  [
+   "Le ciblage selon les revenus. Dans les réformes régionales belges, la part des suppléments liés aux revenus augmente nettement (par exemple de 10,3 % à 24,7 % des dépenses à Bruxelles pour les nouvelles familles) et leur contribution à la baisse de la pauvreté aussi. Mais ce gain est presque entièrement compensé par la baisse de la contribution de la partie universelle : l’effet total sur la pauvreté reste faible.",
+   [
+    "bfp21"
+   ]
+  ],
+  [
+   "Retirer une aide n’a pas l’effet inverse attendu. Au Royaume-Uni, selon les auteurs, la limite à deux enfants a surtout retiré du revenu aux familles modestes, sans beaucoup changer leur nombre d’enfants.",
+   [
+    "rpp"
+   ]
+  ]
+ ],
+ "consequences": [
+  [
+   "Pauvreté des enfants (Royaume-Uni)",
+   "baisse attendue",
+   "Selon l’estimation officielle, supprimer la limite à deux enfants réduirait de 450 000 le nombre d’enfants pauvres d’ici la fin de la législature, et de 300 000 dès l’exercice 2026.",
+   "moyenne",
+   [
+    "dwp"
+   ],
+   "positif"
+  ],
+  [
+   "Pauvreté des familles après les réformes régionales belges",
+   "baisse faible (simulation)",
+   "Pour les nouvelles familles, le taux de pauvreté des familles avec enfants baisse de 1,1 point à Bruxelles (26,9 %), de 0,2 point en Wallonie (15,2 %) et de 0,1 point en Flandre (7,6 %). Simulation des effets directs, sans réactions de comportement ni non-recours.",
+   "faible",
+   [
+    "bfp21"
+   ],
+   "positif"
+  ],
+  [
+   "Naissances (Espagne)",
+   "hausse modérée",
+   "La prime à la naissance a augmenté les naissances d’environ 3 %, en partie par une baisse des avortements ; sa suppression a réduit les naissances d’environ 6 %.",
+   "forte",
+   [
+    "gon",
+    "gt"
+   ],
+   "positif"
+  ],
+  [
+   "Retour à l’emploi des mères (Espagne)",
+   "retardé",
+   "Les mères ayant reçu la prime sont restées hors de l’emploi plus longtemps après la naissance.",
+   "moyenne",
+   [
+    "gon"
+   ],
+   "négatif"
+  ],
+  [
+   "Naissances (Allemagne, 1996)",
+   "pas d’effet chez les couples modestes",
+   "Pas d’effet significatif chez les couples à bas revenu ; quelques indices d’un effet positif pour un deuxième enfant chez les couples plus aisés.",
+   "moyenne",
+   [
+    "rw"
+   ],
+   "neutre"
+  ],
+  [
+   "Naissances après la limite à deux enfants (Royaume-Uni)",
+   "baisse faible",
+   "La probabilité d’un troisième enfant chez les femmes concernées baisse d’environ 0,4 point (−5 % environ) selon l’estimation préférée des auteurs, effet qu’ils jugent faible et sensible aux choix de calcul.",
+   "faible",
+   [
+    "rpp"
+   ],
+   "incertain"
+  ]
+ ],
+ "bilan": "Les allocations familiales réduisent la pauvreté des enfants : au Royaume-Uni, la suppression de la limite à deux enfants devrait faire sortir 450 000 enfants de la pauvreté selon l’estimation officielle. En Belgique, elles réduisent déjà fortement la pauvreté des familles, mais les réformes régionales de 2019-2020 ne l’abaissent que de 0,1 à 1,1 point selon une simulation. Leur effet sur la natalité existe mais reste modeste : quelques pourcents de naissances en plus en Espagne, aucun effet net chez les couples modestes en Allemagne. Une prime à la naissance peut aussi retarder le retour à l’emploi des mères.",
+ "gagnants": [
+  [
+   "Les familles modestes avec plusieurs enfants, dont le revenu augmente directement.",
+   [
+    "dwp",
+    "rpp"
+   ]
+  ],
+  [
+   "En Espagne, les nouveau-nés, qui ont passé plus de temps avec leur mère et moins en crèche la première année.",
+   [
+    "gon"
+   ]
+  ]
+ ],
+ "perdants": [
+  [
+   "Au Royaume-Uni, de 2017 à 2026, les familles modestes ayant un troisième enfant, privées d’environ 3 000 livres par an et par enfant.",
+   [
+    "rpp"
+   ]
+  ],
+  [
+   "En Belgique, selon la simulation du Bureau fédéral du Plan, les familles de quatre enfants ou plus en Flandre et en Wallonie, et les familles monoparentales en Flandre, pour qui la pauvreté baisse moins, voire augmente, dans le scénario des nouvelles familles.",
+   [
+    "bfp21"
+   ]
+  ]
+ ],
+ "inconnu": [
+  [
+   "Les effets observés des réformes régionales belges n’ont pas été mesurés : la seule évaluation trouvée est une simulation ex ante des effets directs, qui ignore le non-recours aux suppléments sociaux et ne distingue pas la Communauté germanophone.",
+   [
+    "bfp21"
+   ]
+  ],
+  [
+   "La baisse effective de la pauvreté des enfants après la suppression britannique de 2026 n’est encore connue que par des estimations et des premières statistiques ministérielles.",
+   [
+    "dwp"
+   ]
+  ],
+  [
+   "On ne sait pas si les hausses de naissances observées augmentent le nombre total d’enfants par femme ou avancent seulement des naissances prévues.",
+   [
+    "gt"
+   ]
+  ]
+ ],
+ "etudes": [
+  [
+   "gon",
+   "Espagne, 2007",
+   "González (2013), « The Effect of a Universal Child Benefit on Conceptions, Abortions, and Early Maternal Labor Supply », American Economic Journal: Economic Policy, 5(3), 160-188",
+   "Comparaison des naissances juste avant et après le 1er juillet 2007",
+   "Hausse des naissances, en partie par moins d’avortements ; pas de hausse de la consommation ; mères plus longtemps hors de l’emploi",
+   "moyenne",
+   "https://econpapers.repec.org/RePEc:aea:aejpol:v:5:y:2013:i:3:p:160-88"
+  ],
+  [
+   "gt",
+   "Espagne, 2007-2010",
+   "González et Trommlerová (2023), « Cash Transfers and Fertility: How the Introduction and Cancellation of a Child Benefit Affected Births and Abortions », Journal of Human Resources, 58(3), 783-818",
+   "Données administratives sur toute la population, dates d’introduction et de suppression",
+   "Naissances +3 % à l’introduction, +4 % temporaire à l’annonce de la suppression, −6 % après la suppression",
+   "moyenne",
+   "https://repositori.upf.edu/items/557e9d19-cdad-4bb8-89d9-df9f837e656d"
+  ],
+  [
+   "rw",
+   "Allemagne, 1996",
+   "Riphahn et Wiynck (2017), « Fertility Effects of Child Benefits », Journal of Population Economics, 30(4), 1135-1184",
+   "Différences de différences, Mikrozensus et SOEP",
+   "Pas d’effet significatif chez les couples modestes ; quelques indices d’effet positif pour un deuxième enfant chez les couples plus aisés",
+   "moyenne",
+   "https://www.diw.de/de/diw_01.c.779018.de/s_9808.html"
+  ],
+  [
+   "rpp",
+   "Royaume-Uni, 2017-2021",
+   "Reader, Portes et Patrick (2022), « Does Cutting Child Benefits Reduce Fertility in Larger Families? Evidence from the UK’s Two-Child Limit », IZA Discussion Paper 15203 ; publié en 2025 dans Population Research and Policy Review, 44(2)",
+   "Triple différence sur données administratives de naissances (version de travail lue)",
+   "Probabilité d’un troisième enfant −0,36 point (−4,8 %), effet jugé faible ; 308 520 ménages et environ 1,1 million d’enfants concernés en 2021",
+   "faible",
+   "https://epflicht.ulb.uni-bonn.de/download/pdf/706303"
+  ],
+  [
+   "dwp",
+   "Royaume-Uni, 2026-2030",
+   "Department for Work and Pensions (2025), « Removing the two-child limit on Universal Credit: Impact on low income poverty levels in the United Kingdom », mis à jour le 4 décembre 2025",
+   "Modèle officiel de microsimulation",
+   "300 000 enfants pauvres de moins dès l’exercice 2026 ; 450 000 d’ici la fin de la législature",
+   "moyenne",
+   "https://www.gov.uk/government/publications/poverty-impacts-of-social-security-changes-at-budget-2025/removing-the-two-child-limit-on-universal-credit-impact-on-low-income-poverty-levels-in-the-united-kingdom"
+  ],
+  [
+   "bfp21",
+   "Belgique, règles de 2019",
+   "Nevejan, Van Camp et Vandelannoote (2021), « Regionale kinderbijslaghervormingen: Een impactanalyse met het microsimulatiemodel EXPEDITION », Bureau fédéral du Plan, Working Paper 04-21, mai 2021 (synthèse en français)",
+   "Microsimulation ex ante sur données administratives (modèle EXPEDITION), deux scénarios extrêmes : toutes familles existantes ou toutes nouvelles",
+   "Avant réforme : pauvreté des familles avec enfants −11,2 points à Bruxelles, −8,0 en Wallonie, −5,5 en Flandre ; réformes (nouvelles familles) : −1,1, −0,2 et −0,1 point de plus",
+   "faible",
+   "https://www.plan.be/uploaded/documents/202105180544440.WP_2104_12405.pdf"
+  ]
+ ],
+ "liens": [
+  [
+   "Dossier Inégalités",
+   "__INEGALITES__"
+  ],
+  [
+   "Mesure : créer ou relever un revenu minimum",
+   "mesure-revenu-minimum.html"
+  ]
+ ]
+}
