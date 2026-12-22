@@ -249,6 +249,14 @@ GV_DA_CSS = """
 PREV, NEXT = {}, {}
 
 
+def liste(G):
+    """Tableau de tous les gouvernements, lisible sans script et par les moteurs de recherche."""
+    tr = ''.join(f'<tr><th scope="row"><a href="#g-{g["id"]}">Gouvernement {H.escape(g["nom"])}</a></th><td>{ftxt(g["debut"])} – {ftxt(g["fin"]) if g["fin"] else "en fonction"}</td>'
+                 f'<td>{H.escape(g["pm"])} ({H.escape(g["pm_parti"])})</td><td>{H.escape(", ".join(g["partis"]))}</td></tr>' for g in reversed(G))
+    return ('<div class="gv-tabw"><table class="gv-tab"><thead><tr><th scope="col">Gouvernement</th><th scope="col">Dates</th><th scope="col">Premier ministre</th><th scope="col">Partis</th></tr></thead>'
+            f'<tbody>{tr}</tbody></table></div>')
+
+
 def timeline(G, P, today):
     t0, t1 = d('1999-07-01'), today
     span = (t1 - t0).days
@@ -359,6 +367,7 @@ b.off{background:#D6F0DA}b.rf{background:#E4E1F7}b.pr{background:#FBE3C6}b.av{ba
 .gv-h4{font:600 16px var(--sans);margin:18px 0 8px}.gv-lect{padding-left:20px}.gv-lect li{margin:0 0 10px}.gv-lect small{color:var(--grey);font-size:14px}.gv-hors{padding-left:20px}
 .gv-pn{display:flex;justify-content:space-between;margin-top:26px;border-top:1.5px solid var(--rule);padding-top:16px}
 .gv-pn a{font:600 16px var(--sans);color:var(--ink)}
+.gv-liste{margin-top:64px}.gv-liste p{font:17px/1.55 var(--sans);max-width:80ch}.gv-liste a{color:var(--ink)}.gv-liste .sub+p{margin-top:16px}#combien{margin-top:48px}.gv-tabw{overflow-x:auto;margin-top:20px}.gv-tab{width:100%;border-collapse:collapse;font:16px/1.45 var(--sans)}.gv-tab th,.gv-tab td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-top:1px solid var(--line)}.gv-tab thead th{border-top:0;font-size:14px}
 .gv-how{margin-top:64px;max-width:80ch}.gv-how ul{font:17px/1.55 var(--sans);padding-left:1.2em;display:grid;gap:10px}.gv-how a{color:var(--ink)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.ext{font-size:.85em}
 @media (max-width:820px){.gv-tl{display:none}.gv-list{display:grid}.gv-card{padding:24px 18px 18px;border-radius:16px}}
@@ -397,7 +406,7 @@ def build(read, nav, init_js):
         if i < len(G) - 1:
             NEXT[g['id']] = G[i + 1]['id']
     cards = ''.join(card(g, P, i, len(G), today) for i, g in enumerate(G))
-    body = (read('gouvernements/page.html').replace('__GVTL__', timeline(G, P, today)).replace('__GVCARDS__', cards)
+    body = (read('gouvernements/page.html').replace('__GVTL__', timeline(G, P, today)).replace('__GVCARDS__', cards).replace('__GVLISTE__', liste(G))
             .replace('__GVN__', str(len(G))).replace('__GVMAJ__', M['maj_txt']))
     # Direction artistique v1 : ouverture au crayon, titres en serif, annotations du vérificateur sur le relevé
     da = (HERE.parent / 'dossiers' / 'da')

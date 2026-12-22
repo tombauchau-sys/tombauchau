@@ -8,7 +8,7 @@
   var MOB=innerWidth<700;
   var MINUS='−';
   var CONSULT='consulté le 10 octobre 2026';
-  function esl(code,url){var p=String(code).split('|');code=p[0];url=url||p[1];var u=url||(/^DS-/.test(code)?'https://ec.europa.eu/eurostat/web/international-trade-in-goods/database':'https://ec.europa.eu/eurostat/databrowser/view/'+code+'/default/table?lang=fr');return '<a href="'+u+'" target="_blank" rel="noopener">'+code+'</a>'}
+  function esl(code,url){var p=String(code).split('|');code=p[0];url=url||p[1];var u=url||(/^DS-/.test(code)?'https://ec.europa.eu/eurostat/web/international-trade-in-goods/database':'https://ec.europa.eu/eurostat/databrowser/view/{c}/default/table?lang=fr'.replace('{c}',code));return '<a href="'+u+'" target="_blank" rel="noopener">'+code+'</a>'}
   function srcs(codes,extra){return 'Source : Eurostat, '+codes.map(function(c){return esl(c)}).join(', ')+(extra?' ; '+extra:'')+' · '+CONSULT+'.'}
   function linkify(t,url){var n=0;return t.replace(/\b(DS-045409|[a-z]{2,5}_[a-z0-9]+(?:_[a-z0-9]+)*|tec\d{5}|tps\d{5}|tipsbp\d+|teina\d{3}|tet\d{5}|tessi\d{3}|tespm\d{3}|tesem\d{3})\b/g,function(m){return esl(m,(n++===0)?url:null)})}
   /* Vues Eurostat filtrées (signets créés et vérifiés le 16/10/2026) : le lien ouvre directement l’indicateur cité */

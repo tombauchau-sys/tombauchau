@@ -1,5 +1,10 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('22 décembre 2026', [
+        'Nouvelle page : allocations de chômage en Belgique (montants valables depuis le 1er septembre 2026, conditions, durée), d’après les feuilles info et le barème de l’ONEM.',
+        'Gouvernements : tableau récapitulatif des gouvernements fédéraux depuis 1999 et réponse sourcée à la question « combien y a-t-il de gouvernements en Belgique ? ».',
+        'Dossiers : chaque thème renvoie désormais vers les mesures évaluées qui le concernent. Titres des pages raccourcis pour les moteurs de recherche. Aucun chiffre existant n’est modifié.',
+    ]),
     ('15 décembre 2026', [
         'À propos : le site est désormais signé par son éditeur, Tom Bauchau, et la page explique le rôle de l’assistant d’intelligence artificielle utilisé pour la recherche, la rédaction et la programmation.',
         'Nouvelle rubrique <a href="mesures.html">Ce que donnent les mesures</a> : pour chaque grande mesure prise en Europe depuis 2000, ce que les études et évaluations officielles ont mesuré ensuite, conséquences positives et négatives, et solidité des preuves. Chaque fiche rassemble les évaluations publiées dans plusieurs pays européens, chaque affirmation renvoie à sa source.',

@@ -1,0 +1,12 @@
+{"valable": "1er septembre 2026", "verifie": "22 décembre 2026",
+ "src": "https://www.onem.be/documentation/montants/chomage-complet-nouvelle-reglementation",
+ "t200": "https://www.onem.be/citoyens/chomage-complet/reforme-de-la-reglementation-du-chomage/avez-vous-droit-aux-allocations-de-chomage-apres-une-occupation-situation-a-partir-du-01.03.2026-",
+ "t201": "https://www.onem.be/citoyens/chomage-complet/reforme-de-la-reglementation-du-chomage/a-combien-seleve-votre-allocation-de-chomage-apres-une-occupation-situation-a-partir-du-01.03.2026-",
+ "t202": "https://www.onem.be/citoyens/chomage-complet/reforme-de-la-reglementation-du-chomage/jai-demande-des-allocations-de-chomage-apres-le-28.02.2026.-mes-allocations-vont-elles-etre-limitees-dans-le-temps-",
+ "avant": "https://www.onem.be/citoyens/chomage-complet/reforme-de-la-reglementation-du-chomage/jai-beneficie-dallocations-de-chomage-avant-le-1er-mars-2026.-mes-allocations-vont-elles-etre-limitees-dans-le-temps-",
+ "phases": ["Mois 1 à 3", "Mois 4 à 6", "Mois 7 à 12", "Mois 13 à 24, selon le passé professionnel"],
+ "cat": [
+  ["Cohabitant avec charge de famille", [[78.09, 108.19], [78.09, 94.10], [70.99, 76.81], [70.99, 70.99]]],
+  ["Isolé", [[63.29, 108.19], [63.29, 94.10], [57.53, 76.81], [57.53, 57.53]]],
+  ["Cohabitant sans charge de famille", [[60.92, 108.19], [56.23, 94.10], [51.12, 76.81], [29.85, 29.85]]]
+ ]}

@@ -93,7 +93,7 @@ def nav_html(active='', home=False):
     h = '' if home else '__HOME__'
     T = [(n, THEME_TITLES[n]) for n in DOSSIERS]
     groups = [
-        ('donnees', 'Données', h + '#atlas', 'Explorer les chiffres des 27 pays', [('Carte des 27 pays', h + '#atlas', 'Un pays ou deux pays comparés'), ('Classements', h + '#classements', '46 indicateurs, critères expliqués'), ('Comparer les pays', '__COMPARER__', 'Plusieurs pays, plusieurs indicateurs')], False),
+        ('donnees', 'Données', h + '#atlas', 'Explorer les chiffres des 27 pays', [('Carte des 27 pays', h + '#atlas', 'Un pays ou deux pays comparés'), ('Classements', h + '#classements', '46 indicateurs, critères expliqués'), ('Comparer les pays', '__COMPARER__', 'Plusieurs pays, plusieurs indicateurs'), ('Taux de chômage', '__FICHE__', 'Belgique, Régions et Union'), ('Allocations de chômage', 'allocations-chomage.html', 'Montants, conditions et durée en 2026')], False),
         ('dossiers', 'Dossiers', h + '#dossiers', 'Chaque dossier : données et penseurs', [(t, '__THEME_' + n.upper() + '__', '') for n, t in T] + [('Index des auteurs', h + '#idees', '')], True),
         ('gouv', 'Gouvernements', '__GOUV__', 'Qui a gouverné depuis 1999, et pour quoi faire', [('Chronologie depuis 1999', '__GOUV__', 'Composition, accord, grandes mesures'), ('Gouvernement en fonction', '__GOUV__#g-de-wever', 'De Wever, depuis le 3 février 2025'), ('Gouvernement précédent', '__GOUV__#g-de-croo', 'De Croo, 2020-2025'), ('Ce que donnent les mesures', '__MESURES__', 'Effets mesurés des politiques prises en Europe')], False),
         ('methode', 'Méthode', h + '#methode', 'Sources, vérification, vocabulaire', [('D’où viennent ces chiffres', h + '#methode', ''), ('Bibliographie (APA 7 et Chicago)', '__BIBLIO__', ''), ('Lexique', '__LEXIQUE__', ''), ('Registre de vérification', '__REGISTRE__', ''), ('Nouveautés et corrections', '__NOUVEAUTES__', ''), ('À propos', h + '#apropos', '')], False),
@@ -112,7 +112,7 @@ def nav_html(active='', home=False):
 def page_section(fname):
     if fname.split('-')[0] in ('dossier', 'idees', 'theme', 'actu'):
         return 'dossiers'
-    if fname in ('comparer.html', 'fiche-chomage.html'):
+    if fname in ('comparer.html', 'fiche-chomage.html', 'allocations-chomage.html'):
         return 'donnees'
     if fname == 'gouvernements.html' or fname.startswith('mesure'):
         return 'gouv'
@@ -224,12 +224,16 @@ SEO_TITLES = {
     'bibliographie.html': 'Bibliographie complète, APA 7 et Chicago · Au plus Juste',
     'gouvernements.html': 'Gouvernements fédéraux belges depuis 1999 · Au plus Juste',
 }
+sys.path.insert(0, str(SRC / 'seo'))
+import seo as SEO
+SEO_TITLES.update(SEO.TITLES)
 AUTHOR = {'@type': 'Organization', 'name': 'Au plus Juste'}
 # Descriptions pour les moteurs de recherche (160 caractères au plus)
 SEO_DESC = {'index.html': 'Outil citoyen : chiffres vérifiés sur la Belgique et l’Europe (dette, emploi, pauvreté, climat, logement), avec sources, définitions et limites.', 'comparer.html': 'Comparer les 27 pays de l’Union sur une trentaine d’indicateurs Eurostat : emploi, finances publiques, santé, éducation, pauvreté, climat, logement.', 'dossier-climat.html': 'Climat et énergie en Belgique : émissions par secteur, renouvelables, nucléaire, dépendance énergétique, prix de l’électricité. Chiffres vérifiés.', 'dossier-education.html': 'Éducation en Belgique : compétences des élèves (PISA), redoublement, décrochage, diplômes et emploi. Chiffres vérifiés, sources et limites.', 'dossier-finances.html': 'Dette, déficit, dépenses par fonction, intérêts et notes des agences : les finances publiques belges en chiffres vérifiés, avec leurs limites.', 'dossier-immigration.html': 'Immigration et asile en Belgique : personnes nées à l’étranger, titres de séjour, demandes d’asile, emploi. Chiffres vérifiés et sources.', 'dossier-inegalites.html': 'Inégalités et pauvreté en Belgique : risque de pauvreté, privations, redistribution, Gini, patrimoine. Chiffres vérifiés, sources et limites.', 'dossier-justice.html': 'Justice et sécurité en Belgique : criminalité enregistrée, chiffre noir, prisons surpeuplées, récidive. Chiffres vérifiés et sources.', 'dossier-logement.html': 'Logement en Belgique : prix, rapport prix/revenu, propriétaires et locataires, coût du logement, logement social. Chiffres vérifiés.', 'dossier-pensions.html': 'Pensions et vieillissement en Belgique : dépenses, niveau des pensions, pauvreté des aînés, âge de départ, réforme. Chiffres vérifiés.', 'dossier-sante.html': 'Santé en Belgique : espérance de vie, années en bonne santé, dépenses, accès aux soins, mortalité évitable. Chiffres vérifiés et sources.', 'lexique.html': 'Lexique de 166 termes politiques, économiques, sociaux et européens : institutions belges, traités (Maastricht, Lisbonne…), statistique.'}
 for _n, _d in SEO_SHORT.items():  # pages de dossier et de thème sans description courte : version courte
     SEO_DESC.setdefault(f'dossier-{_n}.html', _d)
     SEO_DESC.setdefault(f'theme-{_n}.html', _d)
+SEO_DESC.update(SEO.DESC)
 
 
 
@@ -241,16 +245,16 @@ def jsonld(fname, title, desc):
         data = site
     else:
         data = {'@type': 'WebPage', 'name': title, 'url': url, 'description': desc, 'inLanguage': 'fr',
-                'dateModified': BUILD_DATE, 'isPartOf': {'@id': BASE + '#site'}, 'author': AUTHOR}
+                'dateModified': '__LASTMOD__', 'isPartOf': {'@id': BASE + '#site'}, 'author': AUTHOR}
         if fname == 'lexique.html':
             sys.path.insert(0, str(SRC / 'lexique'))
             import build_lexique as BL
             terms = BL.load()
             data = {'@type': 'DefinedTermSet', 'name': 'Lexique d’Au plus Juste', 'url': url, 'inLanguage': 'fr',
-                    'description': desc, 'dateModified': BUILD_DATE, 'isPartOf': {'@id': BASE + '#site'},
+                    'description': desc, 'dateModified': '__LASTMOD__', 'isPartOf': {'@id': BASE + '#site'},
                     'hasDefinedTerm': [{'@type': 'DefinedTerm', 'name': e['t'], 'description': e['d'],
                                         'url': url + '#t-' + BL.slug(e['t'])} for e in terms]}
-        data = [site, data]
+        data = [site, data, SEO.ariane(fname, title, THEME_TITLES, BASE)]
     return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': data if isinstance(data, list) else [data]}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
 
 
@@ -290,10 +294,19 @@ def wrap(html, title, desc, fname='index.html'):
     return head + html[:i] + '\n</head>\n<body>\n' + html[i:] + '</body>\n</html>\n'
 
 
+LASTMOD = {}
+
+
+def dater(fname, html):
+    """Date de modification de la page : celle du dernier changement réel de contenu."""
+    LASTMOD[fname] = SEO.lastmod(fname, html, BUILD_DATE)
+    return html.replace('__LASTMOD__', LASTMOD[fname])
+
+
 def write_seo_files(fnames):
     """Plan du site et robots.txt pour les moteurs de recherche."""
     order = ['index.html'] + sorted(f for f in fnames if f != 'index.html')
-    urls = ''.join(f'  <url><loc>{BASE + ("" if f == "index.html" else f)}</loc><lastmod>{BUILD_DATE}</lastmod></url>\n' for f in order)
+    urls = ''.join(f'  <url><loc>{BASE + ("" if f == "index.html" else f)}</loc><lastmod>{LASTMOD.get(f, BUILD_DATE)}</lastmod></url>\n' for f in order)
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n', encoding='utf-8')
     (ROOT / 'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: ' + BASE + 'sitemap.xml\n', encoding='utf-8')
 
@@ -577,6 +590,7 @@ def search_index():
                 if 12 < len(t) < 120 and not t.startswith(('Pourquoi la réponse', 'La confusion', 'Le mécanisme', 'Pour réutiliser')):
                     add(t, names[n], ph + '#' + hid, names[n])
     add('Fiche : le chômage', FICHE_DESC, '__FICHE__', 'Fiche')
+    add('Allocations de chômage : montants, conditions et durée', 'Règles et montants de l’ONEM en 2026 : minimum et maximum par mois, 312 jours de travail, 12 à 24 mois, après 55 ans', 'allocations-chomage.html', 'Fiche', 'chômage montant isolé cohabitant charge de famille ONEM réforme')
     home = read('accueil/body.html')
     for sec in re.finditer(r'<section[^>]*id="([^"]+)"[^>]*aria-labelledby="([^"]+)"[^>]*>(.*?)</section>', home, re.S):
         sid, inner = sec.group(1), sec.group(3)
@@ -712,6 +726,7 @@ def build_dossier(name):
         body = DA.apply(body, name)
         head = head.replace('</style>', DA.css() + '</style>', 1)
         js = js + '\n' + DA.js()
+    body = body.replace('</main>', mesures_liees(name) + '</main>', 1)
     return head + nav + body + '<script>' + read('dossiers/cjd.js') + '\n' + js + '\n' + read('dossiers/common.js') + '</script>\n<script>' + cmp + '</script>\n', title, desc
 
 
@@ -843,7 +858,7 @@ def build_hub(name):
             + dsub(name, 'hub') +
             f'<section class="sec papier hubdoors" aria-labelledby="tDo"><div class="wrap"><span class="kick" data-r>Deux façons d’entrer dans le sujet</span>'
             f'<h2 class="giant" id="tDo" data-r>Les données <span>et les idées.</span></h2>{doors}</div></section>\n'
-            + re.sub(r'href="#([^"]+)"', lambda m: f'href="__{N}__#{m.group(1)}"', M['twomin']) + '\n' + qhtml +
+            + re.sub(r'href="#([^"]+)"', lambda m: f'href="__{N}__#{m.group(1)}"', M['twomin']) + '\n' + qhtml + mesures_liees(name) +
             f'<section class="sec papier hubmaj"><div class="wrap"><p class="maj">{M["maj"]}</p>'
             f'<p class="bbl"><a href="__BIBLIO__">Toutes les sources du site, en APA 7 et en Chicago →</a></p></div></section>\n</main>\n'
             f'<footer><div class="meta"><span>Au plus Juste · Dossier {M["num"]} · {M["title"]}</span><span><a href="__HOME__#dossiers">Tous les dossiers →</a></span></div><div class="wm" aria-hidden="true">Au plus Juste</div></footer>\n')
@@ -895,7 +910,7 @@ def build_actu(name):
 
 def build_registre():
     import csv
-    names = {'emploi':'Emploi','finances':'Finances publiques','pensions':'Pensions','immigration':'Immigration','justice':'Justice','sante':'Santé','education':'Éducation','inegalites':'Inégalités','climat':'Climat et énergie','logement':'Logement','fiscalite':'Fiscalité','fiche':'Fiche chômage','accueil':'Accueil et carte'}
+    names = {'emploi':'Emploi','finances':'Finances publiques','pensions':'Pensions','immigration':'Immigration','justice':'Justice','sante':'Santé','education':'Éducation','inegalites':'Inégalités','climat':'Climat et énergie','logement':'Logement','fiscalite':'Fiscalité','fiche':'Fiche chômage','allocations':'Allocations de chômage','accueil':'Accueil et carte'}
     rows = list(csv.DictReader(open(ROOT / 'verif' / 'registre.csv', encoding='utf-8')))
     data = [[names.get(r['page'], r['page']), r['affirmation'], r['valeur_site'], r['source_primaire'], r['valeur_source'], r['statut'], r['note']] for r in rows]
     js = json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
@@ -1054,10 +1069,34 @@ def build_nouveautes():
     return head + NAV_SIMPLE + body + '<script>' + A11Y_INIT + '</script>\n', title, desc
 
 
+def build_404():
+    """Page d’erreur servie par GitHub Pages pour une adresse inconnue."""
+    li = ''.join(f'<li><a href="/theme-{n}.html">{t}</a></li>' for n, t in THEME_TITLES.items())
+    (ROOT / '404.html').write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page introuvable · Au plus Juste</title><link rel="stylesheet" href="/fonts/fonts.css"><style>body{margin:0;background:#FFF4E2;color:#1E1914;font:18px/1.6 "Instrument Sans",system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:12vh 24px}h1{font:400 clamp(40px,8vw,72px)/1.05 "Instrument Serif",Georgia,serif;margin:0 0 20px}a{color:inherit}ul{columns:2;padding-left:1.1em}</style></head><body><main><h1>Cette page n’existe pas.</h1><p>L’adresse est peut-être incomplète ou ancienne. <a href="/">Retour à l’accueil</a></p><h2>Les dossiers</h2><ul>' + li + '</ul></main></body></html>\n', encoding='utf-8')
+
+
+def build_alloc():
+    import build_mesures as BM
+    sys.path.insert(0, str(SRC / 'allocations'))
+    import build_alloc as BA
+    _, mcss, js = BM.build(read, NAV_SIMPLE, A11Y_INIT)
+    fiche = read('fiche/fiche-chomage.html')
+    css = fiche[fiche.index('<style>') + 7:fiche.index('</style>')] + read('dossiers/dossier.css') + mcss
+    body, title, desc = BA.build(BM, BM.load()['fiches'])
+    return f'<title>{title}</title>\n' + FONTS + '<style>' + css + '</style>\n' + NAV_SIMPLE + body + '<script>' + js + '</script>\n', title, desc
+
+
+def mesures_liees(name):
+    sys.path.insert(0, str(SRC / 'mesures'))
+    import build_mesures as BM
+    return SEO.bloc_mesures(name, BM.load()['fiches'], THEME_TITLES[name])
+
+
 def main():
     artifact = '--artifact' in sys.argv
     jobs = {'index.html': build_home, 'fiche-chomage.html': build_fiche, 'registre-verification.html': build_registre, 'comparer.html': build_comparer, 'lexique.html': build_lexique, 'nouveautes.html': build_nouveautes, 'bibliographie.html': build_biblio, 'gouvernements.html': build_gouv}
     jobs.update(_mesures())
+    jobs['allocations-chomage.html'] = build_alloc
     for n in DOSSIERS:
         jobs[f'dossier-{n}.html'] = (lambda n=n: build_dossier(n))
         jobs[f'idees-{n}.html'] = (lambda n=n: build_idees(n))
@@ -1071,7 +1110,7 @@ def main():
         left = set(re.findall(r'__(?:HOME|FICHE|EMPLOI|FINANCES|PENSIONS|IMMIGRATION|JUSTICE|SANTE|EDUCATION|INEGALITES|CLIMAT|LOGEMENT|FISCALITE|REGISTRE|COMPARER|LEXIQUE|NOUVEAUTES|BIBLIO|GOUV|MESURES|IDEES_[A-Z]+|THEME_[A-Z]+|ACTUP_[A-Z]+|MAP|DATA|WORLD)__', site))
         if left:
             sys.exit(f'{fname} : marqueurs non remplacés {left}')
-        (ROOT / fname).write_text(wrap(site, title, desc, fname), encoding='utf-8')
+        (ROOT / fname).write_text(dater(fname, wrap(site, title, desc, fname)), encoding='utf-8')
         if artifact:
             outdir.mkdir(exist_ok=True)
             (outdir / fname).write_text(links(html, 'artifact'), encoding='utf-8')
@@ -1083,6 +1122,8 @@ def main():
     (ROOT / 'search-index.json').write_text(links(idx, 'site'), encoding='utf-8')
     print('construit search-index.json', len(idx) // 1024, 'Ko')
     write_seo_files(list(jobs))
+    SEO.save(list(jobs))
+    build_404()
     check_anciennes(list(jobs))
 
 

@@ -1,7 +1,9 @@
 """Rubrique « Ce que donnent les mesures » : index et une page par mesure évaluée."""
-import json, html as H
+import json, sys, zlib, html as H
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / 'seo'))
+import seo as SEO
 E = H.escape
 PREUVE = {'forte': 'Preuve forte', 'moyenne': 'Preuve moyenne', 'faible': 'Preuve faible', '': 'Non évalué'}
 GROUPES = [('positif', 'Conséquences positives mesurées'), ('négatif', 'Conséquences négatives mesurées'),
@@ -58,7 +60,7 @@ def opening(kicker, h1, claim_a, claim_mk, lede):
 
 def sec(title, inner, alt=False, sid=None):
     i = f' id="{sid}"' if sid else ''
-    hid = 'h-' + (sid or str(abs(hash(title)) % 99999))
+    hid = 'h-' + (sid or str(zlib.crc32(title.encode('utf-8')) % 99999))
     return f'<section class="ms-sec{" alt" if alt else ""}"{i} aria-labelledby="{hid}"><div class="ms-in"><h2 id="{hid}">{title}</h2>{inner}</div></section>\n'
 
 def index(d):
@@ -153,5 +155,5 @@ def build(read, nav, a11y):
                               'Salaire minimum, allocations de chômage, impôts, loyers : ce que les études ont mesuré après les grandes mesures prises en Europe depuis 2000, effets positifs et négatifs.')}
     for s, f in d['fiches'].items():
         pages[f'mesure-{s}.html'] = ('<main id="top">' + fiche(d, f) + '</main>', f'{f["titre"]} : ce que disent les études · Au plus Juste',
-                                     (f['question'] + ' Ce que les études européennes ont mesuré, effets positifs et négatifs, solidité des preuves.')[:158])
+                                     SEO.desc_mesure(f['question']))
     return pages, css, js
