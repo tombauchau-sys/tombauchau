@@ -70,7 +70,7 @@ def index(d):
     lst = ''
     for fa in d['familles']:
         if fa not in fam: continue
-        li = ''.join((f'<li><a href="mesure-{s}.html">{E(t)}</a><span class="ms-st">Fiche vérifiée</span></li>' if s in d['fiches']
+        li = ''.join((f'<li><a href="mesure-{s}.html">{E(t)}</a><span class="ms-st">Sources relues</span></li>' if s in d['fiches']
                       else f'<li><span>{E(t)}</span><span class="ms-st">En préparation</span></li>') for t, s in fam[fa])
         lst += f'<h3>{E(fa)}</h3><ul class="ms-list">{li}</ul>'
     n = len(d['fiches'])
@@ -83,7 +83,7 @@ def index(d):
     preuve = ('<ul><li><b>Preuve forte</b> : plusieurs études publiées dans des revues à comité de lecture, ou une synthèse, avec une méthode qui isole l’effet de la mesure en comparant avec un groupe qu’elle ne touche pas.</li>'
               '<li><b>Preuve moyenne</b> : une étude solide isolée, l’évaluation d’une institution publique, ou des résultats qui divergent.</li>'
               '<li><b>Preuve faible</b> : simulations, corrélations ou étude unique non relue.</li></ul>'
-              '<p>Sources admises : études relues par les pairs et évaluations d’institutions publiques (bureaux du Plan, banques centrales, instituts statistiques, autorités budgétaires, OCDE, Commission européenne). La presse et les organisations engagées ne servent jamais de preuve. Une mesure récente porte la mention « évaluation provisoire » tant que le recul manque.</p>')
+              '<p>Sources admises : études relues par les pairs et évaluations d’institutions publiques (bureaux du Plan, banques centrales, instituts statistiques, autorités budgétaires, OCDE, Commission européenne). La presse et les organisations engagées ne servent jamais de preuve. Une mesure récente porte la mention « évaluation provisoire » tant que le recul manque.</p><p>Les fiches ne sont pas encore inscrites au registre de vérification : la mention « Sources relues », suivie d’une date, indique le jour où les études et les textes officiels cités ont été relus.</p>')
     return (body + sec('Les mesures évaluées', lst, sid='liste') + sec('Comment les mesures sont choisies', crit, True, 'methode-mesures')
             + sec('Comment la preuve est jugée', preuve, sid='preuve')
             + sec('Ce que cette rubrique ne fait pas', '<p>Elle ne dit pas quelle mesure il faut prendre : une même conséquence peut être jugée acceptable par les uns et inacceptable par les autres. Elle montre ce qui a été mesuré, ce qui reste discuté et ce que l’on ne sait pas.</p>', True))
@@ -94,7 +94,9 @@ def _refs(f, keys):
     for k in keys:
         if k.startswith('t:'):
             t, u = f['textes'][int(k[2:])]
-            lab = (t.split(" : ")[0] + " : " + t.split(" : ")[-1][:60]) if " : " in t else t.split(", ")[0]
+            lab = t if " : " in t else t.split(", ")[0]
+            if len(lab) > 120:
+                lab = lab[:120].rsplit(" ", 1)[0] + "…"
             out.append(f'<a href="{u}" rel="noopener">{E(lab)}</a>')
         else:
             out.append(f'<a href="#e-{k}">{E(f["court"][k])}</a>')

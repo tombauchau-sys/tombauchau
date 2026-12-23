@@ -1,5 +1,11 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('23 décembre 2026', [
+        'Méthode et dossiers : les mentions « en cours de contrôle » et « relecture en cours » sont remplacées par un état daté (les contenus ajoutés après le 15 octobre 2026 ne figurent pas encore tous au registre). La liste « Dernières vérifications » ajoute le dossier Fiscalité et la rubrique Mesures.',
+        'Ce que donnent les mesures : la mention « Fiche vérifiée » devient « Sources relues », car les fiches ne sont pas encore inscrites au registre de vérification ; les titres des textes officiels cités ne sont plus coupés au milieu d’un mot (salaire minimum, âge de la pension, impôt des sociétés, hausse de TVA, impôt sur la fortune).',
+        'Clarté : sigles développés à leur première apparition (SMIC, CDI, ISF, IFI, IMV, OLO, INASTI…) ; chiffres des résumés complétés par leur année et leur point de comparaison (électricité, chauffage, pensions, diplômés, dette 1993-2007) ; phrases ambiguës réécrites, sans changement de chiffre. Citation de l’OCDE sur l’aide au développement traduite.',
+        'Emploi : la hausse du nombre de personnes en invalidité est nuancée d’après l’INAMI (+1,6 % en 2025 une fois retiré l’effet du relèvement de l’âge de la pension).',
+    ]),
     ('22 décembre 2026', [
         'Nouvelle page : allocations de chômage en Belgique (montants valables depuis le 1er septembre 2026, conditions, durée), d’après les feuilles info et le barème de l’ONEM.',
         'Gouvernements : tableau récapitulatif des gouvernements fédéraux depuis 1999 et réponse sourcée à la question « combien y a-t-il de gouvernements en Belgique ? ».',

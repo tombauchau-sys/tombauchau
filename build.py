@@ -661,7 +661,7 @@ def build_dossier(name):
     idl = '__IDEES_' + name.upper() + '__'
     auth = [a for _, a in authors_of(name)]
     de = lambda a: ('d’' if a[:1] in 'AEIOUYÉÈÊÂÎÔŒ' else 'de ') + a
-    who = ('les analyses ' + de(', '.join(auth[:-1])) + ' et ' + auth[-1]) if len(auth) > 1 else ('l’analyse ' + de(auth[0]) if auth else 'les lectures des grands courants de pensée')
+    who = ('les analyses ' + de(', '.join(auth[:-1])) + (', ainsi que ' if ' et ' in auth[-1] else ' et ') + auth[-1]) if len(auth) > 1 else ('l’analyse ' + de(auth[0]) if auth else 'les lectures des grands courants de pensée')
     band_top = ('<section class="band grain idlink" aria-label="Deux rubriques"><div class="wrap"><p><b>Ici, les faits</b> : données des administrations, statistiques européennes, études. '
                 f'<b>Les idées</b> ({who}, et les lectures des courants de pensée) sont dans la rubrique <a href="{idl}">Idées et interprétations →</a></p></div></section>\n')
     m2 = re.search(r'<section class="twomin".*?</section>\n?', body, re.S)
@@ -842,7 +842,7 @@ def build_hub(name):
     data = eurostat_codes(name)
     cards = ''.join(f'<li><b>{n} · {t}</b><span>{p}</span></li>' for a, n, t, p in M['cards'])
     au = M['authors']
-    pens_txt = ('Ce qu’en disent ' + ', '.join(au[:-1]) + ' et ' + au[-1] + ' ; et les lectures des grands courants de pensée.') if len(au) > 1 else 'Les lectures des grands courants de pensée, avec leur meilleur argument et leur principale critique.'
+    pens_txt = ('Ce qu’en disent ' + ', '.join(au[:-1]) + (', ainsi que ' if ' et ' in au[-1] else ' et ') + au[-1] + ' ; et les lectures des grands courants de pensée.') if len(au) > 1 else 'Les lectures des grands courants de pensée, avec leur meilleur argument et leur principale critique.'
     qs = home_questions(name)
     doors = (
         '<ol class="doors">'
@@ -1092,6 +1092,87 @@ def mesures_liees(name):
     return SEO.bloc_mesures(name, BM.load()['fiches'], THEME_TITLES[name])
 
 
+
+# Sigles développés à leur première apparition dans le texte courant d’une page
+SIGLES = {
+    'SMIC': 'salaire minimum interprofessionnel de croissance, le salaire minimum français',
+    'CDI': 'contrat à durée indéterminée',
+    'CDD': 'contrat à durée déterminée',
+    'IMV': 'ingreso mínimo vital, le revenu minimum national espagnol',
+    'RSA': 'revenu de solidarité active, le revenu minimum français',
+    'AAH': 'allocation aux adultes handicapés',
+    'ISF': 'impôt de solidarité sur la fortune',
+    'IFI': 'impôt sur la fortune immobilière',
+    'PFU': 'prélèvement forfaitaire unique',
+    'TTF': 'taxe sur les transactions financières',
+    'AVC': 'accidents vasculaires cérébraux',
+    'NO2': 'dioxyde d’azote',
+    'DIW': 'Institut allemand de recherche économique',
+    'SOEP': 'panel socio-économique allemand',
+    'IAB': 'institut de recherche de l’Agence fédérale allemande pour l’emploi',
+    'Dares': 'service statistique du ministère français du Travail',
+    'Drees': 'service statistique du ministère français de la Santé et des Solidarités',
+    'Cnaf': 'Caisse nationale des allocations familiales',
+    'CCMSA': 'Caisse centrale de la Mutualité sociale agricole',
+    'AIReF': 'autorité budgétaire indépendante espagnole',
+    'INPS': 'institut national italien de sécurité sociale',
+    'RTT': 'réduction du temps de travail',
+    'RNB': 'revenu national brut',
+    'PNB': 'produit national brut',
+    'OLO': 'obligation linéaire, le principal emprunt de l’État belge',
+    'INASTI': 'Institut national d’assurances sociales pour travailleurs indépendants',
+    'RER': 'réseau express régional',
+}
+SIGLES_SKIP = {'bibliographie.html', 'registre-verification.html', 'nouveautes.html', 'lexique.html'}
+
+def sigles(fname, html):
+    """Ajoute entre parenthèses le sens d’un sigle à sa première apparition dans le texte courant."""
+    if fname in SIGLES_SKIP or '<main' not in html:
+        return html
+    head, rest = html.split('<main', 1)
+    body, tail = rest.split('</main>', 1) if '</main>' in rest else (rest, '')
+    done = set()
+    def plain(s):
+        return re.sub(r'<[^>]+>', ' ', s)
+    for sig, sens in SIGLES.items():
+        if sig in done:
+            continue
+        parts = re.split(r'(<[^>]+>)', body)
+        depth = {'a': 0, 'script': 0, 'style': 0, 'th': 0, 'h1': 0, 'h2': 0, 'h3': 0, 'h4': 0, 'title': 0}
+        spans = []
+        for i, seg in enumerate(parts):
+            if seg.startswith('<'):
+                m = re.match(r'<(/?)([a-zA-Z0-9]+)', seg)
+                if m:
+                    tag = m.group(2).lower()
+                    if tag in depth:
+                        depth[tag] += -1 if m.group(1) else 1
+                    if tag == 'span' and not seg.endswith('/>'):
+                        if m.group(1):
+                            if spans: spans.pop()
+                        else:
+                            spans.append(('ms-src' in seg) or ('class="src' in seg) or ('srcl' in seg))
+                continue
+            if any(v > 0 for v in depth.values()) or any(spans):
+                continue
+            stop = False
+            for mm in re.finditer(r'(?<![\w-])' + re.escape(sig) + r'(?![\w-])(?!\s*\()(?!\s+(?:activité|socle)\b)', seg):
+                before = plain(''.join(parts[:i])) + seg[:mm.start()]
+                if sens.split(',')[0].lower() in before.lower() or ('(' + sig + ')') in before:
+                    stop = True
+                    break
+                if before.count('«') > before.count('»'):
+                    continue
+                parts[i] = seg[:mm.end()] + f' ({sens})' + seg[mm.end():]
+                done.add(sig)
+                stop = True
+                break
+            if stop:
+                break
+        body = ''.join(parts)
+    return head + '<main' + body + ('</main>' + tail if tail or '</main>' in rest else '')
+
+
 def main():
     artifact = '--artifact' in sys.argv
     jobs = {'index.html': build_home, 'fiche-chomage.html': build_fiche, 'registre-verification.html': build_registre, 'comparer.html': build_comparer, 'lexique.html': build_lexique, 'nouveautes.html': build_nouveautes, 'bibliographie.html': build_biblio, 'gouvernements.html': build_gouv}
@@ -1106,6 +1187,7 @@ def main():
         html, title, desc = fn()
         html = re.sub(r'<nav class="top".*?</nav>', lambda m: nav_html(page_section(fname), fname == 'index.html'), html, count=1, flags=re.S)
         html = shared(html)
+        html = sigles(fname, html)
         site = links(html, 'site')
         left = set(re.findall(r'__(?:HOME|FICHE|EMPLOI|FINANCES|PENSIONS|IMMIGRATION|JUSTICE|SANTE|EDUCATION|INEGALITES|CLIMAT|LOGEMENT|FISCALITE|REGISTRE|COMPARER|LEXIQUE|NOUVEAUTES|BIBLIO|GOUV|MESURES|IDEES_[A-Z]+|THEME_[A-Z]+|ACTUP_[A-Z]+|MAP|DATA|WORLD)__', site))
         if left:
