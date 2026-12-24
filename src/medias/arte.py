@@ -65,7 +65,7 @@ FILMS = {
     debat='Qu’appelle-t-on pénurie : manque de diplômés, de postes financés, difficultés de recrutement ou départs du métier ? Élargir les tâches des infirmiers change la formation, la responsabilité et la rémunération : qui en décide ? Recruter à l’étranger : quel bilan pour le migrant, l’employeur et le pays d’origine ?'),
 'justice': dict(
     titre='Des prisons sans murs, un autre modèle carcéral', serie='ARTE Regards', duree='environ 33 min',
-    url='https://www.arte.tv/fr/videos/111747-003-A/arte-regards/', piste='sous-titres anglais, reformulés en français',
+    url='https://www.arte.tv/fr/videos/111747-003-A/arte-regards/', piste='sous-titres anglais du programme, traduits en français',
     angle='Prisons ouvertes et réinsertion',
     montre='Seehaus, une structure allemande pour jeunes condamnés, et des prisons ouvertes finlandaises : vie collective, formation, responsabilités et règles strictes au service de la réinsertion. Les rencontres « restauratives » présentées réunissent des personnes concernées par des faits semblables, pas forcément les protagonistes d’une même affaire. Le film montre aussi la sélection à l’entrée et des retours en détention fermée.',
     garder='Les participants sont admis sur examen (vers 10:16) : leurs résultats ne peuvent pas être attribués directement au régime ouvert. Les réussites annoncées (vers 04:07) doivent être rapportées aux sorties du dispositif (vers 19:13) : sans le dénominateur, pas de taux de réussite. L’écart de récidive entre l’Allemagne et la Finlande (vers 13:08) dépend des définitions et de la durée de suivi. Un coût journalier n’est pas un bilan complet.',

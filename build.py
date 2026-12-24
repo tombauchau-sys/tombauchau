@@ -158,7 +158,7 @@ def tag_authors(pens):
 
 def split_js(name):
     """Sépare le bloc « Lectures » (rendu des lectures plurielles) du reste du script du dossier."""
-    js = read(f'dossiers/{name}.js').replace('__DATA__', read(f'dossiers/{name}-data.json'))
+    js = sigles_q(read(f'dossiers/{name}.js')).replace('__DATA__', read(f'dossiers/{name}-data.json'))
     a = js.index('var Lx')
     s0 = js.rindex('(function(){', 0, a)
     e = js.index("join('');", js.index("getElementById('reads').innerHTML=", a))
@@ -389,7 +389,9 @@ def idees_section():
     for a in meth:
         idx.setdefault(a, [])
     def key(a):
-        last = a.split(' et ')[0].split()[-1]
+        first = a.split(' et ')[0]
+        m = re.search(r'\b(Van|van|de|De|von|Le) [A-ZÉ]\S+$', first)
+        last = m.group(0) if m and m.group(1) in ('Van', 'van') else first.split()[-1]
         return fold(last)
     items = []
     for a in sorted(idx, key=key):
@@ -518,12 +520,12 @@ MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','sept
 
 def add_cite(body, titre, fname, genre):
     """Encadré « Comment citer » : référence complète, version datée (date de vérification), date de consultation remplie par le navigateur."""
-    m = re.search(r'(?:Dossier|Fiche[^<]*?) vérifiée? le (\d{1,2}(?:er)? \w+ (\d{4}))', body)
+    m = re.search(r'(?:Dossier|Fiche[^<]*?|registre) vérifié(?:e|s)? le (\d{1,2}(?:er)? \w+ (\d{4}))', body)
     ver, an = (m.group(1), m.group(2)) if m else (None, BUILD_DATE[:4])
     url = BASE + fname
     ref = (f'Au plus Juste. ({an}). <i>{titre}</i> [{genre}]' + (f', version du {ver}' if ver else '') +
            f'. Consulté le <span class="cj-today">…</span>, à l’adresse {url}')
-    box = ('<div class="cj-cite"><p class="cj-cite-t">Comment citer ce ' + genre + '</p>'
+    box = ('<div class="cj-cite"><p class="cj-cite-t">Comment citer ' + ('cette ' if genre == 'fiche' else 'ce ') + genre + '</p>'
            '<p class="cj-ref">' + ref + '</p>'
            '<p class="cj-cite-n">Pour un chiffre précis, citez aussi sa source primaire (indiquée sous chaque graphique) : Au plus Juste rassemble et explique des données, il ne les produit pas. Les données de chaque graphique sont téléchargeables (« Voir les données du graphique »).</p>'
            '<button type="button" class="cj-copy">Copier la référence</button></div>')
@@ -547,7 +549,7 @@ def verif_badge(body, name):
     jr = re.search(r'<p class="maj">Journal des corrections(.*?)</p>', body, re.S)
     last = re.findall(r'(\d{1,2}(?:er)? (?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) \d{4})\s*:', jr.group(1)) if jr else []
     corr = f' · dernière correction le {last[-1]}' if last and last[-1] != date else ''
-    badge = ('<p class="maj verif-badge"><span class="vb-ok" aria-hidden="true">✓</span> <b>Dossier vérifié le ' + date + '</b>' + corr +
+    badge = ('<p class="maj verif-badge"><span class="vb-ok" aria-hidden="true">✓</span> <b>Chiffres du registre vérifiés le ' + date + '</b>' + corr +
              f' · {n_aff} affirmations contrôlées à la source · {n_src} sources liées · <a href="__REGISTRE__">voir le registre</a>'
              ' · <a href="__NOUVEAUTES__">corrections</a><br><span class="vb-next">' + nxt[0].upper() + nxt[1:] + '</span></p>')
     return body[:m.start()] + badge + body[m.end():]
@@ -1123,6 +1125,50 @@ SIGLES = {
     'INASTI': 'Institut national d’assurances sociales pour travailleurs indépendants',
     'RER': 'réseau express régional',
 }
+SIGLES_Q = {
+    'BNB': 'Banque nationale de Belgique', 'ETS2': 'marché européen du carbone pour le chauffage et le transport routier',
+    'VDAB': 'service flamand de l’emploi', 'PEB': 'performance énergétique des bâtiments',
+    'KCE': 'Centre fédéral d’expertise des soins de santé', 'ONEM': 'Office national de l’emploi',
+    'INCC': 'Institut national de criminalistique et de criminologie', 'HFCS': 'enquête européenne sur le patrimoine des ménages',
+    'EUROMOD': 'modèle européen de simulation des impôts et des prestations', 'GRAPA': 'garantie de revenus aux personnes âgées',
+    'FSMA': 'autorité belge des services et marchés financiers', 'CDS': 'contrats d’assurance contre le défaut d’un État',
+    'OMT': 'programme de rachat de dettes publiques sans limite annoncé par la Banque centrale européenne',
+    'PEPP': 'programme d’achats d’urgence face à la pandémie', 'BCE': 'Banque centrale européenne',
+    'FMI': 'Fonds monétaire international', 'SPF': 'service public fédéral', 'INAMI': 'Institut national d’assurance maladie-invalidité',
+    'OMS': 'Organisation mondiale de la santé', 'SILC': 'statistiques européennes sur les revenus et les conditions de vie',
+    'ICVS': 'enquête internationale sur les victimes de la criminalité', 'HERMES': 'modèle macroéconomique du Bureau fédéral du Plan',
+    'TIMSS': 'enquête internationale en mathématiques et en sciences', 'PIRLS': 'enquête internationale en lecture',
+    'CCSP': 'Conseil central de surveillance pénitentiaire', 'IBSA': 'Institut bruxellois de statistique et d’analyse',
+    'SLRB': 'Société du logement de la Région de Bruxelles-Capitale', 'CPAS': 'centre public d’action sociale',
+}
+
+def sigles_q(js):
+    """Développe les sigles à leur première apparition dans chaque question de la partie Recherche (variable Q)."""
+    i = js.find('var Q=[')
+    if i < 0:
+        return js
+    j = js.find('\n    ];', i)
+    j = j if j > 0 else js.find('];', i)
+    chunks = re.split(r'(?=\n\s*\{q:)', js[i:j])
+    out = []
+    for ch in chunks:
+        done = set()
+        def fld(m):
+            txt = m.group(2)
+            for sig, sens in SIGLES_Q.items():
+                if sig in done:
+                    continue
+                mm = re.search(r'(?<![\w-])' + re.escape(sig) + r'(?![\w-])(?! \()', txt)
+                if mm:
+                    done.add(sig)
+                    if sens.lower() in txt.lower()[:mm.start()] or txt[mm.end():mm.end() + 2] == ' (' or (txt[mm.start() - 1:mm.start()] == '(' and txt[mm.end():mm.end() + 1] in ')'):
+                        continue
+                    inside = txt[:mm.start()].count('(') > txt[:mm.start()].count(')')
+                    txt = txt[:mm.end()] + ((' [' + sens + ']') if inside else (' (' + sens + ')')) + txt[mm.end():]
+            return m.group(1) + txt + m.group(3)
+        out.append(re.sub(r"(\b(?:q|j|c|vc|v|t|p|x):')([^']*)(')", fld, ch))
+    return js[:i] + ''.join(out) + js[j:]
+
 SIGLES_SKIP = {'bibliographie.html', 'registre-verification.html', 'nouveautes.html', 'lexique.html'}
 
 def sigles(fname, html):

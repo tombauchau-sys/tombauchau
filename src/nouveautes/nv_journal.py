@@ -1,5 +1,11 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('24 décembre 2026', [
+        'Relecture phrase par phrase de tout le site (231 remarques). Les dossiers donnent désormais la même description de la réforme du chômage, de la procédure européenne de déficit excessif et des écarts de santé selon le diplôme ; plusieurs chiffres reçoivent leur année ou leur point de comparaison.',
+        'Partie Recherche des dossiers : les sigles sont développés à leur première apparition dans chaque question (BNB, ETS2, VDAB, KCE…), et les notations de statisticien sont expliquées.',
+        'Méthode : liste des natures de preuve présentée ligne par ligne ; définitions du PIB et du chômage au sens du BIT précisées ; le badge des dossiers indique « Chiffres du registre vérifiés le… ».',
+        'Gouvernements : la mise en suspens de la procédure de déficit excessif (2026) n’est plus « à vérifier » ; report du nouveau Code pénal au 1er septembre 2026 signalé ; taux du bonus pension précisés.',
+    ]),
     ('23 décembre 2026', [
         'Méthode et dossiers : les mentions « en cours de contrôle » et « relecture en cours » sont remplacées par un état daté (les contenus ajoutés après le 15 octobre 2026 ne figurent pas encore tous au registre). La liste « Dernières vérifications » ajoute le dossier Fiscalité et la rubrique Mesures.',
         'Ce que donnent les mesures : la mention « Fiche vérifiée » devient « Sources relues », car les fiches ne sont pas encore inscrites au registre de vérification ; les titres des textes officiels cités ne sont plus coupés au milieu d’un mot (salaire minimum, âge de la pension, impôt des sociétés, hausse de TVA, impôt sur la fortune).',

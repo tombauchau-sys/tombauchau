@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : chiffres vérifiés sur la Belgique et l’Europe">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/accueil.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Comparer les 27 pays de l’Union européenne · Au plus Juste", "url": "https://auplusjuste.be/comparer.html", "description": "Comparer les 27 pays de l’Union sur une trentaine d’indicateurs Eurostat : emploi, finances publiques, santé, éducation, pauvreté, climat, logement.", "inLanguage": "fr", "dateModified": "2026-12-22", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Au plus Juste", "item": "https://auplusjuste.be/"}, {"@type": "ListItem", "position": 2, "name": "Comparer les 27 pays de l’Union européenne", "item": "https://auplusjuste.be/comparer.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Comparer les 27 pays de l’Union européenne · Au plus Juste", "url": "https://auplusjuste.be/comparer.html", "description": "Comparer les 27 pays de l’Union sur une trentaine d’indicateurs Eurostat : emploi, finances publiques, santé, éducation, pauvreté, climat, logement.", "inLanguage": "fr", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Au plus Juste", "item": "https://auplusjuste.be/"}, {"@type": "ListItem", "position": 2, "name": "Comparer les 27 pays de l’Union européenne", "item": "https://auplusjuste.be/comparer.html"}]}]}</script>
 <title>Comparer les 27 pays de l’Union européenne · Au plus Juste</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -1011,6 +1011,7 @@ var CJC=(function(){
   var MEM=['BE','BG','CZ','DK','DE','EE','IE','EL','ES','FR','HR','IT','CY','LV','LT','LU','HU','MT','NL','AT','PL','PT','RO','SI','SK','FI','SE'];
   var EN={BE:'en Belgique',BG:'en Bulgarie',CZ:'en Tchéquie',DK:'au Danemark',DE:'en Allemagne',EE:'en Estonie',IE:'en Irlande',EL:'en Grèce',ES:'en Espagne',FR:'en France',HR:'en Croatie',IT:'en Italie',CY:'à Chypre',LV:'en Lettonie',LT:'en Lituanie',LU:'au Luxembourg',HU:'en Hongrie',MT:'à Malte',NL:'aux Pays-Bas',AT:'en Autriche',PL:'en Pologne',PT:'au Portugal',RO:'en Roumanie',SI:'en Slovénie',SK:'en Slovaquie',FI:'en Finlande',SE:'en Suède'};
   var DE_={BE:'de la Belgique',BG:'de la Bulgarie',CZ:'de la Tchéquie',DK:'du Danemark',DE:'de l’Allemagne',EE:'de l’Estonie',IE:'de l’Irlande',EL:'de la Grèce',ES:'de l’Espagne',FR:'de la France',HR:'de la Croatie',IT:'de l’Italie',CY:'de Chypre',LV:'de la Lettonie',LT:'de la Lituanie',LU:'du Luxembourg',HU:'de la Hongrie',MT:'de Malte',NL:'des Pays-Bas',AT:'de l’Autriche',PL:'de la Pologne',PT:'du Portugal',RO:'de la Roumanie',SI:'de la Slovénie',SK:'de la Slovaquie',FI:'de la Finlande',SE:'de la Suède'};
+  function POUR_(s){return s.replace(/^des /,'pour les ').replace(/^du /,'pour le ').replace(/^de /,'pour ')}
   /* Pays voisins ou proches (frontière terrestre dans l’Union, sinon pays le plus proche) */
   var NB={BE:['FR','NL','DE','LU'],NL:['BE','DE'],LU:['BE','DE','FR'],FR:['BE','LU','DE','IT','ES'],DE:['DK','NL','BE','LU','FR','AT','CZ','PL'],DK:['DE','SE'],SE:['DK','FI'],FI:['SE','EE'],EE:['LV','FI'],LV:['EE','LT'],LT:['LV','PL'],PL:['DE','CZ','SK','LT'],CZ:['DE','PL','SK','AT'],SK:['CZ','PL','HU','AT'],AT:['DE','CZ','SK','HU','SI','IT'],HU:['AT','SK','RO','HR','SI'],SI:['IT','AT','HU','HR'],HR:['SI','HU'],IT:['FR','AT','SI','MT'],MT:['IT'],ES:['FR','PT'],PT:['ES'],IE:['FR'],EL:['BG','CY'],CY:['EL'],BG:['RO','EL'],RO:['BG','HU']};
   var PAL=['#2F6B8F','#7A5195','#3E8E5E','#B07A1F','#8C4A6B','#2B8C8C','#A35D3A','#5B6BB0','#6F7F2E','#9A4C9A'];
@@ -1153,7 +1154,7 @@ var CJC=(function(){
     function render(){
       ttl.textContent='Les chiffres '+DE_[g];
       note.hidden=g==='BE';
-      note.querySelector('b').textContent=dt.name(g);
+      note.querySelector('b').textContent=POUR_(DE_[g]);
       cards.innerHTML='';
       cfg.ind.forEach(function(id){var it=dt.C.i[id],y=dt.ref(id),v=dt.val(id,g,y),eu=dt.val(id,EU,y),rk=dt.rank(id,g,y);
         cards.appendChild(h('div',{'class':'eu-card'},[h('span',{'class':'k',text:it.lab}),h('b',{text:fmt(it,v)}),h('span',{text:(v==null?'pas de donnée en '+y:y+(rk.r?' · '+ord(rk.r)+' sur '+rk.n:''))+(eu!=null?' · Union : '+fmt(it,eu):'')}),h('span',{'class':'src',text:it.src})]))});
@@ -1177,7 +1178,7 @@ var CJC=(function(){
     var be=D.getElementById('q-be'),gen=D.getElementById('q-gen'),note=D.getElementById('q-note');
     MEM.slice().sort(function(a,b){return dt.name(a).localeCompare(dt.name(b),'fr')}).forEach(function(c){sw.appendChild(h('option',{value:c,text:dt.name(c)}))});
     function render(g){
-      be.hidden=g!=='BE';gen.hidden=g==='BE';note.hidden=g==='BE';note.querySelector('b').textContent=dt.name(g);
+      be.hidden=g!=='BE';gen.hidden=g==='BE';note.hidden=g==='BE';note.querySelector('b').textContent=POUR_(DE_[g]);
       if(g==='BE')return;
       gen.innerHTML='';
       groups.forEach(function(gr){

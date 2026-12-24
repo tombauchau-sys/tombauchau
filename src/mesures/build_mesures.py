@@ -75,7 +75,7 @@ def index(d):
         lst += f'<h3>{E(fa)}</h3><ul class="ms-list">{li}</ul>'
     n = len(d['fiches'])
     body = opening('Ce que donnent les mesures', 'Qu’ont réellement donné les politiques prises en Europe ?',
-                   'Des mesures de gauche, de droite et d’austérité,', 'à l’épreuve des études',
+                   'Des mesures défendues à gauche comme à droite,', 'à l’épreuve des études',
                    f'Augmenter le salaire minimum, réduire les allocations de chômage, baisser un impôt, geler les loyers : pour chaque mesure prise en Europe depuis 2000, cette rubrique rassemble ce que les études et les évaluations officielles ont mesuré ensuite, ses conséquences positives comme négatives, et la solidité des preuves. {n} fiche{"s" if n > 1 else ""} publiée{"s" if n > 1 else ""} sur {len(d["panier"])} mesures retenues.')
     crit = ('<ol class="ms-crit"><li>La mesure a été prise depuis 2000 dans plusieurs pays européens, si possible en Belgique.</li>'
             '<li>Elle a été au centre du débat public.</li><li>Elle a été évaluée par des études qui permettent de comparer les pays.</li></ol>'
@@ -123,7 +123,7 @@ def fiche(d, f):
         if not rows: continue
         tr = ''.join(f'<tr><th scope="row">{E(c[0])}</th><td data-l="Effet"><span class="ms-b {v}">{E(c[1])}</span></td><td data-l="Ce que montrent les études">{E(c[2])}</td>'
                      f'<td data-l="Solidité"><span class="ms-pv">{PREUVE[c[3].strip()]}</span></td>'
-                     f'<td data-l="Sources">{", ".join((f"<a href=\"{f['textes'][int(r[2:])][1]}\" rel=\"noopener\">{E(f['textes'][int(r[2:])][0].split(', ')[0])}</a>" if r.startswith('t:') else f"<a href=\"#e-{r}\">{E(f.get('court', {}).get(r, R[r][1]))}</a>") for r in c[4]) or "—"}</td></tr>' for c in rows)
+                     f'<td data-l="Sources">{" ; ".join((f"<a href=\"{f['textes'][int(r[2:])][1]}\" rel=\"noopener\">{E(f['textes'][int(r[2:])][0].split(', ')[0])}</a>" if r.startswith('t:') else f"<a href=\"#e-{r}\">{E(f.get('court', {}).get(r, R[r][1]))}</a>") for r in c[4]) or "—"}</td></tr>' for c in rows)
         cons += (f'<h3>{lab}</h3><table class="ms-tab"><thead><tr><th scope="col">Domaine</th><th scope="col">Effet</th><th scope="col">Ce que montrent les études</th>'
                  f'<th scope="col">Solidité</th><th scope="col">Sources</th></tr></thead><tbody>{tr}</tbody></table>')
     et = ''.join(f'<tr id="e-{e[0]}"><td data-l="Étude"><a href="{e[6]}" rel="noopener">{E(e[2])}</a></td><td data-l="Pays">{E(e[1])}</td><td data-l="Méthode">{E(e[3])}</td>'

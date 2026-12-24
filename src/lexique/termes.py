@@ -143,7 +143,7 @@ T('Pacte de stabilité et de croissance', 'eur',
   'Ensemble de règles européennes, adopté en 1997, qui encadre les finances publiques des États membres autour des valeurs de référence de 3 % du PIB pour le déficit et de 60 % pour la dette. Réformé à plusieurs reprises, il repose depuis avril 2024 sur des plans budgétaires nationaux à moyen terme et une trajectoire de dépenses publiques nettes.',
   al=['PSC', 'règles budgétaires européennes', 'cadre budgétaire européen'], v=[at(FIN, 'f-deficit')])
 T('Procédure pour déficit excessif', 'eur',
-  'Procédure du Pacte de stabilité et de croissance ouverte par le Conseil de l’Union lorsqu’un État dépasse la valeur de référence de déficit (3 % du PIB) ou ne réduit pas assez sa dette. L’État reçoit une trajectoire de correction et peut, en dernier ressort, être sanctionné. Elle a été ouverte pour la Belgique en 2024.',
+  'Procédure du Pacte de stabilité et de croissance ouverte par le Conseil de l’Union lorsqu’un État dépasse la valeur de référence de déficit (3 % du PIB) ou ne réduit pas assez sa dette. L’État reçoit une trajectoire de correction et peut, en dernier ressort, être sanctionné. Elle a été ouverte pour la Belgique en juillet 2024, puis mise en suspens en 2026, la Commission ayant jugé, le 3 juin 2026, la trajectoire convenue respectée.',
   al=['PDE'], v=[at(FIN, 'f-deficit')])
 T('Semestre européen', 'eur',
   'Cycle annuel de coordination des politiques économiques et budgétaires des États membres, mis en place en 2011 : la Commission analyse la situation de chaque pays et le Conseil adopte des recommandations par pays.',

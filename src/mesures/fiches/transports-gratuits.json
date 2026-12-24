@@ -80,7 +80,7 @@
    ]
   ],
   [
-   "Le coût par tonne de CO2 évitée est très élevé par rapport à d’autres politiques climatiques.",
+   "Le coût par tonne de CO₂ évitée est très élevé par rapport à d’autres politiques climatiques.",
    [
     "andor",
     "lieb"
@@ -137,7 +137,7 @@
    "positif"
   ],
   [
-   "Émissions de CO2 (Deutschlandticket)",
+   "Émissions de CO₂ (Deutschlandticket)",
    "baisse modeste",
    "Environ 2,5 millions de tonnes par an, soit environ 3 % des émissions de la voiture particulière, selon l’évaluation commandée par le ministère.",
    "moyenne",
@@ -179,7 +179,7 @@
    "négatif"
   ],
   [
-   "Coût par tonne de CO2 évitée",
+   "Coût par tonne de CO₂ évitée",
    "très élevé",
    "Environ 2 800 € par tonne selon une étude, environ 6 140 € selon une autre, pour le ticket à 9 euros.",
    "moyenne",
@@ -200,7 +200,7 @@
    "négatif"
   ]
  ],
- "bilan": "Rendre les transports publics très bon marché augmente nettement leur fréquentation et améliore la mobilité des ménages modestes. Mais une grande partie des nouveaux trajets sont des loisirs ou remplacent la marche : le trafic automobile ne baisse que de quelques pour cent, ce qui rend le coût par tonne de CO2 évitée très élevé. En Allemagne en 2022, l’afflux de voyageurs a aussi fortement augmenté les retards.",
+ "bilan": "Rendre les transports publics très bon marché augmente nettement leur fréquentation et améliore la mobilité des ménages modestes. Mais une grande partie des nouveaux trajets sont des loisirs ou remplacent la marche : le trafic automobile ne baisse que de quelques pour cent, ce qui rend le coût par tonne de CO₂ évitée très élevé. En Allemagne en 2022, l’afflux de voyageurs a aussi fortement augmenté les retards.",
  "gagnants": [
   [
    "Les usagers des transports publics, anciens et nouveaux, en particulier les ménages modestes, les chômeurs, les jeunes et les personnes âgées.",
@@ -261,7 +261,7 @@
    "Allemagne, 2022",
    "Liebensteiner, Losert, Necker, Neumeier, Paetzold et Wichert (2026), « Almost Fare Free: Impact of a Cheap Public Transport Ticket on Mobility Patterns and Train Delays », CESifo Working Paper 11229, accepté au Journal of Public Economics",
    "Différences de différences sur données de téléphonie, de trafic et de retards",
-   "Trajets en train +34-35 % ; voiture −1,4 à −5 % ; retards régionaux +41 % ; 6 140 € par tonne de CO2",
+   "Trajets en train +34-35 % ; voiture −1,4 à −5 % ; retards régionaux +41 % ; 6 140 € par tonne de CO₂",
    "moyenne",
    "https://www.ifo.de/DocDL/cesifo1_wp11229.pdf"
   ],
@@ -270,7 +270,7 @@
    "Allemagne, 2022",
    "Andor, Dehos, Gillingham, Hansteen et Tomberg (2023), « Public Transport Pricing: An Evaluation of the 9-Euro Ticket and an Alternative Policy Proposal », Ruhr Economic Papers n° 1045",
    "Panel de ménages",
-   "Report de la voiture vers les transports publics seulement marginal ; environ 2 800 € par tonne de CO2",
+   "Report de la voiture vers les transports publics seulement marginal ; environ 2 800 € par tonne de CO₂",
    "faible",
    "https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Ruhr_Economic_Papers/REP_23_1045.pdf"
   ],
@@ -288,7 +288,7 @@
    "Allemagne, 2024-2025",
    "Ministère fédéral des Transports (BMV), troisième rapport intermédiaire de l’évaluation du Deutschlandticket (consortium dirigé par infas), communiqué du 14 avril 2026",
    "Enquêtes mensuelles et sources secondaires",
-   "14,5 millions d’utilisateurs ; environ 2,5 millions de tonnes de CO2 évitées par an",
+   "14,5 millions d’utilisateurs ; environ 2,5 millions de tonnes de CO₂ évitées par an",
    "moyenne",
    "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/027-schnieder-evaluation-deutschlandticket.html"
   ]

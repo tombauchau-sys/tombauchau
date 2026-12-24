@@ -5,7 +5,7 @@
  "question": "Une taxe carbone réduit-elle les émissions, et coûte-t-elle des emplois ou du pouvoir d’achat ?",
  "statut": "Sources relues",
  "verifie": "15 décembre 2026",
- "mesure": "Taxer les énergies fossiles selon le CO2 qu’elles émettent, pour rendre les émissions plus chères et pousser ménages et entreprises à en émettre moins.",
+ "mesure": "Taxer les énergies fossiles selon le CO₂ qu’elles émettent, pour rendre les émissions plus chères et pousser ménages et entreprises à en émettre moins.",
  "episodes": [
   [
    "Suède",
@@ -19,7 +19,7 @@
   [
    "Royaume-Uni",
    "depuis 2013",
-   "« Carbon Price Support » : taxe carbone sur la production d’électricité, passée d’environ 5,9 € à 26 € par tonne de CO2 entre 2013 et 2017.",
+   "« Carbon Price Support » : taxe carbone sur la production d’électricité, passée d’environ 5,9 € à 26 € par tonne de CO₂ entre 2013 et 2017.",
    [
     "ler"
    ]
@@ -203,7 +203,7 @@
    "incertain"
   ]
  ],
- "bilan": "Les taxes carbone européennes réduisent les émissions là où elles s’appliquent : environ −6 à −8 % pour le transport en Suède, environ −26 % par an pour l’électricité britannique, environ −5 % pour l’industrie française. Elles n’ont pas eu d’effet négatif robuste sur l’emploi ni sur la croissance. Leur principal coût est social et politique : elles pèsent plus sur les ménages modestes et ruraux, et la hausse prévue en France a été abandonnée en 2018.",
+ "bilan": "Les taxes carbone européennes réduisent les émissions là où elles s’appliquent : environ −6 à −8 % pour le transport en Suède, des émissions de l’électricité britannique inférieures d’environ 26 % chaque année de 2013 à 2017 à ce qu’elles auraient été sans la taxe, environ −5 % pour l’industrie française. Elles n’ont pas eu d’effet négatif robuste sur l’emploi ni sur la croissance. Leur principal coût est social et politique : elles pèsent plus sur les ménages modestes et ruraux, et la hausse prévue en France a été abandonnée en 2018.",
  "gagnants": [
   [
    "Le climat, dans les secteurs où la taxe s’applique.",
@@ -253,7 +253,7 @@
   [
    "and",
    "Suède, 1990-2005",
-   "Andersson (2019), « Carbon Taxes and CO2 Emissions: Sweden as a Case Study », American Economic Journal: Economic Policy, 11(4), 1-30",
+   "Andersson (2019), « Carbon Taxes and CO₂ Emissions: Sweden as a Case Study », American Economic Journal: Economic Policy, 11(4), 1-30",
    "Contrôle synthétique (pays de l’OCDE comparables)",
    "Émissions du transport −11 %, dont 6,3 % dus à la taxe ; demande d’essence trois fois plus sensible à la taxe qu’au prix",
    "moyenne",
@@ -262,7 +262,7 @@
   [
    "yu",
    "Suède",
-   "Yu (2023), « Carbon Taxes and CO2 Emissions: A Replication of Andersson », Economics (De Gruyter)",
+   "Yu (2023), « Carbon Taxes and CO₂ Emissions: A Replication of Andersson », Economics (De Gruyter)",
    "Réplication",
    "Émissions du transport par habitant −7,7 % dues à la taxe carbone",
    "moyenne",
@@ -273,7 +273,7 @@
    "Royaume-Uni, 2013-2017",
    "Leroutier (2022), « Carbon pricing and power sector decarbonization: Evidence from the UK », Journal of Environmental Economics and Management, 111, 102580",
    "Contrôle synthétique (pays européens)",
-   "Émissions de l’électricité −26 % par an, au moins 80 % dus à la taxe",
+   "Émissions de l’électricité inférieures d’environ 26 % chaque année à ce qu’elles auraient été sans la taxe, au moins 80 % de l’écart étant dû à la taxe",
    "moyenne",
    "https://econpapers.repec.org/RePEc:hal:psewpa:halshs-03265636"
   ],

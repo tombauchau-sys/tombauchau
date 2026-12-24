@@ -44,7 +44,7 @@
   },
   {
    "date": "1980-1987",
-   "texte": "En juillet 1980, le déficit de l’État (230 milliards de francs, environ 5,7 milliards d’euros) risque de monter à 730 milliards en 1985 si rien ne change. Le gouvernement Martens-Gol (1981-1985) mène une austérité sévère.",
+   "texte": "En juillet 1980, le déficit de l’État (230 milliards de francs, environ 5,7 milliards d’euros au taux de conversion, bien davantage en euros d’aujourd’hui) risque de monter à 730 milliards en 1985 si rien ne change. Le gouvernement Martens-Gol (1981-1985) mène une austérité sévère.",
    "refs": [
     [
      "dw",
@@ -153,7 +153,7 @@
  "emploi": [
   {
    "date": "1866-1921",
-   "texte": "Pendant près d’un siècle, le Code pénal punit les grèves et les « coalitions » ouvrières : l’article 310, adopté en 1866, est durci en 1892 (de un mois à deux ans de prison). Il n’est abrogé que le 24 mai 1921.",
+   "texte": "Pendant plus d’un demi-siècle, le Code pénal punit les grèves et les « coalitions » ouvrières : l’article 310, adopté en 1866, est durci en 1892 (d’un mois à deux ans de prison). Il n’est abrogé que le 24 mai 1921.",
    "refs": [
     [
      "dw",
@@ -311,7 +311,7 @@
   },
   {
    "date": "2025-2026",
-   "texte": "La loi-programme du 18 juillet 2025 limite dans le temps les allocations de chômage, à deux ans au maximum, à partir du 1er mars 2026 ; les travailleurs ayant un long passé professionnel en restent exemptés. Jusque-là, les allocations après un emploi n’avaient pas de durée maximale, sauf refus d’un emploi convenable. Le 10 septembre 2026, la Cour constitutionnelle confirme la réforme dans son ensemble, mais annule une partie du régime transitoire.",
+   "texte": "La loi-programme du 18 juillet 2025 limite dans le temps les allocations de chômage, à deux ans au maximum. Les nouvelles règles s’appliquent aux demandes introduites depuis le 1er mars 2026 ; pour les personnes déjà au chômage, le droit prend fin par vagues à partir du 1er janvier 2026, jusqu’au 30 juin 2030 au plus tard. Les travailleurs ayant un long passé professionnel en restent exemptés. Jusque-là, les allocations après un emploi n’avaient pas de durée maximale, sauf refus d’un emploi convenable. Le 10 septembre 2026, la Cour constitutionnelle confirme la réforme dans son ensemble, mais annule une partie du régime transitoire.",
    "refs": [
     [
      "pob",
@@ -425,7 +425,7 @@
   },
   {
    "date": "1984",
-   "texte": "Création de la Cour d’arbitrage, chargée de trancher les conflits entre lois fédérales, décrets et ordonnances régionales ou communautaires. Elle est devenue la Cour constitutionnelle. Elle prend le nom de Cour constitutionnelle en 2007 ; elle compte douze juges, six néerlandophones et six francophones, pour moitié juristes de carrière et pour moitié anciens parlementaires.",
+   "texte": "Création de la Cour d’arbitrage, chargée de trancher les conflits entre lois fédérales, décrets et ordonnances régionales ou communautaires. Elle prend le nom de Cour constitutionnelle en 2007 ; elle compte douze juges, six néerlandophones et six francophones, pour moitié juristes de carrière et pour moitié anciens parlementaires.",
    "refs": [
     [
      "dw",
@@ -704,7 +704,7 @@
  "immigration": [
   {
    "date": "1840-1850",
-   "texte": "La Belgique est alors un pays d’émigration : après la maladie de la pomme de terre de 1845-1846, des milliers de Belges partent, vers la Wallonie, le nord de la France ou plus loin, avec l’encouragement des autorités.",
+   "texte": "La Belgique est alors un pays d’émigration : après la maladie de la pomme de terre de 1845-1846, des milliers de Flamands quittent la Flandre, pour la Wallonie, le nord de la France ou plus loin, avec l’encouragement des autorités.",
    "refs": [
     [
      "dw",

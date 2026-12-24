@@ -7256,7 +7256,7 @@
       "p": "347-383",
       "pts": [
        "Police : fusion des six zones de police bruxelloises ; un inspecteur de quartier pour 2 000 habitants ; recrutement en 90 jours au plus.",
-       "Justice pénale : nouveau Code pénal applicable le 9 avril 2026 ; libération conditionnelle plus tardive (3/5 de la peine pour les délits sexuels, 3/4 pour les récidivistes) une fois la surpopulation réduite ; déchéance de nationalité possible pour certains crimes graves.",
+       "Justice pénale : nouveau Code pénal applicable le 9 avril 2026 (entrée en vigueur reportée depuis au 1er septembre 2026) ; libération conditionnelle plus tardive (3/5 de la peine pour les délits sexuels, 3/4 pour les récidivistes) une fois la surpopulation réduite ; déchéance de nationalité possible pour certains crimes graves.",
        "Prisons : Masterplan IV ; près de 40 % des détenus en détention préventive (constat) ; location de places de prison à l’étranger à l’étude."
       ]
      },
@@ -7289,7 +7289,7 @@
    "contexte": [
     {
      "date": "9 juin 2024",
-     "texte": "Vlaams Belang et PTB-PVDA, partis situés aux marges du paysage politique, détiennent ensemble 35 sièges sur 150 (30 en 2019) : en pratique, la majorité de 76 sièges doit se trouver parmi 115 à 120 sièges.",
+     "texte": "Vlaams Belang et PTB-PVDA, avec lesquels les autres partis excluent de gouverner, détiennent ensemble 35 sièges sur 150 (30 en 2019) : en pratique, la majorité de 76 sièges doit se trouver parmi 115 à 120 sièges.",
      "src": [
       [
        "Delwit, Politics in Belgium (Éd. de l’ULB, 2025, relu par les pairs), p. 326",
@@ -7587,7 +7587,7 @@
      "date_txt": "Mai-juin 2026",
      "d": "social",
      "titre": "Réforme des pensions",
-     "texte": "Pour les pensions qui prennent cours à partir du 1er janvier 2027 : malus par année de départ anticipé de 2 % pour les personnes nées de 1961 à 1965, 4 % pour celles nées de 1966 à 1974 et 5 % à partir de 1975, sauf pour qui totalise 35 années d’au moins 156 jours et 7 020 jours de travail ; bonus de même taux par année de report. L’accord prévoyait des taux par période (2 % jusqu’en 2030, 4 % jusqu’en 2040, puis 5 %) : la loi les fixe par année de naissance. Départ à 60 ans après 42 années d’au moins 234 jours ; alignement progressif des pensions des fonctionnaires.",
+     "texte": "Pour les pensions qui prennent cours à partir du 1er janvier 2027 : malus par année de départ anticipé de 2 % pour les personnes nées de 1961 à 1965, 4 % pour celles nées de 1966 à 1974 et 5 % à partir de 1975, sauf pour qui totalise 35 années d’au moins 156 jours et 7 020 jours de travail ; bonus de 2 %, 4 % ou 5 % par année de report, également selon l’année de naissance (5 % à partir de 1973). L’accord prévoyait des taux par période (2 % jusqu’en 2030, 4 % jusqu’en 2040, puis 5 %) : la loi les fixe par année de naissance. Départ à 60 ans après 42 années d’au moins 234 jours ; alignement progressif des pensions des fonctionnaires.",
      "src": [
       [
        "Moniteur belge (numac 2026003854)",
@@ -7671,7 +7671,7 @@
      "date_txt": "Juin-juillet 2025",
      "d": "eco",
      "titre": "Trajectoire européenne : correction du déficit d’ici 2029",
-     "texte": "Le Conseil de l’Union accorde sept ans d’ajustement au lieu de quatre : croissance des dépenses nettes limitée à 3,6 % en 2025, 2,5 % en 2026 et 2027, 2,1 % en 2028 et 2029 ; clause dérogatoire pour la défense activée pour 2025-2028.",
+     "texte": "Le Conseil de l’Union accorde sept ans d’ajustement au lieu de quatre : croissance des dépenses nettes limitée à 3,6 % en 2025, 2,5 % en 2026 et 2027, 2,1 % en 2028 et 2029 ; clause dérogatoire pour la défense activée pour 2025-2028. En 2026, la procédure est mise en suspens : la Commission a jugé, le 3 juin 2026, les mesures belges suivies d’effet, et la recommandation du Conseil du 3 juillet 2026 (document 11113/26) le rappelle.",
      "src": [
       [
        "Conseil de l’UE, 20 juin 2025",
@@ -7682,8 +7682,7 @@
        "https://economy-finance.ec.europa.eu/economic-governance-framework/stability-and-growth-pact/corrective-arm-excessive-deficit-procedure/excessive-deficit-procedures-overview/belgium_en"
       ]
      ],
-     "v": "officiel",
-     "verif": "Mise en suspens de la procédure en 2026 : un document du Conseil (11113/26, 3 juillet 2026) l’indique, mais aucune décision formelle n’est listée par la Commission ; à confirmer."
+     "v": "officiel"
     },
     {
      "date": "2025-12-31",
