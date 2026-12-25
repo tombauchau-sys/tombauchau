@@ -993,6 +993,20 @@ def _mesures():
     return out
 
 
+def _ia():
+    """Rubrique « Intelligence artificielle et souveraineté » : volets publiés."""
+    sys.path.insert(0, str(SRC / 'ia'))
+    import build_ia as BI
+    pages, icss, js = BI.build(read, NAV_SIMPLE, A11Y_INIT)
+    fiche = read('fiche/fiche-chomage.html')
+    css = fiche[fiche.index('<style>') + 7:fiche.index('</style>')] + read('dossiers/dossier.css') + icss
+    out = {}
+    for f, (body, title, desc) in pages.items():
+        head = f'<title>{title}</title>\n' + FONTS + '<style>' + css + '</style>\n'
+        out[f] = (lambda h=head + NAV_SIMPLE + body + '<script>' + js + '</script>\n', t=title, d=desc: (h, t, d))
+    return out
+
+
 def build_nouveautes():
     """Page « Nouveautés et corrections » : journal du site, journaux des dossiers (repris automatiquement) et calendrier des prochaines mises à jour."""
     import html as H
@@ -1223,6 +1237,7 @@ def main():
     artifact = '--artifact' in sys.argv
     jobs = {'index.html': build_home, 'fiche-chomage.html': build_fiche, 'registre-verification.html': build_registre, 'comparer.html': build_comparer, 'lexique.html': build_lexique, 'nouveautes.html': build_nouveautes, 'bibliographie.html': build_biblio, 'gouvernements.html': build_gouv}
     jobs.update(_mesures())
+    jobs.update(_ia())
     jobs['allocations-chomage.html'] = build_alloc
     for n in DOSSIERS:
         jobs[f'dossier-{n}.html'] = (lambda n=n: build_dossier(n))
