@@ -1237,7 +1237,7 @@ def main():
     artifact = '--artifact' in sys.argv
     jobs = {'index.html': build_home, 'fiche-chomage.html': build_fiche, 'registre-verification.html': build_registre, 'comparer.html': build_comparer, 'lexique.html': build_lexique, 'nouveautes.html': build_nouveautes, 'bibliographie.html': build_biblio, 'gouvernements.html': build_gouv}
     jobs.update(_mesures())
-    jobs.update(_ia())
+    # jobs.update(_ia())  # volet « L’État lui-même » retiré le 25/12/2026 pour être refait (lien trop faible avec l’IA)
     jobs['allocations-chomage.html'] = build_alloc
     for n in DOSSIERS:
         jobs[f'dossier-{n}.html'] = (lambda n=n: build_dossier(n))

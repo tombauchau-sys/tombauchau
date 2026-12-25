@@ -1,7 +1,7 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('25 décembre 2026', [
-        'Nouvelle rubrique « Intelligence artificielle et souveraineté », premier volet publié : <a href="ia-souverainete-etat.html">Un algorithme peut-il décider à la place d’un fonctionnaire ?</a> Usages de l’IA dans les administrations (OCDE), affaires SyRI et des allocations aux Pays-Bas, règles européennes et engagements belges, avec leurs sources officielles.',
+        'Rubrique « Intelligence artificielle et souveraineté » : la première page, mise en ligne le matin, est retirée pour être refaite. Elle s’appuyait trop sur deux affaires néerlandaises qui concernaient des systèmes automatisés de détection de la fraude, pas l’intelligence artificielle au sens actuel.',
         'Vérifications à la source (Moniteur belge, Chambre, Eurostat) : la hausse de la TVA sur l’électricité de 2015 est rattachée à l’arrêté royal du 23 août 2015 ; l’annulation de la loi de prolongation de Doel 1 et 2 par la Cour constitutionnelle (2020) est précisée ; le plafond de 85 000 € est rattaché à l’arrêté royal du 6 octobre 2025.',
         'Emploi : une valeur européenne corrigée (20,8 %). Finances : lecture des effets du Pacte de stabilité précisée.',
     ]),
