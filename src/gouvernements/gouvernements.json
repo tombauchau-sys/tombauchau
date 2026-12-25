@@ -4453,7 +4453,7 @@
      "date_txt": "Juin 2015",
      "d": "eco",
      "titre": "Prolongation de Doel 1 et Doel 2",
-     "texte": "La loi modifie celle de 2003 sur la sortie du nucléaire pour reporter l’arrêt des réacteurs Doel 1 et Doel 2, au nom de la sécurité d’approvisionnement. En 2020, la Cour constitutionnelle se prononce sur cette loi après un arrêt de la Cour de justice de l’Union exigeant une évaluation des incidences sur l’environnement.",
+     "texte": "La loi modifie celle de 2003 sur la sortie du nucléaire pour reporter l’arrêt des réacteurs Doel 1 et Doel 2, au nom de la sécurité d’approvisionnement. En 2020, la Cour constitutionnelle annule cette loi (arrêt 34/2020), faute de l’évaluation des incidences sur l’environnement exigée par la Cour de justice de l’Union ; elle en maintient les effets au plus tard jusqu’au 31 décembre 2022.",
      "src": [
       [
        "Chambre, dossier DOC 54 0967",
@@ -4473,7 +4473,7 @@
      "date_txt": "Août 2015",
      "d": "eco",
      "titre": "Loi-programme de juillet 2015",
-     "texte": "Elle contient notamment la « taxe Caïman », qui impose les revenus des constructions juridiques (trusts, fondations) comme s’ils étaient perçus directement.",
+     "texte": "Elle contient notamment la « taxe Caïman », qui impose les revenus des constructions juridiques (trusts, fondations) comme s’ils étaient perçus directement (articles 39 et 42). La hausse de la TVA sur l’électricité des ménages, de 6 % à 21 % au 1er septembre 2015, ne figure pas dans cette loi : elle vient de l’arrêté royal du 23 août 2015.",
      "src": [
       [
        "Chambre, dossier DOC 54 1125",
@@ -4485,8 +4485,7 @@
       ]
      ],
      "v": "officiel",
-     "ref": "Loi-programme du 10 août 2015 ; adoptée le 24 juillet 2015 ; Moniteur belge du 18 août 2015",
-     "verif": "Taxe Caïman confirmée (articles 39 et 42) ; hausse de la TVA sur l’électricité à confirmer dans le texte de la loi."
+     "ref": "Loi-programme du 10 août 2015 ; adoptée le 24 juillet 2015 ; Moniteur belge du 18 août 2015"
     },
     {
      "date": "2015-08-21",
@@ -7411,7 +7410,7 @@
      "date_txt": "Juillet 2025",
      "d": "eco",
      "titre": "Volet fiscal de la loi-programme de juillet 2025",
-     "texte": "Réserve de liquidation : délai ramené de 5 à 3 ans, précompte porté de 5 % à 6,5 % ; « exit tax » pour les sociétés qui quittent la Belgique ; régime du carried interest ; régularisation fiscale ; plafond des cotisations patronales au-delà de 85 000 € par trimestre ; indexation limitée des pensions les plus élevées de 2025 à 2029.",
+     "texte": "Réserve de liquidation : délai ramené de 5 à 3 ans, précompte porté de 5 % à 6,5 % ; « exit tax » pour les sociétés qui quittent la Belgique ; régime du carried interest ; régularisation fiscale ; plafond des cotisations patronales au-delà de 85 000 € par trimestre (montant fixé par l’arrêté royal du 6 octobre 2025) ; indexation limitée des pensions les plus élevées de 2025 à 2029.",
      "src": [
       [
        "Chambre, dossier DOC 56 0909",

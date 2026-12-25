@@ -1,5 +1,9 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('25 décembre 2026', [
+        'Vérifications à la source (Moniteur belge, Chambre, Eurostat) : la hausse de la TVA sur l’électricité de 2015 est rattachée à l’arrêté royal du 23 août 2015 ; l’annulation de la loi de prolongation de Doel 1 et 2 par la Cour constitutionnelle (2020) est précisée ; le plafond de 85 000 € est rattaché à l’arrêté royal du 6 octobre 2025.',
+        'Emploi : une valeur européenne corrigée (20,8 %). Finances : lecture des effets du Pacte de stabilité précisée.',
+    ]),
     ('24 décembre 2026', [
         'Relecture phrase par phrase de tout le site (231 remarques). Les dossiers donnent désormais la même description de la réforme du chômage, de la procédure européenne de déficit excessif et des écarts de santé selon le diplôme ; plusieurs chiffres reçoivent leur année ou leur point de comparaison.',
         'Partie Recherche des dossiers : les sigles sont développés à leur première apparition dans chaque question (BNB, ETS2, VDAB, KCE…), et les notations de statisticien sont expliquées.',
