@@ -206,7 +206,7 @@
   function draw(num,lab,src){
     var c=D.createElement('canvas'),S=1080;c.width=S;c.height=S;var x=c.getContext('2d'),P=84;
     x.fillStyle='#F7F6F2';x.fillRect(0,0,S,S);x.fillStyle='#C9773A';x.fillRect(0,0,S,18);
-    var F='"Instrument Sans",system-ui,sans-serif';
+    var F='"Source Sans 3",system-ui,sans-serif';
     x.fillStyle='#1E1914';x.font='700 30px '+F;x.fillText('AU PLUS JUSTE',P,110);
     x.fillStyle='#6A665F';x.font='500 28px '+F;x.fillText(D.title.split(' · ')[0],P,152);
     var fs=230;x.font='700 '+fs+'px '+F;while(x.measureText(num).width>S-2*P&&fs>90){fs-=10;x.font='700 '+fs+'px '+F}
@@ -229,7 +229,7 @@
     bt.setAttribute('aria-label','Télécharger une image de ce chiffre : '+b.textContent.trim()+' '+sp.textContent.trim());
     bt.addEventListener('click',function(){
       var go=function(){save(draw(b.textContent.replace(/\s+/g,' ').trim(),sp.textContent.replace(/\s+/g,' ').trim(),sr?sr.textContent.replace(/\s+/g,' ').trim():'voir la page'),'au-plus-juste-'+((location.pathname.split('/').pop()||'page').replace('.html',''))+'-'+(i+1)+'.png')};
-      if(D.fonts&&D.fonts.load)D.fonts.load('700 40px "Instrument Sans"').then(go,go);else go();
+      if(D.fonts&&D.fonts.load)D.fonts.load('700 40px "Source Sans 3"').then(go,go);else go();
     });
     f.appendChild(bt);
   });

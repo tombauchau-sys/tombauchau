@@ -1088,7 +1088,7 @@ def build_nouveautes():
 def build_404():
     """Page d’erreur servie par GitHub Pages pour une adresse inconnue."""
     li = ''.join(f'<li><a href="/theme-{n}.html">{t}</a></li>' for n, t in THEME_TITLES.items())
-    (ROOT / '404.html').write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page introuvable · Au plus Juste</title><link rel="stylesheet" href="/fonts/fonts.css"><style>body{margin:0;background:#FFF4E2;color:#1E1914;font:18px/1.6 "Instrument Sans",system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:12vh 24px}h1{font:400 clamp(40px,8vw,72px)/1.05 "Instrument Serif",Georgia,serif;margin:0 0 20px}a{color:inherit}ul{columns:2;padding-left:1.1em}</style></head><body><main><h1>Cette page n’existe pas.</h1><p>L’adresse est peut-être incomplète ou ancienne. <a href="/">Retour à l’accueil</a></p><h2>Les dossiers</h2><ul>' + li + '</ul></main></body></html>\n', encoding='utf-8')
+    (ROOT / '404.html').write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page introuvable · Au plus Juste</title><link rel="stylesheet" href="/fonts/fonts.css"><style>body{margin:0;background:#FFF4E2;color:#1E1914;font:18px/1.6 "Source Sans 3",system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:12vh 24px}h1{font:400 clamp(40px,8vw,72px)/1.05 "EB Garamond",Georgia,serif;margin:0 0 20px}a{color:inherit}ul{columns:2;padding-left:1.1em}</style></head><body><main><h1>Cette page n’existe pas.</h1><p>L’adresse est peut-être incomplète ou ancienne. <a href="/">Retour à l’accueil</a></p><h2>Les dossiers</h2><ul>' + li + '</ul></main></body></html>\n', encoding='utf-8')
 
 
 def build_alloc():
@@ -1237,7 +1237,7 @@ def main():
     artifact = '--artifact' in sys.argv
     jobs = {'index.html': build_home, 'fiche-chomage.html': build_fiche, 'registre-verification.html': build_registre, 'comparer.html': build_comparer, 'lexique.html': build_lexique, 'nouveautes.html': build_nouveautes, 'bibliographie.html': build_biblio, 'gouvernements.html': build_gouv}
     jobs.update(_mesures())
-    # jobs.update(_ia())  # volet « L’État lui-même » retiré le 25/12/2026 pour être refait (lien trop faible avec l’IA)
+    jobs.update(_ia())
     jobs['allocations-chomage.html'] = build_alloc
     for n in DOSSIERS:
         jobs[f'dossier-{n}.html'] = (lambda n=n: build_dossier(n))

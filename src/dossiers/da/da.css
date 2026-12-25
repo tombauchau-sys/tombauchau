@@ -1,6 +1,6 @@
 /* Direction artistique v1 « le crayon du vérificateur » (13/12/2026) : composants préfixés da- */
 :root{--da:1;--paper:#FFF4E2;--ink:#1E1914;--lilac:#9C98F0;--orange:#F09A3E;--pencil:#B02E1B;--pink:#EFA3CB;--soft:#6B6157;
---serif:'Instrument Serif',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif;--hand:'Caveat',cursive;
+--serif:'EB Garamond',Garamond,Georgia,serif;--sans:'Source Sans 3',system-ui,sans-serif;--hand:'Source Sans 3',system-ui,sans-serif;
 --s-1:14px;--s0:18px;--s1:23px;--s2:32px;--s3:48px;--s4:76px;--gut:clamp(20px,5vw,72px);--railw:0px}
 @media (min-width:901px){:root{--da:1;--railw:120px}}
 /* rail des chapitres */
@@ -141,3 +141,7 @@
 .da-more>summary li::before{content:'—';margin-right:.45em;color:var(--pencil)}
 .da-more[open]>summary ul{display:none}
 @media print{.da-more>summary{display:none}}
+/* Notes : style sobre, sans écriture manuscrite ni inclinaison (25/12/2026) */
+.da-note{font:600 12px/1.35 var(--sans)!important;letter-spacing:.07em;text-transform:uppercase;color:inherit!important;opacity:.8}
+.da-n-open,.da-n-fig,.da-n-src{transform:none!important}
+@media (max-width:700px){.da-mk{white-space:normal!important}}

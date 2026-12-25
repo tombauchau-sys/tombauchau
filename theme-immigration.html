@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Au plus Juste : Immigration en Belgique : l’essentiel en deux minutes">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://auplusjuste.be/og/immigration.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Immigration en Belgique : l’essentiel en deux minutes", "url": "https://auplusjuste.be/theme-immigration.html", "description": "Immigration et asile en Belgique : population née à l’étranger, demandes d’asile, emploi des immigrés, recherche. Chiffres vérifiés.", "inLanguage": "fr", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Au plus Juste", "item": "https://auplusjuste.be/"}, {"@type": "ListItem", "position": 2, "name": "Immigration et asile", "item": "https://auplusjuste.be/theme-immigration.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://auplusjuste.be/#site", "name": "Au plus Juste", "url": "https://auplusjuste.be/", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Au plus Juste"}, "description": "Outil citoyen de chiffres vérifiés sur la Belgique et l’Europe, avec sources, définitions et limites."}, {"@type": "WebPage", "name": "Immigration en Belgique : l’essentiel en deux minutes", "url": "https://auplusjuste.be/theme-immigration.html", "description": "Immigration et asile en Belgique : population née à l’étranger, demandes d’asile, emploi des immigrés, recherche. Chiffres vérifiés.", "inLanguage": "fr", "dateModified": "2026-12-25", "isPartOf": {"@id": "https://auplusjuste.be/#site"}, "author": {"@type": "Organization", "name": "Au plus Juste"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Au plus Juste", "item": "https://auplusjuste.be/"}, {"@type": "ListItem", "position": 2, "name": "Immigration et asile", "item": "https://auplusjuste.be/theme-immigration.html"}]}]}</script>
 <title>Immigration en Belgique : l’essentiel en deux minutes</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -33,9 +33,9 @@
   --brown:#1E1914; --cream:#EDE6DC; --cream-dim:#A69C8F; --hair:#3B332B; --copper:#C9773A;
   --off:#F7F6F2; --ink:#222222; --grey:#6A665F; --rule:#D7D4CC;
   --red:#E2402B; --red-ink:#C0341E; --line:#1A1A1A; --lilac:#9C98F0; --orange:#F09A3E; --pink:#EFA3CB; --mint:#7FB6A3; --blue:#7E9CC4; --peach:#F2A07B;
-  --sans:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
-  --serif:"Instrument Serif","Times New Roman",Georgia,serif;
-  --main:"Caveat","Segoe Print","Bradley Hand",cursive;
+  --sans:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
+  --serif:"EB Garamond",Garamond,Georgia,serif;
+  --main:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1); --ease-io:cubic-bezier(.6,0,.2,1);
   --xgrid:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><path d='M21 21l6 6m0-6l-6 6' stroke='%23453B31' stroke-width='1.2' fill='none'/></svg>");
   --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");
@@ -1222,7 +1222,7 @@ html{overflow-x:clip}
   function draw(num,lab,src){
     var c=D.createElement('canvas'),S=1080;c.width=S;c.height=S;var x=c.getContext('2d'),P=84;
     x.fillStyle='#F7F6F2';x.fillRect(0,0,S,S);x.fillStyle='#C9773A';x.fillRect(0,0,S,18);
-    var F='"Instrument Sans",system-ui,sans-serif';
+    var F='"Source Sans 3",system-ui,sans-serif';
     x.fillStyle='#1E1914';x.font='700 30px '+F;x.fillText('AU PLUS JUSTE',P,110);
     x.fillStyle='#6A665F';x.font='500 28px '+F;x.fillText(D.title.split(' · ')[0],P,152);
     var fs=230;x.font='700 '+fs+'px '+F;while(x.measureText(num).width>S-2*P&&fs>90){fs-=10;x.font='700 '+fs+'px '+F}
@@ -1245,7 +1245,7 @@ html{overflow-x:clip}
     bt.setAttribute('aria-label','Télécharger une image de ce chiffre : '+b.textContent.trim()+' '+sp.textContent.trim());
     bt.addEventListener('click',function(){
       var go=function(){save(draw(b.textContent.replace(/\s+/g,' ').trim(),sp.textContent.replace(/\s+/g,' ').trim(),sr?sr.textContent.replace(/\s+/g,' ').trim():'voir la page'),'au-plus-juste-'+((location.pathname.split('/').pop()||'page').replace('.html',''))+'-'+(i+1)+'.png')};
-      if(D.fonts&&D.fonts.load)D.fonts.load('700 40px "Instrument Sans"').then(go,go);else go();
+      if(D.fonts&&D.fonts.load)D.fonts.load('700 40px "Source Sans 3"').then(go,go);else go();
     });
     f.appendChild(bt);
   });

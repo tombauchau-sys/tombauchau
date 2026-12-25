@@ -237,12 +237,12 @@ GV_DA_CSS = """
 .gv-h4{font-family:var(--serif)!important;font-weight:400!important;font-size:24px!important;letter-spacing:0!important;text-transform:none!important}
 .gv-st{text-transform:none;letter-spacing:0;font-size:13px}
 .gv-eng{position:relative}
-.gv-ari:has(.s-adopte) .gv-eng::before{content:'✓';font:600 24px/1 Caveat,cursive;color:#B02E1B;margin-right:8px}
-.gv-ari:has(.s-non) .gv-eng::before{content:'?';font:600 24px/1 Caveat,cursive;color:#B02E1B;margin-right:8px}
+.gv-ari:has(.s-adopte) .gv-eng::before{content:'✓';font:700 20px/1 var(--sans);color:#B02E1B;margin-right:8px}
+.gv-ari:has(.s-non) .gv-eng::before{content:'?';font:700 20px/1 var(--sans);color:#B02E1B;margin-right:8px}
 .gv-ari:has(.s-abandon) .gv-eng{text-decoration:line-through;text-decoration-color:#B02E1B;text-decoration-thickness:2px}
 .gv-ari:has(.s-partiel) .gv-eng{text-decoration:underline wavy;text-decoration-color:#B02E1B;text-decoration-thickness:1.5px;text-underline-offset:5px}
 .gv-legend-da{font-size:14px;margin:6px 0 14px}
-.gv-legend-da b{font:600 20px Caveat,cursive;color:#B02E1B}
+.gv-legend-da b{font:700 16px var(--sans);color:#B02E1B}
 """
 
 

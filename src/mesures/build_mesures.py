@@ -20,7 +20,7 @@ UNDER = '<svg class="da-under" viewBox="0 0 300 20" preserveAspectRatio="none" a
 
 CSS = '''
 .ms-open{min-height:auto;padding-bottom:clamp(40px,7vh,72px)}
-.ms-open h1{max-width:20ch;font-size:clamp(44px,6.4vw,104px)}
+.ms-open h1{max-width:23ch;font-size:clamp(44px,6.4vw,104px)}
 .ms-open .da-mk{padding:0;margin:0}
 .ms-lede{font-size:18px;line-height:1.6;max-width:68ch;margin:26px 0 0}
 .ms-sec{background:var(--paper);color:var(--ink);padding:clamp(48px,8vh,88px) var(--gut)}
