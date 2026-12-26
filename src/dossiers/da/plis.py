@@ -6,7 +6,7 @@ ACTIFS = {'finances'}   # dossiers concernés ; ajouter les autres après valida
 
 
 def _net(t):
-    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t)).strip()
+    return re.sub(r'[ \t\r\n]+', ' ', re.sub(r'<[^>]+>', '', t)).strip()   # garde les espaces insécables (48 %, 39 065)
 
 
 # Phrases visibles quand la première, seule, prêterait à confusion : numéros des phrases de l’introduction (relues une à une)
