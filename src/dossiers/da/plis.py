@@ -2,7 +2,7 @@
 Rien n’est retiré : tout le texte reste dans la page, et les liens internes ouvrent la bonne partie."""
 import re
 
-ACTIFS = {'finances'}   # dossiers concernés ; ajouter les autres après validation
+ACTIFS = {'finances', 'pensions', 'immigration', 'justice', 'sante', 'education', 'inegalites', 'climat', 'logement', 'fiscalite', 'emploi'}
 
 
 def _net(t):
@@ -13,7 +13,20 @@ def _net(t):
 
 
 # Phrases visibles quand la première, seule, prêterait à confusion : numéros des phrases de l’introduction (relues une à une)
-CHOIX = {'finances': {'tD': (0, 1), 'tN': (2, 3), 'tDw': (0, 1), 'tDc': (0, 2)}}
+COMMUN = {'tDw': (0, 1), 'tDc': (0, -1)}   # leviers : toujours rappeler que le site ne recommande rien
+CHOIX = {
+    'finances': {'tD': (0, 1), 'tN': (2, 3)},
+    'emploi': {'tEc': (0, 1), 'tD': (0, 1), 'tRv': (0, 1)},
+    'pensions': {'tN': (1, 2)},
+    'immigration': {'tN': (0, 1), 'tSt': (1,)},
+    'justice': {'tN': (0, 1), 'tJe': (0, 1)},
+    'sante': {'tN': (0, 1), 'tMo': (1, 2)},
+    'education': {'tN': (0, 1), 'tRg': (0, 1)},
+    'inegalites': {'tN': (0, 1)},
+    'climat': {'tN': (0, 1), 'tFp': (0, 1, 2)},
+    'logement': {'tN': (0, 1), 'tSo': (0, 1)},
+    'fiscalite': {'tN': (0, 1), 'tAs': (1, 2)},
+}
 
 
 def _phrase(sec, nom):
@@ -27,7 +40,12 @@ def _phrase(sec, nom):
     ph = re.split(r'(?<=[.!?])\s+(?=[A-ZÀÉÈÊÎÔ«])', _net(m.group(1)) if m else '')
     if ph[0].startswith('Un film n’est pas'):
         return ' '.join(ph[:2])
-    return ' '.join(ph[n] for n in CHOIX.get(nom, {}).get(k, (0,)))
+    return ' '.join(ph[n] for n in CHOIX.get(nom, {}).get(k, COMMUN.get(k, (0,))))
+
+
+def reglages(nom, main):
+    """Nom du dossier et sujet de chaque fiche (titres des cartes d’origine), ou False si le dossier n’est pas replié."""
+    return (nom, dict(re.findall(r'<a href="#(f-[^"]+)"><span class="n">\d+</span><h3>(.*?)</h3>', main))) if nom in ACTIFS else False
 
 
 def pli(sec, nom, sujets={}):
@@ -73,7 +91,8 @@ def sources(body):
 
 def finir(body):
     for sid in ('f-dette', 'histoire'):
-        body = sous_partie(body, sid)
+        if f'id="{sid}"' in body:
+            body = sous_partie(body, sid)
     body = sources(body)
     i = body.index('id="tS"'); i = body.index('</ol>', i) + 5
     return body[:i] + '<button type="button" class="tout" id="tout" aria-pressed="false">Tout déplier</button>' + body[i:]

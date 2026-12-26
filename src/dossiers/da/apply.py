@@ -72,10 +72,15 @@ def apply(body, name):
     if vb:
         ouv = ouv[:ouv.rindex('</section>')] + '  ' + vb.group(0).replace('class="maj verif-badge"', 'class="maj verif-badge da-vb"') + '\n</section>'
     parts = [_anchors(ouv)] + [S[k] for k in plan['avant']]
+    pl = PL.reglages(name, main)
     for k in ('ch1', 'ch2', 'ch3', 'ch4', 'ch5'):
         parts.append(c5 if k == 'ch5' else chap(k))
-        parts += _fold([S[k2] for k2 in plan[k]])
-    return body[:m0] + pre + rail + '\n' + '\n'.join(parts) + post + body[m1:]
+        parts += _fold([S[k2] for k2 in plan[k]], pl)
+    out = '\n'.join(parts)
+    if pl:
+        out = PL.finir(out)
+        rail = rail.replace('class="da-rail"', 'class="da-rail da-plis"', 1)
+    return body[:m0] + pre + rail + '\n' + out + post + body[m1:]
 
 
 # ---------- plan générique pour les autres dossiers ----------
@@ -167,7 +172,7 @@ def apply_generic(body, name):
             debats[k] = debats.get(k, '') + s
         else:
             lire.append(s)
-    pl = (name, dict(re.findall(r'<a href="#(f-[^"]+)"><span class="n">\d+</span><h3>(.*?)</h3>', main))) if name in PL.ACTIFS else False
+    pl = PL.reglages(name, main)
     half = (len(fiches) + 1) // 2
     f = lambda j: facts[j] if len(facts) > j else None
     num1 = _txt(facts[0][0]) if facts else ''

@@ -232,6 +232,8 @@ import parcours as PV
 sys.path.insert(0, str(SRC / 'seo'))
 import seo as SEO
 SEO_TITLES.update(SEO.TITLES)
+import accroches as ACC
+SEO_TITLES.update(ACC.TITLES)
 AUTHOR = {'@type': 'Organization', 'name': 'Au plus Juste'}
 # Descriptions pour les moteurs de recherche (160 caractères au plus)
 SEO_DESC = {'index.html': 'Outil citoyen : chiffres vérifiés sur la Belgique et l’Europe (dette, emploi, pauvreté, climat, logement), avec sources, définitions et limites.', 'comparer.html': 'Comparer les 27 pays de l’Union sur une trentaine d’indicateurs Eurostat : emploi, finances publiques, santé, éducation, pauvreté, climat, logement.', 'dossier-climat.html': 'Climat et énergie en Belgique : émissions par secteur, renouvelables, nucléaire, dépendance énergétique, prix de l’électricité. Chiffres vérifiés.', 'dossier-education.html': 'Éducation en Belgique : compétences des élèves (PISA), redoublement, décrochage, diplômes et emploi. Chiffres vérifiés, sources et limites.', 'dossier-finances.html': 'Dette, déficit, dépenses par fonction, intérêts et notes des agences : les finances publiques belges en chiffres vérifiés, avec leurs limites.', 'dossier-immigration.html': 'Immigration et asile en Belgique : personnes nées à l’étranger, titres de séjour, demandes d’asile, emploi. Chiffres vérifiés et sources.', 'dossier-inegalites.html': 'Inégalités et pauvreté en Belgique : risque de pauvreté, privations, redistribution, Gini, patrimoine. Chiffres vérifiés, sources et limites.', 'dossier-justice.html': 'Justice et sécurité en Belgique : criminalité enregistrée, chiffre noir, prisons surpeuplées, récidive. Chiffres vérifiés et sources.', 'dossier-logement.html': 'Logement en Belgique : prix, rapport prix/revenu, propriétaires et locataires, coût du logement, logement social. Chiffres vérifiés.', 'dossier-pensions.html': 'Pensions et vieillissement en Belgique : dépenses, niveau des pensions, pauvreté des aînés, âge de départ, réforme. Chiffres vérifiés.', 'dossier-sante.html': 'Santé en Belgique : espérance de vie, années en bonne santé, dépenses, accès aux soins, mortalité évitable. Chiffres vérifiés et sources.', 'lexique.html': 'Lexique de 166 termes politiques, économiques, sociaux et européens : institutions belges, traités (Maastricht, Lisbonne…), statistique.'}
@@ -239,6 +241,7 @@ for _n, _d in SEO_SHORT.items():  # pages de dossier et de thème sans descripti
     SEO_DESC.setdefault(f'dossier-{_n}.html', _d)
     SEO_DESC.setdefault(f'theme-{_n}.html', _d)
 SEO_DESC.update(SEO.DESC)
+SEO_DESC.update(ACC.DESC)
 
 
 
@@ -263,12 +266,17 @@ def jsonld(fname, title, desc):
     return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': data if isinstance(data, list) else [data]}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
 
 
+OG = {'fiche-chomage.html': 'chomage'}
+
+
 def wrap(html, title, desc, fname='index.html'):
     """Version site : document HTML complet avec métadonnées pour les moteurs de recherche."""
     seo = SEO_TITLES.get(fname, title)
     def og_image(fname, seo):
         m = re.match(r'(?:dossier|theme|actu|idees)-([a-z]+)\.html$', fname)
-        slug = m.group(1) if m and (ROOT / 'og' / (m.group(1) + '.png')).exists() else 'accueil'
+        slug = m.group(1) if m else OG.get(fname, fname[:-5])
+        if not (ROOT / 'og' / (slug + '.png')).exists():
+            slug = 'accueil'
         img = BASE + 'og/' + slug + '.png'
         alt = ('Au plus Juste : ' + seo.split(' · ')[0]) if slug != 'accueil' else 'Au plus Juste : chiffres vérifiés sur la Belgique et l’Europe'
         return (f'<meta property="og:image" content="{img}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
@@ -281,7 +289,7 @@ def wrap(html, title, desc, fname='index.html'):
     head = ('<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             f'<meta name="description" content="{e(desc)}">\n'
-            '<meta name="robots" content="index, follow, max-snippet:-1">\n'
+            '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">\n'
             '<meta name="google-site-verification" content="8CY4p_RIcIztYWd81ESIhaF0xvL9GLfE-ciBlfuM7q4">\n'
             f'<link rel="canonical" href="{url}">\n'
             '<link rel="icon" href="/favicon.ico" sizes="48x48">\n'
@@ -1294,6 +1302,7 @@ def main():
         left = set(re.findall(r'__(?:HOME|FICHE|EMPLOI|FINANCES|PENSIONS|IMMIGRATION|JUSTICE|SANTE|EDUCATION|INEGALITES|CLIMAT|LOGEMENT|FISCALITE|REGISTRE|COMPARER|LEXIQUE|NOUVEAUTES|BIBLIO|GOUV|MESURES|IDEES_[A-Z]+|THEME_[A-Z]+|ACTUP_[A-Z]+|MAP|DATA|WORLD)__', site))
         if left:
             sys.exit(f'{fname} : marqueurs non remplacés {left}')
+        ACC.controle(fname, site)
         (ROOT / fname).write_text(dater(fname, wrap(site, title, desc, fname)), encoding='utf-8')
         if artifact:
             outdir.mkdir(exist_ok=True)
