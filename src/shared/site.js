@@ -6,11 +6,25 @@
   /* ---------- Menu mobile ---------- */
   if(nav){
     if(!nav.id)nav.id='navtop';
-    var mb=D.createElement('button');mb.type='button';mb.className='navm';mb.setAttribute('aria-expanded','false');mb.setAttribute('aria-controls',nav.id);
-    mb.innerHTML='<i aria-hidden="true"></i>Menu';
-    mb.addEventListener('click',function(){var o=!nav.classList.contains('open');nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)});
-    nav.insertBefore(mb,nav.firstChild);
-    nav.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&!(a.hasAttribute('data-dd')&&dd.touch())){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+    /* Téléphone : les rubriques restent visibles, sous le pouce ; chacune ouvre son panneau (26/12/2026) */
+    var IC={donnees:'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',dossiers:'<path d="M5 4h14v16H5zM8.5 9h7M8.5 13h7M8.5 17h4"/>',chercher:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>',gouv:'<path d="M3 10l9-6 9 6zM5 20h14M7 10v7M12 10v7M17 10v7"/>',methode:'<path d="M4 12.5l5 5L20 6.5"/>'};
+    var tbar=D.createElement('div'),sh=D.createElement('div'),tcur=null;tbar.className='tabs';tbar.setAttribute('role','group');tbar.setAttribute('aria-label','Rubriques');sh.className='sheet';sh.hidden=true;sh.id='sheet';
+    function tab(k,l,on){var b=D.createElement('button');b.type='button';b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[k]+'</svg>'+l;if(on)b.className='on';tbar.appendChild(b);return b}
+    function shut(back){if(!tcur)return;var c=tcur;tcur=null;sh.hidden=true;c.setAttribute('aria-expanded','false');D.documentElement.classList.remove('sheeton');if(back)c.focus()}
+    [].slice.call(nav.querySelectorAll('a[data-dd]')).forEach(function(a,n){
+      if(n===2){var s=tab('chercher','Chercher');s.addEventListener('click',function(){shut();open()})}
+      var k=a.getAttribute('data-dd').slice(3),p=D.getElementById('dd-'+k),b=tab(k,a.querySelector('.lbl').textContent,a.classList.contains('on'));
+      b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','sheet');
+      b.addEventListener('click',function(){if(tcur===b){shut(true);return}shut();tcur=b;b.setAttribute('aria-expanded','true');sh.innerHTML='<div class="sheet-in '+(p.classList.contains('cols')?'cols':'')+'"><button type="button" class="sheet-x">Fermer</button>'+p.innerHTML+'</div>';sh.hidden=false;D.documentElement.classList.add('sheeton');sh.querySelector('.sheet-x').focus({preventScroll:true})});
+    });
+    sh.addEventListener('click',function(e){if(e.target===sh||e.target.closest('.sheet-x'))shut(true);else if(e.target.closest('a'))shut()});
+    D.addEventListener('keydown',function(e){if(e.key==='Escape')shut(true)});
+    D.body.appendChild(sh);D.body.appendChild(tbar);
+    /* Le réglage d’accessibilité ne recouvre plus le texte */
+    var ab=D.getElementById('a11y'),mq=matchMedia('(max-width:640px)');
+    if(ab){var home=D.createComment('');ab.parentNode.insertBefore(home,ab);
+      var put=function(){if(mq.matches)nav.appendChild(ab);else home.parentNode.insertBefore(ab,home)};put();mq.addEventListener('change',function(){put();shut()});
+      addEventListener('scroll',function(){ab.classList.toggle('mini',scrollY>200)},{passive:true})}
   }
 
   /* ---------- Menus déroulants ---------- */
@@ -98,6 +112,8 @@
     var sb=D.createElement('button');sb.type='button';sb.className='cjs-btn';sb.setAttribute('aria-label','Rechercher dans le site (raccourci : /)');sb.title='Rechercher (/)';
     sb.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>';
     sb.addEventListener('click',open);nav.appendChild(sb);
+    D.querySelectorAll('[data-search]').forEach(function(b){b.addEventListener('click',open)});
+    var rp=D.getElementById('rkPlus');if(rp)rp.addEventListener('click',function(){var c=D.getElementById('rkL').classList.toggle('court');rp.textContent=c?'Voir les 27 pays':'Réduire la liste';rp.setAttribute('aria-expanded',!c)});
     D.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||''))&&!e.target.isContentEditable){e.preventDefault();open()}});
     /* lien partageable : auplusjuste.be/?q=loyers ouvre la recherche */
     try{var q0=new URLSearchParams(location.search).get('q');if(q0)open(q0)}catch(e){}

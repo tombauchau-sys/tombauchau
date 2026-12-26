@@ -94,9 +94,9 @@ def nav_html(active='', home=False):
     T = [(n, THEME_TITLES[n]) for n in DOSSIERS]
     groups = [
         ('donnees', 'Données', h + '#atlas', 'Explorer les chiffres des 27 pays', [('Carte des 27 pays', h + '#atlas', 'Un pays ou deux pays comparés'), ('Classements', h + '#classements', '46 indicateurs, critères expliqués'), ('Comparer les pays', '__COMPARER__', 'Plusieurs pays, plusieurs indicateurs'), ('Taux de chômage', '__FICHE__', 'Belgique, Régions et Union'), ('Allocations de chômage', 'allocations-chomage.html', 'Montants, conditions et durée en 2026')], False),
-        ('dossiers', 'Dossiers', h + '#dossiers', 'Chaque dossier : données et penseurs', [(t, '__THEME_' + n.upper() + '__', '') for n, t in T] + [('Index des auteurs', h + '#idees', '')], True),
-        ('gouv', 'Gouvernements', '__GOUV__', 'Qui a gouverné depuis 1999, et pour quoi faire', [('Chronologie depuis 1999', '__GOUV__', 'Composition, accord, grandes mesures'), ('Gouvernement en fonction', '__GOUV__#g-de-wever', 'De Wever, depuis le 3 février 2025'), ('Gouvernement précédent', '__GOUV__#g-de-croo', 'De Croo, 2020-2025'), ('Ce que donnent les mesures', '__MESURES__', 'Effets mesurés des politiques prises en Europe')], False),
-        ('methode', 'Méthode', h + '#methode', 'Sources, vérification, vocabulaire', [('D’où viennent ces chiffres', h + '#methode', ''), ('Bibliographie (APA 7 et Chicago)', '__BIBLIO__', ''), ('Lexique', '__LEXIQUE__', ''), ('Registre de vérification', '__REGISTRE__', ''), ('Nouveautés et corrections', '__NOUVEAUTES__', ''), ('À propos', h + '#apropos', '')], False),
+        ('dossiers', 'Dossiers', h + '#dossiers', 'Chaque dossier : données et penseurs', [(t, '__THEME_' + n.upper() + '__', '') for n, t in T] + [('Tous les penseurs', 'penseurs.html', '')], True),
+        ('gouv', 'Politiques', '__GOUV__', 'Qui a gouverné, et ce que les mesures ont donné', [('Gouvernements depuis 1999', '__GOUV__', 'Composition, accord, grandes mesures'), ('Gouvernement en fonction', '__GOUV__#g-de-wever', 'De Wever, depuis le 3 février 2025'), ('Gouvernement précédent', '__GOUV__#g-de-croo', 'De Croo, 2020-2025'), ('Ce que donnent les mesures', '__MESURES__', 'Effets mesurés des politiques prises en Europe')], False),
+        ('methode', 'Méthode', 'methode.html', 'Sources, vérification, vocabulaire', [('D’où viennent ces chiffres', 'methode.html', ''), ('Bibliographie (APA 7 et Chicago)', '__BIBLIO__', ''), ('Lexique', '__LEXIQUE__', ''), ('Registre de vérification', '__REGISTRE__', ''), ('Nouveautés et corrections', '__NOUVEAUTES__', ''), ('À propos', 'a-propos.html', '')], False),
     ]
     def grp(g):
         k, lab, href, sub, items, cols = g
@@ -105,18 +105,18 @@ def nav_html(active='', home=False):
         li = ''.join(f'<li><a href="{u}">{H.escape(t)}' + (f'<small>{H.escape(d)}</small>' if d else '') + '</a></li>' for t, u, d in items)
         p = f'  <div class="mdd{" cols" if cols else ""}" id="dd-{k}" hidden><p class="mdd-h">{lab}<span>{sub}</span></p><ul>{li}</ul></div>\n'
         return a + p
-    mark = f'  <a href="{h or "#atlas"}" class="mark" aria-label="Au plus Juste, accueil"><span class="lg" aria-hidden="true"><span class="w1">Au plus </span>J<span class="q"><i class="qq">?</i><i class="uu">u</i></span><span class="w2">ste</span></span></a>\n'
+    mark = f'  <a href="{h or "#gate"}" class="mark" aria-label="Au plus Juste, accueil"><span class="lg" aria-hidden="true"><span class="w1">Au plus </span>J<span class="q"><i class="qq">?</i><i class="uu">u</i></span><span class="w2">ste</span></span></a>\n'
     return ('<nav class="top" aria-label="Navigation principale">\n' + grp(groups[0]) + grp(groups[1]) + mark + grp(groups[2]) + grp(groups[3]) + '</nav>')
 
 
 def page_section(fname):
-    if fname.split('-')[0] in ('dossier', 'idees', 'theme', 'actu'):
+    if fname.split('-')[0] in ('dossier', 'idees', 'theme', 'actu') or fname == 'penseurs.html':
         return 'dossiers'
     if fname in ('comparer.html', 'fiche-chomage.html', 'allocations-chomage.html'):
         return 'donnees'
     if fname == 'gouvernements.html' or fname.startswith('mesure'):
         return 'gouv'
-    if fname in ('lexique.html', 'bibliographie.html', 'registre-verification.html', 'nouveautes.html'):
+    if fname in ('lexique.html', 'bibliographie.html', 'registre-verification.html', 'nouveautes.html', 'methode.html', 'a-propos.html'):
         return 'methode'
     return ''
 
@@ -191,6 +191,9 @@ def read(p):
 
 
 def links(html, mode):
+    # Méthode, À propos et Penseurs ont leur propre page depuis le 26/12/2026
+    for a, b in (('__HOME__#methode', 'methode.html'), ('__HOME__#apropos', 'a-propos.html'), ('__HOME__#idees', 'penseurs.html')):
+        html = html.replace(a, b)
     html = re.sub(r'__([A-Z]+)__#(penseurs|lectures|a-[a-z-]+)', r'__IDEES_\1__#\2', html)
     for ph, (site, art) in PAGES.items():
         html = html.replace(ph, site if mode == 'site' else art)
@@ -224,6 +227,8 @@ SEO_TITLES = {
     'bibliographie.html': 'Bibliographie complète, APA 7 et Chicago · Au plus Juste',
     'gouvernements.html': 'Gouvernements fédéraux belges depuis 1999 · Au plus Juste',
 }
+sys.path.insert(0, str(SRC / 'parcours'))
+import parcours as PV
 sys.path.insert(0, str(SRC / 'seo'))
 import seo as SEO
 SEO_TITLES.update(SEO.TITLES)
@@ -397,7 +402,7 @@ def idees_section():
     for a in sorted(idx, key=key):
         links = ' · '.join(f'<a href="__IDEES_{n.upper()}__#{slug}">{THEME_TITLES[n]}</a>' for n, slug in idx[a])
         if a in meth:
-            links = (links + ' · ' if links else '') + f'<a href="#methode">Comment nous répondons ({meth[a]})</a>'
+            links = (links + ' · ' if links else '') + f'<a href="methode.html">Comment nous répondons ({meth[a]})</a>'
         items.append(f'<li><b>{H.escape(a)}</b>{links}</li>')
     return ('<section class="dz papier idees" id="idees" aria-labelledby="idH"><div class="w">'
             '<p class="kicker" data-r>Rubrique théorique · les auteurs et les courants de pensée</p>'
@@ -454,6 +459,20 @@ def check_anciennes(pages):
     return hits
 
 
+HOME_PARTS = {}
+
+
+def build_part(sid, title, desc):
+    """Pages Méthode, À propos et Penseurs : le texte reste dans src/accueil/body.html."""
+    if not HOME_PARTS:
+        build_home()
+    head = read('accueil/head.html')
+    head = head[:head.index('</style>')] + read('accueil/atlas.css') + '</style>\n'
+    head = re.sub(r'<title>.*?</title>', f'<title>{title}</title>', head, count=1)
+    sec = HOME_PARTS[sid]
+    return head + NAV_SIMPLE + PV.page(PV.sommaire(sec) if sid != 'idees' else sec) + '<script>' + A11Y_INIT + '</script>\n', title, desc
+
+
 def build_home():
     src = apply_ck(read('accueil/head.html'))
     head = src[:src.index('</style>')]
@@ -466,6 +485,20 @@ def build_home():
     for _g in MES.load()['groupes']:
         body = body.replace(f'__MES_{_g}__', MES.group_block(_g))
     body = body.replace('__ACTU_LIST__', ACT.home_list()).replace('__ACTU_MAJ__', ACT.load()['maj_txt']).replace('__IDEES_SECTION__', idees_section())
+    # 26/12/2026 : menu dès l’arrivée, questions en premier, Méthode / À propos / Penseurs sur leur page
+    nav = re.search(r'<nav class="top".*?</nav>', body, re.S).group(0)
+    body = body.replace(nav, '')
+    body, _ = cut_section(body, 'dossiers')
+    for sid in ('idees', 'methode', 'apropos'):
+        body, HOME_PARTS[sid] = cut_section(body, sid)
+    ng = len(json.loads(read('gouvernements/gouvernements.json'))['gouvernements'])
+    nm = len(_mesures()) - 1
+    body = body.replace('<main id="top">', '<main id="top">\n' + PV.questions(dossier_meta) + PV.PREUVE, 1)
+    body = body.replace('<div class="marquee"', PV.portes(ng, nm) + '<div class="marquee"', 1).replace('<section class="intro"', PV.APROPOS + '<section class="intro"', 1)
+    body = body.replace('cliquez sur la carte ←', '<span class="pc">cliquez sur la carte ←</span><span class="tel">touchez un pays ↓</span>')
+    body = body.replace('<p class="rkfoot">', '<button type="button" class="rkplus" id="rkPlus" aria-expanded="false" aria-controls="rkL">Voir les 27 pays</button><p class="rkfoot">', 1).replace('class="rkl"', 'class="rkl court"', 1)
+    body = body.replace('href="#apropos"', 'href="a-propos.html"').replace('href="#methode"', 'href="methode.html"')
+    gate_html = '<script>(function(){var p={"#methode":"methode.html","#apropos":"a-propos.html","#idees":"penseurs.html"}[location.hash];if(p)location.replace(p)})()</script>\n' + nav + '\n' + gate_html
     js = src[src.index('<script>', src.index('<nav class="top"')):]  # script principal (le premier <script> est celui de la page d’entrée)
     pre = js[:js.index("  /* Lettres à faire monter */")].replace("var MAP=__MAP__;", "")
     letters = """  /* Lettres à faire monter */
@@ -858,9 +891,10 @@ def build_hub(name):
             f'<span class="kick" data-r>Dossier {M["num"]} · une question du débat</span>'
             f'<h1 class="title" id="t1">{M["title"]}</h1><p class="lede hq" data-r>{M["lede"]}</p>{M["facts"]}</div></section>\n'
             + dsub(name, 'hub') +
+            re.sub(r'href="#([^"]+)"', lambda m: f'href="__{N}__#{m.group(1)}"', M['twomin']) + '\n' +
             f'<section class="sec papier hubdoors" aria-labelledby="tDo"><div class="wrap"><span class="kick" data-r>Deux façons d’entrer dans le sujet</span>'
             f'<h2 class="giant" id="tDo" data-r>Les données <span>et les idées.</span></h2>{doors}</div></section>\n'
-            + re.sub(r'href="#([^"]+)"', lambda m: f'href="__{N}__#{m.group(1)}"', M['twomin']) + '\n' + qhtml + mesures_liees(name) +
+            + qhtml + mesures_liees(name) +
             f'<section class="sec papier hubmaj"><div class="wrap"><p class="maj">{M["maj"]}</p>'
             f'<p class="bbl"><a href="__BIBLIO__">Toutes les sources du site, en APA 7 et en Chicago →</a></p></div></section>\n</main>\n'
             f'<footer><div class="meta"><span>Au plus Juste · Dossier {M["num"]} · {M["title"]}</span><span><a href="__HOME__#dossiers">Tous les dossiers →</a></span></div><div class="wm" aria-hidden="true">Au plus Juste</div></footer>\n')
@@ -1239,6 +1273,9 @@ def main():
     jobs.update(_mesures())
     jobs.update(_ia())
     jobs['allocations-chomage.html'] = build_alloc
+    jobs['methode.html'] = lambda: build_part('methode', 'Méthode : sources, vérifications, limites · Au plus Juste', 'D’où viennent les chiffres d’Au plus Juste : sources, vérifications, limites, échelles de preuve et correction des erreurs.')
+    jobs['a-propos.html'] = lambda: build_part('apropos', 'À propos · Au plus Juste', 'Au plus Juste, projet citoyen et bénévole : qui le fait, pourquoi, avec quelles règles d’indépendance et de vérification.')
+    jobs['penseurs.html'] = lambda: build_part('idees', 'Penseurs et théories · Au plus Juste', 'Les grands auteurs et les courants de pensée, dossier par dossier, avec un index : leurs idées confrontées aux données et aux critiques.')
     for n in DOSSIERS:
         jobs[f'dossier-{n}.html'] = (lambda n=n: build_dossier(n))
         jobs[f'idees-{n}.html'] = (lambda n=n: build_idees(n))
@@ -1247,6 +1284,10 @@ def main():
     for fname, fn in jobs.items():
         html, title, desc = fn()
         html = re.sub(r'<nav class="top".*?</nav>', lambda m: nav_html(page_section(fname), fname == 'index.html'), html, count=1, flags=re.S)
+        k, _, dn = fname[:-5].partition('-')
+        if k in ('theme', 'dossier', 'idees') and dn in DOSSIERS and '<footer' in html:
+            j = html.rindex('<footer')
+            html = html[:j] + PV.suite(k, dn, THEME_TITLES.get, lambda x: dossier_meta(x)['q']) + html[j:]
         html = shared(html)
         html = sigles(fname, html)
         site = links(html, 'site')

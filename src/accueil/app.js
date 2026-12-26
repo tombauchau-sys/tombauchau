@@ -249,8 +249,8 @@
   }
   function setMode(m){
     st.mode=m;var sw=D.getElementById('switch');sw.classList.toggle('cmp',m==='C');D.getElementById('mA').setAttribute('aria-pressed',m==='A');D.getElementById('mC').setAttribute('aria-pressed',m==='C');
-    if(m==='A'){st.b=null;if(!st.a)st.a='BE';h1.innerHTML='Choisissez <span>un pays.</span>';hint.textContent='cliquez sur la carte ←'}
-    else{h1.innerHTML='Choisissez <span>deux pays.</span>';hint.textContent='un clic, puis un autre ←'}
+    if(m==='A'){st.b=null;if(!st.a)st.a='BE';h1.innerHTML='Choisissez <span>un pays.</span>';hint.innerHTML='<span class="pc">cliquez sur la carte ←</span><span class="tel">touchez un pays ↓</span>'}
+    else{h1.innerHTML='Choisissez <span>deux pays.</span>';hint.innerHTML='<span class="pc">un clic, puis un autre ←</span><span class="tel">touchez deux pays ↓</span>'}
     update(true);
   }
   D.getElementById('mA').onclick=function(){setMode('A')};D.getElementById('mC').onclick=function(){setMode('C')};
@@ -626,7 +626,7 @@
   (function(){
     var h=location.hash||'',m;
     if((m=h.match(/^#pays-([A-Z]{2})$/))&&C[m[1]]){st.a=m[1]}
-    else if((m=h.match(/^#comparer-([A-Z]{2})-([A-Z]{2})$/))&&C[m[1]]&&C[m[2]]&&m[1]!==m[2]){st.a=m[1];st.b=m[2];st.mode='C';D.getElementById('switch').classList.add('cmp');D.getElementById('mA').setAttribute('aria-pressed','false');D.getElementById('mC').setAttribute('aria-pressed','true');h1.innerHTML='Choisissez <span>deux pays.</span>';hint.textContent='un clic, puis un autre ←'}
+    else if((m=h.match(/^#comparer-([A-Z]{2})-([A-Z]{2})$/))&&C[m[1]]&&C[m[2]]&&m[1]!==m[2]){st.a=m[1];st.b=m[2];st.mode='C';D.getElementById('switch').classList.add('cmp');D.getElementById('mA').setAttribute('aria-pressed','false');D.getElementById('mC').setAttribute('aria-pressed','true');h1.innerHTML='Choisissez <span>deux pays.</span>';hint.innerHTML='<span class="pc">un clic, puis un autre ←</span><span class="tel">touchez deux pays ↓</span>'}
     update(true);
   })();
 

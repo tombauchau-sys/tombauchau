@@ -285,8 +285,8 @@ html.calm .intro .lead .w{color:var(--cream)}
 .atlas .mframe svg{display:block;width:100%;height:auto;overflow:visible}
 .side-col{display:grid;gap:16px;align-content:center}
 .kicker{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-.atlas h1{font-family:var(--serif);font-size:clamp(46px,5.4vw,84px);line-height:.9;letter-spacing:-.01em}
-.atlas h1 span{color:#4B47A8}
+.atlas .ath{font-family:var(--serif);font-size:clamp(46px,5.4vw,84px);line-height:.9;letter-spacing:-.01em}
+.atlas .ath span{color:#4B47A8}
 .atlas .hint{font-size:25px;transform:rotate(-2deg);transform-origin:left;margin-top:-4px}
 
 /* Interrupteur Analyser / Comparer : une pilule, un curseur noir qui glisse */
@@ -556,7 +556,7 @@ html.calm .rkl.go .bar{animation:none}
 .mapctl .chips{justify-content:flex-start}
 .mapctl .legend{justify-content:flex-start;text-align:left;margin:0}
 .side-col{gap:14px}
-.atlas h1{font-size:clamp(40px,4.4vw,72px)}
+.atlas .ath{font-size:clamp(40px,4.4vw,72px)}
 @media (max-width:980px){.mapctl{order:2;justify-items:center}.mapctl .chips{justify-content:center}.mapctl .legend{justify-content:center;text-align:center}}
 /* menu Dossiers */
 nav.top .ddp{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:min(760px,calc(100vw - 32px));background:var(--off);color:var(--ink);border:1px solid var(--ink);box-shadow:0 18px 40px rgba(0,0,0,.28);padding:18px 18px 14px;z-index:40}
@@ -763,6 +763,72 @@ nav.top .ddp a.ddq{display:block;height:auto;border:0;margin:0 0 12px;padding:6p
 .hm-more>summary .w{display:block;max-width:1240px;margin:0 auto}
 .hm-more>summary{padding:34px 20px 44px}@media (max-width:700px){.hm-more>summary{padding:28px 16px 36px}}
 
+/* ===== Accueil : entrée par les questions (26/12/2026) ===== */
+.gate{--gh:max(calc(100svh - 57px),600px);grid-template-rows:minmax(0,1fr) auto auto auto;padding-bottom:clamp(18px,3.4vh,34px)}
+.gate .go{animation:none;gap:12px;flex-wrap:wrap;padding-top:16px}
+.gate .mark{font-size:clamp(52px,min(10vw,14svh),150px);margin:clamp(12px,2.2vh,24px) 0 0;font-weight:700}
+.gate .gt{text-align:center;font:400 clamp(21px,2vw,29px)/1.2 var(--serif);padding:8px 16px 0}
+.gs{display:inline-flex;align-items:center;gap:10px;min-width:290px;min-height:50px;padding:0 20px;border:0;border-radius:999px;background:#fff;color:#4A4741;font-size:16px;text-align:left}
+.gs svg{width:20px;height:20px;color:var(--ink)}
+.tel{display:none}
+.atlas .hint{margin-top:8px}
+.quest,.preuve,.portes{padding:clamp(48px,7vw,92px) 20px}
+.quest{background:var(--off);color:var(--ink)}
+.quest .in,.preuve .in,.portes .in,.signe .in{max-width:1240px;margin:0 auto}
+.quest h2,.preuve h2,.portes h2,.signe h2{font-family:var(--serif);font-size:clamp(38px,5vw,72px);line-height:1;letter-spacing:-.01em;max-width:18ch}
+.qi{font-size:clamp(17px,1.5vw,20px);max-width:52ch;margin-top:14px;color:#4A4741}
+.quest ul{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.quest li{background:var(--cc);color:#1A1A1A;display:flex;flex-direction:column;scroll-margin-top:72px}
+.qc{flex:1;display:flex;flex-direction:column;padding:20px 22px 10px;color:inherit;text-decoration:none;text-align:left;background:none;border:0}
+.qt{font-weight:600;font-size:15px}
+.qc h3{font-family:var(--serif);font-size:clamp(26px,2.2vw,33px);line-height:1.06;margin:6px 0 20px}
+.qc:hover h3,.portes a:hover h3{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.qv{margin-top:auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;font-size:15px;line-height:1.3}
+.qv small{display:block;font-size:13px;margin-top:3px}
+.qv b,.pv b{position:relative;display:inline-block;font-weight:700;white-space:nowrap}
+.qv b{font-size:29px;padding:6px 8px}
+.rond{position:absolute;inset:-5px -7px;width:calc(100% + 14px);height:calc(100% + 10px);overflow:visible;pointer-events:none}
+.rond path{fill:none;stroke:#C22A18;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.ql{display:flex;gap:20px;padding:0 22px 8px}.ql a{font-weight:600;font-size:15px;padding:11px 0;text-underline-offset:4px;text-decoration-thickness:1px}
+.quest .qautre{background:var(--brown);color:var(--cream)}
+.qgo{margin-top:auto;font-weight:600;font-size:15px;padding:12px 0;text-decoration:underline;text-underline-offset:4px}
+.preuve{background:var(--land);color:var(--ink)}
+.preuve .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 72px}
+.pv{margin:44px 0 0 14px}.pv b{font-size:clamp(76px,11vw,164px);line-height:.95;letter-spacing:-.04em;padding:16px 24px}.pv .rond path{stroke-width:5}
+.preuve dl{margin:0}.preuve dl div{padding:16px 0;border-bottom:1px solid #D9C9AC}.preuve dl div:first-child{padding-top:4px}
+.preuve dt{font-weight:700;font-size:16px}.preuve dd{margin:4px 0 0;font:400 22px/1.3 var(--serif)}
+.pl{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 34px;margin-top:34px}.pl a{font-weight:600;padding:10px 0;text-underline-offset:4px}
+.portes{background:var(--off);color:var(--ink)}
+.portes ul{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.portes li{background:var(--cc)}.portes a{display:flex;flex-direction:column;height:100%;padding:24px;color:#1A1A1A;text-decoration:none}
+.portes h3{font-family:var(--serif);font-size:clamp(28px,2.6vw,38px);line-height:1.04}.portes p{margin:14px 0 22px;font-size:17px}
+.portes a span{margin-top:auto;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.signe{padding:clamp(48px,7vw,92px) 20px;scroll-margin-top:60px}.signe p{font-size:19px;max-width:56ch;margin-top:16px}
+.rkplus{margin-top:14px;min-height:46px;padding:0 22px;border:2px solid var(--ink);border-radius:999px;background:none;color:var(--ink);font-weight:700;font-size:15px}
+.rkl.court .rr:nth-child(n+11):not(.a):not(.b):not(.eu){display:none}
+.h1p{font-family:var(--serif);font-size:clamp(46px,6.6vw,96px);line-height:.95;letter-spacing:-.01em;max-width:16ch}.h1p .s{color:var(--cream-dim)}.papier .h1p .s{color:var(--grey)}
+.dans{margin-top:30px}.dans ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.dans a{display:block;padding:10px 16px;border:1px solid var(--cream-dim);border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+@media (max-width:980px){.quest ul,.portes ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){
+  .gate{--gh:max(calc(100svh - 110px - env(safe-area-inset-bottom,0px)),500px);padding-bottom:18px}
+  .gate .gstage{padding:14px 12px 0}
+  .gate .world{width:min(100cqw,100cqh*.967)}
+  .gate .mark{white-space:nowrap;font-size:min(16.5vw,76px)}.gate .mark .l2{display:inline}
+  .gate .go{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:14px 16px 0}.gate .gs{grid-column:1/-1;min-width:0}
+  .gate .enter{justify-content:center;padding:0 8px;min-height:48px;font-size:15px}
+  .pc{display:none}.tel{display:inline}
+  .quest,.preuve,.portes,.signe{padding-inline:16px}
+  .quest ul,.portes ul{grid-template-columns:1fr;gap:10px;margin-top:24px}
+  .qc{padding:16px 16px 6px}.qc h3{margin-bottom:14px}.ql{padding:0 16px 4px}
+  .preuve .in{grid-template-columns:1fr}.pv{margin:26px 0 30px 10px}.preuve dd{font-size:20px}
+  .pl{display:grid;gap:0;margin-top:18px}
+  .rkth,.rki{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.rkth button,.rki button{flex:none;min-height:44px}
+}
+.pv .rond{inset:-14px -26px;width:calc(100% + 52px);height:calc(100% + 28px)}
+@media (max-width:700px){.gate #enter-topic span{display:none}.pv .rond{inset:-5px -8px;width:calc(100% + 16px);height:calc(100% + 10px)}}
+@media (max-width:380px){.gate .enter{font-size:14px;padding:0 4px}}
+@media (min-width:641px) and (max-width:1100px){.gate{padding-bottom:76px}}
+
 .grow{transform:scaleY(0);transition:transform .8s var(--ease)}.play .grow{transform:none}html.calm .grow{transform:none!important}
 
 /* ===== Commun à toutes les pages : menu mobile, recherche, sommaire des dossiers ===== */
@@ -904,38 +970,95 @@ nav.top .mdd a:focus-visible{outline:2px solid var(--copper,#C9773A);outline-off
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .skip{position:fixed;left:12px;top:-60px;z-index:10000;background:#1C1A17;color:#fff;padding:10px 14px;border-radius:6px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;transition:top .15s}.skip:focus{top:12px;outline:3px solid #E8A33D}
 html{overflow-x:clip}
+
+/* ===== Parcours du visiteur (26/12/2026) ===== */
+.tabs,.sheet{display:none}
+.a11y.mini{padding:4px;gap:0;font-size:0}.a11y.mini b{font-size:0;padding:0;background:none}.a11y.mini::after{content:"Aa" / "";font-size:15px;line-height:28px;width:36px;text-align:center}
+.a11y.mini[aria-pressed="true"]::after{color:var(--red,#E2402B)}
+@media (max-width:640px){
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px))}
+  nav.top{display:flex!important;align-items:center;justify-content:space-between;height:48px;padding:0 12px 0 16px}
+  nav.top>a[data-dd],nav.top .cjs-btn,nav.top .mdd{display:none!important}
+  nav.top>a.mark{border:0;height:48px}
+  nav.top a.mark .lg{font-size:23px}nav.top a.mark .lg .w1,nav.top a.mark .lg .w2{display:inline}
+  nav.top .a11y,nav.top .a11y.mini{position:static;background:none;color:inherit;border:1px solid var(--hair,#3B332B);box-shadow:none;padding:0 12px;min-height:36px;font-size:13px}
+  nav.top .a11y b{display:none}nav.top .a11y.mini::after{content:none}
+  nav.top .a11y[aria-pressed="true"]{border-color:var(--red,#E2402B);box-shadow:inset 0 0 0 1px var(--red,#E2402B)}
+  .tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--brown,#1E1914);border-top:1px solid var(--hair,#3B332B);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:61px;border:0;background:none;color:#D8CFC2;font:600 12.5px/1.1 var(--sans,system-ui);padding:0}
+  .tabs svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .tabs .on,.tabs [aria-expanded="true"]{color:#fff;box-shadow:inset 0 3px 0 var(--red,#E2402B)}
+  .tabs button:focus-visible{outline:2px solid var(--copper,#C9773A);outline-offset:-4px}
+  .sheet:not([hidden]){display:flex;align-items:flex-end;position:fixed;inset:0 0 calc(61px + env(safe-area-inset-bottom,0px));z-index:59;background:rgba(20,16,12,.6)}
+  .sheet-in{width:100%;max-height:82%;overflow:auto;overscroll-behavior:contain;background:var(--off,#F7F6F2);color:var(--ink,#222);padding:18px 18px 14px;border-radius:18px 18px 0 0;position:relative;animation:monte .24s cubic-bezier(.2,.7,.2,1)}
+  @keyframes monte{from{transform:translateY(40px)}}
+  .sheet .mdd-h{margin:0 84px 10px 0;font:400 30px/1 var(--serif,Georgia,serif)}.sheet .mdd-h span{display:block;font:400 15px/1.35 var(--sans,system-ui);color:var(--grey,#6A665F);margin-top:6px}
+  .sheet-x{position:absolute;right:14px;top:14px;min-height:40px;padding:0 14px;border:1.5px solid currentColor;border-radius:999px;background:none;color:inherit;font:600 14px var(--sans,system-ui)}
+  .sheet ul{list-style:none;margin:0;padding:0}.sheet li a{display:block;padding:12px 0;border-top:1px solid var(--rule,#D7D4CC);font:600 17px/1.25 var(--sans,system-ui);color:inherit;text-decoration:none}
+  .sheet li small{display:block;font-weight:400;font-size:14px;color:var(--grey,#6A665F);margin-top:2px}
+  .sheet .cols ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}.sheet .cols li a{font-size:16px}
+  html.sheeton{overflow:hidden}
+}
+html.calm .sheet-in{animation:none}
+@media print{.tabs,.sheet,.suite{display:none!important}}
+
+/* Fin de page : l’étape suivante */
+.suite{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--lilac,#9C98F0);color:#1A1A1A}
+.suite a{padding:34px max(20px,calc((100vw - 1240px)/2)) 38px 28px;font:400 clamp(25px,2.6vw,38px)/1.08 var(--serif,Georgia,serif);color:inherit;text-decoration:none;text-wrap:balance}
+.suite a:first-child{padding:34px 28px 38px max(20px,calc((100vw - 1240px)/2));background:var(--land,#FFF4E2)}
+.suite small{display:block;font:600 15px/1.3 var(--sans,system-ui);margin-bottom:8px}
+.suite a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+@media (max-width:640px){.suite{grid-template-columns:1fr}.suite a,.suite a:first-child{padding:24px 16px 28px}}
+/* Le menu reste collé en haut : « hidden » sur body empêchait la position collante (26/12/2026) */
+body{overflow-x:clip!important}
+@media (max-width:640px){nav.top>a.mark{order:1!important;padding:0}nav.top .a11y{order:9}}
 </style>
 </head>
 <body>
 
 
+<script>(function(){var p={"#methode":"methode.html","#apropos":"a-propos.html","#idees":"penseurs.html"}[location.hash];if(p)location.replace(p)})()</script>
+<nav class="top" aria-label="Navigation principale">
+  <a href="#atlas" data-dd="dd-donnees" aria-haspopup="true" aria-expanded="false" aria-controls="dd-donnees"><span class="lbl" data-t="Données">Données</span><span class="car" aria-hidden="true">▾</span></a>
+  <div class="mdd" id="dd-donnees" hidden><p class="mdd-h">Données<span>Explorer les chiffres des 27 pays</span></p><ul><li><a href="#atlas">Carte des 27 pays<small>Un pays ou deux pays comparés</small></a></li><li><a href="#classements">Classements<small>46 indicateurs, critères expliqués</small></a></li><li><a href="comparer.html">Comparer les pays<small>Plusieurs pays, plusieurs indicateurs</small></a></li><li><a href="fiche-chomage.html">Taux de chômage<small>Belgique, Régions et Union</small></a></li><li><a href="allocations-chomage.html">Allocations de chômage<small>Montants, conditions et durée en 2026</small></a></li></ul></div>
+  <a href="#dossiers" data-dd="dd-dossiers" aria-haspopup="true" aria-expanded="false" aria-controls="dd-dossiers"><span class="lbl" data-t="Dossiers">Dossiers</span><span class="car" aria-hidden="true">▾</span></a>
+  <div class="mdd cols" id="dd-dossiers" hidden><p class="mdd-h">Dossiers<span>Chaque dossier : données et penseurs</span></p><ul><li><a href="theme-emploi.html">Emploi et inactivité</a></li><li><a href="theme-finances.html">Finances publiques</a></li><li><a href="theme-immigration.html">Immigration et asile</a></li><li><a href="theme-justice.html">Justice et sécurité</a></li><li><a href="theme-sante.html">Santé</a></li><li><a href="theme-education.html">Éducation</a></li><li><a href="theme-inegalites.html">Inégalités et pauvreté</a></li><li><a href="theme-climat.html">Climat et énergie</a></li><li><a href="theme-logement.html">Logement</a></li><li><a href="theme-fiscalite.html">Fiscalité</a></li><li><a href="theme-pensions.html">Pensions et vieillissement</a></li><li><a href="penseurs.html">Tous les penseurs</a></li></ul></div>
+  <a href="#gate" class="mark" aria-label="Au plus Juste, accueil"><span class="lg" aria-hidden="true"><span class="w1">Au plus </span>J<span class="q"><i class="qq">?</i><i class="uu">u</i></span><span class="w2">ste</span></span></a>
+  <a href="gouvernements.html" data-dd="dd-gouv" aria-haspopup="true" aria-expanded="false" aria-controls="dd-gouv"><span class="lbl" data-t="Politiques">Politiques</span><span class="car" aria-hidden="true">▾</span></a>
+  <div class="mdd" id="dd-gouv" hidden><p class="mdd-h">Politiques<span>Qui a gouverné, et ce que les mesures ont donné</span></p><ul><li><a href="gouvernements.html">Gouvernements depuis 1999<small>Composition, accord, grandes mesures</small></a></li><li><a href="gouvernements.html#g-de-wever">Gouvernement en fonction<small>De Wever, depuis le 3 février 2025</small></a></li><li><a href="gouvernements.html#g-de-croo">Gouvernement précédent<small>De Croo, 2020-2025</small></a></li><li><a href="mesures.html">Ce que donnent les mesures<small>Effets mesurés des politiques prises en Europe</small></a></li></ul></div>
+  <a href="methode.html" data-dd="dd-methode" aria-haspopup="true" aria-expanded="false" aria-controls="dd-methode"><span class="lbl" data-t="Méthode">Méthode</span><span class="car" aria-hidden="true">▾</span></a>
+  <div class="mdd" id="dd-methode" hidden><p class="mdd-h">Méthode<span>Sources, vérification, vocabulaire</span></p><ul><li><a href="methode.html">D’où viennent ces chiffres</a></li><li><a href="bibliographie.html">Bibliographie (APA 7 et Chicago)</a></li><li><a href="lexique.html">Lexique</a></li><li><a href="registre-verification.html">Registre de vérification</a></li><li><a href="nouveautes.html">Nouveautés et corrections</a></li><li><a href="a-propos.html">À propos</a></li></ul></div>
+</nav>
 <section class="gate grain" id="gate" aria-labelledby="gateT">
-  <div class="gbar"><span><b>Référentiel</b> de chiffres vérifiés</span><span>Europe · la Belgique d’abord · FR</span></div>
   <div class="gstage"><svg class="world" id="world" viewBox="-40 -40 1080 600" role="img" aria-label="Carte du monde ; la Belgique est signalée en rouge"></svg></div>
+  <h1 class="mark" id="gateT"><span class="sr-only">Au plus Juste</span><span aria-hidden="true">Au plus <span class="l2">J<span class="q"><i class="qq">?</i><i class="uu">u</i></span>ste</span></span></h1>
+  <p class="gt">D’où vient le chiffre, et jusqu’où il tient.</p>
   <div class="go">
-    <a class="enter" id="enter-topic" href="#dossiers" data-magnet>Comprendre un sujet <span aria-hidden="true">→</span></a>
-    <a class="enter alt" id="enter" href="#atlas" data-magnet>Explorer les données <span aria-hidden="true">→</span></a>
+    <button type="button" class="gs" data-search><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>Dette, loyers, pensions…</button>
+    <a class="enter" id="enter-topic" href="#dossiers">Choisir une question <span aria-hidden="true">↓</span></a>
+    <a class="enter alt" id="enter" href="#atlas">Explorer la carte</a>
   </div>
-  <p class="mark" id="gateT"><span class="sr-only">Au plus Juste</span><span aria-hidden="true">Au plus <span class="l2">J<span class="q"><i class="qq">?</i><i class="uu">u</i></span>ste</span></span></p>
-  <a class="gscroll" href="#atlas"><span>la question devient une réponse</span><i aria-hidden="true">↓</i></a>
 </section>
 
 <a class="skip" href="#top">Aller au contenu</a>
 <button type="button" class="a11y" id="a11y" aria-pressed="false"><b aria-hidden="true">Désactivé</b>Mode accessibilité</button>
 
-<nav class="top" aria-label="Navigation principale">
-  <a href="#atlas" data-dd="dd-donnees" aria-haspopup="true" aria-expanded="false" aria-controls="dd-donnees"><span class="lbl" data-t="Données">Données</span><span class="car" aria-hidden="true">▾</span></a>
-  <div class="mdd" id="dd-donnees" hidden><p class="mdd-h">Données<span>Explorer les chiffres des 27 pays</span></p><ul><li><a href="#atlas">Carte des 27 pays<small>Un pays ou deux pays comparés</small></a></li><li><a href="#classements">Classements<small>46 indicateurs, critères expliqués</small></a></li><li><a href="comparer.html">Comparer les pays<small>Plusieurs pays, plusieurs indicateurs</small></a></li><li><a href="fiche-chomage.html">Taux de chômage<small>Belgique, Régions et Union</small></a></li><li><a href="allocations-chomage.html">Allocations de chômage<small>Montants, conditions et durée en 2026</small></a></li></ul></div>
-  <a href="#dossiers" data-dd="dd-dossiers" aria-haspopup="true" aria-expanded="false" aria-controls="dd-dossiers"><span class="lbl" data-t="Dossiers">Dossiers</span><span class="car" aria-hidden="true">▾</span></a>
-  <div class="mdd cols" id="dd-dossiers" hidden><p class="mdd-h">Dossiers<span>Chaque dossier : données et penseurs</span></p><ul><li><a href="theme-emploi.html">Emploi et inactivité</a></li><li><a href="theme-finances.html">Finances publiques</a></li><li><a href="theme-immigration.html">Immigration et asile</a></li><li><a href="theme-justice.html">Justice et sécurité</a></li><li><a href="theme-sante.html">Santé</a></li><li><a href="theme-education.html">Éducation</a></li><li><a href="theme-inegalites.html">Inégalités et pauvreté</a></li><li><a href="theme-climat.html">Climat et énergie</a></li><li><a href="theme-logement.html">Logement</a></li><li><a href="theme-fiscalite.html">Fiscalité</a></li><li><a href="theme-pensions.html">Pensions et vieillissement</a></li><li><a href="#idees">Index des auteurs</a></li></ul></div>
-  <a href="#atlas" class="mark" aria-label="Au plus Juste, accueil"><span class="lg" aria-hidden="true"><span class="w1">Au plus </span>J<span class="q"><i class="qq">?</i><i class="uu">u</i></span><span class="w2">ste</span></span></a>
-  <a href="gouvernements.html" data-dd="dd-gouv" aria-haspopup="true" aria-expanded="false" aria-controls="dd-gouv"><span class="lbl" data-t="Gouvernements">Gouvernements</span><span class="car" aria-hidden="true">▾</span></a>
-  <div class="mdd" id="dd-gouv" hidden><p class="mdd-h">Gouvernements<span>Qui a gouverné depuis 1999, et pour quoi faire</span></p><ul><li><a href="gouvernements.html">Chronologie depuis 1999<small>Composition, accord, grandes mesures</small></a></li><li><a href="gouvernements.html#g-de-wever">Gouvernement en fonction<small>De Wever, depuis le 3 février 2025</small></a></li><li><a href="gouvernements.html#g-de-croo">Gouvernement précédent<small>De Croo, 2020-2025</small></a></li><li><a href="mesures.html">Ce que donnent les mesures<small>Effets mesurés des politiques prises en Europe</small></a></li></ul></div>
-  <a href="#methode" data-dd="dd-methode" aria-haspopup="true" aria-expanded="false" aria-controls="dd-methode"><span class="lbl" data-t="Méthode">Méthode</span><span class="car" aria-hidden="true">▾</span></a>
-  <div class="mdd" id="dd-methode" hidden><p class="mdd-h">Méthode<span>Sources, vérification, vocabulaire</span></p><ul><li><a href="#methode">D’où viennent ces chiffres</a></li><li><a href="bibliographie.html">Bibliographie (APA 7 et Chicago)</a></li><li><a href="lexique.html">Lexique</a></li><li><a href="registre-verification.html">Registre de vérification</a></li><li><a href="nouveautes.html">Nouveautés et corrections</a></li><li><a href="#apropos">À propos</a></li></ul></div>
-</nav>
+
 
 <main id="top">
+<section class="quest" id="dossiers" aria-labelledby="quH"><div class="in"><h2 id="quH">Quelle question vous posez-vous ?</h2><p class="qi">Onze dossiers. Chacun s’ouvre sur l’essentiel en deux minutes, puis va jusqu’aux études et aux sources.</p><ul><li id="d-emploi" style="--cc:var(--c-job)"><a class="qc" href="theme-emploi.html"><span class="qt">Emploi et inactivité</span><h3>Qui travaille en Belgique, qui ne travaille pas, et pourquoi ?</h3><span class="qv"><b>72,8 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>des 20-64 ans ont un emploi, 23<sup>e</sup> sur 27<small>Eurostat lfsi_emp_a, 2025</small></span></span></a><p class="ql"><a href="dossier-emploi.html">Graphiques</a><a href="idees-emploi.html">Penseurs</a></p></li><li id="d-finances" style="--cc:var(--c-fin)"><a class="qc" href="theme-finances.html"><span class="qt">Finances publiques</span><h3>La dette publique belge est-elle un problème ?</h3><span class="qv"><b>108,1 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>de dette publique, contre 81,5 % dans l’Union<small>Eurostat gov_10dd_edpt1, 2025</small></span></span></a><p class="ql"><a href="dossier-finances.html">Graphiques</a><a href="idees-finances.html">Penseurs</a></p></li><li id="d-pensions" style="--cc:var(--c-eco)"><a class="qc" href="theme-pensions.html"><span class="qt">Pensions et vieillissement</span><h3>Y aura-t-il encore des pensions demain, et à quel niveau ?</h3><span class="qv"><b>10,2 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>du PIB pour la vieillesse, contre 10,7 % dans l’Union<small>Eurostat gov_10a_exp, 2024, provisoire</small></span></span></a><p class="ql"><a href="dossier-pensions.html">Graphiques</a><a href="idees-pensions.html">Penseurs</a></p></li><li id="d-immigration" style="--cc:var(--c-pop)"><a class="qc" href="theme-immigration.html"><span class="qt">Immigration et asile</span><h3>Combien de personnes arrivent, pourquoi, et qu’est-ce que cela change ?</h3><span class="qv"><b>20,2 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>des habitants sont nés à l’étranger, contre 14,4 % dans l’Union<small>Eurostat migr_pop3ctb, 1<sup>er</sup> janvier 2025</small></span></span></a><p class="ql"><a href="dossier-immigration.html">Graphiques</a><a href="idees-immigration.html">Penseurs</a></p></li><li id="d-justice" style="--cc:var(--c-ineq)"><a class="qc" href="theme-justice.html"><span class="qt">Justice et sécurité</span><h3>La criminalité augmente-t-elle, et la prison nous protège-t-elle ?</h3><span class="qv"><b>−51 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>de cambriolages de logements enregistrés entre 2012 et 2024<small>Eurostat crim_off_cat</small></span></span></a><p class="ql"><a href="dossier-justice.html">Graphiques</a><a href="idees-justice.html">Penseurs</a></p></li><li id="d-sante" style="--cc:var(--c-cli)"><a class="qc" href="theme-sante.html"><span class="qt">Santé</span><h3>Vit-on plus longtemps en bonne santé, et les soins y sont-ils pour quelque chose ?</h3><span class="qv"><b>82,4 ans<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>d’espérance de vie à la naissance en 2024, contre 81,5 dans l’Union<small>Eurostat demo_mlexpec</small></span></span></a><p class="ql"><a href="dossier-sante.html">Graphiques</a><a href="idees-sante.html">Penseurs</a></p></li><li id="d-education" style="--cc:var(--c-job)"><a class="qc" href="theme-education.html"><span class="qt">Éducation</span><h3>L’école belge est-elle performante et juste ?</h3><span class="qv"><b>6,3 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>du PIB en dépenses publiques d’enseignement, contre 4,7 % dans l’Union<small>Eurostat gov_10a_exp, 2024</small></span></span></a><p class="ql"><a href="dossier-education.html">Graphiques</a><a href="idees-education.html">Penseurs</a></p></li><li id="d-pauvrete" style="--cc:var(--c-ineq)"><a class="qc" href="theme-inegalites.html"><span class="qt">Inégalités et pauvreté</span><h3>La Belgique est-elle un pays égalitaire, et la pauvreté y recule-t-elle ?</h3><span class="qv"><b>10,9 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>des habitants sous le seuil de pauvreté en 2025, contre 16,3 % dans l’Union<small>Eurostat ilc_li02</small></span></span></a><p class="ql"><a href="dossier-inegalites.html">Graphiques</a><a href="idees-inegalites.html">Penseurs</a></p></li><li id="d-climat" style="--cc:var(--c-cli)"><a class="qc" href="theme-climat.html"><span class="qt">Climat et énergie</span><h3>La Belgique réduit-elle ses émissions, et à quel prix ?</h3><span class="qv"><b>−32,6 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>d’émissions de gaz à effet de serre entre 1990 et 2024, contre −38,0 % dans l’Union<small>Eurostat sdg_13_10 et env_air_gge</small></span></span></a><p class="ql"><a href="dossier-climat.html">Graphiques</a><a href="idees-climat.html">Penseurs</a></p></li><li id="d-logement" style="--cc:var(--c-pop)"><a class="qc" href="theme-logement.html"><span class="qt">Logement</span><h3>Se loger devient-il inabordable en Belgique ?</h3><span class="qv"><b>×2<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>les prix des logements ont doublé entre 2005 et 2025 (indice 72,9 puis 144,9)<small>Eurostat prc_hpi_a</small></span></span></a><p class="ql"><a href="dossier-logement.html">Graphiques</a><a href="idees-logement.html">Penseurs</a></p></li><li id="d-fiscalite" style="--cc:var(--c-fin)"><a class="qc" href="theme-fiscalite.html"><span class="qt">Fiscalité</span><h3>Les Belges paient-ils trop d’impôts ?</h3><span class="qv"><b>45,2 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b><span>du PIB en impôts et cotisations sociales en 2024, troisième niveau des 27 (Union : 40,2 %)<small>Eurostat gov_10a_taxag, 2024</small></span></span></a><p class="ql"><a href="dossier-fiscalite.html">Graphiques</a><a href="idees-fiscalite.html">Penseurs</a></p></li><li class="qautre"><button type="button" class="qc" data-search><span class="qt">Une autre question</span><h3>Cherchez un mot, une mesure, un auteur.</h3><span class="qgo">Ouvrir la recherche</span></button></li></ul></div></section>
+<section class="preuve" aria-labelledby="prH"><div class="in">
+  <div class="pg"><h2 id="prH">Un chiffre, et tout ce qu’il faut pour le vérifier.</h2>
+    <p class="pv"><b>11,4 %<svg class="rond" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M118 6C62 1 12 14 7 39c-4 24 44 36 98 35 52-1 91-14 89-38C192 14 148 5 84 9"/></svg></b></p></div>
+  <dl>
+    <div><dt>Ce qu’il compte</dt><dd>Le taux de risque de pauvreté en Belgique, en 2024.</dd></div>
+    <div><dt>Sa marge d’erreur</dt><dd>C’est une enquête : la valeur se situe, avec 95 % de confiance, entre 10,4 et 12,4 %.</dd></div>
+    <div><dt>Ce qu’il ne permet pas de dire</dt><dd>Un écart de quelques dixièmes de point d’une année à l’autre n’est pas forcément réel.</dd></div>
+    <div><dt>Sa source</dt><dd>Bureau fédéral du Plan, <a href="https://www.indicators.be/fr/i/G10_POV/Risque_de_pauvret%C3%A9_(i52)" target="_blank" rel="noopener">indicators.be</a>, d’après Statbel.</dd></div>
+  </dl>
+  <p class="pl"><a href="registre-verification.html"><b>726</b> lignes au registre de vérification</a><a href="nouveautes.html">Les corrections, datées et publiques</a><a href="methode.html">La méthode complète</a></p>
+</div></section>
+
 <section class="atlas grain" id="atlas" aria-labelledby="atT">
   <div class="in">
     <div class="mapcol">
@@ -949,8 +1072,8 @@ html{overflow-x:clip}
       </div>
       <div>
         <p class="kicker">Union européenne · 27 pays · Eurostat</p>
-        <h1 id="atT">Choisissez <span>un pays.</span></h1>
-        <p class="note hint" id="hint" aria-hidden="true">cliquez sur la carte ←</p>
+        <h2 class="ath" id="atT">Choisissez <span>un pays.</span></h2>
+        <p class="note hint" id="hint" aria-hidden="true"><span class="pc">cliquez sur la carte ←</span><span class="tel">touchez un pays ↓</span></p>
       </div>
       <div class="mapctl">
         <div class="chips" id="chips" role="group" aria-label="Colorer la carte"><span class="lab">Colorer la carte :</span></div>
@@ -974,8 +1097,8 @@ html{overflow-x:clip}
     </div>
     <div class="rkcard" data-r>
       <div class="rkhead"><div><p class="kicker" id="rkK"></p><h3 id="rkT"></h3><p class="rkd" id="rkD"></p></div><button type="button" class="rkdir" id="rkDir"></button></div>
-      <ol class="rkl" id="rkL"></ol>
-      <p class="rkfoot">Cliquez sur un pays pour l’analyser sur la carte. En mode « Comparer », le clic ajoute le second pays.</p>
+      <ol class="rkl court" id="rkL"></ol>
+      <button type="button" class="rkplus" id="rkPlus" aria-expanded="false" aria-controls="rkL">Voir les 27 pays</button><p class="rkfoot">Cliquez sur un pays pour l’analyser sur la carte. En mode « Comparer », le clic ajoute le second pays.</p>
     </div>
     <details class="rkcrit" data-r>
       <summary>Les critères de ces classements, en six points</summary>
@@ -992,144 +1115,26 @@ html{overflow-x:clip}
 </section>
 
 
-<section class="themes" id="dossiers" aria-labelledby="th">
-  <div class="in">
-    <div class="ttl" data-r>
-      <h2 id="th">Onze <span>dossiers</span></h2>
-      <svg class="arc" viewBox="0 0 240 70" aria-hidden="true"><defs><path id="arcp" d="M10 18 Q120 82 230 18"/></defs><text style="font-family:var(--sans);font-size:15px;fill:var(--ink)"><textPath href="#arcp" startOffset="50%" text-anchor="middle">pour lire le débat public</textPath></text></svg>
-    </div>
-    <p class="dlede" data-r>Chaque dossier part d’une question du débat. Il s’ouvre sur deux parties. <b>Graphiques et données</b> réunit les chiffres, leur définition, leur évolution, la comparaison européenne, l’histoire, ce que mesurent les études, les limites et les sources. <b>Penseurs et théories</b> présente les grands auteurs et les courants de pensée. À lire aussi : <a href="mesures.html">ce que donnent les mesures prises en Europe</a>, <a href="gouvernements.html">les gouvernements belges depuis 1999</a>, <a href="fiche-chomage.html">le taux de chômage</a> et <a href="allocations-chomage.html">les allocations de chômage</a>.</p>
-    <ul class="rows">
-      <li data-r id="d-emploi" style="--cc:var(--c-job)"><span class="k">01</span><h3>Emploi et inactivité</h3><p>Taux d’emploi, chômage, invalidité, chômage de longue durée, réserve de main-d’œuvre, écarts selon le diplôme et le pays de naissance.</p><a class="skew" href="theme-emploi.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-emploi.html">Données</a> · <a href="idees-emploi.html">Penseurs</a></span><span class="glyph" aria-hidden="true">±</span></li>
-      <li data-r id="d-finances" style="--cc:var(--c-fin)"><span class="k">02</span><h3>Finances publiques</h3><p>Dette, déficit, dépenses par fonction, recettes, charge d’intérêts, investissement public, détenteurs de la dette, taux d’emprunt, règles européennes.</p><a class="skew" href="theme-finances.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-finances.html">Données</a> · <a href="idees-finances.html">Penseurs</a></span><span class="glyph" aria-hidden="true">%</span></li>
-      <li data-r id="d-pensions" style="--cc:var(--c-eco)"><span class="k">03</span><h3>Pensions et vieillissement</h3><p>Coût des pensions, niveau des pensions et pauvreté des aînés, âge de la retraite, années de travail et de retraite.</p><a class="skew" href="theme-pensions.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-pensions.html">Données</a> · <a href="idees-pensions.html">Penseurs</a></span><span class="glyph" aria-hidden="true">∞</span></li>
-      <li data-r id="d-immigration" style="--cc:var(--c-pop)"><span class="k">04</span><h3>Immigration et asile</h3><p>Population née à l’étranger, demandes d’asile, emploi des personnes immigrées, naturalisations et départs.</p><a class="skew" href="theme-immigration.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-immigration.html">Données</a> · <a href="idees-immigration.html">Penseurs</a></span><span class="glyph" aria-hidden="true">+</span></li>
-      <li data-r id="d-justice" style="--cc:var(--c-ineq)"><span class="k">05</span><h3>Justice et sécurité</h3><p>Criminalité enregistrée, surpopulation des prisons, récidive, taux de détention en Europe.</p><a class="skew" href="theme-justice.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-justice.html">Données</a> · <a href="idees-justice.html">Penseurs</a></span><span class="glyph" aria-hidden="true">§</span></li>
-      <li data-r id="d-sante" style="--cc:var(--c-cli)"><span class="k">06</span><h3>Santé</h3><p>Espérance de vie et années en bonne santé, dépenses de santé, mortalité évitable et inégalités, reste à charge des patients.</p><a class="skew" href="theme-sante.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-sante.html">Données</a> · <a href="idees-sante.html">Penseurs</a></span><span class="glyph" aria-hidden="true">♡</span></li>
-      <li data-r id="d-education" style="--cc:var(--c-job)"><span class="k">07</span><h3>Éducation</h3><p>Compétences des élèves (PISA), redoublement, diplômes et emploi, différences entre les trois Régions.</p><a class="skew" href="theme-education.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-education.html">Données</a> · <a href="idees-education.html">Penseurs</a></span><span class="glyph" aria-hidden="true">Ω</span></li>
-      <li data-r id="d-pauvrete" style="--cc:var(--c-ineq)"><span class="k">08</span><h3>Inégalités et pauvreté</h3><p>Taux de pauvreté, effet des allocations, écarts entre Régions, patrimoine, inégalités de revenus en Europe.</p><a class="skew" href="theme-inegalites.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-inegalites.html">Données</a> · <a href="idees-inegalites.html">Penseurs</a></span><span class="glyph" aria-hidden="true">≠</span></li>
-      <li data-r id="d-climat" style="--cc:var(--c-cli)"><span class="k">09</span><h3>Climat et énergie</h3><p>Émissions par secteur, sources d’énergie, prix de l’électricité et précarité énergétique, émissions hors des comptes nationaux.</p><a class="skew" href="theme-climat.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-climat.html">Données</a> · <a href="idees-climat.html">Penseurs</a></span><span class="glyph" aria-hidden="true">↓</span></li>
-      <li data-r id="d-logement" style="--cc:var(--c-pop)"><span class="k">10</span><h3>Logement</h3><p>Prix des logements et revenus, charge du logement pour les locataires, départ des jeunes, propriétaires et logement à loyer réduit.</p><a class="skew" href="theme-logement.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-logement.html">Données</a> · <a href="idees-logement.html">Penseurs</a></span><span class="glyph" aria-hidden="true">⌂</span></li>
-      <li data-r id="d-fiscalite" style="--cc:var(--c-fin)"><span class="k">11</span><h3>Fiscalité</h3><p>Prélèvements obligatoires, ce qui est taxé, progressivité de l’impôt sur les salaires, transferts entre Régions, patrimoine et environnement.</p><a class="skew" href="theme-fiscalite.html" data-cursor="Lire"><span>Ouvrir le dossier</span></a><span class="idl"><a href="dossier-fiscalite.html">Données</a> · <a href="idees-fiscalite.html">Penseurs</a></span><span class="glyph" aria-hidden="true">€</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="dz papier idees" id="idees" aria-labelledby="idH"><div class="w"><p class="kicker" data-r>Rubrique théorique · les auteurs et les courants de pensée</p><h2 id="idH" data-r>Idées <span class="s">et interprétations.</span></h2><p class="lede" data-r>Ici, pas de chiffres nouveaux : les grands auteurs exposent leurs analyses et leurs interprétations, et les grands courants de pensée leurs lectures du débat. Chaque auteur est situé dans son époque ; son idée est confrontée aux données et à ses critiques, et chaque énoncé porte son statut (fait, résultat d’études, interprétation, jugement normatif). Les faits et les données des administrations sont dans les <a href="#dossiers">dossiers</a>.</p><ul class="idg"><li data-r><a href="idees-emploi.html"><h3>Emploi et inactivité</h3><p>Qui travaille en Belgique, qui ne travaille pas, et pourquoi ?</p><p><b>Adam Smith, Karl Marx, John Maynard Keynes, Max Weber, Hannah Arendt, Karl Polanyi, Gary Becker, Dale Mortensen et Christopher Pissarides, Claudia Goldin, Robert Castel, Philippe Van Parijs</b></p></a></li><li data-r><a href="idees-finances.html"><h3>Finances publiques</h3><p>La dette publique belge est-elle un problème ?</p><p><b>Adam Smith, Karl Marx, John Maynard Keynes, Thomas Piketty, Joseph Stiglitz, Evsey Domar, Olivier Blanchard, Abba Lerner, Robert Barro, James M. Buchanan, Joseph Schumpeter, Wolfgang Streeck</b></p></a></li><li data-r><a href="idees-immigration.html"><h3>Immigration et asile</h3><p>Combien de personnes arrivent, pourquoi, et qu’est-ce que cela change ?</p><p><b>Emmanuel Kant, Hannah Arendt, Claude Lévi-Strauss, David Miller, Michael Walzer, Joseph Carens, Abdelmalek Sayad, George Borjas</b></p></a></li><li data-r><a href="idees-justice.html"><h3>Justice et sécurité</h3><p>La criminalité augmente-t-elle, et la prison nous protège-t-elle ?</p><p><b>Platon et Socrate, Cesare Beccaria, Emmanuel Kant, Max Weber, Carl Schmitt, Émile Durkheim, Michel Foucault, Gary Becker, David Garland, Loïc Wacquant</b></p></a></li><li data-r><a href="idees-sante.html"><h3>Santé</h3><p>Vit-on plus longtemps en bonne santé, et les soins y sont-ils pour quelque chose ?</p><p><b>Kenneth Arrow, Thomas McKeown, Michael Grossman, Julian Tudor Hart, Archibald Cochrane</b></p></a></li><li data-r><a href="idees-education.html"><h3>Éducation</h3><p>L’école belge est-elle performante et juste ?</p><p><b>Platon, Emmanuel Kant, Pierre Bourdieu, Raymond Boudon, James Coleman, Eric Hanushek</b></p></a></li><li data-r><a href="idees-inegalites.html"><h3>Inégalités et pauvreté</h3><p>La Belgique est-elle un pays égalitaire, et la pauvreté y recule-t-elle ?</p><p><b>Aristote, Adam Smith, Karl Marx, Pierre Bourdieu, Thomas Piketty, Joseph Stiglitz, Simon Kuznets, Amartya Sen, John Rawls, Robert Nozick, Branko Milanovic, Gøsta Esping-Andersen</b></p></a></li><li data-r><a href="idees-climat.html"><h3>Climat et énergie</h3><p>La Belgique réduit-elle ses émissions, et à quel prix ?</p><p><b>Arthur Cecil Pigou, Ronald Coase, Martin Weitzman, William Nordhaus, Ulrich Beck</b></p></a></li><li data-r><a href="idees-logement.html"><h3>Logement</h3><p>Se loger devient-il inabordable en Belgique ?</p><p><b>Pierre Bourdieu, Thomas Piketty, Edward Glaeser et Joseph Gyourko, Manuel Aalbers, David Madden et Peter Marcuse</b></p></a></li><li data-r><a href="idees-fiscalite.html"><h3>Fiscalité</h3><p>Les Belges paient-ils trop d’impôts ?</p><p><b>Adam Smith, Karl Marx et Friedrich Engels, John Maynard Keynes, Thomas Piketty, Charles Tilly, Margaret Levi, Sven Steinmo, Peter Diamond et Emmanuel Saez</b></p></a></li><li data-r><a href="idees-pensions.html"><h3>Pensions et vieillissement</h3><p>Y aura-t-il encore des pensions demain, et à quel niveau ?</p><p><b>Paul Samuelson, Henry Aaron, Martin Feldstein, Nicholas Barr, Louis Chauvel, Peter Diamond, Laurence Kotlikoff, Anne-Marie Guillemard, Paul Pierson</b></p></a></li></ul><div class="ida" data-r><h3>Index des auteurs</h3><ul><li><b>Manuel Aalbers</b><a href="idees-logement.html#a-manuel-aalbers">Logement</a></li><li><b>Henry Aaron</b><a href="idees-pensions.html#a-henry-aaron">Pensions et vieillissement</a></li><li><b>Hannah Arendt</b><a href="idees-emploi.html#a-hannah-arendt">Emploi et inactivité</a> · <a href="idees-immigration.html#a-hannah-arendt">Immigration et asile</a></li><li><b>Aristote</b><a href="idees-inegalites.html#a-aristote">Inégalités et pauvreté</a></li><li><b>Kenneth Arrow</b><a href="idees-sante.html#a-kenneth-arrow">Santé</a></li><li><b>Nicholas Barr</b><a href="idees-pensions.html#a-nicholas-barr">Pensions et vieillissement</a></li><li><b>Robert Barro</b><a href="idees-finances.html#a-robert-barro">Finances publiques</a></li><li><b>Cesare Beccaria</b><a href="idees-justice.html#a-cesare-beccaria">Justice et sécurité</a></li><li><b>Ulrich Beck</b><a href="idees-climat.html#a-ulrich-beck">Climat et énergie</a></li><li><b>Gary Becker</b><a href="idees-emploi.html#a-gary-becker">Emploi et inactivité</a> · <a href="idees-justice.html#a-gary-becker">Justice et sécurité</a></li><li><b>Olivier Blanchard</b><a href="idees-finances.html#a-olivier-blanchard">Finances publiques</a></li><li><b>George Borjas</b><a href="idees-immigration.html#a-george-borjas">Immigration et asile</a></li><li><b>Raymond Boudon</b><a href="idees-education.html#a-raymond-boudon">Éducation</a></li><li><b>Pierre Bourdieu</b><a href="idees-education.html#a-pierre-bourdieu">Éducation</a> · <a href="idees-inegalites.html#a-pierre-bourdieu">Inégalités et pauvreté</a> · <a href="idees-logement.html#a-pierre-bourdieu">Logement</a></li><li><b>James M. Buchanan</b><a href="idees-finances.html#a-james-m-buchanan">Finances publiques</a></li><li><b>Joseph Carens</b><a href="idees-immigration.html#a-joseph-carens">Immigration et asile</a></li><li><b>Robert Castel</b><a href="idees-emploi.html#a-robert-castel">Emploi et inactivité</a></li><li><b>Louis Chauvel</b><a href="idees-pensions.html#a-louis-chauvel">Pensions et vieillissement</a></li><li><b>Ronald Coase</b><a href="idees-climat.html#a-ronald-coase">Climat et énergie</a></li><li><b>Archibald Cochrane</b><a href="idees-sante.html#a-archibald-cochrane">Santé</a></li><li><b>James Coleman</b><a href="idees-education.html#a-james-coleman">Éducation</a></li><li><b>René Descartes</b><a href="#methode">Comment nous répondons (douter avec méthode)</a></li><li><b>Peter Diamond et Emmanuel Saez</b><a href="idees-fiscalite.html#a-peter-diamond-et-emmanuel-saez">Fiscalité</a></li><li><b>Peter Diamond</b><a href="idees-pensions.html#a-peter-diamond">Pensions et vieillissement</a></li><li><b>Evsey Domar</b><a href="idees-finances.html#a-evsey-domar">Finances publiques</a></li><li><b>Émile Durkheim</b><a href="idees-justice.html#a-emile-durkheim">Justice et sécurité</a></li><li><b>Gøsta Esping-Andersen</b><a href="idees-inegalites.html#a-g-sta-esping-andersen">Inégalités et pauvreté</a></li><li><b>Martin Feldstein</b><a href="idees-pensions.html#a-martin-feldstein">Pensions et vieillissement</a></li><li><b>Michel Foucault</b><a href="idees-justice.html#a-michel-foucault">Justice et sécurité</a></li><li><b>David Garland</b><a href="idees-justice.html#a-david-garland">Justice et sécurité</a></li><li><b>Edward Glaeser et Joseph Gyourko</b><a href="idees-logement.html#a-edward-glaeser-et-joseph-gyourko">Logement</a></li><li><b>Claudia Goldin</b><a href="idees-emploi.html#a-claudia-goldin">Emploi et inactivité</a></li><li><b>Michael Grossman</b><a href="idees-sante.html#a-michael-grossman">Santé</a></li><li><b>Anne-Marie Guillemard</b><a href="idees-pensions.html#a-anne-marie-guillemard">Pensions et vieillissement</a></li><li><b>Eric Hanushek</b><a href="idees-education.html#a-eric-hanushek">Éducation</a></li><li><b>Julian Tudor Hart</b><a href="idees-sante.html#a-julian-tudor-hart">Santé</a></li><li><b>Emmanuel Kant</b><a href="idees-immigration.html#a-emmanuel-kant">Immigration et asile</a> · <a href="idees-justice.html#a-emmanuel-kant">Justice et sécurité</a> · <a href="idees-education.html#a-emmanuel-kant">Éducation</a></li><li><b>John Maynard Keynes</b><a href="idees-emploi.html#a-john-maynard-keynes">Emploi et inactivité</a> · <a href="idees-finances.html#a-john-maynard-keynes">Finances publiques</a> · <a href="idees-fiscalite.html#a-john-maynard-keynes">Fiscalité</a></li><li><b>Laurence Kotlikoff</b><a href="idees-pensions.html#a-laurence-kotlikoff">Pensions et vieillissement</a></li><li><b>Simon Kuznets</b><a href="idees-inegalites.html#a-simon-kuznets">Inégalités et pauvreté</a></li><li><b>Abba Lerner</b><a href="idees-finances.html#a-abba-lerner">Finances publiques</a></li><li><b>Margaret Levi</b><a href="idees-fiscalite.html#a-margaret-levi">Fiscalité</a></li><li><b>Claude Lévi-Strauss</b><a href="idees-immigration.html#a-claude-levi-strauss">Immigration et asile</a></li><li><b>David Madden et Peter Marcuse</b><a href="idees-logement.html#a-david-madden-et-peter-marcuse">Logement</a></li><li><b>Karl Marx</b><a href="idees-emploi.html#a-karl-marx">Emploi et inactivité</a> · <a href="idees-finances.html#a-karl-marx">Finances publiques</a> · <a href="idees-inegalites.html#a-karl-marx">Inégalités et pauvreté</a></li><li><b>Karl Marx et Friedrich Engels</b><a href="idees-fiscalite.html#a-karl-marx-et-friedrich-engels">Fiscalité</a></li><li><b>Thomas McKeown</b><a href="idees-sante.html#a-thomas-mckeown">Santé</a></li><li><b>Branko Milanovic</b><a href="idees-inegalites.html#a-branko-milanovic">Inégalités et pauvreté</a></li><li><b>David Miller</b><a href="idees-immigration.html#a-david-miller">Immigration et asile</a></li><li><b>Dale Mortensen et Christopher Pissarides</b><a href="idees-emploi.html#a-dale-mortensen-et-christopher-pissarides">Emploi et inactivité</a></li><li><b>William Nordhaus</b><a href="idees-climat.html#a-william-nordhaus">Climat et énergie</a></li><li><b>Robert Nozick</b><a href="idees-inegalites.html#a-robert-nozick">Inégalités et pauvreté</a></li><li><b>Paul Pierson</b><a href="idees-pensions.html#a-paul-pierson">Pensions et vieillissement</a></li><li><b>Arthur Cecil Pigou</b><a href="idees-climat.html#a-arthur-cecil-pigou">Climat et énergie</a></li><li><b>Thomas Piketty</b><a href="idees-finances.html#a-thomas-piketty">Finances publiques</a> · <a href="idees-inegalites.html#a-thomas-piketty">Inégalités et pauvreté</a> · <a href="idees-logement.html#a-thomas-piketty">Logement</a> · <a href="idees-fiscalite.html#a-thomas-piketty">Fiscalité</a></li><li><b>Platon et Socrate</b><a href="idees-justice.html#a-platon-et-socrate">Justice et sécurité</a></li><li><b>Platon</b><a href="idees-education.html#a-platon">Éducation</a></li><li><b>Karl Polanyi</b><a href="idees-emploi.html#a-karl-polanyi">Emploi et inactivité</a></li><li><b>John Rawls</b><a href="idees-inegalites.html#a-john-rawls">Inégalités et pauvreté</a></li><li><b>Paul Samuelson</b><a href="idees-pensions.html#a-paul-samuelson">Pensions et vieillissement</a></li><li><b>Jean-Paul Sartre</b><a href="#methode">Comment nous répondons (laisser le choix à celui qui décide)</a></li><li><b>Abdelmalek Sayad</b><a href="idees-immigration.html#a-abdelmalek-sayad">Immigration et asile</a></li><li><b>Carl Schmitt</b><a href="idees-justice.html#a-carl-schmitt">Justice et sécurité</a></li><li><b>Joseph Schumpeter</b><a href="idees-finances.html#a-joseph-schumpeter">Finances publiques</a></li><li><b>Amartya Sen</b><a href="idees-inegalites.html#a-amartya-sen">Inégalités et pauvreté</a></li><li><b>Adam Smith</b><a href="idees-emploi.html#a-adam-smith">Emploi et inactivité</a> · <a href="idees-finances.html#a-adam-smith">Finances publiques</a> · <a href="idees-inegalites.html#a-adam-smith">Inégalités et pauvreté</a> · <a href="idees-fiscalite.html#a-adam-smith">Fiscalité</a></li><li><b>Socrate</b><a href="#methode">Comment nous répondons (questionner avant de répondre)</a></li><li><b>Sven Steinmo</b><a href="idees-fiscalite.html#a-sven-steinmo">Fiscalité</a></li><li><b>Joseph Stiglitz</b><a href="idees-finances.html#a-joseph-stiglitz">Finances publiques</a> · <a href="idees-inegalites.html#a-joseph-stiglitz">Inégalités et pauvreté</a></li><li><b>Wolfgang Streeck</b><a href="idees-finances.html#a-wolfgang-streeck">Finances publiques</a></li><li><b>Charles Tilly</b><a href="idees-fiscalite.html#a-charles-tilly">Fiscalité</a></li><li><b>Philippe Van Parijs</b><a href="idees-emploi.html#a-philippe-van-parijs">Emploi et inactivité</a></li><li><b>Loïc Wacquant</b><a href="idees-justice.html#a-loic-wacquant">Justice et sécurité</a></li><li><b>Michael Walzer</b><a href="idees-immigration.html#a-michael-walzer">Immigration et asile</a></li><li><b>Max Weber</b><a href="idees-emploi.html#a-max-weber">Emploi et inactivité</a> · <a href="idees-justice.html#a-max-weber">Justice et sécurité</a> · <a href="#methode">Comment nous répondons (séparer les faits et les valeurs)</a></li><li><b>Martin Weitzman</b><a href="idees-climat.html#a-martin-weitzman">Climat et énergie</a></li></ul></div></div></section>
 
 
-<section class="dz brun methode" id="methode" aria-labelledby="mtH">
-  <div class="w">
-    <p class="kicker" data-r>Méthode · sources · limites</p>
-    <h2 id="mtH" data-r>D’où viennent <span class="s">ces chiffres ?</span></h2>
-    <p class="lede" data-r>Un chiffre n’a de valeur que si l’on sait d’où il vient, ce qu’il compte et ce qu’il ne dit pas. Cette page l’explique pour tout le site.</p>
-    <p class="mtbib" data-r><a href="bibliographie.html">Bibliographie complète : toutes les sources du site, en APA 7 et en Chicago →</a></p>
-    <details class="qmeth" data-r>
-      <summary>Comment nous répondons · quatre exigences empruntées aux philosophes</summary>
-      <ul>
-        <li><b>Questionner avant de répondre.</b> Socrate, tel que le montre Platon dans l’<i>Apologie de Socrate</i>, examine ce que chacun croit savoir. Nous partons donc de la question telle qu’on l’entend, puis nous demandons ce qu’elle mesure vraiment.</li>
-        <li><b>Douter avec méthode.</b> Descartes, dans le <i>Discours de la méthode</i> (1637), se donne pour première règle de ne recevoir aucune chose pour vraie sans la connaître évidemment telle. Ici : un chiffre n’entre sur le site qu’avec sa source primaire, sa date et ses limites.</li>
-        <li><b>Séparer les faits et les valeurs.</b> Weber, dans <i>Le savant et le politique</i> (conférences de 1917 et 1919), demande au savant de distinguer la constatation des faits de la prise de position. Nos réponses disent ce que montrent les données ; dire si c’est « trop » ou « assez » reste un choix politique, signalé comme tel.</li>
-        <li><b>Laisser le choix à celui qui décide.</b> Pour Sartre (<i>L’existentialisme est un humanisme</i>, 1946), chacun est responsable de ses choix. Le site éclaire le débat ; il ne vote pas à la place du lecteur.</li>
-      </ul>
-    </details>
-    <div class="mtg">
-      <div class="mtb" data-r><span class="n">01</span><h3>Les sources</h3>
-        <p><b>Eurostat</b>, l’office statistique de l’Union européenne, pour tout ce qui compare les 27 pays. Il rassemble les données transmises par les instituts nationaux (en Belgique, Statbel et la Banque nationale) selon des définitions communes.</p>
-        <p><b>Les trois grandes agences de notation</b> (S&amp;P Global, Moody’s, Fitch) pour les notes des États, d’après leurs propres communiqués.</p>
-        <p>Les dossiers belges s’appuient aussi sur les sources nationales (Statbel, Banque nationale de Belgique, Bureau fédéral du Plan, ONEM, INAMI, services publics fédéraux) et sur des études publiées, toutes citées avec leur lien.</p></div>
-      <div class="mtb" data-r><span class="n">02</span><h3>Les vérifications</h3>
-        <p>Chaque chiffre est daté et relié à la table d’origine : un clic sur le code (par exemple <a href="https://ec.europa.eu/eurostat/databrowser/view/teina225/default/table?lang=fr" target="_blank" rel="noopener">teina225</a>, la dette publique) ouvre la source. Quand une table Eurostat contient plusieurs indicateurs, le lien ouvre une vue déjà filtrée sur l’indicateur cité.</p>
-        <p>Les données sont recoupées : le budget détaillé par fonction doit retomber sur le total, recettes moins dépenses sur le déficit, et les exportations d’un pays vers un autre sont comparées aux importations déclarées par l’autre.</p>
-        <p>Aucune donnée manquante n’est estimée : elle apparaît hachurée sur la carte et signalée comme absente.</p>
-        <p><b>Reproduire.</b> Sous chaque graphique, « Voir les données du graphique » affiche les valeurs exactes dessinées et permet de les télécharger (CSV, avec la source et la date). Chaque dossier propose une référence à citer.</p>
-        <p><b>Outils.</b> La collecte des données, la rédaction des synthèses et le code du site sont réalisés avec l’assistance d’une intelligence artificielle (Claude, d’Anthropic). Cet outil n’est jamais une source : les chiffres, références et citations sont contrôlés à leur source primaire et consignés dans le <a href="registre-verification.html">registre de vérification</a> ; les contenus ajoutés après le 15 octobre 2026 n’y figurent pas encore tous (état au 23 décembre 2026). L’auteur relit les dossiers question par question depuis octobre 2026 ; une relecture extérieure est prévue. La responsabilité éditoriale reste celle de l’auteur.</p><p><b>Le pictogramme « presse ».</b> Quand un chiffre n’a pu être confirmé que par la presse (la source primaire étant inaccessible ou pas encore publiée), il est marqué <span style="display:inline-block;border:1px solid currentColor;border-radius:999px;padding:0 6px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase">presse</span> directement à côté du chiffre, et l’article est cité dans la source.</p></div>
-      <div class="mtb" data-r><span class="n">03</span><h3>Les limites</h3>
-        <p><b>Une moyenne cache des écarts.</b> Le PIB par habitant ne dit rien de la façon dont la richesse est répartie.</p>
-        <p><b>Comparer n’est pas toujours possible.</b> Les définitions européennes sont communes, mais les pays ne mesurent pas tout de la même manière, et les chiffres récents sont souvent révisés.</p>
-        <p><b>Corrélation n’est pas causalité.</b> Deux chiffres qui évoluent ensemble ne prouvent pas que l’un explique l’autre.</p>
-        <p><b>Une enquête a une marge d’erreur.</b> Le chômage (enquête sur les forces de travail), la pauvreté (enquête européenne sur les revenus et les conditions de vie, SILC) ou les scores PISA sont estimés à partir d’un échantillon. Exemple, pour la dernière année dont l’intervalle de confiance est publié : en 2024, le taux de risque de pauvreté belge de 11,4 % se situe, avec 95 % de confiance, entre 10,4 et 12,4 % (Bureau fédéral du Plan, <a href="https://www.indicators.be/fr/i/G10_POV/Risque_de_pauvret%C3%A9_(i52)" target="_blank" rel="noopener">indicators.be</a>, d’après Statbel). Un écart de quelques dixièmes de point d’une année à l’autre, ou entre deux pays, n’est donc pas forcément réel ; les dossiers le signalent quand c’est le cas.</p>
-        <p><b>Un classement ordonne, il ne juge pas.</b> Et un rang n’est pas une mesure : quand plusieurs pays sont à quelques dixièmes de point, leur ordre peut changer avec la marge d’erreur ou une révision. L’écart à la moyenne dit souvent plus que la place.</p><p><b>Séries raccordées.</b> Pour remonter plus loin dans le temps, certaines courbes enchaînent deux sources (par exemple le FMI puis Eurostat, le panel européen des ménages ECHP (1994-2001) puis l’enquête SILC, l’OCDE puis Eurostat). La règle est la même partout. Nous comparons les deux sources sur les années qu’elles ont en commun. Si elles concordent, la courbe est continue et la jonction est signalée sous le graphique. Sinon, les deux séries sont dessinées séparément, avec la rupture indiquée : elles ne doivent pas être lues comme une seule évolution.</p><p><b>Enquête SILC.</b> Pour la pauvreté, les inégalités de revenu et le coût du logement, l’année indiquée est celle de l’enquête ; les revenus déclarés portent sur l’année civile précédente (enquête 2025 = revenus de 2024).</p></div>
-      <div class="mtb" data-r><span class="n">04</span><h3>Faits, hypothèses, interprétations</h3>
-        <p>Les dossiers séparent quatre types de contenu : le <b>chiffre</b> (ce qui est mesuré, avec sa source), l’<b>état de la recherche</b> (ce que les études concluent, avec leur niveau de preuve), les <b>lectures</b> (comment différentes traditions de pensée interprètent ces chiffres) et les <b>choix politiques</b> (qui relèvent du débat, pas de la statistique).</p>
-        <p>Dans « Du chiffre à la décision », ce que l’on sait est marqué selon sa <b>nature</b> :</p><ul><li><b>effet mesuré</b> : expérience, expérience naturelle ou méta-analyse de ces études ;</li><li><b>estimation</b> : effet estimé sur données d’observation, plus fragile ;</li><li><b>association</b> : deux phénomènes qui vont ensemble, sans preuve de cause ;</li><li><b>constat</b> : un chiffre qui décrit une situation, pas l’effet d’une politique ;</li><li><b>simulation</b> : ce qui se passerait sous certaines hypothèses ;</li><li><b>synthèse</b> : conclusion d’un organisme ou d’une revue ;</li><li><b>recommandation</b> : avis d’experts ou d’un organe de contrôle ;</li><li><b>règle</b> : ce que prévoit le droit.</li></ul><p> Ce qui reste incertain peut être marqué <b>hypothèse</b> (plausible, mais non établi pour la Belgique). Un effet mesuré ailleurs ne se transpose pas automatiquement à la Belgique. La rubrique « Ce que cela coûte, ce que l’on risque » distingue les coûts certains des risques, qui dépendent des conditions.</p></div>
-      <div class="mtb" data-r><span class="n">05</span><h3>Nos échelles de preuve</h3>
-        <p>Les badges <b>Établi · Convergent · Débattu · Peu étudié</b> s’inspirent du vocabulaire du GIEC (degré de preuve × degré d’accord). <b>Convergent</b> signifie que les études présentées ici vont dans le même sens : ce n’est pas une revue systématique de toute la littérature, et ce badge ne dit pas que « la majorité des chercheurs » pense ainsi. <b>Établi</b> signale une conclusion appuyée sur des revues ou des mesures concordantes ; elle reste révisable. Chaque badge est suivi de deux lignes : <b>sur quoi il repose</b> (en priorité une méta-analyse ou une revue de littérature quand elle existe) et <b>ce qui le ferait changer</b>. L’équilibre se juge à la force des preuves, pas au nombre d’études citées de chaque côté.</p><p><b>La méthode de chaque étude, dite en clair.</b> Les <b>évaluations d’impact</b> (qui cherchent l’effet d’une politique ou d’un événement) sont désignées par leur méthode, de la plus fragile à la plus solide : corrélation simple ; comparaison avant-après ; groupes comparables sur ce qu’on observe ; expérience « naturelle » (seuil, règle, hasard administratif) ; tirage au sort. Les autres sources ne mesurent pas un effet : elles sont désignées par leur <b>type</b> (méta-analyse, revue systématique, revue de la littérature, statistique ou rapport officiel, enquête, expérience d’enquête, étude descriptive, analyse statistique sans plan d’impact, comparaison entre pays, simulation ou modèle, analyse théorique ou historique). Le site n’attribue pas de note chiffrée aux études : une méthode solide ne garantit pas une étude juste, ni une méthode simple une étude fausse.</p><p><b>La règle de classement, la même pour tous les dossiers.</b> <b>Tirage au sort</b> : l’exposition est attribuée au hasard, par le chercheur ou par la loi (loterie) ; les tests de candidatures fictives en font partie, mais ils mesurent l’invitation à un entretien, pas l’embauche. <b>Expérience naturelle</b> : une variation extérieure aux personnes étudiées crée un groupe de comparaison (réforme appliquée selon l’âge, la date ou la région, seuil, juges attribués au hasard, répartition imposée, ou « variable instrumentale » crédible à l’intérieur d’un pays, c’est-à-dire un facteur qui change l’exposition sans agir directement sur le résultat). <b>Groupes comparables</b> : le chercheur construit lui-même un groupe semblable (appariement, contrôle synthétique) quand l’exposition est choisie par les personnes. <b>Avant-après</b> : comparaison dans le temps sans bon groupe témoin. <b>Corrélation simple</b> : association statistique, même avec des variables de contrôle. Les comparaisons entre pays restent classées par type, même quand elles utilisent ces techniques : les pays diffèrent par trop d’aspects pour qu’on les tienne pour comparables. Une méta-analyse ou une revue n’a pas de niveau propre : sa solidité est celle des études qu’elle rassemble.</p>
-        <p>Ces badges reflètent <b>notre propre lecture</b> : le GIEC ne les a ni évalués ni validés. Ils traduisent notre lecture des études citées, qui reste discutable et que chacun peut vérifier à la source.</p></div>
-      <div class="mtb" data-r><span class="n">06</span><h3>Comparer des pays</h3>
-        <p>Les comparaisons entre pays utilisent les tables Eurostat, établies selon des définitions communes. Quand Eurostat signale une rupture de série ou une définition différente pour un pays, la note l’indique à côté du chiffre.</p>
-        <p>Nous ne classons pas des pays lorsque les données ne sont pas comparables, et nous ne comparons pas une donnée nationale (ONEM, INAMI) à une donnée européenne qui ne mesure pas la même chose.</p></div>
-      <div class="mtb" data-r><span class="n">07</span><h3>Signaler et corriger une erreur</h3>
-        <p>Une erreur, une source plus récente, un chiffre mal lu ? Écrivez à <a href="mailto:contact@auplusjuste.be?subject=Signaler%20une%20erreur">contact@auplusjuste.be</a>, en indiquant la page, le chiffre et votre source.</p>
-        <p>Chaque correction est vérifiée à la source, datée et inscrite dans le <b>journal des corrections</b> en bas du dossier concerné. Un chiffre corrigé n’est jamais remplacé en silence. Toutes les corrections sont rassemblées sur la page <a href="nouveautes.html">Nouveautés et corrections</a>.</p></div>
-      <div class="mtb" data-r><span class="n">08</span><h3>Dernières vérifications</h3>
-        <p>Le <a href="registre-verification.html">registre de vérification</a> compte 726 lignes. Les lignes inscrites au 12 octobre 2026 ont toutes été recontrôlées ce jour-là ; celles ajoutées depuis l’ont été au moment de leur ajout. Chaque ligne (chiffre, référence ou citation) a été contrôlée à sa source primaire (statistique officielle, texte légal, article à comité de lecture), et les corrections sont publiées dans les journaux des dossiers. Les autres contenus (mises en contexte, rappels historiques, synthèses) ont été relus, mais ne font pas l’objet d’une ligne au registre : seul ce qui y figure est dit « vérifié ». Les contenus ajoutés après le 15 octobre 2026 n’y figurent pas encore tous (état au 23 décembre 2026), et les fiches « Ce que donnent les mesures » n’y sont pas encore inscrites.</p>
-        <dl>
-          <dt>Atlas et classements</dt><dd>Données Eurostat consultées le 10 octobre 2026.</dd>
-          <dt><a href="fiche-chomage.html">Fiche chômage</a></dt><dd>Vérifiée le 10 octobre 2026.</dd>
-          <dt><a href="dossier-emploi.html">Dossier Emploi</a></dt><dd>Vérifié le 10 octobre 2026.</dd>
-          <dt><a href="dossier-finances.html">Dossier Finances publiques</a></dt><dd>Vérifié le 10 octobre 2026.</dd>
-          <dt><a href="dossier-pensions.html">Dossier Pensions</a></dt><dd>Vérifié le 11 octobre 2026.</dd>
-          <dt><a href="dossier-immigration.html">Dossier Immigration et asile</a></dt><dd>Vérifié le 11 octobre 2026.</dd>
-          <dt><a href="dossier-justice.html">Dossier Justice et sécurité</a></dt><dd>Vérifié le 11 octobre 2026.</dd>
-          <dt><a href="dossier-sante.html">Dossier Santé</a></dt><dd>Vérifié le 11 octobre 2026.</dd>
-          <dt><a href="dossier-education.html">Dossier Éducation</a></dt><dd>Vérifié le 11 octobre 2026.</dd>
-          <dt><a href="dossier-inegalites.html">Dossier Inégalités et pauvreté</a></dt><dd>Vérifié le 11 octobre 2026.</dd>
-          <dt><a href="dossier-climat.html">Dossier Climat et énergie</a></dt><dd>Vérifié le 11 octobre 2026.</dd>
-          <dt><a href="dossier-logement.html">Dossier Logement</a></dt><dd>Vérifié le 11 octobre 2026.</dd>
-          <dt><a href="dossier-fiscalite.html">Dossier Fiscalité</a></dt><dd>Vérifié le 15 octobre 2026.</dd>
-          <dt><a href="mesures.html">Ce que donnent les mesures</a></dt><dd>Sources relues les 14 et 15 décembre 2026 ; fiches pas encore inscrites au registre.</dd>
-          <dt><a href="gouvernements.html">Gouvernements</a>, <a href="allocations-chomage.html">Allocations de chômage</a>, Lexique</dt><dd>Rédigés à partir des textes officiels ; pas encore inscrits au registre. La page Gouvernements signale elle-même les points encore à vérifier.</dd>
-        </dl>
-        <p>Les chiffres récents sont souvent révisés par les instituts : une date de vérification ancienne invite à consulter la source.</p></div>
-      <div class="mtb" data-r><span class="n">09</span><h3>Petit lexique</h3>
-        <dl>
-          <dt>PIB</dt><dd>Valeur des biens et services produits dans un pays en un an, sans compter deux fois ce qui a servi à les produire.</dd>
-          <dt>Euros courants, euros constants</dt><dd>Un montant en euros courants est exprimé aux prix de son année : 1 000 € de 2015 n’achètent pas autant que 1 000 € de 2025. Sur ce site, un montant en euros est en euros courants de l’année indiquée, sauf mention « euros de 2025 » (ou d’une autre année) : il a alors été converti avec l’indice des prix à la consommation harmonisé (IPCH, Eurostat), pour comparer des années entre elles. Les ratios en % du PIB n’ont pas besoin de cette correction.</dd>
-          <dt>SPA</dt><dd>Standard de pouvoir d’achat : une monnaie fictive qui corrige les écarts de prix entre pays.</dd>
-          <dt>Chômeur (BIT)</dt><dd>Personne sans emploi, qui a cherché activement un emploi au cours des quatre dernières semaines et peut commencer dans les deux semaines. Ce n’est pas la même chose qu’un demandeur d’emploi inscrit.</dd>
-          <dt>Déficit public</dt><dd>Ce que l’ensemble des administrations (État, Régions, communes, sécurité sociale) dépense de plus qu’il ne perçoit sur l’année.</dd>
-          <dt>Médiane</dt><dd>La valeur qui coupe la population en deux moitiés égales.</dd>
-          <dt>Quintile</dt><dd>Un cinquième d’un ensemble classé. La carte colore les pays en cinq groupes de taille presque égale (cinq ou six pays).</dd>
-          <dt>COFOG</dt><dd>Classification des fonctions des administrations publiques : classement international des dépenses publiques en dix fonctions (santé, enseignement, protection sociale…).</dd>
-        </dl>
-        <p><a href="lexique.html">Le lexique complet</a> : institutions belges et européennes, traités, économie, société, climat et méthode statistique.</p></div>
-    </div>
-  </div>
-</section>
+
+
+
+
+<section class="portes" aria-labelledby="poH"><div class="in"><h2 id="poH">Du chiffre à la politique</h2><ul>
+  <li style="--cc:var(--c-pop)"><a href="gouvernements.html"><h3>Qui a gouverné, et pour quoi faire ?</h3><p>13 gouvernements fédéraux depuis 1999 : leurs partis, leurs promesses lues à la Chambre et ce qui a été adopté.</p><span>Voir les gouvernements</span></a></li>
+  <li style="--cc:var(--c-eco)"><a href="mesures.html"><h3>Qu’ont donné les mesures prises en Europe ?</h3><p>32 mesures, défendues à gauche comme à droite, à l’épreuve des études.</p><span>Voir les mesures</span></a></li>
+  <li style="--cc:var(--land)"><a href="penseurs.html"><h3>Qu’en disent les grands auteurs ?</h3><p>D’Aristote à Claudia Goldin : leurs idées, confrontées aux données et à leurs critiques.</p><span>Voir les penseurs</span></a></li>
+</ul></div></section>
 <div class="marquee" id="marquee" aria-label="Chiffres vérifiés, Belgique">
   <div class="track" id="track"></div>
 </div>
 
-<section class="dz brun methode apropos" id="apropos" aria-labelledby="apH">
-  <div class="w">
-    <p class="kicker" data-r>À propos · qui, pourquoi, comment</p>
-    <h2 id="apH" data-r>Un chiffre n’est pas <span class="s">une explication.</span></h2>
-    <p class="lede" data-r>Au plus Juste est un outil citoyen : il donne quelques clés pour comprendre le monde dans lequel nous vivons, à partir de chiffres vérifiés. Pour chacun, il explique ce qu’il mesure, ce qu’il révèle et ce qu’il ne permet pas de conclure. Le site porte sur la Belgique et l’Europe.</p>
-    <div class="mtg">
-      <div class="mtb" data-r><span class="n">01</span><h3>Pourquoi ce site</h3>
-        <p>Dans le débat public, les chiffres circulent souvent sans définition, sans date et sans source, ou sont choisis pour appuyer une conclusion déjà acquise. Au plus Juste part des questions que l’on entend, remonte aux données officielles et à la recherche, et montre à chaque fois où s’arrête ce que l’on sait.</p>
-        <p>Le site ne dit pas quoi penser : il donne de quoi raisonner. Les choix de valeurs sont présentés comme tels, avec plusieurs lectures concurrentes.</p></div>
-      <div class="mtb" data-r><span class="n">02</span><h3>Qui le fait</h3>
-        <p>Au plus Juste est un projet citoyen, personnel et bénévole, né à Bruxelles en 2026. Il est conçu et édité par Tom Bauchau, étudiant en science politique à l’Université libre de Bruxelles (ULB). Le site ne demande pas qu’on le croie sur parole : chaque chiffre renvoie à sa source et peut être vérifié.</p>
-        <p>Il est réalisé avec l’aide d’un assistant d’intelligence artificielle (Claude, d’Anthropic) pour la recherche documentaire, la rédaction et la programmation. Tom Bauchau choisit les sujets, fixe la méthode et les règles de sources, relit et corrige, et décide de chaque publication. Un assistant peut se tromper : c’est pour cela que chaque affirmation renvoie à une source consultable par tous, et que les erreurs signalées sont corrigées publiquement.</p>
-        <p>Le site n’engage ni l’ULB ni aucune autre institution.</p>
-        <p>Pour une question, une remarque ou une erreur : <a href="mailto:contact@auplusjuste.be?subject=Au%20plus%20Juste">contact@auplusjuste.be</a>.</p></div>
-      <div class="mtb" data-r><span class="n">03</span><h3>Indépendance</h3>
-        <p>Le site ne reçoit <b>aucun financement</b>, n’affiche <b>aucune publicité</b> et n’est soutenu par aucun parti, syndicat, entreprise ou organisation. Il ne recommande aucune politique : la partie « Du chiffre à la décision » de chaque dossier expose les options et leurs contreparties, sans trancher.</p></div>
-      <div class="mtb" data-r><span class="n">04</span><h3>Comment c’est fait</h3>
-        <p>Chaque chiffre est relevé dans sa source primaire (Eurostat, Statbel, institutions belges et européennes, études publiées). Les contrôles sont consignés dans le <a href="registre-verification.html">registre de vérification</a> ; les contenus ajoutés après le 15 octobre 2026 n’y figurent pas encore tous (état au 23 décembre 2026).</p>
-        <p>Une donnée qui n’a pas pu être confirmée à sa source n’est jamais présentée comme un fait : elle est retirée, ou signalée comme telle (« presse », « à vérifier »). La <a href="#methode">méthode</a> détaille les sources, les échelles de preuve et la procédure de correction.</p></div>
-      <div class="mtb" data-r><span class="n">05</span><h3>Réutiliser les contenus</h3>
-        <p>Les textes et graphiques d’Au plus Juste sont publiés sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> : vous pouvez les reprendre, les adapter et les diffuser, à condition de citer la source.</p>
-        <p>Les données restent celles de leurs producteurs (Eurostat, Statbel…) et suivent leurs propres conditions. Chaque dossier propose des phrases prêtes à citer, avec leur source.</p></div>
-      <div class="mtb" data-r><span class="n">06</span><h3>Vie privée</h3>
-        <p>Le site ne dépose <b>aucun cookie</b>, n’utilise <b>aucun outil de mesure d’audience</b> ni aucun traceur, et ne charge rien depuis un serveur tiers : les polices de caractères sont hébergées sur le site lui-même.</p>
-        <p>Les seules informations gardées dans votre navigateur sont vos choix d’affichage (mode accessibilité, pays sélectionné, style de la bibliographie). Elles ne quittent pas votre appareil.</p></div>
-    </div>
-  </div>
-</section>
 
+
+<section class="signe" id="apropos" aria-labelledby="siH"><div class="in"><h2 id="siH">Un chiffre n’est pas une explication.</h2>
+<p>Au plus Juste est un projet citoyen, personnel et bénévole, sans financement, sans publicité et sans parti.</p>
+<p class="pl"><a href="a-propos.html">Qui fait ce site, et pourquoi</a><a href="methode.html" id="methode">D’où viennent les chiffres</a></p></div></section>
 <section class="intro" id="apropos-fin">
   <p class="lead" id="lead">Des chiffres vérifiés pour le débat européen. Chaque chiffre est relié à sa source primaire, daté, et livré avec ses limites et les lectures qu’en font les chercheurs.</p>
   <div class="side-note" data-r>
@@ -1140,7 +1145,7 @@ html{overflow-x:clip}
 </main>
 
 <footer>
-  <div class="meta"><span>Au plus Juste · Bruxelles · 2026 · <a href="#apropos">À propos</a> · <a href="#methode">Méthode</a> · <a href="lexique.html">Lexique</a> · <a href="mailto:contact@auplusjuste.be?subject=Au%20plus%20Juste">Contact</a></span><span>Carte : Natural Earth · Données : Eurostat (gov_10a_exp, gov_10dd_edpt1, gov_10a_main, nama_10_gdp, tps00001, une_rt_a, prc_hicp_ainr, tec00115, ilc_peps01n, ilc_di12, demo_mlexpec, Comext DS-045409), consultées le 10 octobre 2026</span></div>
+  <div class="meta"><span>Au plus Juste · Bruxelles · 2026 · <a href="a-propos.html">À propos</a> · <a href="methode.html">Méthode</a> · <a href="lexique.html">Lexique</a> · <a href="mailto:contact@auplusjuste.be?subject=Au%20plus%20Juste">Contact</a></span><span>Carte : Natural Earth · Données : Eurostat (gov_10a_exp, gov_10dd_edpt1, gov_10a_main, nama_10_gdp, tps00001, une_rt_a, prc_hicp_ainr, tec00115, ilc_peps01n, ilc_di12, demo_mlexpec, Comext DS-045409), consultées le 10 octobre 2026</span></div>
   <div class="wordmark split" id="fw" aria-hidden="true">Au plus Juste</div>
 </footer>
 
@@ -1489,8 +1494,8 @@ html{overflow-x:clip}
   }
   function setMode(m){
     st.mode=m;var sw=D.getElementById('switch');sw.classList.toggle('cmp',m==='C');D.getElementById('mA').setAttribute('aria-pressed',m==='A');D.getElementById('mC').setAttribute('aria-pressed',m==='C');
-    if(m==='A'){st.b=null;if(!st.a)st.a='BE';h1.innerHTML='Choisissez <span>un pays.</span>';hint.textContent='cliquez sur la carte ←'}
-    else{h1.innerHTML='Choisissez <span>deux pays.</span>';hint.textContent='un clic, puis un autre ←'}
+    if(m==='A'){st.b=null;if(!st.a)st.a='BE';h1.innerHTML='Choisissez <span>un pays.</span>';hint.innerHTML='<span class="pc">cliquez sur la carte ←</span><span class="tel">touchez un pays ↓</span>'}
+    else{h1.innerHTML='Choisissez <span>deux pays.</span>';hint.innerHTML='<span class="pc">un clic, puis un autre ←</span><span class="tel">touchez deux pays ↓</span>'}
     update(true);
   }
   D.getElementById('mA').onclick=function(){setMode('A')};D.getElementById('mC').onclick=function(){setMode('C')};
@@ -1866,7 +1871,7 @@ html{overflow-x:clip}
   (function(){
     var h=location.hash||'',m;
     if((m=h.match(/^#pays-([A-Z]{2})$/))&&C[m[1]]){st.a=m[1]}
-    else if((m=h.match(/^#comparer-([A-Z]{2})-([A-Z]{2})$/))&&C[m[1]]&&C[m[2]]&&m[1]!==m[2]){st.a=m[1];st.b=m[2];st.mode='C';D.getElementById('switch').classList.add('cmp');D.getElementById('mA').setAttribute('aria-pressed','false');D.getElementById('mC').setAttribute('aria-pressed','true');h1.innerHTML='Choisissez <span>deux pays.</span>';hint.textContent='un clic, puis un autre ←'}
+    else if((m=h.match(/^#comparer-([A-Z]{2})-([A-Z]{2})$/))&&C[m[1]]&&C[m[2]]&&m[1]!==m[2]){st.a=m[1];st.b=m[2];st.mode='C';D.getElementById('switch').classList.add('cmp');D.getElementById('mA').setAttribute('aria-pressed','false');D.getElementById('mC').setAttribute('aria-pressed','true');h1.innerHTML='Choisissez <span>deux pays.</span>';hint.innerHTML='<span class="pc">un clic, puis un autre ←</span><span class="tel">touchez deux pays ↓</span>'}
     update(true);
   })();
 
@@ -2099,11 +2104,25 @@ CJC.home([{"t": "Emploi et inactivité", "href": "dossier-emploi.html", "ind": [
   /* ---------- Menu mobile ---------- */
   if(nav){
     if(!nav.id)nav.id='navtop';
-    var mb=D.createElement('button');mb.type='button';mb.className='navm';mb.setAttribute('aria-expanded','false');mb.setAttribute('aria-controls',nav.id);
-    mb.innerHTML='<i aria-hidden="true"></i>Menu';
-    mb.addEventListener('click',function(){var o=!nav.classList.contains('open');nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)});
-    nav.insertBefore(mb,nav.firstChild);
-    nav.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&!(a.hasAttribute('data-dd')&&dd.touch())){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+    /* Téléphone : les rubriques restent visibles, sous le pouce ; chacune ouvre son panneau (26/12/2026) */
+    var IC={donnees:'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',dossiers:'<path d="M5 4h14v16H5zM8.5 9h7M8.5 13h7M8.5 17h4"/>',chercher:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>',gouv:'<path d="M3 10l9-6 9 6zM5 20h14M7 10v7M12 10v7M17 10v7"/>',methode:'<path d="M4 12.5l5 5L20 6.5"/>'};
+    var tbar=D.createElement('div'),sh=D.createElement('div'),tcur=null;tbar.className='tabs';tbar.setAttribute('role','group');tbar.setAttribute('aria-label','Rubriques');sh.className='sheet';sh.hidden=true;sh.id='sheet';
+    function tab(k,l,on){var b=D.createElement('button');b.type='button';b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[k]+'</svg>'+l;if(on)b.className='on';tbar.appendChild(b);return b}
+    function shut(back){if(!tcur)return;var c=tcur;tcur=null;sh.hidden=true;c.setAttribute('aria-expanded','false');D.documentElement.classList.remove('sheeton');if(back)c.focus()}
+    [].slice.call(nav.querySelectorAll('a[data-dd]')).forEach(function(a,n){
+      if(n===2){var s=tab('chercher','Chercher');s.addEventListener('click',function(){shut();open()})}
+      var k=a.getAttribute('data-dd').slice(3),p=D.getElementById('dd-'+k),b=tab(k,a.querySelector('.lbl').textContent,a.classList.contains('on'));
+      b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','sheet');
+      b.addEventListener('click',function(){if(tcur===b){shut(true);return}shut();tcur=b;b.setAttribute('aria-expanded','true');sh.innerHTML='<div class="sheet-in '+(p.classList.contains('cols')?'cols':'')+'"><button type="button" class="sheet-x">Fermer</button>'+p.innerHTML+'</div>';sh.hidden=false;D.documentElement.classList.add('sheeton');sh.querySelector('.sheet-x').focus({preventScroll:true})});
+    });
+    sh.addEventListener('click',function(e){if(e.target===sh||e.target.closest('.sheet-x'))shut(true);else if(e.target.closest('a'))shut()});
+    D.addEventListener('keydown',function(e){if(e.key==='Escape')shut(true)});
+    D.body.appendChild(sh);D.body.appendChild(tbar);
+    /* Le réglage d’accessibilité ne recouvre plus le texte */
+    var ab=D.getElementById('a11y'),mq=matchMedia('(max-width:640px)');
+    if(ab){var home=D.createComment('');ab.parentNode.insertBefore(home,ab);
+      var put=function(){if(mq.matches)nav.appendChild(ab);else home.parentNode.insertBefore(ab,home)};put();mq.addEventListener('change',function(){put();shut()});
+      addEventListener('scroll',function(){ab.classList.toggle('mini',scrollY>200)},{passive:true})}
   }
 
   /* ---------- Menus déroulants ---------- */
@@ -2191,6 +2210,8 @@ CJC.home([{"t": "Emploi et inactivité", "href": "dossier-emploi.html", "ind": [
     var sb=D.createElement('button');sb.type='button';sb.className='cjs-btn';sb.setAttribute('aria-label','Rechercher dans le site (raccourci : /)');sb.title='Rechercher (/)';
     sb.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>';
     sb.addEventListener('click',open);nav.appendChild(sb);
+    D.querySelectorAll('[data-search]').forEach(function(b){b.addEventListener('click',open)});
+    var rp=D.getElementById('rkPlus');if(rp)rp.addEventListener('click',function(){var c=D.getElementById('rkL').classList.toggle('court');rp.textContent=c?'Voir les 27 pays':'Réduire la liste';rp.setAttribute('aria-expanded',!c)});
     D.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||''))&&!e.target.isContentEditable){e.preventDefault();open()}});
     /* lien partageable : auplusjuste.be/?q=loyers ouvre la recherche */
     try{var q0=new URLSearchParams(location.search).get('q');if(q0)open(q0)}catch(e){}

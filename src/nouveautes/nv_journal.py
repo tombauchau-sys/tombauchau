@@ -1,5 +1,9 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('26 décembre 2026', [
+        'Accueil et menus réorganisés, d’abord pour le téléphone : l’accueil s’ouvre sur les onze questions des dossiers, le menu reste visible, et chaque dossier propose une suite de lecture. Le contenu des dossiers n’a pas changé.',
+        'La <a href="methode.html">Méthode</a>, la page <a href="a-propos.html">À propos</a> et l’index des <a href="penseurs.html">Penseurs</a> ont désormais leur propre page ; les anciens liens y conduisent.',
+    ]),
     ('25 décembre 2026', [
         'Nouvelle rubrique « Intelligence artificielle et souveraineté », premier volet : <a href="ia-souverainete-etat.html">Un État qui utilise l’IA reste-t-il maître de ses décisions ?</a> Usages de l’IA dans les administrations, dépendance au cloud non européen, réponses belges, françaises et européennes, règles applicables. Une première version, mise en ligne le matin et centrée sur deux affaires néerlandaises qui ne relevaient pas de l’IA au sens actuel, a été retirée et refaite le jour même.',
         'Vérifications à la source (Moniteur belge, Chambre, Eurostat) : la hausse de la TVA sur l’électricité de 2015 est rattachée à l’arrêté royal du 23 août 2015 ; l’annulation de la loi de prolongation de Doel 1 et 2 par la Cour constitutionnelle (2020) est précisée ; le plafond de 85 000 € est rattaché à l’arrêté royal du 6 octobre 2025.',
