@@ -1090,7 +1090,8 @@ def build_nouveautes():
     dates = sorted({d for d, _ in SJ.SITE} | {l[0] for l in logs}, key=key_d, reverse=True)
     items = []
     for d in dates:
-        lis = [f'<li>{H.escape(t)}</li>' for dd, ts in SJ.SITE if dd == d for t in ts]
+        lien = lambda t: re.sub(r'&lt;a href=&quot;([\w.#-]+)&quot;&gt;(.*?)&lt;/a&gt;', r'<a href="\1">\2</a>', H.escape(t))   # seuls les liens internes du journal restent actifs
+        lis = [f'<li>{lien(t)}</li>' for dd, ts in SJ.SITE if dd == d for t in ts]
         lis += [f'<li><a href="{ph}">{nom}</a> : {t}</li>' for dd, nom, ph, t in logs if dd == d]
         items.append(f'<li><time>{d}</time><ul>{"".join(lis)}</ul></li>')
     body = f"""<main id="top">
