@@ -732,3 +732,14 @@ logement,"Prêts : seuil de 90 %, tolérance de 35 % pour un premier achat dont 
 logement,"Apport moyen frais compris, 2016 et 2021",≈ 36 000 € ; ≈ 57 000 €,"BNB, Revue économique 2022 n° 12 (Warisse)",identique,vérifié,estimation
 logement,"Propriétaires sous le seuil de pauvreté 2003, 2020 ; ensemble","56,4 % ; 36,9 % ; 72,7 % ; 71,1 %","BNB, Revue économique 2022 n° 12 (EU-SILC)",identique,vérifié,rupture de méthode en 2019
 logement,Propriétaires sous le seuil de pauvreté 2025,"40,5 %","Eurostat ilc_lvho02 (complément de 59,5 % de locataires)",calculé,vérifié,ajouté le 26 décembre 2026
+logement,"Loyers effectifs BE 1996-2025, ×1,8","72,50 → 130,28",Eurostat prc_hicp_aind CP041,identique,vérifié,"indice arrêté en 2026, remplacé par prc_hicp_ainr ; ajouté le 26 décembre 2026"
+logement,"Revenu disponible par habitant ×2,3 ; prix ×3,5 (1996-2025)","2,32 ; 3,54","Calcul d’après OCDE (indice des prix, rapport prix/revenu)",recalculé,vérifié,nominal ; ajouté le 26 décembre 2026
+logement,"Moins de 35 ans : environ 40 % des nouveaux prêts depuis 2023, 35-36 % en 2015-2021",≈ 40 % ; 35-36 %,"BNB, Financial Stability Report 2026",identique,vérifié,ajouté le 26 décembre 2026
+logement,Permis de bâtir 2025 / 2021 ; prêts d’investissement locatif,−31 % ; ≈ 10 %,"BNB, Financial Stability Report 2026",identique,vérifié,ajouté le 26 décembre 2026
+logement,Prêts des premiers acheteurs au-delà de 90 %,"≈ 25 %, tolérance 35 %","BNB, Financial Stability Report 2026",identique,vérifié,2025 ; ajouté le 26 décembre 2026
+logement,Taux des prêts hypothécaires 2025 et prévision 2029,"3,2 % ; 4,8 %","BNB, projections de décembre 2026, tableau 2",identique,vérifié,prévision ; mensualité +15 à +18 % : calcul ; ajouté le 26 décembre 2026
+logement,Taille moyenne des ménages 1995 et 2025,"2,43 ; 2,25",Statbel,identique,vérifié,ajouté le 26 décembre 2026
+logement,Près d’un million de ménages en plus d’ici 2080,≈ 1 million,"Bureau fédéral du Plan, 5 février 2026",identique,vérifié,projection ; ajouté le 26 décembre 2026
+logement,Hausse des prix liée à la performance énergétique,≈ 7 %,"BNB, Revue économique 2022 n° 12",identique,vérifié,ajouté le 26 décembre 2026
+logement,"Droits d’enregistrement 2025 : Wallonie 12,5 → 3 %, Flandre 3 → 2 %","12,5 → 3 ; 3 → 2","BNB, Financial Stability Report 2026",identique,vérifié,remplace les sources professionnelles ; ajouté le 26 décembre 2026
+logement,Taxe française sur les logements vides : −13 % de vacance,−13 %,"Segú 2020, Journal of Public Economics (résumé)",identique,vérifié,ajouté le 26 décembre 2026

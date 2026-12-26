@@ -121,7 +121,7 @@ def _anchors(ouv):
     ouv = ouv.replace('aria-labelledby="da-h1"', 'aria-labelledby="t1"').replace('<h1 id="da-h1">', '<h1 id="t1">')
     return ouv.replace('</ol>', '</ol><div id="approfondir" aria-hidden="true"></div>', 1)
 
-DEBATS = ['tR', 'tDc', 'tId', 'tQ', 'tCk', 'tVo', 'tK', 'tB']
+DEBATS = ['tDb', 'tR', 'tDc', 'tId', 'tQ', 'tCk', 'tVo', 'tK', 'tB']
 TITRES = {1: 'Le constat', 2: 'Dans le détail', 3: 'Dans le temps et en Europe', 4: 'Bien lire les chiffres', 5: 'Les débats'}
 TEINTES = {1: 'orange', 2: 'paper', 3: 'ink', 4: 'lilac', 5: 'paper'}
 
