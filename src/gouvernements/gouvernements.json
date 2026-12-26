@@ -7148,7 +7148,12 @@
    "pm_parti": "N-VA",
    "debut": "2025-02-03",
    "fin": null,
-   "courantes": [],
+   "courantes": [
+    [
+     "2026-12-12",
+     null
+    ]
+   ],
    "partis": [
     "N-VA",
     "MR",
@@ -7746,7 +7751,7 @@
      "v": "officiel"
     }
    ],
-   "fin_txt": "Le 2 novembre 2026, le Premier ministre remet au Roi la démission du gouvernement « suite à l’échec des négociations budgétaires ». Le Roi « tient sa décision en suspens », consulte les présidents des partis de la majorité et recevra à nouveau le Premier ministre le 6 novembre 2026. Le gouvernement reste en fonction.",
+   "fin_txt": "Le gouvernement est démissionnaire et en affaires courantes. Le 2 novembre 2026, le Premier ministre remet une première fois la démission du gouvernement au Roi, « suite à l’échec des négociations budgétaires » ; le Roi « tient sa décision en suspens ». Le 12 décembre 2026, faute d’accord sur le budget, il la remet de nouveau : le Roi l’accepte et charge le gouvernement d’expédier les affaires courantes. Le 17 décembre, le Premier ministre démissionnaire annonce à la Chambre qu’il prépare une déclaration de révision de la Constitution, qui entraînerait la dissolution des Chambres et des élections anticipées. Au 26 décembre 2026, la crise reste sans solution : aucun nouveau gouvernement n’est formé et aucune date d’élections n’est fixée.",
    "complet": true,
    "bilan": {
     "debut": 2024,
@@ -7784,10 +7789,22 @@
     [
      "Palais royal, audience du 2 novembre 2026",
      "https://www.monarchie.be/fr/agenda/audience-du-premier-ministre-57"
+    ],
+    [
+     "Palais royal, message du 12 décembre 2026 (compte officiel sur X)",
+     "https://x.com/MonarchieBe/status/2131751983027777998"
+    ],
+    [
+     "Discours du Roi, 24 décembre 2026",
+     "https://www.monarchie.be/fr/agenda/discours-de-sa-majeste-le-roi-a-loccasion-de-noel-et-du-nouvel-an-2"
+    ],
+    [
+     "Presse, pour l’annonce du 17 décembre : RTBF",
+     "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
     ]
    ],
    "compare": {
-    "intro": "Mandat en cours. Mesures : état au 4 novembre 2026. Le 2 novembre 2026, le Premier ministre a remis la démission du gouvernement au Roi, qui l’a tenue en suspens (communiqué du Palais royal, voir ci-dessus). La suite (décision du Roi, négociations budgétaires) sera ajoutée dès que sa source officielle aura pu être consultée. Plusieurs engagements de l’accord visent 2029 ou 2030.",
+    "intro": "Gouvernement démissionnaire, en affaires courantes depuis le 12 décembre 2026 (voir « Situation » en bas de la fiche). Mesures : état au 4 novembre 2026. Plusieurs engagements de l’accord visent 2029 ou 2030.",
     "items": [
      {
       "statut": "chiffre",
@@ -8284,5 +8301,6 @@
     "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_ainr?geo=BE&unit=RCH_A_AVG&coicop18=TOTAL&sinceTimePeriod=1999&format=JSON&lang=fr"
    ]
   ]
- }
+ },
+ "etat": "2026-12-26"
 }

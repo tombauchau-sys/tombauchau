@@ -1,6 +1,7 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
     ('26 décembre 2026', [
+        '<a href="gouvernements.html#g-de-wever">Gouvernements</a> : le gouvernement De Wever est désormais présenté comme démissionnaire et en affaires courantes depuis le 12 décembre 2026. La page le disait encore en fonction.',
         'Accueil et menus réorganisés, d’abord pour le téléphone : l’accueil s’ouvre sur les onze questions des dossiers, le menu reste visible, et chaque dossier propose une suite de lecture. Le contenu des dossiers n’a pas changé.',
         'Les onze dossiers : les rubriques se replient sous leur titre, avec leur phrase essentielle ; un bouton « Tout déplier » ouvre l’ensemble. Aucun texte n’a été retiré.',
         'La <a href="methode.html">Méthode</a>, la page <a href="a-propos.html">À propos</a> et l’index des <a href="penseurs.html">Penseurs</a> ont désormais leur propre page ; les anciens liens y conduisent.',

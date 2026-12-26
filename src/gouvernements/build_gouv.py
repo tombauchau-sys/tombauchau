@@ -78,9 +78,9 @@ def card(g, P, i, n, today):
     if 'intérimaire' in g['surnom']:
         badges.append('<span class="gv-b">Intérimaire</span>')
     if not g['fin']:
-        badges.append('<span class="gv-b now">En fonction</span>')
+        badges.append(f'<span class="gv-b ac">Démissionnaire, en affaires courantes depuis le {ftxt(g["ouvertes"])}</span>' if g.get('ouvertes') else '<span class="gv-b now">En fonction</span>')
     cc = sum((min(d(y), b) - d(x)).days for x, y in g['courantes'])
-    if cc:
+    if cc and not g.get('ouvertes'):
         badges.append(f'<span class="gv-b ac">{cc} jours en affaires courantes</span>')
     fin = ftxt(g['fin']) if g['fin'] else 'aujourd’hui'
     sur = f' <span class="gv-sur">« {H.escape(g["surnom"])} »</span>' if g['surnom'] and g['surnom'] not in ('minoritaire',) and 'affaires' not in g['surnom'] and 'pouvoirs' not in g['surnom'] and 'intérimaire' not in g['surnom'] else ''
@@ -251,7 +251,7 @@ PREV, NEXT = {}, {}
 
 def liste(G):
     """Tableau de tous les gouvernements, lisible sans script et par les moteurs de recherche."""
-    tr = ''.join(f'<tr><th scope="row"><a href="#g-{g["id"]}">Gouvernement {H.escape(g["nom"])}</a></th><td>{ftxt(g["debut"])} – {ftxt(g["fin"]) if g["fin"] else "en fonction"}</td>'
+    tr = ''.join(f'<tr><th scope="row"><a href="#g-{g["id"]}">Gouvernement {H.escape(g["nom"])}</a></th><td>{ftxt(g["debut"])} – {ftxt(g["fin"]) if g["fin"] else ("en affaires courantes" if g.get("ouvertes") else "en fonction")}</td>'
                  f'<td>{H.escape(g["pm"])} ({H.escape(g["pm_parti"])})</td><td>{H.escape(", ".join(g["partis"]))}</td></tr>' for g in reversed(G))
     return ('<div class="gv-tabw"><table class="gv-tab"><thead><tr><th scope="col">Gouvernement</th><th scope="col">Dates</th><th scope="col">Premier ministre</th><th scope="col">Partis</th></tr></thead>'
             f'<tbody>{tr}</tbody></table></div>')
@@ -285,6 +285,7 @@ def timeline(G, P, today):
 
 
 CSS = '''
+.gv-etat{max-width:62ch;margin:18px 0 0;padding:12px 16px;background:#FFF4E2;border:1.5px solid var(--line);font:500 17px/1.45 var(--sans)}
 .gv-page{padding-top:140px}
 .gv-tl{position:relative;margin:40px 0 6px;padding-top:22px}
 .gv-els{position:absolute;inset:0 0 auto 0;height:22px}
@@ -399,7 +400,11 @@ def build(read, nav, init_js):
     M = json.loads((HERE / 'gouvernements.json').read_text(encoding='utf-8'))
     CONJ.update(M.get('conj') or {})
     G, P = M['gouvernements'], M['partis']
-    today = date.fromisoformat(M['maj'])
+    today = date.fromisoformat(M.get('etat', M['maj']))
+    # affaires courantes toujours ouvertes : elles courent jusqu’à la date d’état de la page
+    for g in M['gouvernements']:
+        g['ouvertes'] = next((x for x, y in g['courantes'] if not y), None)
+        g['courantes'] = [(x, y or today.isoformat()) for x, y in g['courantes']]
     for i, g in enumerate(G):
         if i:
             PREV[g['id']] = G[i - 1]['id']
