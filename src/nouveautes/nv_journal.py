@@ -2,6 +2,7 @@
 SITE = [
     ('26 décembre 2026', [
         'Accueil et menus réorganisés, d’abord pour le téléphone : l’accueil s’ouvre sur les onze questions des dossiers, le menu reste visible, et chaque dossier propose une suite de lecture. Le contenu des dossiers n’a pas changé.',
+        'Dossier <a href="dossier-finances.html">Finances publiques</a> : les rubriques se replient sous leur titre, avec leur phrase essentielle ; un bouton « Tout déplier » ouvre l’ensemble. Aucun texte n’a été retiré.',
         'La <a href="methode.html">Méthode</a>, la page <a href="a-propos.html">À propos</a> et l’index des <a href="penseurs.html">Penseurs</a> ont désormais leur propre page ; les anciens liens y conduisent.',
     ]),
     ('25 décembre 2026', [

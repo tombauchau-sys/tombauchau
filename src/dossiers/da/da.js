@@ -33,8 +33,22 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 /* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
 try{(function(){
 function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
- var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+ var o=false;for(var d=el.closest('details');d;d=d.parentElement&&d.parentElement.closest('details'))if(!d.open){d.open=true;o=true}
+ if(o){var go=function(){el.scrollIntoView({behavior:'instant'})};setTimeout(go,0);if(document.readyState!=='complete')addEventListener('load',function(){setTimeout(go,60)})}}
 openFor(location.hash.slice(1));
 addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
 })()}catch(err){if(window.console)console.warn('DA more',err)}
+
+/* Dossier replié : chaque question de recherche montre sa conclusion ; les études s’ouvrent à la demande */
+try{(function(){
+var D=document;if(!D.querySelector('.da-plis'))return;
+D.querySelectorAll('#rq .rq').forEach(function(a){
+ var d=D.createElement('details'),s=D.createElement('summary'),n=a.querySelectorAll('.study').length;d.className='pli-in';
+ s.textContent=(n>1?'Les '+n+' études':'L’étude')+', leur solidité et ce qui reste inconnu';d.appendChild(s);
+ [].slice.call(a.querySelectorAll('.why-b,.studies,.unknown')).forEach(function(x){d.appendChild(x)});a.appendChild(d)});
+var b=D.getElementById('tout'),all=function(){return [].slice.call(D.querySelectorAll('details.pli,details.pli-in'))};
+b.addEventListener('click',function(){var o=b.getAttribute('aria-pressed')!=='true';all().forEach(function(d){d.open=o});b.setAttribute('aria-pressed',o);b.textContent=o?'Tout replier':'Tout déplier'});
+var av;addEventListener('beforeprint',function(){av=all().filter(function(d){return !d.open});av.forEach(function(d){d.open=true})});
+addEventListener('afterprint',function(){(av||[]).forEach(function(d){d.open=false})});
+})()}catch(err){if(window.console)console.warn('DA plis',err)}

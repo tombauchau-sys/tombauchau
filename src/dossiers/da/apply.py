@@ -3,6 +3,7 @@ Les sections d’origine sont reprises telles quelles ; seuls l’en-tête et le
 import re
 from pathlib import Path
 HERE = Path(__file__).parent
+import plis as PL
 
 # Ordre des chapitres : clé = aria-labelledby (ou aria-label) des sections d’origine
 PLANS = {
@@ -91,15 +92,17 @@ def _stitle(s):
 
 TOUJOURS = ('tK', 'tB')  # citer le dossier, d’où viennent les chiffres : jamais repliés
 
-def _fold(secs, keep=1):
+def _fold(secs, plis=False, keep=1):
     secs = [x for x in secs if x]
     fin = [x for x in secs if _key(x) in TOUJOURS]
     secs = [x for x in secs if _key(x) not in TOUJOURS]
     if fin:
-        return _fold(secs, keep) + fin
+        return _fold(secs, plis, keep) + fin
     if len(secs) <= keep:
         return secs
     rest = secs[keep:]
+    if plis:
+        return secs[:keep] + [PL.pli(s, *plis) for s in rest]
     titres = [_stitle(x) for x in rest]
     n = len(rest)
     lab = f'Approfondir : {n} rubrique{"s" if n > 1 else ""} de plus'
@@ -164,6 +167,7 @@ def apply_generic(body, name):
             debats[k] = debats.get(k, '') + s
         else:
             lire.append(s)
+    pl = (name, dict(re.findall(r'<a href="#(f-[^"]+)"><span class="n">\d+</span><h3>(.*?)</h3>', main))) if name in PL.ACTIFS else False
     half = (len(fiches) + 1) // 2
     f = lambda j: facts[j] if len(facts) > j else None
     num1 = _txt(facts[0][0]) if facts else ''
@@ -183,10 +187,14 @@ def apply_generic(body, name):
              f'<div class="da-doors"><a href="idees-{name}.html"><b>Ce que disent les études</b><span>Idées, théories et résultats de recherche, avec leurs limites</span></a>'
              '<a href="#decision"><b>Qui décide quoi</b><span>Les leviers discutés, et les pouvoirs qui en ont la charge</span></a></div>')
     parts = [_anchors(ouv)] + avant
-    parts += [_plateau(1, f(0))] + _fold(fiches[:half])
-    parts += [_plateau(2, f(1))] + _fold(fiches[half:])
-    parts += [_plateau(3, f(2))] + _fold(temps)
-    parts += [_plateau(4, f(3), say4)] + _fold(lire)
-    parts += [_plateau(5, None, doors)] + _fold([debats[k] for k in DEBATS if k in debats])
+    parts += [_plateau(1, f(0))] + _fold(fiches[:half], pl)
+    parts += [_plateau(2, f(1))] + _fold(fiches[half:], pl)
+    parts += [_plateau(3, f(2))] + _fold(temps, pl)
+    parts += [_plateau(4, f(3), say4)] + _fold(lire, pl)
+    parts += [_plateau(5, None, doors)] + _fold([debats[k] for k in DEBATS if k in debats], pl)
     used = sum(map(len, parts[1:]))
-    return body[:m0] + pre + rail + '\n' + '\n'.join(parts) + post + body[m1:]
+    out = '\n'.join(parts)
+    if pl:
+        out = PL.finir(out)
+        rail = rail.replace('class="da-rail"', 'class="da-rail da-plis"', 1)
+    return body[:m0] + pre + rail + '\n' + out + post + body[m1:]

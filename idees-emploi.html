@@ -966,6 +966,30 @@ figure.wide figcaption span{display:block;font-size:14.5px;opacity:.75;margin-to
 .da-n-open,.da-n-fig,.da-n-src{transform:none!important}
 @media (max-width:700px){.da-mk{white-space:normal!important}}
 
+/* Dossier replié : une ligne par rubrique, son titre et sa première phrase */
+.da-more.pli{border-bottom:1.5px solid var(--ink)}
+.da-more.pli>summary{padding:0}.da-more.pli>summary .wrap{position:relative;display:block;padding-block:24px 26px;padding-right:76px}
+.da-more.pli>summary b,.da-more.pli>summary:hover b{display:block;border:0;border-radius:0;padding:0;background:none;color:var(--ink);font:400 clamp(27px,3vw,42px)/1.08 var(--serif)}
+.da-more.pli>summary b::before{content:none}
+.da-more.pli>summary:hover b{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.pp{display:block;margin-top:8px;max-width:68ch;font:400 17px/1.45 var(--sans);color:#3D3A35}
+.da-more.pli>summary .wrap::after,.pli-in>summary::after{content:"+" / "";position:absolute;right:20px;top:22px;font:400 44px/.8 var(--sans);color:#C22A18}
+.da-more.pli[open]>summary .wrap::after,.pli-in[open]>summary::after{content:"−" / ""}
+.da-more.pli[open]>summary .pp{display:none}
+.da-more.pli>summary:focus-visible{outline:3px solid #C22A18;outline-offset:-4px}
+.pli-in{margin-top:22px;border-block:1px solid currentColor}
+.pli-in+.pli-in{margin-top:0;border-top:0}
+.pli-in>summary{position:relative;list-style:none;cursor:pointer;padding:16px 56px 16px 0;font:600 18px/1.3 var(--sans);min-height:52px}
+.pli-in>summary::-webkit-details-marker{display:none}
+.pli-in>summary::after{right:4px;top:15px;font-size:32px;color:inherit}
+.pli-in>summary:hover{text-decoration:underline;text-underline-offset:4px}
+.pli-in[open]{padding-bottom:20px}
+.tout{align-self:flex-start;margin:20px 0 4px;min-height:44px;padding:0 20px;border:1.5px solid currentColor;border-radius:999px;background:none;color:inherit;font:600 15px var(--sans)}
+@media (max-width:700px){.da-plis~.da-ch .da-plateau{min-height:0;padding-block:52px}}
+@media print{.tout{display:none}.da-more.pli>summary{display:block}}
+.ps{display:block;margin-bottom:5px;font:600 15px/1.3 var(--sans);color:#C22A18}
+.da-more.pli[open]>summary .ps{margin-bottom:2px}
+
 .id-open{min-height:auto;padding-bottom:clamp(40px,7vh,72px)}
 .id-open h1{max-width:18ch;font-size:clamp(44px,6.4vw,104px)}
 .id-open .da-mk{padding:0;margin:0}
@@ -1309,11 +1333,25 @@ D.querySelectorAll('.da-vf').forEach(function(q){q.querySelectorAll('button').fo
 /* ouvre automatiquement la partie repliée qui contient l’ancre visée (liens internes, sommaire, recherche) */
 try{(function(){
 function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
- var d=el.closest('details.da-more');if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}
+ var o=false;for(var d=el.closest('details');d;d=d.parentElement&&d.parentElement.closest('details'))if(!d.open){d.open=true;o=true}
+ if(o){var go=function(){el.scrollIntoView({behavior:'instant'})};setTimeout(go,0);if(document.readyState!=='complete')addEventListener('load',function(){setTimeout(go,60)})}}
 openFor(location.hash.slice(1));
 addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href').slice(1))});
 })()}catch(err){if(window.console)console.warn('DA more',err)}
+
+/* Dossier replié : chaque question de recherche montre sa conclusion ; les études s’ouvrent à la demande */
+try{(function(){
+var D=document;if(!D.querySelector('.da-plis'))return;
+D.querySelectorAll('#rq .rq').forEach(function(a){
+ var d=D.createElement('details'),s=D.createElement('summary'),n=a.querySelectorAll('.study').length;d.className='pli-in';
+ s.textContent=(n>1?'Les '+n+' études':'L’étude')+', leur solidité et ce qui reste inconnu';d.appendChild(s);
+ [].slice.call(a.querySelectorAll('.why-b,.studies,.unknown')).forEach(function(x){d.appendChild(x)});a.appendChild(d)});
+var b=D.getElementById('tout'),all=function(){return [].slice.call(D.querySelectorAll('details.pli,details.pli-in'))};
+b.addEventListener('click',function(){var o=b.getAttribute('aria-pressed')!=='true';all().forEach(function(d){d.open=o});b.setAttribute('aria-pressed',o);b.textContent=o?'Tout replier':'Tout déplier'});
+var av;addEventListener('beforeprint',function(){av=all().filter(function(d){return !d.open});av.forEach(function(d){d.open=true})});
+addEventListener('afterprint',function(){(av||[]).forEach(function(d){d.open=false})});
+})()}catch(err){if(window.console)console.warn('DA plis',err)}
 
 /* Composants pédagogiques communs aux dossiers :
    - explication après le pari d'ouverture (data-reveal),
