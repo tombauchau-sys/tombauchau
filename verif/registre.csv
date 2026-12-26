@@ -725,3 +725,10 @@ allocations,"Durée : 12 mois, plus un mois par tranche de 104 jours de passé p
 allocations,"Exception à 55 ans : passé professionnel de 31 ans en 2026, porté à 35 ans",31 ans ; 35 ans,"ONEM, feuille info T202, mise à jour du 18.06.2026",conforme,vérifié,consulté le 22/12/2026
 allocations,"Précompte professionnel de 10,09 % pour les cohabitants sans charge de famille en première période","10,09 %","ONEM, feuille info T201, mise à jour du 01.09.2026",conforme,vérifié,consulté le 22/12/2026
 emploi,"Hausse de l'invalidité 2024-2025 : +4,5 %, +1,6 % hors effet du relèvement de l'âge de la pension","4,5 % ; 1,6 %","INAMI, statistiques sur l’invalidité des salariés et chômeurs en 2025",identique,vérifié,ajouté le 23 décembre 2026
+logement,"Prix des logements BE 1995-2025, multiplié par 3,6 ; rapport prix/revenu +56 %","40,06 → 144,86 ; 61,81 → 96,28","OCDE, indicateurs analytiques des prix des logements (séries du site)",identique,vérifié,ajouté le 26 décembre 2026 ; calcul
+logement,"Taux à dix ans de l’État belge, 1995 et 2025","7,48 % ; 3,17 %",Eurostat irt_lt_mcby_a (mise à jour du 25/02/2026),identique,vérifié,ajouté le 26 décembre 2026
+logement,"Épargne de départ 10 → 15,6 mois ; mensualité 102 (25 ans) et 109 (20 ans)","×1,558 ; 1,018 ; 1,086",Calcul d’Au plus Juste (annuités constantes),recalculé,vérifié,"taux de l’État, hors taxes et frais"
+logement,"Prêts : seuil de 90 %, tolérance de 35 % pour un premier achat dont 5 % au-delà de 100 %",90 % ; 35 % ; 5 %,"Banque nationale de Belgique, FAQ des attentes prudentielles ; NBB_2019_27",identique,vérifié,ajouté le 26 décembre 2026
+logement,"Apport moyen frais compris, 2016 et 2021",≈ 36 000 € ; ≈ 57 000 €,"BNB, Revue économique 2022 n° 12 (Warisse)",identique,vérifié,estimation
+logement,"Propriétaires sous le seuil de pauvreté 2003, 2020 ; ensemble","56,4 % ; 36,9 % ; 72,7 % ; 71,1 %","BNB, Revue économique 2022 n° 12 (EU-SILC)",identique,vérifié,rupture de méthode en 2019
+logement,Propriétaires sous le seuil de pauvreté 2025,"40,5 %","Eurostat ilc_lvho02 (complément de 59,5 % de locataires)",calculé,vérifié,ajouté le 26 décembre 2026
