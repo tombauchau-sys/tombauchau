@@ -6,7 +6,7 @@ HERE = Path(__file__).resolve().parent
 TITLES = {
     'gouvernements.html': 'Liste des gouvernements belges depuis 1999 : partis et mesures',
     'fiche-chomage.html': 'Taux de chômage en Belgique : 6,2 % en 2025, 339 000 chômeurs',
-    'allocations-chomage.html': 'Allocations de chômage en Belgique : montants 2026 et durée',
+    'allocations-chomage.html': 'Allocations de chômage en Belgique : montant, calcul, durée',
     'dossier-immigration.html': 'Immigration en Belgique : chiffres, asile et emploi',
     'dossier-finances.html': 'Dette publique belge, déficit et dépenses : les chiffres',
     'dossier-emploi.html': 'Taux d’emploi en Belgique, chômage et invalidité : les chiffres',

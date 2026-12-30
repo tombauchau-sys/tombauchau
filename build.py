@@ -633,7 +633,7 @@ def search_index():
                 if 12 < len(t) < 120 and not t.startswith(('Pourquoi la réponse', 'La confusion', 'Le mécanisme', 'Pour réutiliser')):
                     add(t, names[n], ph + '#' + hid, names[n])
     add('Fiche : le chômage', FICHE_DESC, '__FICHE__', 'Fiche')
-    add('Allocations de chômage : montants, conditions et durée', 'Règles et montants de l’ONEM en 2026 : minimum et maximum par mois, 312 jours de travail, 12 à 24 mois, après 55 ans', 'allocations-chomage.html', 'Fiche', 'chômage montant isolé cohabitant charge de famille ONEM réforme')
+    add('Allocations de chômage : montants, conditions et durée', 'Règles et montants de l’ONEM en 2026 : minimum et maximum par mois, 312 jours de travail, 12 à 24 mois, après 55 ans, calcul, allocation de garantie de revenus', 'allocations-chomage.html', 'Fiche', 'chômage montant isolé cohabitant charge de famille ONEM réforme')
     home = read('accueil/body.html')
     for sec in re.finditer(r'<section[^>]*id="([^"]+)"[^>]*aria-labelledby="([^"]+)"[^>]*>(.*?)</section>', home, re.S):
         sid, inner = sec.group(1), sec.group(3)
