@@ -3,6 +3,7 @@ SITE = [
     ('30 décembre 2026', [
         '<a href="allocations-chomage.html">Allocations de chômage</a> : estimation de l’allocation selon le salaire, exemple pour un cohabitant, règles après 58 ans et allocation de garantie de revenus. Montants relus sur le barème de l’ONEM.',
         'Les titres des pages <a href="gouvernements.html">Gouvernements</a> et <a href="fiche-chomage.html">Taux de chômage</a> disent plus clairement leur sujet.',
+        'Accueil : accès direct aux pages les plus cherchées.',
     ]),
     ('26 décembre 2026', [
         '<a href="gouvernements.html#g-de-wever">Gouvernements</a> : le gouvernement De Wever est désormais présenté comme démissionnaire et en affaires courantes depuis le 12 décembre 2026. La page le disait encore en fonction.',

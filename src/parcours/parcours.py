@@ -34,7 +34,17 @@ def questions(meta):
            '<span class="qgo">Ouvrir la recherche</span></button></li>')
     return ('<section class="quest" id="dossiers" aria-labelledby="quH"><div class="in"><h2 id="quH">Quelle question vous posez-vous ?</h2>'
             '<p class="qi">Onze dossiers. Chacun s’ouvre sur l’essentiel en deux minutes, puis va jusqu’aux études et aux sources.</p>'
-            f'<ul>{li}</ul></div></section>\n')
+            f'{cherche()}<ul class="ql11">{li}</ul></div></section>\n')
+
+
+# Pages les plus affichées par Google (Search Console, 14/10 → 28/12/2026) : accès direct depuis l’accueil. À revoir à chaque export.
+CHERCHE = [('allocations-chomage.html#calcul', 'Calculer son allocation de chômage'), ('__GOUV__#liste', 'Liste des gouvernements belges depuis 1999'),
+           ('__FICHE__#fiche', 'Taux de chômage en Belgique'), ('__THEME_IMMIGRATION__', 'Immigration en Belgique')]
+
+
+def cherche():
+    return ('<nav class="souvent" aria-labelledby="soH"><h3 id="soH">Souvent cherché</h3><ul>'
+            + ''.join(f'<li><a href="{u}">{t}<span aria-hidden="true"> →</span></a></li>' for u, t in CHERCHE) + '</ul></nav>')
 
 
 PREUVE = f'''<section class="preuve" aria-labelledby="prH"><div class="in">
