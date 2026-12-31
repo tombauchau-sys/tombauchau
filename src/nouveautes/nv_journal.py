@@ -2,7 +2,7 @@
 SITE = [
     ('31 décembre 2026', [
         'Nouvelle page <a href="entendu.html">J’ai entendu que…</a> : 33 phrases courantes du débat belge, jugées vraies, fausses ou trop simples, avec le chiffre, sa limite et sa source. Tous les nombres viennent des dossiers.',
-        'Ce que donnent <a href="mesures.html">les mesures</a> : les résultats confirmés par plusieurs sources, une synthèse d’études ou un constat officiel passent en premier ; ceux d’une seule étude sont placés à part, sous « Une seule étude, à confirmer ». Dix-huit études ou synthèses ajoutées. Conclusions corrigées : l’effet de l’impôt des sociétés sur les salaires fait débat, et une synthèse de 116 études ne trouve pas de baisse de la récidive après un passage en prison.',
+        'Ce que donnent <a href="mesures.html">les mesures</a> : les résultats confirmés par plusieurs sources, une synthèse d’études ou un constat officiel passent en premier ; ceux d’une seule étude sont placés à part, sous « Une seule étude, à confirmer ». Dix-sept études ou synthèses ajoutées. Conclusions corrigées : l’effet de l’impôt des sociétés sur les salaires fait débat, et une synthèse de 116 études ne trouve pas de baisse de la récidive après un passage en prison.',
         'Pages courtes des onze dossiers : la question et sa réponse en une phrase s’affichent dès le premier écran. Aucun chiffre n’a changé.',
         'Sur téléphone, « Partager ce chiffre » ouvre directement les applications de message.',
         'Le volet <a href="ia-souverainete-etat.html">L’IA dans l’État</a> est désormais accessible depuis le menu Politiques et la recherche.',
