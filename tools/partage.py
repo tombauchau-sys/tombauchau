@@ -41,11 +41,14 @@ for f in sorted((R / 'src/mesures/fiches').glob('*.json')):
     c = fam.setdefault(x['famille'], teintes[len(fam) % len(teintes)])
     items.append(('mesure-' + x['slug'], page(html.escape(x['question']), '<span class="m">Ce que les études ont mesuré en Europe</span>', C[c])))
 items += [
+    ('entendu', page('J’ai entendu que…', '<span class="m">Vrai, faux ou trop simple&nbsp;? Les phrases du débat belge, face aux chiffres</span>', C['land'])),
     ('mesures', page('Qu’ont donné les politiques prises en Europe ?', '<span class="m">Des mesures défendues à gauche comme à droite, à l’épreuve des études</span>', C['eco'])),
     ('gouvernements', page('Qui a gouverné la Belgique, et pour quoi faire ?', f'<b>13{PV.ROND}</b><span>gouvernements fédéraux depuis 1999 : promesses et mesures adoptées</span>', C['pop'])),
     ('allocations-chomage', page('Allocations de chômage : combien, et pendant combien de temps ?', '<span class="m">Montants et conditions de l’ONEM en 2026</span>', C['job'])),
     ('chomage', page('Que compte vraiment le taux de chômage ?', f'<b>{B.chiffres_cles()["unemp"]}{PV.ROND}</b><span>de chômage en Belgique en {B.chiffres_cles()["unemp_y"]}</span>', C['job'])),
 ]
+if len(sys.argv) > 1:  # python3 tools/partage.py entendu : une seule image
+    items = [i for i in items if i[0] in sys.argv[1:]]
 if __name__ == '__main__':
     http.server.SimpleHTTPRequestHandler.log_message = lambda *a: None
     sv = http.server.ThreadingHTTPServer(('127.0.0.1', 8131), functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(R)))
@@ -59,6 +62,8 @@ if __name__ == '__main__':
             trop = q.evaluate('document.documentElement.scrollHeight>631||document.documentElement.scrollWidth>1201||document.querySelector(".n").getBoundingClientRect().top<document.querySelector("h1").getBoundingClientRect().bottom+8')
             if trop: print('DÉBORDE', s)
             q.screenshot(path=str(R / 'og' / f'{s}.png'))
+        if len(sys.argv) > 1:
+            b.close(); sys.exit()
         # accueil : la vraie porte d’entrée du site
         q.goto('http://127.0.0.1:8131/index.html'); q.wait_for_timeout(2600)
         q.add_style_tag(content='nav.top,.a11y,.gate .go{display:none!important}p.gt{font-size:34px!important}.gate{height:630px!important;--gh:630px!important}')

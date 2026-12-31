@@ -557,3 +557,17 @@ nav.top .ddp a.ddq{display:block;height:auto;border:0;margin:0 0 12px;padding:6p
 .quest .souvent a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;font:600 17px/1.3 var(--sans);color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
 @media (max-width:980px){.quest .souvent ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.quest .souvent ul{grid-template-columns:1fr;gap:0}}
+
+/* ===== J’ai entendu que… (31/12/2026) ===== */
+.entendu{background:#FFF4E2;color:#1E1914;padding:clamp(44px,6vw,84px) 20px}
+.entendu .in{max-width:1240px;margin:0 auto}
+.entendu h2{font-family:var(--serif);font-size:clamp(44px,6vw,88px);line-height:1;letter-spacing:-.015em;font-weight:400}
+.entendu .qi{font-size:19px;line-height:1.45;max-width:46ch;margin-top:12px}
+.entendu ul{list-style:none;margin:26px 0 0;padding:0;border-bottom:1.5px solid #1E1914}
+.entendu li{border-top:1.5px solid #1E1914}
+.entendu li a{display:flex;justify-content:space-between;align-items:baseline;gap:8px 28px;padding:18px 0;color:inherit;text-decoration:none;font:400 clamp(26px,2.9vw,40px)/1.12 var(--serif)}
+.entendu li span{font:600 16px/1.3 var(--sans);white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+.entendu li a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:6px}
+.entendu .ea{margin-top:22px}.entendu .ea a{display:inline-block;font:600 17px/1.2 var(--sans);background:#1E1914;color:#FFF4E2;padding:15px 24px;border-radius:999px;text-decoration:none}
+.entendu a:focus-visible{outline:3px solid #B02E1B;outline-offset:3px}
+@media (max-width:640px){.entendu{padding-inline:16px}.entendu li a{flex-direction:column;padding:16px 0}.quest .ql11 .ql{display:none}.quest .ql11 .qc{padding-bottom:16px}}

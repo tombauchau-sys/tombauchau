@@ -94,8 +94,8 @@ def nav_html(active='', home=False):
     T = [(n, THEME_TITLES[n]) for n in DOSSIERS]
     groups = [
         ('donnees', 'Données', h + '#atlas', 'Explorer les chiffres des 27 pays', [('Carte des 27 pays', h + '#atlas', 'Un pays ou deux pays comparés'), ('Classements', h + '#classements', '46 indicateurs, critères expliqués'), ('Comparer les pays', '__COMPARER__', 'Plusieurs pays, plusieurs indicateurs'), ('Taux de chômage', '__FICHE__', 'Belgique, Régions et Union'), ('Allocations de chômage', 'allocations-chomage.html', 'Calcul, montants, conditions et durée')], False),
-        ('dossiers', 'Dossiers', h + '#dossiers', 'Chaque dossier : données et penseurs', [(t, '__THEME_' + n.upper() + '__', '') for n, t in T] + [('Tous les penseurs', 'penseurs.html', '')], True),
-        ('gouv', 'Politiques', '__GOUV__', 'Qui a gouverné, et ce que les mesures ont donné', [('Gouvernements depuis 1999', '__GOUV__', 'Composition, accord, grandes mesures'), ('Gouvernement démissionnaire', '__GOUV__#g-de-wever', 'De Wever, en affaires courantes depuis le 12 décembre 2026'), ('Gouvernement précédent', '__GOUV__#g-de-croo', 'De Croo, 2020-2025'), ('Ce que donnent les mesures', '__MESURES__', 'Effets mesurés des politiques prises en Europe')], False),
+        ('dossiers', 'Dossiers', h + '#dossiers', 'Chaque dossier : données et penseurs', [('J’ai entendu que…', 'entendu.html', 'Vrai, faux ou trop simple ?')] + [(t, '__THEME_' + n.upper() + '__', '') for n, t in T] + [('Tous les penseurs', 'penseurs.html', '')], True),
+        ('gouv', 'Politiques', '__GOUV__', 'Qui a gouverné, et ce que les mesures ont donné', [('Gouvernements depuis 1999', '__GOUV__', 'Composition, accord, grandes mesures'), ('Gouvernement démissionnaire', '__GOUV__#g-de-wever', 'De Wever, en affaires courantes depuis le 12 décembre 2026'), ('Gouvernement précédent', '__GOUV__#g-de-croo', 'De Croo, 2020-2025'), ('Ce que donnent les mesures', '__MESURES__', 'Effets mesurés des politiques prises en Europe'), ('Intelligence artificielle et État', 'ia-souverainete-etat.html', 'Qui reste maître des décisions ?')], False),
         ('methode', 'Méthode', 'methode.html', 'Sources, vérification, vocabulaire', [('D’où viennent ces chiffres', 'methode.html', ''), ('Bibliographie (APA 7 et Chicago)', '__BIBLIO__', ''), ('Lexique', '__LEXIQUE__', ''), ('Registre de vérification', '__REGISTRE__', ''), ('Nouveautés et corrections', '__NOUVEAUTES__', ''), ('À propos', 'a-propos.html', '')], False),
     ]
     def grp(g):
@@ -110,11 +110,11 @@ def nav_html(active='', home=False):
 
 
 def page_section(fname):
-    if fname.split('-')[0] in ('dossier', 'idees', 'theme', 'actu') or fname == 'penseurs.html':
+    if fname.split('-')[0] in ('dossier', 'idees', 'theme', 'actu') or fname in ('penseurs.html', 'entendu.html'):
         return 'dossiers'
     if fname in ('comparer.html', 'fiche-chomage.html', 'allocations-chomage.html'):
         return 'donnees'
-    if fname == 'gouvernements.html' or fname.startswith('mesure'):
+    if fname == 'gouvernements.html' or fname.startswith(('mesure', 'ia-')):
         return 'gouv'
     if fname in ('lexique.html', 'bibliographie.html', 'registre-verification.html', 'nouveautes.html', 'methode.html', 'a-propos.html'):
         return 'methode'
@@ -229,6 +229,8 @@ SEO_TITLES = {
 }
 sys.path.insert(0, str(SRC / 'parcours'))
 import parcours as PV
+sys.path.insert(0, str(SRC / 'entendu'))
+import build_entendu as EN
 sys.path.insert(0, str(SRC / 'seo'))
 import seo as SEO
 SEO_TITLES.update(SEO.TITLES)
@@ -501,7 +503,7 @@ def build_home():
         body, HOME_PARTS[sid] = cut_section(body, sid)
     ng = len(json.loads(read('gouvernements/gouvernements.json'))['gouvernements'])
     nm = len(_mesures()) - 1
-    body = body.replace('<main id="top">', '<main id="top">\n' + PV.questions(dossier_meta) + PV.PREUVE, 1)
+    body = body.replace('<main id="top">', '<main id="top">\n' + EN.accueil() + PV.questions(dossier_meta) + PV.PREUVE, 1)
     body = body.replace('<div class="marquee"', PV.portes(ng, nm) + '<div class="marquee"', 1).replace('<section class="intro"', PV.APROPOS + '<section class="intro"', 1)
     body = body.replace('cliquez sur la carte ←', '<span class="pc">cliquez sur la carte ←</span><span class="tel">touchez un pays ↓</span>')
     body = body.replace('<p class="rkfoot">', '<button type="button" class="rkplus" id="rkPlus" aria-expanded="false" aria-controls="rkL">Voir les 27 pays</button><p class="rkfoot">', 1).replace('class="rkl"', 'class="rkl court"', 1)
@@ -634,6 +636,9 @@ def search_index():
                     add(t, names[n], ph + '#' + hid, names[n])
     add('Fiche : le chômage', FICHE_DESC, '__FICHE__', 'Fiche')
     add('Allocations de chômage : montants, conditions et durée', 'Règles et montants de l’ONEM en 2026 : minimum et maximum par mois, 312 jours de travail, 12 à 24 mois, après 55 ans, calcul, allocation de garantie de revenus', 'allocations-chomage.html', 'Fiche', 'chômage montant isolé cohabitant charge de famille ONEM réforme')
+    for p in EN.PH:
+        add('« ' + p['s'] + ' » ' + EN.V[p['v']], 'J’ai entendu que… · ' + p['r'], 'entendu.html#' + p['id'], 'Vrai ou faux', p['k'])
+    add('L’IA dans l’État : qui reste maître des décisions ?', 'Usages de l’intelligence artificielle dans les administrations, dépendance au cloud non européen, règles applicables', 'ia-souverainete-etat.html', 'Page', 'intelligence artificielle souveraineté cloud algorithme')
     home = read('accueil/body.html')
     for sec in re.finditer(r'<section[^>]*id="([^"]+)"[^>]*aria-labelledby="([^"]+)"[^>]*>(.*?)</section>', home, re.S):
         sid, inner = sec.group(1), sec.group(3)
@@ -872,6 +877,18 @@ def home_questions(name):
     return [li for li in re.findall(r'<li data-r>(<a href="__' + name.upper() + r'__[^"]*">.*?</a>)</li>', seg, re.S)]
 
 
+def en_bref(M):
+    """La phrase qui conclut « Comprendre en deux minutes », remontée au premier écran."""
+    return re.search(r'<p class="tm-concl"[^>]*>(.*?)</p>', M['twomin'], re.S).group(1)
+
+
+def resume(M):
+    """« Comprendre en deux minutes » sans la question ni la conclusion, déjà données au premier écran."""
+    t = re.sub(r'<p class="tm-concl".*?</p>', '', M['twomin'], flags=re.S)
+    t = re.sub(r'<span class="kick"[^>]*>Comprendre en deux minutes</span>\s*', '', t, count=1)
+    return re.sub(r'(<h2 id="t2min">).*?(</h2>)', r'\1Comprendre en deux minutes\2', t, count=1, flags=re.S)
+
+
 def build_hub(name):
     fiche = read('fiche/fiche-chomage.html')
     css = fiche[fiche.index('<style>') + 7:fiche.index('</style>')] + read('dossiers/dossier.css')
@@ -896,10 +913,10 @@ def build_hub(name):
     qhtml = ('<section class="sec papier hubq" aria-labelledby="tHq"><div class="wrap"><span class="kick" data-r>Les questions du débat sur ce thème</span><h2 class="giant" id="tHq" data-r>Une question, <span>une réponse actuelle.</span></h2>'
              '<ul class="qlist">' + ''.join(f'<li data-r>{q}</li>' for q in qs) + '</ul></div></section>\n') if qs else ''
     body = (f'<main id="top">\n<section class="hero brun grain hub" id="hub" aria-labelledby="t1"><div class="wrap">'
-            f'<span class="kick" data-r>Dossier {M["num"]} · une question du débat</span>'
-            f'<h1 class="title" id="t1">{M["title"]}</h1><p class="lede hq" data-r>{M["lede"]}</p>{M["facts"]}</div></section>\n'
+            f'<span class="kick" data-r>Dossier {M["num"]} · {M["title"]}</span>'
+            f'<h1 class="title hubt" id="t1">{M["q"]}</h1><p class="lede hq" data-r>{en_bref(M)}</p>{M["facts"]}</div></section>\n'
             + dsub(name, 'hub') +
-            re.sub(r'href="#([^"]+)"', lambda m: f'href="__{N}__#{m.group(1)}"', M['twomin']) + '\n' +
+            re.sub(r'href="#([^"]+)"', lambda m: f'href="__{N}__#{m.group(1)}"', resume(M)) + '\n' +
             f'<section class="sec papier hubdoors" aria-labelledby="tDo"><div class="wrap"><span class="kick" data-r>Deux façons d’entrer dans le sujet</span>'
             f'<h2 class="giant" id="tDo" data-r>Les données <span>et les idées.</span></h2>{doors}</div></section>\n'
             + qhtml + mesures_liees(name) +
@@ -1145,6 +1162,18 @@ def build_alloc():
     return f'<title>{title}</title>\n' + FONTS + '<style>' + css + '</style>\n' + NAV_SIMPLE + body + '<script>' + js + '</script>\n', title, desc
 
 
+def build_entendu():
+    sys.path.insert(0, str(SRC / 'mesures'))
+    import build_mesures as BM
+    EN.controle(ROOT)
+    _, mcss, js = BM.build(read, NAV_SIMPLE, A11Y_INIT)
+    fiche = read('fiche/fiche-chomage.html')
+    css = fiche[fiche.index('<style>') + 7:fiche.index('</style>')] + read('dossiers/dossier.css') + mcss + EN.CSS
+    maj = {n: re.match(r'Dossier vérifié le [^·]+', dossier_meta(n)['maj']).group(0).strip() for n in DOSSIERS}
+    body, ejs = EN.page(THEME_TITLES, maj)
+    return f'<title>{EN.TITRE}</title>\n' + FONTS + '<style>' + css + '</style>\n' + NAV_SIMPLE + body + '<script>' + js + '\n' + ejs + '</script>\n', EN.TITRE, EN.DESC
+
+
 def mesures_liees(name):
     sys.path.insert(0, str(SRC / 'mesures'))
     import build_mesures as BM
@@ -1289,6 +1318,7 @@ def main():
         jobs[f'dossier-{n}.html'] = (lambda n=n: build_dossier(n))
         jobs[f'idees-{n}.html'] = (lambda n=n: build_idees(n))
         jobs[f'theme-{n}.html'] = (lambda n=n: build_hub(n))
+    jobs['entendu.html'] = build_entendu  # en dernier : relit les dossiers construits
     outdir = ROOT / '.artifacts'
     for fname, fn in jobs.items():
         html, title, desc = fn()

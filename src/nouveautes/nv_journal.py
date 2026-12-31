@@ -1,5 +1,11 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('31 décembre 2026', [
+        'Nouvelle page <a href="entendu.html">J’ai entendu que…</a> : 33 phrases courantes du débat belge, jugées vraies, fausses ou trop simples, avec le chiffre, sa limite et sa source. Tous les nombres viennent des dossiers.',
+        'Pages courtes des onze dossiers : la question et sa réponse en une phrase s’affichent dès le premier écran. Aucun chiffre n’a changé.',
+        'Sur téléphone, « Partager ce chiffre » ouvre directement les applications de message.',
+        'Le volet <a href="ia-souverainete-etat.html">L’IA dans l’État</a> est désormais accessible depuis le menu Politiques et la recherche.',
+    ]),
     ('30 décembre 2026', [
         '<a href="allocations-chomage.html">Allocations de chômage</a> : estimation de l’allocation selon le salaire, exemple pour un cohabitant, règles après 58 ans et allocation de garantie de revenus. Montants relus sur le barème de l’ONEM.',
         'Les titres des pages <a href="gouvernements.html">Gouvernements</a> et <a href="fiche-chomage.html">Taux de chômage</a> disent plus clairement leur sujet.',

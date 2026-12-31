@@ -219,6 +219,8 @@
   }
   function save(c,fn){
     c.toBlob(function(blob){
+      /* téléphone : ouvre directement WhatsApp, Messages, Instagram… au lieu d’enregistrer l’image */
+      try{var f=new File([blob],fn,{type:'image/png'});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],text:'https://'+url}).catch(function(){});return}}catch(e){}
       function plain(){var a=D.createElement('a');a.href=URL.createObjectURL(blob);a.download=fn;D.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
       if(window.claude&&window.claude.use){window.claude.use('downloads').then(function(dl){if(!dl)return plain();dl.save({filename:fn,data:blob}).catch(function(){})},plain)}else plain();
     },'image/png');
@@ -226,7 +228,7 @@
   D.querySelectorAll('.facts>div,.tm-num').forEach(function(f,i){
     var b=f.querySelector('b'),sp=f.querySelector('span:not(.src)'),sr=f.querySelector('.src,small');if(!b||!sp)return;
     var bt=D.createElement('button');bt.type='button';bt.className='cj-share';bt.textContent='Partager ce chiffre';
-    bt.setAttribute('aria-label','Télécharger une image de ce chiffre : '+b.textContent.trim()+' '+sp.textContent.trim());
+    bt.setAttribute('aria-label','Partager ou télécharger une image de ce chiffre : '+b.textContent.trim()+' '+sp.textContent.trim());
     bt.addEventListener('click',function(){
       var go=function(){save(draw(b.textContent.replace(/\s+/g,' ').trim(),sp.textContent.replace(/\s+/g,' ').trim(),sr?sr.textContent.replace(/\s+/g,' ').trim():'voir la page'),'au-plus-juste-'+((location.pathname.split('/').pop()||'page').replace('.html',''))+'-'+(i+1)+'.png')};
       if(D.fonts&&D.fonts.load)D.fonts.load('700 40px "Source Sans 3"').then(go,go);else go();
