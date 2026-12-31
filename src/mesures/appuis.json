@@ -1,0 +1,107 @@
+{
+ "S": {
+  "interdiction-fumer": [
+   "fra"
+  ],
+  "salaire-minimum": [
+   "iab"
+  ],
+  "allocations-chomage": [
+   "dares"
+  ],
+  "cotisations-patronales": [
+   "fs20"
+  ],
+  "impot-fortune": [
+   "fs23"
+  ],
+  "impot-societes": [
+   "fs23",
+   "gh"
+  ],
+  "taux-unique": [
+   "fs23"
+  ],
+  "licenciements": [
+   "hei"
+  ],
+  "taxe-sodas": [
+   "amp"
+  ],
+  "allocations-familiales": [
+   "bfh"
+  ],
+  "impot-revenu": [
+   "nei"
+  ],
+  "aides-embauche": [
+   "ckw"
+  ]
+ },
+ "O": {
+  "allocations-familiales": [
+   "dwp",
+   "bfp21"
+  ],
+  "amnistie-fiscale": [
+   "ccfr",
+   "ccbe"
+  ],
+  "austerite-2010": [
+   "bnb15",
+   "cce16"
+  ],
+  "cotisations-patronales": [
+   "csf20"
+  ],
+  "impot-fortune": [
+   "hac"
+  ],
+  "impot-revenu": [
+   "ins22"
+  ],
+  "impot-societes": [
+   "cdc17"
+  ],
+  "integration-obligatoire": [
+   "ar17"
+  ],
+  "licenciements": [
+   "bde23",
+   "fs21"
+  ],
+  "tva-restauration": [
+   "ins15"
+  ],
+  "taxe-carbone": [
+   "ccf24"
+  ],
+  "transports-gratuits": [
+   "bmv"
+  ],
+  "mini-jobs": [
+   "bmfsfj"
+  ],
+  "revenu-minimum": [
+   "iab26"
+  ]
+ },
+ "O_lignes": {
+  "complement-bas-salaires": [
+   "Pauvreté des travailleurs (France)"
+  ],
+  "revenu-minimum": [
+   "Pauvreté en France (RSA activité)"
+  ],
+  "impot-fortune": [
+   "Recettes publiques (suppression en France, 2018)",
+   "Répartition des gains de la suppression"
+  ],
+  "taux-unique": [
+   "Concentration des revenus du capital (France)"
+  ],
+  "peines-prison": [
+   "Durée des peines de prison ferme (France)"
+  ]
+ }
+}

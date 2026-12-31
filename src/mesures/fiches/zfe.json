@@ -60,7 +60,8 @@
   "sar": "Sarmiento, Wägner et Zaklan, 2023",
   "gs23": "Galdon-Sanchez et al., 2023",
   "bru": "Bruyneel et al., 2025",
-  "be24": "Bruxelles Environnement, 2025"
+  "be24": "Bruxelles Environnement, 2025",
+  "cfdl": "Chamberlain et al., 2023"
  },
  "contexte": [
   [
@@ -155,13 +156,14 @@
    "positif"
   ],
   [
-   "Santé cardiovasculaire (Allemagne)",
+   "Santé cardiovasculaire",
    "amélioration",
-   "Nombre de patients atteints de maladies cardiovasculaires en baisse de 2 à 3 %, surtout après 65 ans ; moins d’hospitalisations pour maladies cardiovasculaires et respiratoires chroniques.",
+   "Nombre de patients atteints de maladies cardiovasculaires en baisse de 2 à 3 %, surtout après 65 ans ; moins d’hospitalisations pour maladies cardiovasculaires et respiratoires chroniques. Une revue systématique trouve une baisse de certaines maladies cardiovasculaires dans cinq études sur six.",
    "forte",
    [
     "mar",
-    "pw"
+    "pw",
+    "cfdl"
    ],
    "positif"
   ],
@@ -332,6 +334,15 @@
    "Respect 99,3 % ; NO2 −46 % mesuré à Arts-Loi, −34 % attribué à la zone ; santé inchangée sauf antidiabétiques",
    "moyenne",
    "https://environnement.brussels/media/19714/download"
+  ],
+  [
+   "cfdl",
+   "Allemagne, Milan, Londres, Tokyo, Stockholm",
+   "Chamberlain, Fecht, Davies et Laverty (2023), « Health effects of low emission and congestion charging zones: a systematic review », The Lancet Public Health, 8(7), e559-e574",
+   "Revue systématique de 16 études (résumé des auteurs lu)",
+   "Baisse de certaines maladies cardiovasculaires dans cinq études sur six ; résultats moins nets pour les autres maladies",
+   "forte",
+   "https://doi.org/10.1016/S2468-2667(23)00120-2"
   ]
  ],
  "liens": [

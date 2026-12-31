@@ -51,7 +51,8 @@
   "dus": "Dussaux (OCDE), 2020",
   "doue": "Douenne, 2020",
   "df": "Douenne et Fabre, 2022",
-  "ccf24": "Cour des comptes (France), 2024"
+  "ccf24": "Cour des comptes (France), 2024",
+  "dob": "Döbbeling-Hildebrandt et al., 2024"
  },
  "contexte": [
   [
@@ -151,11 +152,12 @@
    "positif"
   ],
   [
-   "Émissions totales (Europe)",
-   "baisse modeste",
-   "Environ −4 à −6 % cumulés pour une taxe de 40 dollars par tonne couvrant 30 % des émissions.",
-   "moyenne",
+   "Émissions couvertes par un prix du carbone",
+   "baisse",
+   "Une synthèse de 80 évaluations trouve une baisse des émissions pour au moins 17 des 21 dispositifs étudiés dans le monde, de 4 à 15 % après correction du biais de publication. Pour l’Europe, une étude estime la baisse à 4 à 6 % au total, pour une taxe de 40 dollars par tonne couvrant 30 % des émissions.",
+   "forte",
    [
+    "dob",
     "ms"
    ],
    "positif"
@@ -203,7 +205,7 @@
    "incertain"
   ]
  ],
- "bilan": "Les taxes carbone européennes réduisent les émissions là où elles s’appliquent : environ −6 à −8 % pour le transport en Suède, des émissions de l’électricité britannique inférieures d’environ 26 % chaque année de 2013 à 2017 à ce qu’elles auraient été sans la taxe, environ −5 % pour l’industrie française. Elles n’ont pas eu d’effet négatif robuste sur l’emploi ni sur la croissance. Leur principal coût est social et politique : elles pèsent plus sur les ménages modestes et ruraux, et la hausse prévue en France a été abandonnée en 2018.",
+ "bilan": "Donner un prix au carbone réduit les émissions : c’est la conclusion d’une synthèse de 80 évaluations. Les taxes carbone européennes réduisent les émissions là où elles s’appliquent : environ −6 à −8 % pour le transport en Suède, des émissions de l’électricité britannique inférieures d’environ 26 % chaque année de 2013 à 2017 à ce qu’elles auraient été sans la taxe, environ −5 % pour l’industrie française. Elles n’ont pas eu d’effet négatif robuste sur l’emploi ni sur la croissance. Leur principal coût est social et politique : elles pèsent plus sur les ménages modestes et ruraux, et la hausse prévue en France a été abandonnée en 2018.",
  "gagnants": [
   [
    "Le climat, dans les secteurs où la taxe s’applique.",
@@ -321,6 +323,15 @@
    "Composante carbone gelée à 44,6 € par tonne ; fiscalité de l’énergie régressive (3,9 % contre 1,1 % du revenu)",
    "moyenne",
    "https://www.ccomptes.fr/fr/publications/la-place-de-la-fiscalite-de-lenergie-dans-la-politique-energetique-et-climatique"
+  ],
+  [
+   "dob",
+   "Synthèse mondiale, 21 dispositifs",
+   "Döbbeling-Hildebrandt et al. (2024), « Systematic review and meta-analysis of ex-post evaluations on the effectiveness of carbon pricing », Nature Communications, 15, 4147",
+   "Synthèse statistique de 80 évaluations menées après coup (résumé des auteurs lu)",
+   "Baisse des émissions pour au moins 17 des 21 dispositifs ; de −4 à −15 % après correction du biais de publication",
+   "forte",
+   "https://doi.org/10.1038/s41467-024-48512-w"
   ]
  ],
  "liens": [

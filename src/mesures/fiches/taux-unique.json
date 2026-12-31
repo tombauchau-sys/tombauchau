@@ -121,12 +121,13 @@
  ],
  "consequences": [
   [
-   "Dividendes versés aux ménages (France)",
-   "forte hausse",
-   "Environ 23 milliards d’euros par an déclarés en 2018-2020 contre 14 milliards en 2013-2017 ; le comité attribue la majorité de la hausse au PFU, avec des estimations causales imprécises.",
+   "Dividendes versés",
+   "forte réaction",
+   "Environ 23 milliards d’euros par an déclarés en 2018-2020 contre 14 milliards en 2013-2017 ; le comité attribue la majorité de la hausse au PFU, avec des estimations causales imprécises. En Norvège, l’annonce d’un impôt sur les dividendes a aussi provoqué une vague de versements avant son entrée en vigueur.",
    "moyenne",
    [
-    "fs23"
+    "fs23",
+    "af"
    ],
    "positif"
   ],

@@ -42,7 +42,8 @@
   "rog": "Rogers et al., PLOS Medicine 2023",
   "pell": "Rogers et al., BMJ Open 2023",
   "ber": "Berezvai et al., 2024",
-  "who": "OMS Europe, 2015"
+  "who": "OMS Europe, 2015",
+  "amp": "Andreyeva et al., 2022"
  },
  "contexte": [
   [
@@ -179,9 +180,19 @@
     "ber"
    ],
    "négatif"
+  ],
+  [
+   "Ventes de boissons taxées (monde)",
+   "baisse",
+   "Une synthèse de 62 études trouve en moyenne 15 % de ventes en moins, avec de grandes différences entre pays et taxes. Les effets sur la santé restent à confirmer.",
+   "forte",
+   [
+    "amp"
+   ],
+   "positif"
   ]
  ],
- "bilan": "L’effet d’une taxe sur les boissons sucrées dépend de son niveau et de sa conception. En France, une taxe faible a été répercutée sur les prix sans changer nettement les achats. Au Royaume-Uni, une taxe à paliers visant les fabricants est associée à une baisse de 8 % de l’obésité chez les filles de 10-11 ans, mais pas chez les garçons ni les plus jeunes, et à une baisse modeste du sucre acheté. En Hongrie, l’effet sur la consommation s’est effacé en quelques années avec la hausse des revenus. Ces taxes pèsent proportionnellement plus sur les ménages modestes.",
+ "bilan": "Dans le monde, une synthèse de 62 études trouve en moyenne 15 % de ventes en moins pour les boissons taxées. L’effet dépend de son niveau et de sa conception. En France, une taxe faible a été répercutée sur les prix sans changer nettement les achats. Au Royaume-Uni, une taxe à paliers visant les fabricants est associée à une baisse de 8 % de l’obésité chez les filles de 10-11 ans, mais pas chez les garçons ni les plus jeunes, et à une baisse modeste du sucre acheté. En Hongrie, l’effet sur la consommation s’est effacé en quelques années avec la hausse des revenus. Ces taxes pèsent proportionnellement plus sur les ménages modestes.",
  "gagnants": [
   [
    "Au Royaume-Uni, les filles de 10-11 ans, surtout dans les zones les plus défavorisées, où la baisse de l’obésité est la plus forte.",
@@ -272,6 +283,15 @@
    "Quatre ans après l’introduction, la consommation des produits taxés a baissé ; la taxe finance des services de santé publique",
    "faible",
    "https://iris.who.int/handle/10665/375098"
+  ],
+  [
+   "amp",
+   "Synthèse mondiale",
+   "Andreyeva, Marple, Marinello, Moore et Powell (2022), « Outcomes Following Taxation of Sugar-Sweetened Beverages: A Systematic Review and Meta-analysis », JAMA Network Open, 5(6), e2215276",
+   "Revue de 86 études, dont 62 dans la synthèse statistique, pour l’Organisation mondiale de la santé (résumé des auteurs lu)",
+   "Taxe répercutée à 82 % dans les prix ; ventes des boissons taxées −15 % en moyenne ; effets sur la santé encore à étudier",
+   "forte",
+   "https://doi.org/10.1001/jamanetworkopen.2022.15276"
   ]
  ],
  "liens": [

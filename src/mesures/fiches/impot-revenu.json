@@ -38,7 +38,8 @@
   "ks": "Kleven et Schultz, 2014",
   "obr": "Office for Budget Responsibility, 2014",
   "bp": "Browne et Phillips, IFS, 2017",
-  "ins22": "Insee, Drees et Cnaf, 2022"
+  "ins22": "Insee, Drees et Cnaf, 2022",
+  "nei": "Neisser, 2021"
  },
  "contexte": [
   [
@@ -152,6 +153,16 @@
     "bp"
    ],
    "incertain"
+  ],
+  [
+   "Réaction des revenus déclarés (synthèse internationale)",
+   "pas de consensus sur l’ampleur",
+   "Une synthèse des études conclut que la réaction dépend du pays, des déductions possibles et de la méthode, et que les résultats publiés sont souvent sélectionnés.",
+   "moyenne",
+   [
+    "nei"
+   ],
+   "incertain"
   ]
  ],
  "bilan": "Baisser l’impôt sur le revenu augmente le revenu disponible des ménages imposables, mais profite peu aux plus modestes : en France en 2020, la baisse de 5,4 milliards d’euros a même augmenté le taux de pauvreté mesuré de 0,2 point. Les salaires déclarés réagissent peu aux taux d’impôt, comme le montre le Danemark ; les hauts revenus et les revenus du capital réagissent davantage, en partie en changeant le moment ou la forme de leurs revenus. L’expérience britannique du taux de 50 % montre combien il est difficile de mesurer ce que rapporte ou coûte un changement du taux le plus élevé.",
@@ -222,6 +233,15 @@
    "Baisse de l’impôt : +5,4 milliards d’euros de revenu disponible ; gains surtout aux 7e et 8e déciles ; taux de pauvreté +0,2 point",
    "moyenne",
    "https://www.insee.fr/fr/statistiques/6535299"
+  ],
+  [
+   "nei",
+   "Synthèse internationale",
+   "Neisser (2021), « The Elasticity of Taxable Income: A Meta-Regression Analysis », The Economic Journal, 131(640), 3365-3391",
+   "Synthèse statistique des études sur la réaction des revenus déclarés à l’impôt (résumé des auteurs lu)",
+   "L’ampleur dépend du pays, des déductions et de la méthode ; les résultats publiés sont souvent sélectionnés ; peu de consensus sur une valeur",
+   "forte",
+   "https://doi.org/10.1093/ej/ueab038"
   ]
  ],
  "liens": [

@@ -47,7 +47,8 @@
   "sv": "Sestito et Viviano, 2018",
   "bg": "Boeri et Garibaldi, 2019",
   "fs21": "Comité d’évaluation des ordonnances, 2021",
-  "bde23": "Banque d’Espagne, 2024"
+  "bde23": "Banque d’Espagne, 2024",
+  "hei": "Heimberger, 2021"
  },
  "contexte": [
   [
@@ -204,9 +205,19 @@
     "ocde"
    ],
    "incertain"
+  ],
+  [
+   "Chômage total",
+   "pas d’effet moyen établi",
+   "Une synthèse de 75 études ne trouve pas d’effet moyen établi de la protection contre le licenciement sur le chômage, dans un sens ou dans l’autre.",
+   "moyenne",
+   [
+    "hei"
+   ],
+   "neutre"
   ]
  ],
- "bilan": "Assouplir les règles de licenciement augmente un peu les embauches en CDI, mais l’effet est souvent faible à côté de celui des aides à l’embauche qui l’accompagnent : en Italie, la baisse du coût du licenciement explique environ 8 % des embauches en CDI étudiées. Les licenciements augmentent aussi, modérément. En France, le barème a réduit les indemnités des salariés licenciés sans motif, sans effet mesurable sur l’emploi à ce jour. La voie inverse, limiter les contrats temporaires, a fortement réduit la précarité en Espagne, au prix de CDI un peu moins stables.",
+ "bilan": "Assouplir les règles de licenciement augmente un peu les embauches en CDI, mais l’effet est souvent faible à côté de celui des aides à l’embauche qui l’accompagnent : en Italie, la baisse du coût du licenciement explique environ 8 % des embauches en CDI étudiées. Les licenciements augmentent aussi, modérément. En France, le barème a réduit les indemnités des salariés licenciés sans motif, sans effet mesurable sur l’emploi à ce jour. La voie inverse, limiter les contrats temporaires, a fortement réduit la précarité en Espagne, au prix de CDI un peu moins stables. Une synthèse de 75 études ne trouve pas d’effet moyen établi de ces règles sur le chômage total.",
  "gagnants": [
   [
    "Les salariés temporaires dont le contrat est transformé en CDI, en Italie et en Espagne.",
@@ -296,6 +307,15 @@
    "Contrats temporaires de 30,4 % à 14,9 % des affiliés ; stabilité globale légèrement accrue, nouveaux CDI un peu moins stables",
    "moyenne",
    "https://repositorio.bde.es/bitstream/123456789/36472/1/InfAnual_2023_Cap3.pdf"
+  ],
+  [
+   "hei",
+   "Synthèse internationale",
+   "Heimberger (2021), « Does employment protection affect unemployment? A meta-analysis », Oxford Economic Papers, 73(3), 982-1007",
+   "Synthèse statistique de 881 estimations tirées de 75 études (résumé des auteurs lu)",
+   "Une fois corrigé le biais de publication, l’hypothèse d’un effet moyen nul sur le chômage ne peut pas être écartée",
+   "forte",
+   "https://wiiw.ac.at/does-employment-protection-affect-unemployment-a-meta-analysis-p-5225.html"
   ]
  ],
  "liens": [

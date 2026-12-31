@@ -46,7 +46,8 @@
   "bdss": "Brewer et al., 2006",
   "bfp24": "Bureau fédéral du Plan, 2024",
   "cne": "Comité national d’évaluation du RSA, 2011",
-  "cdc26": "Cour des comptes, 2026"
+  "cdc26": "Cour des comptes, 2026",
+  "bcms": "Blundell et al., 2016"
  },
  "contexte": [
   [
@@ -149,10 +150,11 @@
   [
    "Emploi des mères seules (Royaume-Uni)",
    "hausse",
-   "Le WFTC a augmenté d’environ 5 points de pourcentage le taux d’activité des mères seules en 2002 par rapport au dispositif précédent ; d’autres réformes simultanées ont réduit l’effet global.",
+   "Le WFTC a augmenté d’environ 5 points de pourcentage le taux d’activité des mères seules en 2002 par rapport au dispositif précédent ; d’autres réformes simultanées ont réduit l’effet global. Une seconde étude confirme la hausse, mais trouve que l’effet s’arrête quand le droit à l’aide prend fin.",
    "moyenne",
    [
-    "bdss"
+    "bdss",
+    "bcms"
    ],
    "positif"
   ],
@@ -310,6 +312,15 @@
    "Taux de pauvreté −1,3 point ; 4,81 millions de bénéficiaires, 10,6 milliards d’euros en 2024 ; non-recours d’environ 30 % (2017) ; pas d’effet de la revalorisation de 2019 sur l’emploi",
    "moyenne",
    "https://www.senat.fr/rap/r25-728/r25-728-annexe.pdf"
+  ],
+  [
+   "bcms",
+   "Royaume-Uni",
+   "Blundell, Costa Dias, Meghir et Shaw (2016), « Female Labor Supply, Human Capital, and Welfare Reform », Econometrica, 84(5), 1705-1753",
+   "Modèle estimé à partir des réformes fiscales et sociales britanniques (résumé des auteurs lu)",
+   "Les crédits d’impôt augmentent le travail des mères seules, mais l’effet ne dure pas au-delà de la période où elles y ont droit",
+   "forte",
+   "https://doi.org/10.3982/ECTA11576"
   ]
  ],
  "liens": [

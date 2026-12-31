@@ -57,7 +57,8 @@
   "jjkz": "Jakobsen et al., 2020",
   "bgks": "Brülhart et al., 2022",
   "afm": "Agrawal et al., 2025",
-  "hac": "Ministère des Finances espagnol, 2023"
+  "hac": "Ministère des Finances espagnol, 2023",
+  "at": "Advani et Tarrant, 2021"
  },
  "contexte": [
   [
@@ -184,11 +185,12 @@
   [
    "Patrimoine déclaré",
    "baisse quand l’impôt monte",
-   "Suisse : 1 point de taux en moins, au moins +43 % de fortune déclarée en six ans. Danemark : effets nets de l’impôt sur l’accumulation de patrimoine, plus forts chez les très riches.",
+   "Suisse : 1 point de taux en moins, au moins +43 % de fortune déclarée en six ans. Danemark : effets nets de l’impôt sur l’accumulation de patrimoine, plus forts chez les très riches. L’ampleur varie énormément d’une étude à l’autre : une revue estime qu’un impôt bien conçu de 1 % réduirait la fortune imposable de 7 à 17 %.",
    "forte",
    [
     "bgks",
-    "jjkz"
+    "jjkz",
+    "at"
    ],
    "négatif"
   ],
@@ -335,6 +337,15 @@
    "623 millions d’euros, plus de 12 000 contribuables, montant moyen d’environ 52 000 euros",
    "moyenne",
    "https://www.hacienda.gob.es/GabineteMinistro/notas%20prensa/2023/s.e.hacienda/20-09-23-np-impuesto-grandes-fortunas.pdf"
+  ],
+  [
+   "at",
+   "Synthèse internationale",
+   "Advani et Tarrant (2021), « Behavioural responses to a wealth tax », Fiscal Studies, 42(3-4), 509-537",
+   "Revue des études existantes (résumé des auteurs lu)",
+   "Estimations très différentes d’une étude à l’autre ; un impôt bien conçu de 1 % réduirait la fortune imposable de 7 à 17 %",
+   "forte",
+   "https://doi.org/10.1111/1475-5890.12283"
   ]
  ],
  "liens": [

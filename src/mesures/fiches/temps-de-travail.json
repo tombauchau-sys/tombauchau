@@ -49,7 +49,8 @@
   "gub": "Gubian et al., Dares, 2004",
   "cw": "Chemin et Wasmer, 2009",
   "god": "Godechot, 2009",
-  "es": "Estevão et Sá, 2008"
+  "es": "Estevão et Sá, 2008",
+  "bgt": "Batut et al., 2023"
  },
  "contexte": [
   [
@@ -145,7 +146,8 @@
    "moyenne",
    [
     "hunt",
-    "rvo"
+    "rvo",
+    "bgt"
    ],
    "positif"
   ],
@@ -170,12 +172,13 @@
    "négatif"
   ],
   [
-   "Emploi total (France, 2000-2002)",
-   "pas d’effet",
-   "En comparant les salariés des grandes et des petites entreprises avant et après la loi, l’emploi total n’est pas affecté.",
+   "Emploi total",
+   "pas de hausse mesurable",
+   "En comparant les salariés des grandes et des petites entreprises avant et après la loi, l’emploi total n’est pas affecté. Une étude de cinq réformes nationales en Europe entre 1995 et 2007 ne trouve pas non plus de hausse de l’emploi.",
    "moyenne",
    [
-    "es"
+    "es",
+    "bgt"
    ],
    "neutre"
   ],
@@ -302,6 +305,15 @@
    "Erreur de codage de la taille des entreprises et travailleurs frontaliers non pris en compte : doute sur la validité de l’expérience naturelle",
    "faible",
    "https://econpapers.repec.org/RePEc:hal:journl:hal-01391560"
+  ],
+  [
+   "bgt",
+   "Cinq réformes nationales en Europe, 1995-2007",
+   "Batut, Garnero et Tondini (2023), « The employment effects of working time reductions: Sector-level evidence from European reforms », Industrial Relations, 62(3), 217-232",
+   "Comparaison des secteurs plus ou moins touchés par cinq réformes nationales (résumé des auteurs lu)",
+   "Heures en baisse, salaire horaire en hausse, pas de hausse de l’emploi",
+   "moyenne",
+   "https://doi.org/10.1111/irel.12323"
   ]
  ],
  "liens": [

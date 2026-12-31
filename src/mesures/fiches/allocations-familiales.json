@@ -54,7 +54,8 @@
   "gt": "González et Trommlerová, 2023",
   "rpp": "Reader, Portes et Patrick, 2022",
   "dwp": "Ministère britannique du Travail et des Pensions, 2025",
-  "bfp21": "Bureau fédéral du Plan, 2021"
+  "bfp21": "Bureau fédéral du Plan, 2021",
+  "bfh": "Bergsvik et al., 2021"
  },
  "contexte": [
   [
@@ -204,9 +205,19 @@
     "rpp"
    ],
    "incertain"
+  ],
+  [
+   "Naissances (synthèse internationale)",
+   "effet temporaire",
+   "Une revue de 35 études conclut que la hausse des aides en argent a des effets temporaires sur les naissances, alors que le développement de l’accueil des enfants augmente le nombre d’enfants par femme.",
+   "forte",
+   [
+    "bfh"
+   ],
+   "neutre"
   ]
  ],
- "bilan": "Les allocations familiales réduisent la pauvreté des enfants : au Royaume-Uni, la suppression de la limite à deux enfants devrait faire sortir 450 000 enfants de la pauvreté selon l’estimation officielle. En Belgique, elles réduisent déjà fortement la pauvreté des familles, mais les réformes régionales de 2019-2020 ne l’abaissent que de 0,1 à 1,1 point selon une simulation. Leur effet sur la natalité existe mais reste modeste : quelques pourcents de naissances en plus en Espagne, aucun effet net chez les couples modestes en Allemagne. Une prime à la naissance peut aussi retarder le retour à l’emploi des mères.",
+ "bilan": "Les allocations familiales réduisent la pauvreté des enfants : au Royaume-Uni, la suppression de la limite à deux enfants devrait faire sortir 450 000 enfants de la pauvreté selon l’estimation officielle. En Belgique, elles réduisent déjà fortement la pauvreté des familles, mais les réformes régionales de 2019-2020 ne l’abaissent que de 0,1 à 1,1 point selon une simulation. Leur effet sur la natalité est surtout temporaire, selon une revue de 35 études, et reste modeste : quelques pourcents de naissances en plus en Espagne, aucun effet net chez les couples modestes en Allemagne. Une prime à la naissance peut aussi retarder le retour à l’emploi des mères.",
  "gagnants": [
   [
    "Les familles modestes avec plusieurs enfants, dont le revenu augmente directement.",
@@ -310,6 +321,15 @@
    "Avant réforme : pauvreté des familles avec enfants −11,2 points à Bruxelles, −8,0 en Wallonie, −5,5 en Flandre ; réformes (nouvelles familles) : −1,1, −0,2 et −0,1 point de plus",
    "faible",
    "https://www.plan.be/uploaded/documents/202105180544440.WP_2104_12405.pdf"
+  ],
+  [
+   "bfh",
+   "Europe, États-Unis, Canada, Australie, depuis 1970",
+   "Bergsvik, Fauske et Hart (2021), « Can Policies Stall the Fertility Fall? A Systematic Review of the (Quasi-)Experimental Literature », Population and Development Review, 47(4), 913-964",
+   "Revue systématique de 35 études expérimentales ou proches d’une expérience (résumé des auteurs lu)",
+   "La hausse des aides en argent a des effets temporaires ; développer l’accueil des enfants augmente le nombre final d’enfants",
+   "forte",
+   "https://doi.org/10.1111/padr.12431"
   ]
  ],
  "liens": [

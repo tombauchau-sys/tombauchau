@@ -165,17 +165,19 @@
     "dustmann",
     "iab",
     "cpb",
-    "dube"
+    "dube",
+    "bs"
    ],
    "neutre"
   ],
   [
    "Inégalités de salaires",
    "baisse",
-   "En Allemagne, le salaire minimum a contribué au recul des inégalités de salaires observé depuis son introduction.",
+   "En Allemagne, le salaire minimum a contribué au recul des inégalités de salaires observé depuis son introduction. Une étude publiée en 2023 lui attribue environ la moitié de cette baisse.",
    "moyenne",
    [
-    "iab"
+    "iab",
+    "bs"
    ],
    "positif"
   ],
@@ -375,6 +377,15 @@
    "+1 % de coût du travail au minimum : environ +1,5 % de probabilité de passer de l’emploi au non-emploi",
    "forte",
    "https://econpapers.repec.org/RePEc:eee:pubeco:v:82:y:2001:i:1:p:115-146"
+  ],
+  [
+   "bs",
+   "Allemagne, 2015",
+   "Bossler et Schank (2023), « Wage Inequality in Germany after the Minimum Wage Introduction », Journal of Labor Economics, 41(3), 813-857",
+   "Comparaison selon l’exposition des régions et des groupes de salariés (résumé des auteurs lu)",
+   "Environ la moitié de la baisse récente des inégalités de salaires vient du salaire minimum ; effets négligeables sur l’emploi",
+   "forte",
+   "https://doi.org/10.1086/720391"
   ]
  ],
  "liens": [
@@ -423,7 +434,8 @@
   "cpb": "CPB, DP 422",
   "dube": "Dube, 2019",
   "bde": "Banque d’Espagne, 2021",
-  "kramarz": "Kramarz et Philippon, 2001"
+  "kramarz": "Kramarz et Philippon, 2001",
+  "bs": "Bossler et Schank, 2023"
  },
  "nuances": [
   [

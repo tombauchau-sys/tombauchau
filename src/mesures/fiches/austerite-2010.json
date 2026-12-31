@@ -61,7 +61,9 @@
   "rms": "Reeves et al., 2015",
   "bnb15": "Banque nationale de Belgique, 2015",
   "cce16": "Conseil central de l’économie, 2016",
-  "piron": "Piron, 2013"
+  "piron": "Piron, 2013",
+  "heim": "Heimberger, 2020",
+  "ghp": "Gechert et al., 2019"
  },
  "contexte": [
   [
@@ -195,20 +197,22 @@
   [
    "Production à long terme",
    "baisse",
-   "Les pays qui ont le plus réduit leur déficit pendant la crise ont aussi vu leur production potentielle durablement réduite, ce qui suggère des effets permanents (hystérèse).",
+   "Les pays qui ont le plus réduit leur déficit pendant la crise ont aussi vu leur production potentielle durablement réduite, ce qui suggère des effets permanents (hystérèse). Une autre étude européenne conclut dans le même sens.",
    "moyenne",
    [
-    "fs"
+    "fs",
+    "ghp"
    ],
    "négatif"
   ],
   [
    "Inégalités et chômage de longue durée",
    "hausse",
-   "Sur 17 pays de l’OCDE de 1978 à 2009, les réductions de déficit ont augmenté les inégalités, réduit la part des salaires dans le revenu et augmenté le chômage de longue durée ; elles ont fait baisser les revenus salariaux sans effet significatif sur les revenus des profits et des loyers.",
+   "Sur 17 pays de l’OCDE de 1978 à 2009, les réductions de déficit ont augmenté les inégalités, réduit la part des salaires dans le revenu et augmenté le chômage de longue durée ; elles ont fait baisser les revenus salariaux sans effet significatif sur les revenus des profits et des loyers. Pour les inégalités, une étude indépendante sur les mêmes pays jusqu’en 2013 trouve aussi une hausse.",
    "moyenne",
    [
-    "bfll"
+    "bfll",
+    "heim"
    ],
    "négatif"
   ],
@@ -408,6 +412,24 @@
    "L’objectif du gouvernement Di Rupo (2,15 % du PIB en 2014) correspond à un effort proche de celui du gouvernement Dehaene I (de 6,9 % à 4,5 % du PIB de 1992 à 1995) ; coordination budgétaire belge largement informelle",
    "moyenne",
    "https://orbi.uliege.be/bitstream/2268/163872/1/BdocB_2013_Q3f_Piron.pdf"
+  ],
+  [
+   "heim",
+   "17 pays de l’OCDE, 1978-2013",
+   "Heimberger (2020), « The dynamic effects of fiscal consolidation episodes on income inequality », Empirica, 47(1), 53-81",
+   "Suivi des inégalités dans les années qui suivent chaque épisode (résumé des auteurs lu)",
+   "Indice de Gini +0,4 point après trois ans et +0,6 après sept ans ; effet plus fort si la réduction est grande, longue ou fondée sur les dépenses",
+   "moyenne",
+   "https://doi.org/10.1007/s10663-018-9404-z"
+  ],
+  [
+   "ghp",
+   "Europe",
+   "Gechert, Horn et Paetz (2019), « Long-term Effects of Fiscal Stimulus and Austerity in Europe », Oxford Bulletin of Economics and Statistics, 81(3), 647-666",
+   "Prolongement de la méthode de Blanchard et Leigh, avec un autre relevé des mesures (résumé des auteurs lu)",
+   "La réduction des déficits est venue au mauvais moment : elle a aggravé la crise et a pu causer des pertes durables",
+   "moyenne",
+   "https://doi.org/10.1111/obes.12287"
   ]
  ],
  "liens": [

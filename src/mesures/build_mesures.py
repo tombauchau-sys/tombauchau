@@ -9,6 +9,20 @@ PREUVE = {'forte': 'Preuve forte', 'moyenne': 'Preuve moyenne', 'faible': 'Preuv
 GROUPES = [('positif', 'Conséquences positives mesurées'), ('négatif', 'Conséquences négatives mesurées'),
            ('neutre', 'Ni gain ni perte mesurable'), ('incertain', 'Résultats divergents ou non établis')]
 
+APPUIS = json.loads((HERE / 'appuis.json').read_text(encoding='utf-8'))
+APPUI = {'M': 'Plusieurs sources', 'S': 'Synthèse d’études', 'O': 'Constat officiel', 'U': 'Une seule étude'}
+
+
+def appui(slug, c):
+    """Sur quoi repose un résultat (31/12/2026) : plusieurs sources, une synthèse, un constat officiel ou une seule étude."""
+    if len(c[4]) != 1:
+        return 'M' if c[4] else ''
+    k = c[4][0]
+    if k in APPUIS['O'].get(slug, []) or c[0] in APPUIS['O_lignes'].get(slug, []):
+        return 'O'
+    return 'S' if k in APPUIS['S'].get(slug, []) else 'U'
+
+
 def load():
     d = json.loads((HERE / 'mesures.json').read_text(encoding='utf-8'))
     for p in sorted((HERE / 'fiches').glob('*.json')):
@@ -49,6 +63,7 @@ CSS = '''
 .ms-sec p+p{margin-top:16px}
 .ms-src{font-size:14px;color:#5C544B}.ms-src a{color:inherit}
 .ms-two p{font-size:16px}
+.ms-seul{margin-top:36px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}.ms-seul summary{cursor:pointer;padding:18px 0;font:400 clamp(24px,2.4vw,32px)/1.2 var(--serif)}.ms-seul summary span{font:600 16px var(--sans);margin-left:10px;white-space:nowrap}.ms-seul[open]{padding-bottom:24px}.ms-seul summary:focus-visible{outline:3px solid var(--pencil);outline-offset:3px}
 .ms-back{font-size:16px}.ms-back a{color:inherit}
 @media (max-width:760px){.ms-two{grid-template-columns:1fr}.ms-tab thead{display:none}.ms-tab tr{display:block;border-top:1px solid rgba(30,25,20,.22);padding:10px 0}.ms-tab td,.ms-tab tbody th{display:block;border:0;padding:4px 0}.ms-tab td[data-l]::before{content:attr(data-l) " : ";font-weight:600}}
 '''
@@ -83,7 +98,7 @@ def index(d):
     preuve = ('<ul><li><b>Preuve forte</b> : plusieurs études publiées dans des revues à comité de lecture, ou une synthèse, avec une méthode qui isole l’effet de la mesure en comparant avec un groupe qu’elle ne touche pas.</li>'
               '<li><b>Preuve moyenne</b> : une étude solide isolée, l’évaluation d’une institution publique, ou des résultats qui divergent.</li>'
               '<li><b>Preuve faible</b> : simulations, corrélations ou étude unique non relue.</li></ul>'
-              '<p>Sources admises : études relues par les pairs et évaluations d’institutions publiques (bureaux du Plan, banques centrales, instituts statistiques, autorités budgétaires, OCDE, Commission européenne). La presse et les organisations engagées ne servent jamais de preuve. Une mesure récente porte la mention « évaluation provisoire » tant que le recul manque.</p><p>Les fiches ne sont pas encore inscrites au registre de vérification : la mention « Sources relues », suivie d’une date, indique le jour où les études et les textes officiels cités ont été relus.</p>')
+              '<p><b>Le consensus d’abord.</b> Les résultats confirmés par plusieurs sources, par une synthèse de nombreuses études ou par un constat officiel sont présentés en premier. Un résultat qui vient d’une seule étude est placé à part, sous le titre « Une seule étude, à confirmer ». Plusieurs sources ne veulent pas toujours dire accord : quand elles se contredisent, le résultat est classé « divergent ».</p><p>Sources admises : études relues par les pairs et évaluations d’institutions publiques (bureaux du Plan, banques centrales, instituts statistiques, autorités budgétaires, OCDE, Commission européenne). La presse et les organisations engagées ne servent jamais de preuve. Une mesure récente porte la mention « évaluation provisoire » tant que le recul manque.</p><p>Les fiches ne sont pas encore inscrites au registre de vérification : la mention « Sources relues », suivie d’une date, indique le jour où les études et les textes officiels cités ont été relus.</p>')
     return (body + sec('Les mesures évaluées', lst, sid='liste') + sec('Comment les mesures sont choisies', crit, True, 'methode-mesures')
             + sec('Comment la preuve est jugée', preuve, sid='preuve')
             + sec('Ce que cette rubrique ne fait pas', '<p>Elle ne dit pas quelle mesure il faut prendre : une même conséquence peut être jugée acceptable par les uns et inacceptable par les autres. Elle montre ce qui a été mesuré, ce qui reste discuté et ce que l’on ne sait pas.</p>', True))
@@ -117,23 +132,39 @@ def fiche(d, f):
     R = {e[0]: e for e in f['etudes']}
     ep = ''.join(f'<tr><td data-l="Pays"><b>{E(x[0])}</b></td><td data-l="Quand">{E(x[1])}</td><td data-l="Mesure">{E(x[2])}</td><td data-l="Sources">{_refs(f, x[3] if len(x) > 3 else []).replace(" <span class=\"ms-src\">(", "<span class=\"ms-src\">").replace(")</span>", "</span>") or "—"}</td></tr>' for x in f['episodes'])
     ep = f'<table class="ms-tab"><thead><tr><th scope="col">Pays</th><th scope="col">Quand</th><th scope="col">Mesure</th><th scope="col">Sources</th></tr></thead><tbody>{ep}</tbody></table>'
-    cons = ''
-    for v, lab in GROUPES:
-        rows = [c for c in f['consequences'] if c[5] == v]
-        if not rows: continue
+    A = lambda c: appui(f['slug'], c)
+    seules = [c for c in f['consequences'] if A(c) == 'U']
+    if any(c[3] == 'forte' for c in seules):
+        raise SystemExit(f'{f["slug"]} : « Preuve forte » sur une seule étude')
+    def tables(v, lab, rows):
+        if not rows: return ''
         tr = ''.join(f'<tr><th scope="row">{E(c[0])}</th><td data-l="Effet"><span class="ms-b {v}">{E(c[1])}</span></td><td data-l="Ce que montrent les études">{E(c[2])}</td>'
-                     f'<td data-l="Solidité"><span class="ms-pv">{PREUVE[c[3].strip()]}</span></td>'
+                     f'<td data-l="Solidité"><span class="ms-pv">{PREUVE[c[3].strip()]}{"<br>" + APPUI[A(c)] if A(c) else ""}</span></td>'
                      f'<td data-l="Sources">{" ; ".join((f"<a href=\"{f['textes'][int(r[2:])][1]}\" rel=\"noopener\">{E(f['textes'][int(r[2:])][0].split(', ')[0])}</a>" if r.startswith('t:') else f"<a href=\"#e-{r}\">{E(f.get('court', {}).get(r, R[r][1]))}</a>") for r in c[4]) or "—"}</td></tr>' for c in rows)
-        cons += (f'<h3>{lab}</h3><table class="ms-tab"><thead><tr><th scope="col">Domaine</th><th scope="col">Effet</th><th scope="col">Ce que montrent les études</th>'
+        return (f'<h3>{lab}</h3><table class="ms-tab"><thead><tr><th scope="col">Domaine</th><th scope="col">Effet</th><th scope="col">Ce que montrent les études</th>'
                  f'<th scope="col">Solidité</th><th scope="col">Sources</th></tr></thead><tbody>{tr}</tbody></table>')
+    ok = [c for c in f['consequences'] if A(c) != 'U']
+    cons = ''.join(tables(v, lab, [c for c in ok if c[5] == v]) for v, lab in GROUPES)
+    if not any(A(c) for c in ok):
+        cons = '<p><b>Aucun résultat n’est encore confirmé par plusieurs études.</b></p>' + cons
+    if seules:
+        cons += (f'<details class="ms-seul"><summary>Une seule étude, à confirmer <span>{len(seules)} résultat{"s" if len(seules) > 1 else ""}</span></summary>'
+                 '<p>Chacun de ces résultats vient d’une seule étude. Elle peut être sérieuse, mais personne ne l’a encore confirmée parmi les sources lues ici : n’en tirez pas de conclusion générale.</p>'
+                 + ''.join(tables(v, lab, [c for c in seules if c[5] == v]) for v, lab in GROUPES) + '</details>')
+    nb = {k: sum(A(c) == k for c in f['consequences']) for k in APPUI}
+    forts, off, un = nb['M'] + nb['S'], nb['O'], nb['U']
+    pl = lambda n, a, b: f'{n} {a if n < 2 else b}'
+    base = ('<p class="ms-src">Sur quoi repose cette fiche : ' + pl(forts, 'résultat appuyé', 'résultats appuyés') + ' par plusieurs sources ou une synthèse, '
+            + pl(off, 'constat officiel', 'constats officiels') + ', ' + pl(un, 'résultat', 'résultats') + ' d’une seule étude.'
+            + (' Si le bilan cite l’un de ces derniers, il vaut seulement pour le pays et la période étudiés.' if un else '') + '</p>')
     et = ''.join(f'<tr id="e-{e[0]}"><td data-l="Étude"><a href="{e[6]}" rel="noopener">{E(e[2])}</a></td><td data-l="Pays">{E(e[1])}</td><td data-l="Méthode">{E(e[3])}</td>'
                  f'<td data-l="Résultat">{E(e[4])}</td><td data-l="Solidité"><span class="ms-pv">{PREUVE[e[5]]}</span></td></tr>' for e in f['etudes'])
     et = f'<table class="ms-tab"><thead><tr><th scope="col">Étude</th><th scope="col">Pays</th><th scope="col">Méthode</th><th scope="col">Résultat</th><th scope="col">Solidité</th></tr></thead><tbody>{et}</tbody></table>'
     liens = ' · '.join(f'<a href="{u}">{E(t)}</a>' for t, u in f.get('liens', []))
     body = opening(f'Ce que donnent les mesures · {E(f["famille"])}', E(f['question']), E(f['titre']) + ' :', 'ce que les études ont mesuré',
                    E(f['mesure']) + f' <br><small>{E(f["statut"])} le {E(f["verifie"])} · {len(f["etudes"])} sources, {len(f["episodes"])} pays.</small>')
-    body += sec('Le bilan', f'<p class="ms-bilan">{E(f["bilan"])}</p>', sid='bilan')
-    body += sec('Les conséquences, positives et négatives', '<p>Chaque ligne indique un domaine, le sens de l’effet mesuré, la solidité de la preuve et les études qui le montrent.</p>' + cons, True, 'consequences')
+    body += sec('Le bilan', f'<p class="ms-bilan">{E(f["bilan"])}</p>' + base, sid='bilan')
+    body += sec('Les conséquences, positives et négatives', '<p>Chaque ligne indique un domaine, le sens de l’effet mesuré, la solidité de la preuve et les sources qui le montrent.</p>' + cons, True, 'consequences')
     tx = ''.join(f'<li><a href="{u}" rel="noopener">{E(t)}</a></li>' for t, u in f.get('textes', []))
     if tx:
         ep += f'<h3>Textes officiels</h3><ul>{tx}</ul>'

@@ -39,7 +39,8 @@
   "pell": "Pell et al., 2008",
   "aks": "Anger, Kvasnicka et Siedler, 2011",
   "kt": "Kvasnicka et Tauchmann, 2012",
-  "mons": "Mons et al., 2013"
+  "mons": "Mons et al., 2013",
+  "cor": "Cornelsen et al., 2014"
  },
  "contexte": [
   [
@@ -148,14 +149,15 @@
    "positif"
   ],
   [
-   "Chiffre d’affaires des cafés et restaurants (Allemagne)",
-   "baisse modérée",
-   "Effet négatif mais modéré sur les ventes des établissements.",
+   "Chiffre d’affaires des cafés et restaurants",
+   "effets divergents",
+   "En Allemagne, une étude mesure une baisse modérée des ventes. Une synthèse de 39 études, menées dans plusieurs pays, ne trouve pas de perte globale.",
    "moyenne",
    [
-    "kt"
+    "kt",
+    "cor"
    ],
-   "négatif"
+   "incertain"
   ],
   [
    "Fermetures d’établissements (Allemagne)",
@@ -189,7 +191,7 @@
    "incertain"
   ]
  ],
- "bilan": "Les interdictions de fumer dans les lieux publics réduisent les maladies cardiaques liées au tabagisme passif : en Écosse, les admissions pour syndrome coronarien aigu ont baissé de 17 % l’année suivante, et la plupart des études de la revue Cochrane trouvent un effet semblable. Elles n’ont pas déplacé le tabagisme vers le domicile. Leur effet sur le nombre de fumeurs est incertain, et en Allemagne elles ont modérément réduit le chiffre d’affaires des cafés et restaurants, sans augmenter les fermetures.",
+ "bilan": "Les interdictions de fumer dans les lieux publics réduisent les maladies cardiaques liées au tabagisme passif : en Écosse, les admissions pour syndrome coronarien aigu ont baissé de 17 % l’année suivante, et la plupart des études de la revue Cochrane trouvent un effet semblable. Elles n’ont pas déplacé le tabagisme vers le domicile. Leur effet sur le nombre de fumeurs est incertain, et leur coût pour les cafés et restaurants fait débat : une étude mesure une baisse modérée des ventes en Allemagne, mais une synthèse de 39 études ne trouve pas de perte globale.",
  "gagnants": [
   [
    "Les non-fumeurs, en particulier les salariés et clients des lieux publics, et les personnes à risque cardiaque.",
@@ -279,6 +281,15 @@
    "Pas de déplacement du tabac vers le domicile ; plus d’interdictions à la maison",
    "moyenne",
    "https://tobaccocontrol.bmj.com/content/22/e1/e2"
+  ],
+  [
+   "cor",
+   "Synthèse internationale",
+   "Cornelsen, McGowan, Currie-Murphy et Normand (2014), « Systematic review and meta-analysis of the economic impact of smoking bans in restaurants and bars », Addiction, 109(5), 720-727",
+   "Revue de 56 études, dont 39 dans la synthèse statistique (résumé des auteurs lu)",
+   "Pas de perte globale de ventes ou d’emploi pour les restaurants et les bars",
+   "moyenne",
+   "https://doi.org/10.1111/add.12486"
   ]
  ],
  "liens": [
