@@ -38,6 +38,13 @@
   function adj(code){return {BE:'belges',FR:'françaises',DE:'allemandes',NL:'néerlandaises',IT:'italiennes',ES:'espagnoles',PT:'portugaises',LU:'luxembourgeoises',IE:'irlandaises',AT:'autrichiennes',PL:'polonaises',CZ:'tchèques',SK:'slovaques',HU:'hongroises',SI:'slovènes',HR:'croates',RO:'roumaines',BG:'bulgares',EL:'grecques',CY:'chypriotes',MT:'maltaises',DK:'danoises',SE:'suédoises',FI:'finlandaises',EE:'estoniennes',LV:'lettones',LT:'lituaniennes'}[code]}
   var COF=[['GF10','Protection sociale','pensions, chômage, famille, handicap','#EFA3CB'],['GF07','Santé','hôpitaux, soins, médicaments','#7FB6A3'],['GF09','Enseignement','de l’école maternelle à l’université','#9C98F0'],['GF01','Services généraux','administration, intérêts de la dette, aide extérieure','#A69C8F'],['GF04','Affaires économiques','transports, énergie, agriculture, aides aux entreprises','#F2A07B'],['GF03','Ordre et sécurité publics','police, justice, prisons, pompiers','#7E9CC4'],['GF02','Défense','armée, défense civile','#C9773A'],['GF08','Loisirs, culture et cultes','sport, culture, médias publics','#F09A3E'],['GF06','Logement et équipements collectifs','logement, eau, éclairage public','#FFF4E2'],['GF05','Protection de l’environnement','déchets, eaux usées, pollution, biodiversité','#D8D4CC']];
   var Y0=2015,Y1=2024;
+  /* Parts des camemberts : les dix fonctions, avec les intérêts de la dette (gov_10a_main, D41PAY) retirés des services généraux */
+  function pieDep(c,y){var it=at(S(c,'interest'),y);var P=[];['GF10','GF07','GF09','GF04','GF01','GF03','GF02','GF05','GF06','GF08'].forEach(function(k){var f=COF.filter(function(x){return x[0]===k})[0],v=at(C[c].cofog[k],y);
+    if(k==='GF01'&&it!=null&&v!=null){P.push({n:'Services généraux, hors intérêts',d:'administration, affaires étrangères, aide extérieure',c:f[3],v:v-it},{n:'Intérêts de la dette',d:'ce que coûtent les emprunts passés',c:'#E2402B',v:it})}
+    else P.push({n:f[1],d:k==='GF10'?'pensions, maladie et invalidité, chômage, familles, aide sociale, aide au logement':f[2],c:k==='GF05'?'#4F8A5B':k==='GF08'?'#F2C230':f[3],v:v})});return P}
+  var PIE_DEP='Parts calculées par Au plus Juste à partir de valeurs arrondies, en % du PIB : elles sont exactes à quelques dixièmes de point près. Les intérêts versés (gov_10a_main) sont retirés des « services généraux », où la classification les range. Une part peut baisser alors que le montant augmente';
+  function pieHold(c){var h=DATA.ds&&DATA.ds[c]&&DATA.ds[c].h;if(!h)return null;var P=DSH.map(function(l,i){return {n:l[0],c:l[1],v:h[i]}}),r=100-h.reduce(function(a,v){return a+(v||0)},0);
+    P.push({n:'Non publié par secteur',c:'#6A665F',v:h.some(function(v){return v==null})&&r>.25?r:null});return P}
 
   /* ======================= Graphiques ======================= */
   function nice(min,max){var span=max-min||1,step=Math.pow(10,Math.floor(Math.log10(span/4))),f=span/4/step;step*=f<1.5?1:f<3.5?2:f<7.5?5:10;return {lo:Math.floor(min/step)*step,hi:Math.ceil(max/step)*step,step:step}}
@@ -114,7 +121,7 @@
     return '<div class="dsb"><h3 class="evoh" data-r>Comprendre la dette : qui prête, sous quelle forme, pour combien de temps</h3>'+
       '<p class="lede sm" data-r>Trois questions suffisent à décrire une dette publique : qui la détient, sous quelle forme l’État emprunte, et à quelles échéances et à quel coût. Situation de '+le(c)+' fin 2025, dette de Maastricht en valeur nominale.</p>'+
       '<div class="ds3">'+
-      '<div data-r><p class="kicker">1 · Qui détient la dette ?</p>'+stack(D2.h,DSH)+'<p class="dsn">Classement par lieu de résidence, pas par nationalité : un Belge qui détient des titres via un fonds luxembourgeois compte comme non-résident ; les titres détenus par la BCE aussi.</p></div>'+
+      '<div data-r><p class="kicker">1 · Qui détient la dette ?</p><div class="pzb pzs" id="pieH"><div class="pzg"></div><div class="pzd"></div></div><p class="dsn">Eurostat ne distingue pas, parmi les non-résidents, les États étrangers des investisseurs privés. Classement par lieu de résidence, pas par nationalité : un Belge qui détient des titres via un fonds luxembourgeois compte comme non-résident ; les titres détenus par la BCE aussi.</p></div>'+
       '<div data-r><p class="kicker">2 · Sous quelle forme ?</p>'+stack(D2.i,DSI)+'<p class="dsn">Les titres se négocient sur les marchés ; les crédits sont des prêts (banques, institutions européennes ou internationales), sans détail par prêteur chez Eurostat.</p></div>'+
       '<div data-r><p class="kicker">3 · Échéances et coût</p>'+stack(D2.m,DSM)+
       '<ul class="dsk"><li><b>'+(D2.yr==null?'—':num(D2.yr,1)+' ans')+'</b><span>durée moyenne restant à courir</span></li><li><b>'+(D2.c25==null?'—':num(D2.c25,1)+' %')+'</b><span>coût apparent en 2025'+(D2.c21!=null?' ('+num(D2.c21,1)+' % en 2021)':'')+'</span></li></ul>'+
@@ -323,6 +330,9 @@
       '<p class="lede" data-r id="bLede"></p>'+
       '<div class="budget-top" data-r><div class="yearpick"><label for="yr" class="kicker" style="color:var(--grey);margin:0">Année</label><input type="range" id="yr" min="'+Y0+'" max="'+Y1+'" step="1" value="'+Y1+'"><output id="yrO">'+Y1+'</output></div>'+
       '<div class="unit" role="group" aria-label="Unité"><button type="button" id="uP" aria-pressed="true">% du PIB</button><button type="button" id="uR" aria-pressed="false">€ de 2024 par habitant</button><button type="button" id="uE" aria-pressed="false">€ courants par habitant</button></div></div>'+
+      '<h3 class="evoh" style="margin-top:36px" data-r>Sur 100 € de dépenses publiques</h3><div class="pzb" id="pieA"><div class="pzr"><div class="pzg"></div><div class="pzd"></div></div></div>'+
+      '<p class="src">'+srcs(['gov_10a_exp','gov_10a_main|'+BK.interest],PIE_DEP)+(c==='BE'?' Détail des dépenses sociales (pensions, maladie, chômage, familles) et chiffres de 2025 : <a href="__FINANCES__#f-depenses">dossier Finances publiques</a>.':'')+'</p>'+
+      '<h3 class="evoh" style="margin-top:48px" data-r>Chaque fonction, comparée à l’Union</h3>'+
       '<ul class="fn" id="fn" data-r></ul>'+
       '<div class="keyrow"><span><i style="border-color:#C9773A"></i>'+nm+', '+Y0+'-'+Y1+'</span><span><i class="d" style="border-color:#6A665F"></i>moyenne de l’Union</span></div>'+
       '<p class="src">'+srcs(['gov_10a_exp','nama_10_gdp','tps00001'],'€ par habitant : calcul Au plus Juste. « € courants » : euros de l’année choisie. « € de 2024 » : montant converti avec l’indice des prix à la consommation harmonisé du pays (Eurostat prc_hicp_ainr ; moyenne de l’Union : IPCH de l’Union), pour comparer les années entre elles. Les écarts de prix entre pays ne sont pas corrigés')+'</p>'+
@@ -382,7 +392,13 @@
     var unit='P',yr=Y1;
     function eurHab(code,k,y){var v=at(C[code].cofog[k],y),g=at(S(code,'gdp_meur'),y),p=popMid(code,y);return v!=null&&g&&p?v/100*g*1e6/p:null}
     function realHab(code,k,y){var e=eurHab(code,k,y),ix=IPCH[code];if(e==null||!ix||y<2015||y>2024)return null;return e*ix[9]/ix[y-2015]}
+    var pA=D.getElementById('pieA');CJPie.lit(pA);
+    function drawPie(){var s=pieDep(c,yr),b=CJPie.shares(pieDep(c,Y0)),e=CJPie.shares(pieDep(EU,yr)),p=CJPie.draw(pA.querySelector('.pzg'),s,'Dépenses publiques, '+nm+', '+yr);
+      CJPie.table(pA.querySelector('.pzd'),nm+', '+yr+' : part de chaque poste',s,[{h:'Part',v:p.map(CJPie.pct)},{h:'Depuis '+Y0,v:p.map(function(v,i){return yr===Y0?'—':CJPie.diff(v,b[i])})},{h:'Union',v:e.map(CJPie.pct)}])}
+    (function(){var h=D.getElementById('pieH'),s=pieHold(c);if(!h||!s)return;var p=CJPie.draw(h.querySelector('.pzg'),s,'Détenteurs de la dette publique, '+nm+', 2025'),k=s.map(function(x,i){return i}).filter(function(i){return s[i].v!=null});
+      CJPie.table(h.querySelector('.pzd'),nm+', fin 2025',k.map(function(i){return s[i]}),[{h:'Part',v:k.map(function(i){return CJPie.pct(p[i])})}])})();
     function drawBudget(){
+      drawPie();
       var get=function(code,k){return unit==='P'?at(C[code].cofog[k],yr):unit==='R'?realHab(code,k,yr):eurHab(code,k,yr)};
       var fmt=function(v){return v==null?'—':unit==='P'?pc(v):num(Math.round(v/10)*10,0)+' €'};
       var mx=0;COF.forEach(function(f){mx=Math.max(mx,get(c,f[0])||0,get(EU,f[0])||0)});
@@ -447,6 +463,11 @@
     /* Budget comparé */
     var B=COF.map(function(f){return [f[1],'% du PIB, 2024',function(k){return at(C[k].cofog[f[0]],2024)},pc]});
     h+='<section class="dz papier" style="padding-top:0" aria-labelledby="dC4"><div class="w"><p class="kicker" data-r>Dépenses par fonction · COFOG · 2024</p><h2 id="dC4" data-r>Deux budgets, <span class="s">fonction par fonction.</span></h2>'+
+      '<h3 class="evoh" style="margin-top:28px" data-r>Sur 100 € de dépenses publiques</h3><div class="pzb" id="pieC"><div class="pzy"><label for="pcY">Année</label><input type="range" id="pcY" min="'+Y0+'" max="'+Y1+'" step="1" value="'+Y1+'"><output id="pcO" for="pcY">'+Y1+'</output></div><div class="pz2"><div><h4>'+na+'</h4><div class="pzg"></div></div><div><h4>'+nb+'</h4><div class="pzg"></div></div></div><div class="pzd"></div></div>'+
+      '<p class="src">'+srcs(['gov_10a_exp','gov_10a_main|'+BK.interest],PIE_DEP)+'</p>'+
+      '<h3 class="evoh" style="margin-top:56px" data-r>Qui détient leur dette ?</h3><div class="pzb" id="pieCH"><div class="pz2"><div><h4>'+na+'</h4><div class="pzg"></div></div><div><h4>'+nb+'</h4><div class="pzg"></div></div></div><div class="pzd"></div></div>'+
+      '<p class="src">Dette publique fin 2025. Source : Eurostat, '+esl('gov_10dd_ggd')+', mise à jour du 5 juin 2026, lue le 22 octobre 2026 ; parts calculées par Au plus Juste. Classement par lieu de résidence, pas par nationalité. Parmi les non-résidents, Eurostat ne distingue pas les États étrangers des investisseurs privés. « — » : non publié séparément.</p>'+
+      '<h3 class="evoh" style="margin-top:56px" data-r>Le poids de chaque fonction dans le PIB, en 2024</h3>'+
       '<ul class="bfly" data-r><li><span class="hd a" style="text-align:right">'+na+'</span><span class="lab hd">Fonction</span><span class="hd">'+nb+'</span></li>'+rowsHTML(B)+'</ul>'+
       '<div class="limits" data-r><div><b>Des structures différentes.</b><p>Un pays qui finance ses retraites par l’impôt affiche plus de dépenses publiques qu’un pays où elles passent par des fonds privés obligatoires.</p></div><div><b>Le PIB au dénominateur.</b><p>Un PIB gonflé par les multinationales (Irlande, Luxembourg) fait paraître chaque dépense plus petite.</p></div><div><b>Pas un classement.</b><p>Dépenser plus n’est ni mieux ni moins bien en soi : la question est ce que la dépense produit.</p></div></div>'+
       '</div></section>';
@@ -456,6 +477,13 @@
       '<div class="chartcard" data-r id="kArope"><h3>Pauvreté ou exclusion sociale</h3><p class="def">En % de la population.</p></div><div class="chartcard" data-r id="kSoc"><h3>Protection sociale</h3><p class="def">Dépenses publiques, en % du PIB.</p></div></div>'+
       '<p class="keyrow" style="color:var(--cream)"><span><i style="border-color:#E2402B"></i>'+na+'</span><span><i style="border-color:#EDE6DC"></i>'+nb+'</span><span><i class="d" style="border-color:#A69C8F"></i>moyenne de l’Union</span></p></div></section>';
     h+=trendSection([a,b],'dC9');dos.innerHTML=h;afterRender();
+    (function(){var h=D.getElementById('pieC'),G=h.querySelectorAll('.pzg'),T2=h.querySelector('.pzd');CJPie.lit(h);
+      function go(y){var A=pieDep(a,y),p=CJPie.draw(G[0],A,'Dépenses publiques, '+na+', '+y),q=CJPie.draw(G[1],pieDep(b,y),'Dépenses publiques, '+nb+', '+y);D.getElementById('pcO').textContent=y;CJPie.table(T2,'Part de chaque poste en '+y,A,[{h:na,v:p.map(CJPie.pct)},{h:nb,v:q.map(CJPie.pct)}])}
+      D.getElementById('pcY').oninput=function(){go(+this.value)};go(Y1);
+      var k=D.getElementById('pieCH'),g=k.querySelectorAll('.pzg'),x=pieHold(a),z=pieHold(b);CJPie.lit(k);
+      var u=CJPie.draw(g[0],x,'Détenteurs de la dette, '+na+', 2025'),w=CJPie.draw(g[1],z,'Détenteurs de la dette, '+nb+', 2025');
+      if(x[6].v==null&&z[6].v==null){x=x.slice(0,6);u=u.slice(0,6);w=w.slice(0,6)}
+      CJPie.table(k.querySelector('.pzd'),'Part de chaque détenteur, fin 2025',x,[{h:na,v:u.map(CJPie.pct)},{h:nb,v:w.map(CJPie.pct)}])})();
     function three(id,k,from,to,min,refs){lineChart(D.getElementById(id),{dark:true,from:from,to:to,min:min,refs:refs,aria:na+', '+nb+' et Union',series:[{d:k==='soc'?C[EU].cofog.GF10:S(EU,k),color:'#A69C8F',dash:1,w:2,name:'UE'},{d:k==='soc'?C[b].cofog.GF10:S(b,k),color:'#EDE6DC',name:nb},{d:k==='soc'?C[a].cofog.GF10:S(a,k),color:'#E2402B',name:na}]})}
     three('kDebt','debt',2013,2025,0,[{v:60,label:'60 %'}]);three('kUnemp','unemp',2013,2025,0);three('kArope','arope',2015,2025);three('kSoc','soc',2013,2024);
     var KS={kDebt:['teina225'],kUnemp:['une_rt_a'],kArope:['ilc_peps01n'],kSoc:['gov_10a_exp|'+BK.gf10]};Object.keys(KS).forEach(function(id){D.getElementById(id).insertAdjacentHTML('beforeend','<p class="src">'+srcs(KS[id])+'</p>')});

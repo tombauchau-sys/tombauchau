@@ -525,11 +525,11 @@ def build_home():
     (ROOT / 'donnees' / 'atlas.json').write_text(atlas, encoding='utf-8')
     import hashlib
     ver = hashlib.sha1(atlas.encode('utf-8')).hexdigest()[:10]
-    app = read('accueil/app.js').replace('  var PT=__PT__;\n', '')
+    app = read('shared/pie.js') + read('accueil/app.js').replace('  var PT=__PT__;\n', '')
     loader = ("  function atlasInit(MAP,DATA,PT){\n" + app + "  }\n"
               "  (function(){var box=D.getElementById('atlas');function fail(){if(box&&!D.getElementById('atlas-err'))box.insertAdjacentHTML('afterbegin','<p id=\"atlas-err\" role=\"alert\" style=\"padding:12px 0\">Les données de la carte n’ont pas pu être chargées. Rechargez la page pour réessayer.</p>')}\n"
               "  try{fetch('donnees/atlas.json?v=" + ver + "').then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){atlasInit(j.m,j.d,j.p)}).catch(fail)}catch(e){fail()}})();\n")
-    out = head + add + '</style>\n\n' + gate_html + body + '\n' + pre + letters + gate + start + mid + loader + '})();\n</script>\n'
+    out = head + add + read('shared/pie.css') + '</style>\n\n' + gate_html + body + '\n' + pre + letters + gate + start + mid + loader + '})();\n</script>\n'
     out = out.replace('__WORLD__', read('geo/world.json'))
     assert '__MAP__' not in out and '__DATA__' not in out and '__PT__' not in out
     titles = {'emploi': 'Emploi et inactivité', 'finances': 'Finances publiques', 'pensions': 'Pensions et vieillissement', 'immigration': 'Immigration et asile', 'justice': 'Justice et sécurité', 'sante': 'Santé', 'education': 'Éducation', 'inegalites': 'Inégalités et pauvreté', 'climat': 'Climat et énergie', 'logement': 'Logement', 'fiscalite': 'Fiscalité'}
@@ -698,10 +698,14 @@ def shared(html):
 def build_dossier(name):
     fiche = read('fiche/fiche-chomage.html')
     css = fiche[fiche.index('<style>') + 7:fiche.index('</style>')] + read('dossiers/dossier.css')
+    if name == 'finances':
+        css += read('shared/pie.css')
     title, desc = DOSSIERS[name]
     head = f'<title>{title}</title>\n' + FONTS + '<style>' + css + '</style>\n'
     nav = nav_for('q')
     js, _ = split_js(name)
+    if name == 'finances':
+        js = read('shared/pie.js') + '\n' + js
     body, pens, lect = theory_parts(name)
     body = re.sub(r'(<span class="kick" data-r>)Dossier (\d+) · une question du débat', r'\1Les faits · thème \2', body, count=1)
     sys.path.insert(0, str(SRC / 'actualite'))
@@ -1100,7 +1104,7 @@ def build_nouveautes():
         if mj:
             for d, t in re.findall(r'(\d{1,2}(?:er)? \w+ \d{4}) : (.*?)(?=\s\d{1,2}(?:er)? \w+ \d{4} : |$)', mj.group(1), re.S):
                 logs.append((d, nom, ph, t.strip()))
-    MO = {'octobre': 10, 'novembre': 11, 'décembre': 12, 'septembre': 9}
+    MO = {'janvier': 1, 'février': 2, 'mars': 3, 'octobre': 10, 'novembre': 11, 'décembre': 12, 'septembre': 9}
     def key_d(d):
         j, m, a = d.split(' ')
         return (int(a), MO.get(m, 0), int(j.replace('er', '')))

@@ -1,5 +1,8 @@
 # Journal du site : changements qui concernent tout le site (les corrections propres à un dossier sont reprises automatiquement de son journal).
 SITE = [
+    ('1er janvier 2027', [
+        'Camemberts ajoutés pour les 27 pays : sur 100 € de dépenses publiques, où va l’argent, et qui détient la dette. Ils se trouvent dans la fiche de chaque pays et dans la comparaison de deux pays, sur <a href="index.html#atlas">la carte</a>, et dans le <a href="dossier-finances.html#f-depenses">dossier Finances publiques</a>, où les dépenses sociales belges sont détaillées.',
+    ]),
     ('31 décembre 2026', [
         'Nouvelle page <a href="entendu.html">J’ai entendu que…</a> : 33 phrases courantes du débat belge, jugées vraies, fausses ou trop simples, avec le chiffre, sa limite et sa source. Tous les nombres viennent des dossiers.',
         'Ce que donnent <a href="mesures.html">les mesures</a> : les résultats confirmés par plusieurs sources, une synthèse d’études ou un constat officiel passent en premier ; ceux d’une seule étude sont placés à part, sous « Une seule étude, à confirmer ». Dix-sept études ou synthèses ajoutées. Conclusions corrigées : l’effet de l’impôt des sociétés sur les salaires fait débat, et une synthèse de 116 études ne trouve pas de baisse de la récidive après un passage en prison.',
