@@ -2,6 +2,7 @@
 SITE = [
     ('1er janvier 2027', [
         'Camemberts ajoutés pour les 27 pays : sur 100 € de dépenses publiques, où va l’argent, et qui détient la dette. Ils ouvrent la fiche de chaque pays et la comparaison de deux pays, sur <a href="index.html#atlas">la carte</a>, ainsi que le <a href="dossier-finances.html#images">dossier Finances publiques</a>, où les dépenses sociales belges sont détaillées.',
+        'Fiche de chaque pays : toutes les rubriques s’affichent directement, sans rien à déplier.',
     ]),
     ('31 décembre 2026', [
         'Nouvelle page <a href="entendu.html">J’ai entendu que…</a> : 33 phrases courantes du débat belge, jugées vraies, fausses ou trop simples, avec le chiffre, sa limite et sa source. Tous les nombres viennent des dossiers.',
