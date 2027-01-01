@@ -162,7 +162,7 @@ def apply_generic(body, name):
         k, i = _key(s), sid(s)
         if k in ('t1', 'tS'):
             continue
-        if k in ('q0', 't2min', 'Deux rubriques', 'tP'):
+        if k in ('tIm', 'q0', 't2min', 'Deux rubriques', 'tP'):
             avant.append(s)
         elif i.startswith('f-') and i != 'f-europe':
             fiches.append(s)

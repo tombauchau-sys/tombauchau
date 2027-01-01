@@ -26,5 +26,14 @@
 .pz2+.pzl,.pz2+div{margin-top:14px}
 @media (max-width:760px){.pzr{grid-template-columns:minmax(0,1fr)}.pzg svg{max-width:340px}.pz2{gap:6px}.pz2 h4{font-size:21px}.pz2 .pzt{font-size:19px}.pzl{font-size:14px}.pzl thead th:not(:first-child),.pzl td{padding-left:8px}}
 @media (prefers-reduced-motion:reduce){.pz{transition:none}}
-.pzs{margin-top:10px}.pzs .pzg svg{max-width:300px}.pzs .pzd{margin-top:8px}
 @media (min-width:1000px){#pieDep,#pieHold{padding-right:60px}}
+.pzo.dz,.pzo.sec{padding-top:64px}
+.dz.pzo h2,.sec.pzo h2{font-size:clamp(38px,5.2vw,76px);line-height:.98;max-width:22ch}
+.dz.pzo h2 .s{color:#6A665F}
+@media (max-width:760px){.pzo.dz,.pzo.sec{padding-top:36px}}
+.dz.pzo h2,.sec.pzo h2{max-width:none}
+.pzo h2+.evoh,.pzo h2+.sub{margin-top:26px}
+.pzo .pzb{margin-top:14px}
+.pzo .pzr{align-items:start;margin-top:0}
+.pzo .pzg svg{margin-top:-12px}
+@media (max-width:760px){.pzy input{width:44vw}.pzy button{padding:8px 11px}.pzy[role="group"]{gap:6px}.pzy[role="group"] button{font-size:14px;padding:8px 9px}}
